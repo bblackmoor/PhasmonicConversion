@@ -1,6 +1,6 @@
 # THE PHASMONIC CONVERSION
 
-THE PHASMONIC CONVERSION ("PHAS" as in "has","MONIC" as in "harmonic") is a set of house rules for the fifth edition of the world's greatest superhero roleplaying game.
+THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for the fifth edition of the world's greatest superhero roleplaying game.
 
 # Characteristics
 
