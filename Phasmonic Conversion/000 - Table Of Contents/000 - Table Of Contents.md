@@ -1,0 +1,34 @@
+---
+created: 2026-08-29
+modified: 2026-08-29
+---
+
+[[../Phasmonic Conversion|The Phasmonic Conversion]] | [[../Appendix 1 - Hero System 5e/Appendix 1 - Hero System 5e|Hero System 5e]]
+
+# Table Of Contents
+
+- [[00 - Introduction|Introduction]]
+- **Chapter One: Character Creation**
+  - [[01 - Chapter One - Character Creation#Characteristics|Characteristics]]
+- **Chapter Two: Combat And Adventuring**
+  - [[02 - Chapter Two - Combat And Adventuring#Order Of Play|Order Of Play]]
+  - [[02 - Chapter Two - Combat And Adventuring#Pushing|Pushing]]
+  - [[02 - Chapter Two - Combat And Adventuring#Damage|Damage]]
+    - [[02 - Chapter Two - Combat And Adventuring#Damage Type|Damage Type]]
+    - [[02 - Chapter Two - Combat And Adventuring#Applying Damage|Applying Damage]]
+    - [[02 - Chapter Two - Combat And Adventuring#Normal Damage|Normal Damage]]
+    - [[02 - Chapter Two - Combat And Adventuring#Killing Damage|Killing Damage]]
+  - [[02 - Chapter Two - Combat And Adventuring#Recovery|Recovery]]
+  - [[02 - Chapter Two - Combat And Adventuring#Unconsciousness|Unconsciousness]]
+  - [[02 - Chapter Two - Combat And Adventuring#Death And Dying|Death And Dying]]
+- **Chapter Three: Powers**
+  - [[03 - Chapter Three - Powers#General Power Rules|General Power Rules]]
+    - [[03 - Chapter Three - Powers#Buying Damaging Attacks|Buying Damaging Attacks]]
+  - [[03 - Chapter Three - Powers#Conversion Status|Conversion Status]]
+  - [[03 - Chapter Three - Powers#Power Catalog|Power Catalog]]
+  - [[03 - Chapter Three - Powers#Power Modifiers And Related Rules|Power Modifiers And Related Rules]]
+    - [[03 - Chapter Three - Powers#Endurance|Endurance]]
+    - [[03 - Chapter Three - Powers#Charges|Charges]]
+    - [[03 - Chapter Three - Powers#Power Frameworks|Power Frameworks]]
+- **Chapter Seven: Changing The System**
+  - [[07 - Chapter Seven - Changing The System#Rationale|Rationale]]
