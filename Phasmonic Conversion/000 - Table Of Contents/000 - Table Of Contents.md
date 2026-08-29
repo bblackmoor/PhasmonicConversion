@@ -10,6 +10,14 @@ modified: 2026-08-29
 - [[00 - Introduction|Introduction]]
 - **Chapter One: Character Creation**
   - [[01 - Chapter One - Character Creation#Characteristics|Characteristics]]
+  - [[01 - Chapter One - Character Creation#Rounding|Rounding]]
+  - [[01 - Chapter One - Character Creation#Characteristic Rolls|Characteristic Rolls]]
+  - [[01 - Chapter One - Character Creation#Combat Values|Combat Values]]
+  - [[01 - Chapter One - Character Creation#Perception Rolls|Perception Rolls]]
+  - [[01 - Chapter One - Character Creation#Defense And Stamina|Defense And Stamina]]
+  - [[01 - Chapter One - Character Creation#Mental Defense|Mental Defense]]
+  - [[01 - Chapter One - Character Creation#Normal Characteristic Maxima|Normal Characteristic Maxima]]
+  - [[01 - Chapter One - Character Creation#Permanent And Temporary Changes|Permanent And Temporary Changes]]
 - **Chapter Two: Combat And Adventuring**
   - [[02 - Chapter Two - Combat And Adventuring#Order Of Play|Order Of Play]]
   - [[02 - Chapter Two - Combat And Adventuring#Pushing|Pushing]]
@@ -28,6 +36,7 @@ modified: 2026-08-29
   - [[02 - Chapter Two - Combat And Adventuring#Death And Dying|Death And Dying]]
 - **Chapter Three: Powers**
   - [[03 - Chapter Three - Powers#General Power Rules|General Power Rules]]
+    - [[03 - Chapter Three - Powers#Adjustment Powers And Characteristics|Adjustment Powers And Characteristics]]
     - [[03 - Chapter Three - Powers#Buying Damaging Attacks|Buying Damaging Attacks]]
   - [[03 - Chapter Three - Powers#Conversion Status|Conversion Status]]
   - [[03 - Chapter Three - Powers#Power Catalog|Power Catalog]]

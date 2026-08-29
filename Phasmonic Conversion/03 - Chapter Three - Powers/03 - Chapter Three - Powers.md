@@ -19,6 +19,10 @@ This chapter provides a working entry for each Phasmonic Power, using the standa
 - References to BODY rolled on attack or effect dice use **Dice Count** as defined in Chapter Two. The dice are not rolled or interpreted a second time.
 - A standard rule that depends on a removed Characteristic is not automatically converted unless the relevant entry says how it works.
 
+## Adjustment Powers And Characteristics
+
+Permanent and temporary changes to TGH, MND, and STA use the rules in [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Permanent And Temporary Changes|Permanent And Temporary Changes]]. In particular, temporary changes to TGH do not alter Defense or maximum Stamina, and temporary changes to MND do not alter Mental Defense.
+
 ## Buying Damaging Attacks
 
 Every Power that inflicts Stamina damage deals either **Normal Damage** or **Killing Damage**. Choose the damage type when the Power is purchased. This choice does not change from one use to another. If a Power has multiple attack modes, choose the damage type of each mode separately.
@@ -498,7 +502,7 @@ Provides dice used by the GM to introduce fortunate circumstances.
 **Range:** Self  
 **Cost:** 1 Character Point per +1 Mental Defense
 
-Protects against Mental Powers. Provisionally, base Mental Defense is MND/5 and purchased Mental Defense costs 1 point per +1.
+Protects against Mental Powers. Base Mental Defense equals MND/5, using standard Phasmonic rounding. Purchased Mental Defense costs 1 Character Point per +1.
 
 ## Mental Illusions
 

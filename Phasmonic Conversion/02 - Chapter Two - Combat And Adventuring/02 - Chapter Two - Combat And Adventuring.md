@@ -114,10 +114,10 @@ An adjacent ally may spend a Half Phase attempting to revive an unconscious char
 
 ## Death And Dying
 
-A character whose Stamina is reduced to 0 or less by Killing Damage is unconscious and immediately makes a Toughness Roll. Failure means the character is dying. Success means the character is stable.
+A character whose Stamina is reduced to 0 or less by Killing Damage is unconscious. If the attack reduced the character to a negative value equal to their normal, unadjusted maximum Stamina, they die immediately. Otherwise, they make a Toughness Roll. Failure means the character is dying. Success means the character is stable.
 
 A dying character loses 1 Stamina at the end of each Turn and then makes a roll for Recovery. A successful roll restores 1 Stamina and stabilizes the character. Once stabilized, the character stops losing Stamina and follows the normal rules for unconsciousness.
 
 An adjacent ally may spend a Half Phase stabilizing a dying character. No roll is required. Stabilizing the character stops the continuing Stamina loss but does not restore Stamina or consciousness.
 
-A character dies when their Stamina is reduced to a negative value equal to their maximum Stamina.
+A dying character dies when their Stamina reaches a negative value equal to their normal, unadjusted maximum Stamina. Adjustment Powers cannot cause dying or death, regardless of the current or adjusted maximum Stamina they produce.
