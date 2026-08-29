@@ -33,6 +33,7 @@ modified: 2026-08-29
     - [[02 - Chapter Two - Combat And Adventuring#Normal Damage|Normal Damage]]
     - [[02 - Chapter Two - Combat And Adventuring#Killing Damage|Killing Damage]]
   - [[02 - Chapter Two - Combat And Adventuring#Stunning|Stunning]]
+    - [[02 - Chapter Two - Combat And Adventuring#Recovering From Being Stunned|Recovering From Being Stunned]]
   - [[02 - Chapter Two - Combat And Adventuring#Knockback And Knockdown|Knockback And Knockdown]]
   - [[02 - Chapter Two - Combat And Adventuring#Grabs, Disarms, And Breaking Free|Grabs, Disarms, And Breaking Free]]
   - [[02 - Chapter Two - Combat And Adventuring#Breaking Objects|Breaking Objects]]

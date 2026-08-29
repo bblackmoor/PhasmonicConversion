@@ -160,14 +160,32 @@ Blocks one or more Sense Groups within an area.
 
 ## Density Increase
 
-**Status:** Provisional  
+**Status:** Revised  
 **Type:** Standard/Body  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 5 Character Points per level, provisionally
+**Cost:** 5 Character Points per level
 
-Increases mass and related physical capabilities. Its STR, Defense, Toughness, Stamina, and Knockback effects still require a final conversion table.
+Each level doubles the character's mass and provides +5 STR, +1 Defense, and 1" of Knockback Resistance. Density Increase does not change Toughness or Stamina. The STR may be used normally and does not reduce STR-based movement.
+
+| Points | Mass | STR | Defense | Knockback |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 100 kg | +0 | +0 | -0" |
+| 5 | 200 kg | +5 | +1 | -1" |
+| 10 | 400 kg | +10 | +2 | -2" |
+| 15 | 800 kg | +15 | +3 | -3" |
+| 20 | 1,600 kg | +20 | +4 | -4" |
+| 25 | 3,200 kg | +25 | +5 | -5" |
+| 30 | 6,400 kg | +30 | +6 | -6" |
+| 35 | 12,500 kg | +35 | +7 | -7" |
+| 40 | 25,000 kg | +40 | +8 | -8" |
+| 45 | 50,000 kg | +45 | +9 | -9" |
+| 50 | 100,000 kg | +50 | +10 | -10" |
+| 55 | 200,000 kg | +55 | +11 | -11" |
+| 60 | 400,000 kg | +60 | +12 | -12" |
+
+Density Increase is for characters who can alter their density. A character who is permanently heavy should instead buy the relevant Characteristics and Powers and take an appropriate Physical Limitation.
 
 ## Desolidification
 
@@ -268,9 +286,17 @@ Purchases additional senses or improves existing senses using the standard sense
 
 An Entangle begins with Durability equal to its number of dice; do not roll the dice to determine Durability. Additional +1 Durability or +1 Defense costs 5 Character Points.
 
-To damage an Entangle, subtract its Defense from the attack's Dice Count and subtract any remainder from its Durability. The Entangle is destroyed when its Durability reaches 0. If an attempt to break free destroys the Entangle, the character may take a Half Phase Action; if it inflicts at least twice the Entangle's remaining Durability, breaking free takes no time.
+An Entangled character ordinarily has DCV 0 and cannot move or use an ability that requires the restrained parts of their body. The exact restrictions and means of escape depend on the Entangle's special effect.
 
-Multiple Entangles use the highest Defense and Durability among them, plus 1 Durability for each additional Entangle. An Entangle barrier is 1 inch long per point of Durability. Other standard Entangle rules remain unchanged, with references to its BODY replaced by Durability.
+To damage an Entangle, subtract its Defense from the attack's Dice Count and subtract any remainder from its Durability. The Entangle is destroyed when its Durability reaches 0. An Entangled character does not make an Attack Roll to hit the Entangle restraining them.
+
+On an attempt to break free, compare the Durability damage inflicted after Defense with the Entangle's Durability before the attempt. If the damage is at least twice that Durability, the character breaks free without using any of their Phase. If it is at least the remaining Durability but less than twice that amount, the character breaks free and may take a Half Phase Action. If it is less than the remaining Durability, the character remains Entangled and may take no further Action that Phase.
+
+When an attack is directed at an Entangled character, the Entangle takes the attack first. If the attack's Dice Count does not exceed the Entangle's Defense plus its current Durability, the character takes no Stamina damage; apply any Dice Count above the Entangle's Defense to its Durability. If the Dice Count exceeds that total, the Entangle is destroyed and the attack continues to the character. Subtract the Entangle's Defense plus its Durability before the attack from the attack's Stamina damage, to a minimum of 0, and then apply the character's own Defense.
+
+Simultaneous Entangles use the highest Defense and the highest Durability among them, plus 1 Durability for each additional Entangle. When a new Entangle is added to a damaged one, use the higher of the existing Entangle's current Durability or the new Entangle's Durability, then add 1. Use the higher Defense.
+
+An Entangle barrier is 1" long per point of its initial Durability, 1" tall, and ½" wide. Other standard Entangle rules remain unchanged, with references to the Entangle's BODY replaced by Durability.
 
 ## Extra-Dimensional Movement
 
@@ -325,7 +351,11 @@ Finds a weakness in the target's unified Defense; successful use applies the sta
 **Range:** 5″ × Active Points  
 **Cost:** 5 Character Points per 1d6 against a Targeting Sense Group; 3 Character Points per 1d6 against a Nontargeting Sense Group
 
-Temporarily disables one or more senses. The duration in Segments equals the number of Flash dice minus the target's applicable Flash Defense, to a minimum of 0. Do not roll the Flash dice to determine duration. The standard costs for additional Senses and Sense Groups remain unchanged.
+Temporarily disables one or more senses. The duration equals the number of Flash dice minus the target's applicable Flash Defense, to a minimum of 0 Segments. Do not roll the Flash dice to determine duration.
+
+Count the Segment in which the Flash hits as the first Segment of effect. The affected Sense returns at the end of the final counted Segment. A Flash lasting 1 Segment therefore affects the target for the remainder of the Segment in which it hits.
+
+The standard costs for additional Senses and Sense Groups remain unchanged. Multiple Flashes affecting the same disabled Sense do not normally extend the duration; the GM may allow an exception when their special effects justify it.
 
 ## Flash Defense
 
@@ -358,7 +388,7 @@ Provides controlled three-dimensional movement.
 **Range:** Self  
 **Cost:** Buy Defense at 2 Character Points per +1, before Power Modifiers
 
-Force Field is not a separate Power. Buy Defense; apply Nonpersistent (-¼) if it collapses when the character is Stunned or unconscious.
+Force Field is not a separate Power. Buy Defense; apply Nonpersistent (-¼) if it collapses when the character is [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Stunning|Stunned]] or unconscious.
 
 ## Force Wall
 
@@ -369,9 +399,17 @@ Force Field is not a separate Power. Buy Defense; apply Nonpersistent (-¼) if i
 **Range:** 5″ × Active Points  
 **Cost:** 5 Character Points per +1 Defense or +2 Flash, Mental, or Power Defense; +2 Character Points per additional 1″ of length or height
 
-Creates a defensive barrier at range. If an attack's Dice Count is equal to or less than the applicable Force Wall Defense, the Wall blocks the entire attack. If the Dice Count exceeds the Wall's Defense, the Wall breaks; subtract the Wall's Defense from the attack's Stamina damage and apply any remaining damage to the target, who may then apply other appropriate defenses.
+Creates a 1" long and 1" high defensive barrier at range. A Force Wall has no Durability. Choose the Defense and any Flash, Mental, or Power Defense it provides when the Power is purchased.
 
-For Knockback through a Force Wall, subtract the Wall's Defense from the attack's Dice Count before determining Knockback. A broken Force Wall provides no protection until activated again. Other standard Force Wall rules remain unchanged.
+An attack must breach the applicable Force Wall defense to reach anything behind it. Compare the attack's Dice Count with that defense. For a Flash, Mental Power, Adjustment Power, or another attack that does not inflict Stamina damage, use the number of full effect dice as its Dice Count.
+
+- If the Dice Count is equal to or less than the applicable defense, the Wall blocks the entire attack and remains in place.
+- If the Dice Count exceeds the applicable defense, the Wall breaks and the attack continues through it. Subtract the applicable Wall defense from the attack's Stamina damage or effect total, to a minimum of 0. The target may then apply their own appropriate defenses.
+- An attack against which the Wall provides no applicable defense passes through without breaking the Wall.
+
+For Knockback through a Force Wall, subtract the applicable Wall Defense from the attack's Dice Count before determining Knockback. A broken Force Wall provides no further protection. Reactivating it requires a Zero Phase Action; the GM may prohibit reactivation during the Segment in which it broke.
+
+A Force Wall blocks attacks in either direction. Its standard placement, shape, movement, englobing, and transparency rules otherwise remain unchanged.
 
 ## Gliding
 
@@ -386,14 +424,27 @@ Provides three-dimensional movement that depends on gravity, altitude, or anothe
 
 ## Growth
 
-**Status:** Provisional  
+**Status:** Revised  
 **Type:** Size/Body  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 15 Character Points per level, provisionally
+**Cost:** 5 Character Points per +5 STR, +1 TGH, +1 STA, -1" Knockback, and ×2 mass; every 15 Character Points also gives -2 DCV, +2 to PER Rolls made to perceive the character, ×2 height and width, and ×2 reach
 
-Increases size and associated abilities. Its Characteristic and damage effects require a Phasmonic conversion table.
+Growth increases the character's size and physical capabilities. Every 5 Character Points provides +5 STR, +1 TGH, +1 maximum STA, 1" of Knockback Resistance, and twice the mass. Every 15 Character Points also doubles height, width, and reach, imposes -2 DCV, and gives others +2 on PER Rolls to perceive the character.
+
+The TGH granted by Growth affects TGH Rolls and the threshold for becoming Stunned. It does not recalculate Defense or Stamina; Growth supplies its listed Stamina directly. Treat that Stamina as a separate pool. Add it to both current and maximum STA while Grown, and apply damage to it before the character's ordinary STA. When Growth ends, remove any granted STA that remains. Damage assigned to granted STA reappears if the character Grows again before it would have recovered normally.
+
+| Points | Height | Width | Mass | TGH | STA | DCV | PER Rolls Against | Additional Reach | STR | Knockback |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 2 m (1") | up to 1 m (½") | up to 100 kg | +0 | +0 | -0 | +0 | +0 | +0 | -0" |
+| 15 | 4 m (2") | 2 m (1") | 800 kg | +3 | +3 | -2 | +2 | +1" | +15 | -3" |
+| 30 | 8 m (4") | 4 m (2") | 6,400 kg | +6 | +6 | -4 | +4 | +2" | +30 | -6" |
+| 45 | 16 m (8") | 8 m (4") | 50,000 kg | +9 | +9 | -6 | +6 | +4" | +45 | -9" |
+| 60 | 32 m (16") | 16 m (8") | 400,000 kg | +12 | +12 | -8 | +8 | +8" | +60 | -12" |
+| 75 | 64 m (32") | 32 m (16") | 3,200,000 kg | +15 | +15 | -10 | +10 | +16" | +75 | -15" |
+
+Growth increases reach but does not make the character's attacks Area Of Effect. If the GM permits growth momentum, it adds +1d6 damage for every -1 DCV imposed by Growth, in addition to the damage from the extra STR. Other standard Growth rules remain unchanged.
 
 ## Hand-to-Hand Attack (HA)
 
@@ -505,6 +556,8 @@ Provides dice used by the GM to introduce fortunate circumstances.
 
 Protects against Mental Powers. Base Mental Defense equals MND/5, using standard Phasmonic rounding. Purchased Mental Defense costs 1 Character Point per +1.
 
+Unlike the standard Hero System rule, every character receives this base Mental Defense without purchasing the Power. Temporary changes to MND do not change Mental Defense. This entry is therefore **Revised**, not Retained.
+
 ## Mental Illusions
 
 **Status:** Revised  
@@ -606,14 +659,26 @@ Changes the character's perceived physical or sensory form.
 
 ## Shrinking
 
-**Status:** Provisional  
+**Status:** Retained  
 **Type:** Size/Body  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 10 Character Points per level, provisionally
+**Cost:** 10 Character Points per level
 
-Reduces size and changes related combat values and physical effects. A Phasmonic conversion table is still required.
+Each level halves the character's height, reduces mass to one-eighth its previous value, provides +2 DCV, imposes -2 on PER Rolls made to perceive the character, and adds 3" to Knockback suffered. The PER penalty applies when the character hides, uses Stealth or Concealment, or otherwise attempts to avoid perception; Shrinking is not limited Invisibility.
+
+| Points | Height | Mass | PER Rolls Against | DCV | Knockback |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 2 m | 100 kg | +0 | +0 | +0" |
+| 10 | 1.9-1 m | 99-12.5 kg | -2 | +2 | +3" |
+| 20 | 0.9-0.5 m | 12.4-1.6 kg | -4 | +4 | +6" |
+| 30 | 0.4-0.25 m | 1.5-0.2 kg | -6 | +6 | +9" |
+| 40 | 0.24-0.125 m | 0.19-0.025 kg | -8 | +8 | +12" |
+| 50 | 0.124-0.064 m | 0.024-0.0032 kg | -10 | +10 | +15" |
+| 60 | 0.063-0.032 m | 0.0031-0.0004 kg | -12 | +12 | +18" |
+
+Shrinking does not change STR, movement, or other abilities. A character who grows from a Shrunk size to normal size may use growth momentum as a Strike, adding +1d6 Normal Damage for each +1 DCV provided by Shrinking. Doing so ends Shrinking and leaves the character at normal size until at least their next Phase. Other standard Shrinking rules remain unchanged.
 
 ## Skills
 
@@ -745,11 +810,13 @@ Temporarily removes points from one valid Characteristic or Power and adds them 
 **Range:** 5″ × Active Points  
 **Cost:** 5/10/15 Character Points per 1d6 for Cosmetic/Minor/Major Transform
 
-Changes a target into another form or condition. Roll the Transform dice and count the dots, then subtract the target's Power Defense. Record the remaining points as accumulated Transform effect.
+Changes a target into another form or condition. Roll the Transform dice and count the dots, then subtract the target's Power Defense. Record the remaining points as accumulated Transform effect. Power Defense applies separately to each use before its effect is added to any previous accumulation.
 
-A physical Transform takes effect when the accumulated total equals twice the target's Toughness. A Mental Transform uses twice the target's Mind; a Spirit Transform uses twice the target's Presence. An object uses twice its Durability. Transform effect from different Powers does not combine.
+A physical Transform takes effect when the accumulated total equals twice the target's normal, unadjusted Toughness. A Mental Transform uses twice the target's normal Mind; a Spirit Transform uses twice the target's normal Presence. An object uses twice its normal Durability. Transform effect from different Powers does not combine.
 
-The reversal method is defined when the Transform is purchased. If the Transform heals normally, remove accumulated Transform effect equal to half the target's Toughness each month, with a minimum of 1.
+An incomplete Transform may cause perceptible cosmetic changes but has no mechanical effect. The reversal method is defined when the Transform is purchased. If the Transform heals normally, remove accumulated Transform effect equal to half the target's normal Toughness each month, using standard Phasmonic rounding and a minimum of 1.
+
+Transform cannot be used on the character who possesses it, cannot kill or directly injure a target, and cannot give life to an inanimate object. Its standard rules for the scope of the result, adding or removing abilities, and methods of reversal otherwise remain unchanged, with BODY replaced by TGH for living physical targets, EGO replaced by MND for Mental Transforms, PRE retained for Spirit Transforms, and BODY replaced by Durability for objects.
 
 ## Tunneling
 

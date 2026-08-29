@@ -115,11 +115,23 @@ Roll Killing Damage and count the dots, exactly as for Normal Damage. The total 
 
 ## Stunning
 
-If a single attack inflicts more Stamina damage after Defense than the target's Toughness, the target is **Stunned**. A character reduced to 0 Stamina or less is unconscious instead.
+The standard framework appears under [[../Appendix 1 - Hero System 5e/02 - Chapter Two - Combat And Adventuring#Stunning|Stunning]] and [[../Appendix 1 - Hero System 5e/02 - Chapter Two - Combat And Adventuring#Recovering From Being Stunned|Recovering From Being Stunned]] in Appendix 1. The following rules replace it for Phasmonic.
 
-A Stunned character's DCV is halved immediately. At the end of the Segment, their Nonpersistent Powers and Skill Levels turn off. They cannot act or Abort until their next Phase.
+If a single attack or other effect causes a character to lose more Stamina than their current Toughness, after applying Defense or another applicable defense, the character is **Stunned**. Separate attacks do not add their Stamina loss together for this purpose unless a rule, such as Coordinated Attacks, explicitly treats them as one attack. A character reduced to 0 Stamina or less is unconscious instead; becoming unconscious supersedes being Stunned.
 
-The character spends their next Phase recovering from being Stunned. Their DCV returns to normal at the beginning of that Phase, but they may take no other Action during it. Being Stunned does not restore Stamina.
+A Stunned character's DCV is halved immediately. They cannot act, move, Abort, take a Recovery, or use a Held Action. A Held Action is lost when the character becomes Stunned. They cannot be affected by Presence Attacks while Stunned or while recovering from being Stunned.
+
+At the end of the Segment, the character's Nonpersistent Powers and Skill Levels turn off. The character ordinarily retains objects they are holding. A character maintaining a Grab must make a Mind Roll at the end of the Segment to retain it, with a -1 penalty for every 10 Stamina lost from the effect that Stunned them, or fraction thereof. On a failure, they release the Grab.
+
+### Recovering From Being Stunned
+
+Recovering from being Stunned uses the character's next regular Phase and is the only thing they can do during that Phase. If the character has not yet used their Phase in the current Segment, they recover when that Phase begins. If they have already used or forfeited it, they recover in their Phase during the next Segment. A Held Action cannot be used to recover.
+
+The character's DCV returns to normal when the recovery Phase begins, but the Phase is spent and they may take no other Action during it. Recovering from being Stunned does not restore Stamina and is not a Recovery.
+
+If the character loses any Stamina after Defense between becoming Stunned and the beginning of the Phase in which they would recover, they cannot recover in that Phase. They remain Stunned and must use their following regular Phase to recover instead. Being Knocked Down, Knocked Back, or subjected to a similarly disruptive effect may also postpone recovery at the GM's discretion.
+
+An unconscious character does not also have to recover from being Stunned. If they regain consciousness, they may act normally on their next Phase.
 
 ## Knockback And Knockdown
 
