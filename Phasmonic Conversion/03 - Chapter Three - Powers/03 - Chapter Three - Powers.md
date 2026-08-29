@@ -30,10 +30,14 @@ Every Power that inflicts Stamina damage deals either **Normal Damage** or **Kil
 
 Normal and Killing Damage use the same dice and point cost. For either type, roll the damage dice and count the dots to determine Stamina damage. Both are reduced by Defense. Normal Damage does not cause dying; Killing Damage may cause a character reduced to 0 Stamina or less to begin dying. See [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Damage|Damage]].
 
+Damage bonuses from STR, Martial Maneuvers, Combat Skill Levels, and other sources use [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Damage Classes|Damage Classes]].
+
 Damaging Powers use one of two basic forms:
 
 - **Energy Blast** has Range and does not add the character's STR damage.
 - **Hand-to-Hand Attack** has No Range and adds the character's STR damage. The lack of Range and the addition of STR damage balance each other, so neither applies a Power Modifier.
+
+Any standard Hero System reference to **HKA** becomes Hand-to-Hand Attack bought as Killing Damage. Any reference to **RKA** becomes Energy Blast bought as Killing Damage.
 
 ## Conversion Status
 
@@ -830,6 +834,111 @@ Transform cannot be used on the character who possesses it, cannot kill or direc
 Moves through material whose unified Defense does not exceed the purchased limit.
 
 # Power Modifiers And Related Rules
+
+## Armor Piercing
+
+**Status:** Retained  
+**Value:** +½ Advantage
+
+An Armor Piercing attack applies only half of the Defense that would ordinarily protect against it. Round the halved Defense in the attacker's favor.
+
+Armor Piercing may be bought more than once, but never reduces Defense below half. Additional levels serve only to overcome additional levels of Hardened.
+
+## Hardened
+
+**Status:** Revised  
+**Value:** +¼ Advantage
+
+Hardened protects a defense against Armor Piercing and Penetrating. One level of Hardened negates one applicable level of either Advantage. Additional levels may be purchased to counter additional levels or both Advantages on the same attack.
+
+Hardened applies only to the defense for which it was purchased. Against Armor Piercing, applicable Hardened Defense retains its full value and non-Hardened Defense is halved. Any applicable Hardened Defense negates Penetrating's minimum effect. Other standard Hardened interactions remain unchanged.
+
+## Penetrating
+
+**Status:** Revised  
+**Value:** +½ Advantage
+
+After applying Defense normally, a Penetrating attack inflicts Stamina damage equal to the greater of:
+
+- the Stamina damage remaining after Defense; or
+- the attack's Dice Count.
+
+Penetrating cannot be applied to a No Normal Defense attack. Hardened negates the minimum effect but does not reduce any damage that would ordinarily pass through Defense. Additional levels of Penetrating serve only to overcome additional levels of Hardened.
+
+## No Normal Defense (NND)
+
+**Status:** Revised  
+**Value:** +1 Advantage, or +½ when the defined defense is extraordinarily common or is an equally common substitute for the attack's usual defense
+
+A No Normal Defense attack ignores Defense and any other conventional defense that would ordinarily apply. When the Power is purchased, define a reasonably common Power, defense, circumstance, or appropriate group of uncommon defenses that prevents the effect entirely. A target with any defined defense is unaffected; a target without one receives the full effect.
+
+The GM must approve the defined defenses. A damaging NND ordinarily does Normal Damage. It may do Killing Damage only with the GM's permission. The Does BODY Advantage is not required or available.
+
+## Attack Versus Limited Defense (AVLD)
+
+**Status:** Revised  
+**Value:** +1½ Advantage when replacing Defense; +¾ when replacing an unusual defense with another unusual defense, or when the new defense is extraordinarily common
+
+An AVLD Power applies against one unusual defense chosen when the Power is purchased instead of the defense that would ordinarily apply. Appropriate choices include Mental Defense, Flash Defense, Power Defense, or another defense approved by the GM. If the target lacks the selected defense, the Power's full effect applies.
+
+A damaging AVLD ordinarily does Normal Damage. It may do Killing Damage only with the GM's permission. The Does BODY Advantage is not required or available. Other standard AVLD rules, including the additional Autofire cost, remain unchanged.
+
+## Does BODY
+
+**Status:** Removed  
+**Value:** Removed
+
+Phasmonic has no separate BODY damage. For a damaging Power that must be capable of causing dying or death, buy it as Killing Damage. This includes NND, AVLD, and Mental attacks when the GM permits them to inflict Killing Damage.
+
+## Does Knockback
+
+**Status:** Revised  
+**Value:** +¼ Advantage
+
+An attack or other offensive Power that does not ordinarily cause Knockback may use the Phasmonic Knockback rules. Use the Power's Dice Count when determining Knockback, even if the Power does not inflict Stamina damage.
+
+## Double Knockback
+
+**Status:** Revised  
+**Value:** +¾ Advantage
+
+Double the attack's Dice Count before subtracting the 2d6 Knockback roll. This increases both the likelihood and distance of Knockback. Double Knockback may be purchased only once for a Power.
+
+At the GM's option, **One-And-A-Half Knockback** is a +½ Advantage and multiplies Dice Count by 1½ before the Knockback roll. Apply standard Phasmonic rounding after multiplying.
+
+## No Knockback
+
+**Status:** Revised  
+**Value:** -¼ Limitation
+
+The Power never causes Knockback or Knockdown. This Limitation may be applied only to a Power whose special effect would ordinarily cause Knockback under the Phasmonic rule. A Power that already lacks direct physical force receives no Limitation for No Knockback.
+
+## Increased STUN Multiplier
+
+**Status:** Removed  
+**Value:** Removed
+
+Phasmonic does not roll a STUN Multiplier. Remove this Advantage when converting a standard Hero System attack. Points formerly spent on it may be reassigned to damage dice or another appropriate modifier.
+
+## Reduced Penetration
+
+**Status:** Revised  
+**Value:** -¼ Limitation
+
+After adding any STR damage or other damage bonuses, divide the attack's dice, partial dice, and added points into two pools as evenly as possible. If they cannot be divided exactly, assign the larger portion to either pool. Make one Attack Roll. On a hit, roll both damage pools separately and apply the target's Defense separately to each result. Add the Stamina damage remaining from both pools; it is one attack and one instance of Stamina loss for Stunning and other effects.
+
+Determine Knockback using the Dice Count of the larger pool. A Reduced Penetration attack can affect only one target unless another rule says otherwise.
+
+## Damage Shield
+
+**Status:** Revised  
+**Value:** +½ Advantage; an additional +¼ allows the Shield to affect targets the protected character hits with hand-to-hand attacks other than Grab
+
+Damage Shield turns a Constant Attack Power into a field that affects characters who make physical contact with the protected character. A damaging Damage Shield is built from Hand-to-Hand Attack or Energy Blast bought as Normal or Killing Damage, as appropriate. If its underlying Power ordinarily has Range, Damage Shield removes that Range without granting the No Range Limitation.
+
+The Shield affects a character who successfully hits or Grabs the protected character, or whom the protected character Grabs. It applies once per Attack Roll. A Grabbed character is also affected during each of the protected character's Phases while the Grab continues. The additional +¼ allows the protected character to apply the Shield when hitting with other hand-to-hand attacks.
+
+Damage Shield provides no Defense. Apply the target's defenses and the Phasmonic Knockback rules normally. The standard Mental Damage Shield and special-effect rules remain available. Ignore all standard references to paying END to maintain the Shield.
 
 ## Endurance
 

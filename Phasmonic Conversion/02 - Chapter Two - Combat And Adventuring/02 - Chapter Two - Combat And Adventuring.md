@@ -105,6 +105,23 @@ Some standard Hero System rules use the BODY rolled on an attack or effect. Phas
 
 For example, a 10d6 attack has a Dice Count of 10. Its Stamina damage is still determined by rolling the dice and counting the dots. Dice Count never causes Stamina damage and never changes how Normal or Killing Damage is rolled.
 
+### Damage Classes
+
+The [[../Appendix 1 - Hero System 5e/02 - Chapter Two - Combat And Adventuring#Damage Class|standard Damage Class table]] is replaced. For an unadvantaged damaging attack, 5 Active Points equals one **Damage Class (DC)** and buys 1d6. Normal and Killing Damage use the same progression.
+
+- Each full 5 STR provides 1 DC of unarmed damage and adds 1d6 to a Hand-to-Hand Attack or other hand-to-hand attack that permits STR to add damage. Leftover STR does not add damage.
+- A Martial Maneuver adds its listed DCs, including applicable Extra Damage Classes, directly: +1 DC adds +1d6, regardless of whether the attack does Normal or Killing Damage.
+- Two applicable Combat Skill Levels may be assigned to add +1 DC, or +1d6, instead of improving OCV or DCV. A single Combat Skill Level cannot add half a DC.
+- Damage added from STR, Martial Maneuvers, Combat Skill Levels, movement, and other sources combined cannot exceed the attack's base DCs; in other words, they cannot more than double its base damage unless a specific rule says otherwise.
+
+Advantages increase Active Points normally:
+
+> **Active Points per 1d6 = 5 × (1 + damage-affecting Advantages)**
+
+For damage calculations, an Advantaged attack's DCs equal the Active Points contributed by its base damage and damage-affecting Advantages, divided by 5. Ignore Advantages that do not directly affect damage. Combine bonuses expressed in DCs before converting them to dice. Martial Maneuver and Combat Skill Level bonuses are not reduced for Advantages; they add their DCs directly. For STR and other bonuses, each DC supplies 5 Active Points toward the Advantaged cost of additional dice.
+
+Half dice are retained. A purchased ½d6 costs 3 Active Points before Advantages and counts as ½ DC when determining base damage and the doubling limit. Roll it separately, halve the face value, and round up. A half die does not increase Dice Count. When added DCs do not produce a whole number of dice after accounting for Advantages, retain a remaining half die but discard any smaller fraction. Half DCs are used only for half dice; Phasmonic does not use smaller partial Damage Classes.
+
 ### Normal Damage
 
 Roll the damage dice and count the dots. The total is the Stamina damage inflicted before Defense. For example, a roll of 3 and 5 inflicts 8 Stamina damage before Defense.
