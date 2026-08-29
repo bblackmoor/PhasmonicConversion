@@ -98,15 +98,15 @@ A character reduced to 0 STA or less by an Adjustment Power becomes unconscious 
 
 The fourteen standard characteristics have been reduced to seven.
 
-- **Speed**, **Recovery**, and **Endurance** have been removed.  
-⠀
+- **Speed**, **Recovery**, and **Endurance** have been removed.<br><br>
+
 - **Constitution**, together with the living-durability role of **Body**, becomes **Toughness** (TGH).
 - **Intelligence** and **Ego** are combined into **Mind** (MND).
 - **Presence** and **Comeliness** are combined into **Presence** (PRE).
 - Injury formerly tracked through **Body** and **Stun** is tracked through **Stamina** (STA).
 - **Body** rolled on attacks becomes **Damage Class** (DC), while an object's listed **Body** becomes **Durability**.
-- **Physical Defense** and **Energy Defense** are combined into **Defense** (DEF).  
-⠀
+- **Physical Defense** and **Energy Defense** are combined into **Defense** (DEF).<br><br>
+
 - **Strength** (STR) and **Dexterity** (DEX) are unchanged.
 
 For changes to Powers, see [[03 - Chapter Three - Powers|Chapter Three: Powers]].
