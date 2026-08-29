@@ -31,12 +31,6 @@ Each Segment:
 - Held Actions, Aborts, and interrupts occur when allowed.
 - Interrupts bypass the normal side-by-side action order.
 
-If you want to refine this further, let me know:
-
-- Do you want to keep the initiative rules for who goes first?
-- Should Surprised mechanics still affect this order?
-- Do you need rules for more than two sides?
-
 ## Holding An Action
 
 A character may Hold all of their Phase, or take a Half Phase Action and Hold the remaining Half Phase. The character normally states what event will trigger the Held Action. With the GM's permission, the character may Hold without specifying a trigger.
@@ -59,7 +53,7 @@ An Action with **Delayed Phase** takes effect after all ordinary Actions in the 
 
 An Action requiring an **Extra Segment** begins on the character's Phase and takes effect after all ordinary Actions in the following Segment. An Action requiring an **Extra Phase** uses the character's current Phase and their Phase in the following Segment, and takes effect when that second Phase occurs. Longer periods of Extra Time use their stated durations normally.
 
-For Extra Time and other timing rules, one Turn means six complete Segments. A standard reference to Post-Segment 12 as a timing point means the end of the Turn; it does not grant a Recovery.
+For Extra Time and other timing rules, one Turn means six complete Segments. A standard system reference to Post-Segment 12 as a timing point means the end of the Turn; it does not grant a Recovery.
 
 A character must choose the target and other use conditions when beginning a delayed or Extra-Time Action. If the target moves so the Action is no longer valid, or the character is Stunned, Knocked Out, or otherwise interrupted before it takes effect, the Action fails. Aborting before it takes effect also cancels it.
 
@@ -130,7 +124,7 @@ If a single attack or other effect causes a character to lose more Stamina than 
 
 A Stunned character's DCV is halved immediately. They cannot act, move, Abort, take a Recovery, or use a Held Action. A Held Action is lost when the character becomes Stunned. They cannot be affected by Presence Attacks while Stunned or while recovering from being Stunned.
 
-At the end of the Segment, the character's Nonpersistent Powers and Skill Levels turn off. The character ordinarily retains objects they are holding. A character maintaining a Grab must make a Mind Roll at the end of the Segment to retain it, with a -1 penalty for every 10 Stamina lost from the effect that Stunned them, or fraction thereof. On a failure, they release the Grab.
+At the end of the Segment, the character's Non-persistent Powers and Skill Levels turn off. The character ordinarily retains objects they are holding. A character maintaining a Grab must make a Mind Roll at the end of the Segment to retain it, with a -1 penalty for every 10 Stamina lost from the effect that Stunned them, or fraction thereof. On a failure, they release the Grab.
 
 ### Recovering From Being Stunned
 
@@ -160,7 +154,7 @@ The separate optional Knockdown rules based on Hit Locations, wounds, or BODY ar
 
 ## Grabs, Disarms, And Breaking Free
 
-Whenever the standard rules call for characters to roll STR damage and compare BODY, make an opposed STR Roll instead. Each character rolls 3d6 against their standard STR Roll. If both succeed, the character who succeeds by the greater amount wins. If only one succeeds, that character wins.
+Whenever the standard system rules call for characters to roll STR damage and compare BODY, make an opposed STR Roll instead. Each character rolls 3d6 against their standard STR Roll. If both succeed, the character who succeeds by the greater amount wins. If only one succeeds, that character wins.
 
 Ties favor the attacker when attempting a Disarm. Ties favor the Grabber when a character attempts to escape a Grab. All other Grab and Disarm rules remain unchanged.
 
