@@ -18,7 +18,66 @@ Each Segment:
 - The GM uses the Phases of the NPCs.
 - Repeat.
 
-Each Segment is roughly two seconds, with six Segments composing a Turn, five Turns making a minute, and so on.
+## Structure of Time
+
+- Every character has one Phase in each Segment.
+- Each Segment lasts roughly two seconds.
+- Six Segments compose a single Turn.
+- Five Turns make up one minute.
+
+## Action Order Details
+
+- Players always choose their own action order.
+- The GM decides the action order for NPCs.
+- Identical NPC groups may act at the same time.
+- Held Actions, Aborts, and interrupts occur when allowed.
+- Interrupts bypass the normal side-by-side action order.
+
+If you want to refine this further, let me know:
+
+- Do you want to keep the initiative rules for who goes first?
+- Should Surprised mechanics still affect this order?
+- Do you need rules for more than two sides?
+
+## Holding An Action
+
+A character may Hold all of their Phase, or take a Half Phase Action and Hold the remaining Half Phase. The character normally states what event will trigger the Held Action. With the GM's permission, the character may Hold without specifying a trigger.
+
+A Held Action may be used later in the same Segment. If it is carried into the next Segment, using it replaces the character's normal Phase in that Segment. A character can never use a Held Action to gain two Phases in one Segment. An unused Held Action is lost when the character's next regular Phase begins.
+
+When a Held Action interrupts another Action, the interrupting character acts first if the Held Action is defensive. Otherwise, the characters make opposed DEX Rolls. The character who succeeds by the greater amount acts first; a tie is simultaneous.
+
+## Aborting
+
+A character may Abort to take a defensive Action before an incoming Action is resolved. The Abort must be declared before any dice are rolled. An Action taken by Aborting occurs first.
+
+If the character has not yet acted in the current Segment, the Abort uses their Phase for that Segment. If the character is Holding an Action, the Abort uses the Held Action. If the character has already acted, they cannot Abort again during that Segment; beginning with the next Segment, they may Abort by forfeiting their Phase in that Segment.
+
+A character who Aborts cannot act or Abort again until the forfeited Phase has passed. A character cannot Abort while Stunned or Surprised, or to make an attack. The standard defensive Actions available for Aborting otherwise remain unchanged.
+
+## Delayed And Extra-Time Actions
+
+An Action with **Delayed Phase** takes effect after all ordinary Actions in the current Segment, before end-of-Segment effects. If several Delayed Phase Actions take effect together, resolve them in descending DEX order; tied characters make opposed DEX Rolls.
+
+An Action requiring an **Extra Segment** begins on the character's Phase and takes effect after all ordinary Actions in the following Segment. An Action requiring an **Extra Phase** uses the character's current Phase and their Phase in the following Segment, and takes effect when that second Phase occurs. Longer periods of Extra Time use their stated durations normally.
+
+For Extra Time and other timing rules, one Turn means six complete Segments. A standard reference to Post-Segment 12 as a timing point means the end of the Turn; it does not grant a Recovery.
+
+A character must choose the target and other use conditions when beginning a delayed or Extra-Time Action. If the target moves so the Action is no longer valid, or the character is Stunned, Knocked Out, or otherwise interrupted before it takes effect, the Action fails. Aborting before it takes effect also cancels it.
+
+## Effects Lasting Until The Next Phase
+
+An effect described as lasting until a character's next Phase ends when that character's next regular Phase begins, before they act. It remains in effect through the intervening Actions of both sides.
+
+Using a Held Action does not begin a new Phase or extend such an effect. A Phase forfeited because of an Abort still counts as the character's next Phase, so the effect ends when that forfeited Phase begins. The same rule applies when the next Phase must be spent recovering from being Stunned.
+
+## Constant Attacks
+
+A Constant attack inflicts its effect immediately when it first hits. Thereafter, it inflicts its effect again at the beginning of each of the attacker's regular Phases. Roll the effect separately each time, but do not make another Attack Roll.
+
+Maintaining a Constant attack requires no Action or END, but the attacker must retain Line Of Sight and satisfy the Power's other continuing requirements. It ends immediately if the attacker turns it off, loses Line Of Sight, becomes unconscious, or the Power otherwise turns off. If the attacker becomes Stunned, a Nonpersistent Constant attack turns off at the end of the Segment as normal.
+
+One purchase of a Constant attack can maintain only one use at a time. Using it against a new target or creating it in a new location ends the previous use, unless the Power was specifically constructed to maintain multiple uses. An Uncontrolled attack follows its own ending conditions instead.
 
 ## Pushing
 
@@ -98,26 +157,40 @@ An improvised weapon can add no more damage dice than its Defense plus Durabilit
 
 ## Recovery
 
-A successful roll for Recovery restores 1 Stamina. If the character is dying, success also stabilizes them. Failure has no effect.
+A **Recovery Roll** is a Toughness Roll. A successful Recovery Roll restores 1 Stamina, to a maximum of the character's current maximum Stamina. If the character is dying, success also stabilizes them. Failure has no effect.
 
-A conscious character may spend a Full Phase making a roll for Recovery.
+A conscious character may spend a Full Phase taking a Recovery. The character is at half DCV from the time the Recovery is declared until their next Phase. The Recovery Roll occurs at the end of the Segment, after all Actions and Constant attack effects have been resolved. A character cannot Hold or Abort to a Recovery.
 
-An unconscious character makes a roll for Recovery at the end of each Turn.
+If the character suffers any Stamina damage after Defense, becomes Stunned, is Knocked Down or Knocked Back, or is otherwise prevented from resting after declaring the Recovery, it is interrupted. The character gains no Stamina and the Phase is lost. Damage or other effects suffered before the Recovery was declared do not interrupt it.
+
+During combat, an unconscious character makes a Recovery Roll at the end of each Turn. This automatic roll is not a Phase and is not interrupted merely because the character took damage earlier in the Turn.
+
+### No Post-Segment 12 Recovery
+
+The standard Post-Segment 12 Recovery is abolished. There is no automatic Recovery for conscious characters at the end of a Turn. The end-of-Turn Recovery Rolls for unconscious and dying characters are specific exceptions.
+
+### Assistance And Medical Care
+
+An adjacent ally may spend a Half Phase assisting an unconscious character. This gives the character +1 to their next Recovery Roll. Assistance from multiple characters does not stack.
+
+Outside combat, a stable character, conscious or unconscious, may make one Recovery Roll after each uninterrupted minute of rest. Each success restores 1 Stamina. Any strenuous Action or further damage begins the minute again.
+
+A character with Paramedics may provide medical care during that minute. On a successful Paramedics Roll, the patient receives +2 to Recovery Rolls while that character continues providing care. Bonuses from multiple caregivers do not stack. Appropriate hospital care may provide the same benefit without a roll, or a greater benefit if the GM considers the available medicine or technology capable of it.
 
 ## Unconsciousness
 
 A character whose Stamina is reduced to 0 or less by Normal Damage is unconscious. If they were not already dying, they are stable and do not lose additional Stamina merely because they are unconscious. Normal Damage does not stabilize a character who is already dying.
 
-At the end of each Turn, an unconscious character automatically makes a roll for Recovery. If this restores their Stamina above 0, they regain consciousness and may act normally on their next Phase.
+During combat, an unconscious character automatically makes a Recovery Roll at the end of each Turn. If this restores their Stamina above 0, they regain consciousness and may act normally on their next Phase.
 
-An adjacent ally may spend a Half Phase attempting to revive an unconscious character. This grants the unconscious character a +1 modifier to their next roll for Recovery.
+See **Assistance And Medical Care** for helping an unconscious character recover.
 
 ## Death And Dying
 
-A character whose Stamina is reduced to 0 or less by Killing Damage is unconscious. If the attack reduced the character to a negative value equal to their normal, unadjusted maximum Stamina, they die immediately. Otherwise, they make a Toughness Roll. Failure means the character is dying. Success means the character is stable.
+A character whose Stamina is reduced to 0 or less by Killing Damage is unconscious. If the attack reduces the character to negative maximum Stamina or lower, using their normal, unadjusted maximum Stamina, they die instantly. Do not make a Toughness Roll, Recovery Roll, or stabilization attempt. Otherwise, they make a Toughness Roll. Failure means the character is dying. Success means the character is stable.
 
-A dying character loses 1 Stamina at the end of each Turn and then makes a roll for Recovery. A successful roll restores 1 Stamina and stabilizes the character. Once stabilized, the character stops losing Stamina and follows the normal rules for unconsciousness.
+A dying character loses 1 Stamina at the end of each Turn. If this reduces them to negative maximum Stamina or lower, they die before making a Recovery Roll. Otherwise, they make a Recovery Roll. A successful roll restores 1 Stamina and stabilizes the character. Once stabilized, the character stops losing Stamina and follows the normal rules for unconsciousness.
 
 An adjacent ally may spend a Half Phase stabilizing a dying character. No roll is required. Stabilizing the character stops the continuing Stamina loss but does not restore Stamina or consciousness.
 
-A dying character dies when their Stamina reaches a negative value equal to their normal, unadjusted maximum Stamina. Adjustment Powers cannot cause dying or death, regardless of the current or adjusted maximum Stamina they produce.
+A dying character dies when their Stamina reaches negative maximum Stamina or lower, using their normal, unadjusted maximum Stamina. Adjustment Powers cannot cause dying or death, regardless of the current or adjusted maximum Stamina they produce.

@@ -17,6 +17,7 @@ This chapter provides a working entry for each Phasmonic Power, using the standa
 - References to PD, ED, resistant PD, or resistant ED become **Defense**.
 - References to INT or EGO become **Mind** when they describe intellect, will, Mental Combat Value, or resistance to Mental Powers.
 - References to BODY rolled on attack or effect dice use **Dice Count** as defined in Chapter Two. The dice are not rolled or interpreted a second time.
+- Constant attacks use the timing and maintenance rules in [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Constant Attacks|Constant Attacks]].
 - A standard rule that depends on a removed Characteristic is not automatically converted unless the relevant entry says how it works.
 
 ## Adjustment Powers And Characteristics
