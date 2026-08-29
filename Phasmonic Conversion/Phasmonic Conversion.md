@@ -16,6 +16,5 @@ THE PHASMONIC CONVERSION (pronounced _faz-MON-ik_) is a set of house rules for t
 - **[[03 - Chapter Three - Powers]]**
 - **[[07 - Chapter Seven - Changing The System]]**
 - **[[Appendix 1 - Hero System 5e]]**
-- **[[Phasmonic-Conversion-Body-Replacements]]**
 
 %% End Waypoint %%

@@ -40,6 +40,12 @@ Roll the attack's damage dice and add the face values shown on the dice. This to
 
 Normal and Killing Damage are rolled in exactly the same way and are reduced by the same Defense. There is no separate resistant defense.
 
+### Dice Count
+
+Some standard Hero System rules use the BODY rolled on an attack or effect. Phasmonic does not roll or count BODY. When one of the rules below calls for a **Dice Count**, use the number of full dice in the attack or effect. Each full d6 counts as 1, regardless of the numbers rolled.
+
+For example, a 10d6 attack has a Dice Count of 10. Its Stamina damage is still determined by rolling the dice and counting the dots. Dice Count never causes Stamina damage and never changes how Normal or Killing Damage is rolled.
+
 ### Normal Damage
 
 Roll the damage dice and count the dots. The total is the Stamina damage inflicted before Defense. For example, a roll of 3 and 5 inflicts 8 Stamina damage before Defense.
@@ -47,6 +53,48 @@ Roll the damage dice and count the dots. The total is the Stamina damage inflict
 ### Killing Damage
 
 Roll Killing Damage and count the dots, exactly as for Normal Damage. The total is the Stamina damage inflicted before Defense. Killing Damage differs in what may happen when it reduces a character to 0 Stamina or less.
+
+## Stunning
+
+If a single attack inflicts more Stamina damage after Defense than the target's Toughness, the target is **Stunned**. A character reduced to 0 Stamina or less is unconscious instead.
+
+A Stunned character's DCV is halved immediately. At the end of the Segment, their Nonpersistent Powers and Skill Levels turn off. They cannot act or Abort until their next Phase.
+
+The character spends their next Phase recovering from being Stunned. Their DCV returns to normal at the beginning of that Phase, but they may take no other Action during it. Being Stunned does not restore Stamina.
+
+## Knockback And Knockdown
+
+An attack causes Knockback only if its special effect strikes the target with direct physical force. Normal and Killing Damage use the same Knockback rule.
+
+Roll 2d6 and subtract the result from the attack's Dice Count:
+
+- A negative result causes no Knockback.
+- A result of 0 Knocks the target Down.
+- A positive result Knocks the target Back that many inches.
+
+A character who is Knocked Down or Knocked Back must spend a Half Phase getting to their feet or reorienting themselves. Knockback Resistance subtracts directly from the distance moved.
+
+A character Knocked Back into a solid object takes 1d6 Normal Damage per inch of Knockback. A character who strikes the ground takes 1d6 Normal Damage per 2 inches. Knockback damage does not itself cause additional Knockback.
+
+The separate optional Knockdown rules based on Hit Locations, wounds, or BODY are discarded.
+
+## Grabs, Disarms, And Breaking Free
+
+Whenever the standard rules call for characters to roll STR damage and compare BODY, make an opposed STR Roll instead. Each character rolls 3d6 against their standard STR Roll. If both succeed, the character who succeeds by the greater amount wins. If only one succeeds, that character wins.
+
+Ties favor the attacker when attempting a Disarm. Ties favor the Grabber when a character attempts to escape a Grab. All other Grab and Disarm rules remain unchanged.
+
+An Entangle is not an opposed STR contest. A character breaks an Entangle by damaging its Durability as described under the Entangle Power.
+
+## Breaking Objects
+
+Objects use **Durability** instead of BODY. When using a standard Hero System object, wall, vehicle, or equipment table, read its listed BODY as Durability without changing the number.
+
+To damage an object, subtract its Defense from the attack's Dice Count. Subtract any remainder from the object's Durability. Normal and Killing Damage affect objects in the same way unless the special effect clearly makes an attack more or less effective.
+
+An object reduced to 0 Durability is broken and no longer functions. An object reduced to negative Durability equal to its normal maximum Durability is destroyed. The GM may rule that a partially damaged object functions poorly or unreliably.
+
+An improvised weapon can add no more damage dice than its Defense plus Durability. If the wielder attempts to exceed that limit, the object inflicts damage at the limit and then breaks.
 
 ## Recovery
 

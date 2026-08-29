@@ -16,6 +16,7 @@ This chapter provides a working entry for each Phasmonic Power, using the standa
 - Powers may affect only the seven Phasmonic Characteristics: STR, DEX, TGH, MND, PRE, DEF, and STA.
 - References to PD, ED, resistant PD, or resistant ED become **Defense**.
 - References to INT or EGO become **Mind** when they describe intellect, will, Mental Combat Value, or resistance to Mental Powers.
+- References to BODY rolled on attack or effect dice use **Dice Count** as defined in Chapter Two. The dice are not rolled or interpreted a second time.
 - A standard rule that depends on a removed Characteristic is not automatically converted unless the relevant entry says how it works.
 
 ## Buying Damaging Attacks
@@ -49,7 +50,9 @@ Damaging Powers use one of two basic forms:
 **Range:** Self  
 **Cost:** 5 Character Points per 1d6
 
-Rolls against Stamina damage and converts the absorbed amount into points for a defined Phasmonic Characteristic or Power.
+When the character is struck by an eligible attack, the amount available to Absorb equals the attack's Dice Count before Defense. Roll the Absorption dice and count the dots. The character gains Character Points equal to the lower of the Dice Count or the Absorption roll. These points go to the Phasmonic Characteristic or Power chosen when Absorption was purchased.
+
+Absorption does not reduce the attack's Stamina damage. Its maximum is 6 Character Points per die of Absorption, and absorbed points fade at the standard rate of 5 Character Points per Turn.
 
 ## Aid
 
@@ -251,14 +254,18 @@ Purchases additional senses or improves existing senses using the standard sense
 
 ## Entangle
 
-**Status:** Provisional  
+**Status:** Revised  
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** 5″ × Active Points  
-**Cost:** 10 Character Points per 1d6 and +1 Defense, provisionally
+**Cost:** 10 Character Points per 1d6 of Entangle; each die provides 1 Durability and 1 Defense
 
-Restrains a target behind its own Defense and damage capacity. The replacement for its BODY capacity remains to be finalized.
+An Entangle begins with Durability equal to its number of dice; do not roll the dice to determine Durability. Additional +1 Durability or +1 Defense costs 5 Character Points.
+
+To damage an Entangle, subtract its Defense from the attack's Dice Count and subtract any remainder from its Durability. The Entangle is destroyed when its Durability reaches 0. If an attempt to break free destroys the Entangle, the character may take a Half Phase Action; if it inflicts at least twice the Entangle's remaining Durability, breaking free takes no time.
+
+Multiple Entangles use the highest Defense and Durability among them, plus 1 Durability for each additional Entangle. An Entangle barrier is 1 inch long per point of Durability. Other standard Entangle rules remain unchanged, with references to its BODY replaced by Durability.
 
 ## Extra-Dimensional Movement
 
@@ -306,14 +313,14 @@ Finds a weakness in the target's unified Defense; successful use applies the sta
 
 ## Flash
 
-**Status:** Provisional  
+**Status:** Revised  
 **Type:** Standard/Attack/Sense-Affecting  
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** 5″ × Active Points  
-**Cost:** Variable; use the standard Flash table, provisionally
+**Cost:** 5 Character Points per 1d6 against a Targeting Sense Group; 3 Character Points per 1d6 against a Nontargeting Sense Group
 
-Temporarily disables one or more senses. Its duration calculation must be revised because standard Flash counts BODY.
+Temporarily disables one or more senses. The duration in Segments equals the number of Flash dice minus the target's applicable Flash Defense, to a minimum of 0. Do not roll the Flash dice to determine duration. The standard costs for additional Senses and Sense Groups remain unchanged.
 
 ## Flash Defense
 
@@ -357,7 +364,9 @@ Force Field is not a separate Power. Buy Defense; apply Nonpersistent (-¼) if i
 **Range:** 5″ × Active Points  
 **Cost:** 5 Character Points per +1 Defense or +2 Flash, Mental, or Power Defense; +2 Character Points per additional 1″ of length or height
 
-Creates a defensive barrier at range. Its Defense cost is revised; its breach calculation still requires a replacement for attack BODY.
+Creates a defensive barrier at range. If an attack's Dice Count is equal to or less than the applicable Force Wall Defense, the Wall blocks the entire attack. If the Dice Count exceeds the Wall's Defense, the Wall breaks; subtract the Wall's Defense from the attack's Stamina damage and apply any remaining damage to the target, who may then apply other appropriate defenses.
+
+For Knockback through a Force Wall, subtract the Wall's Defense from the attack's Dice Count before determining Knockback. A broken Force Wall provides no protection until activated again. Other standard Force Wall rules remain unchanged.
 
 ## Gliding
 
@@ -724,14 +733,18 @@ Temporarily removes points from one valid Characteristic or Power and adds them 
 
 ## Transform
 
-**Status:** Provisional  
+**Status:** Revised  
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** 5″ × Active Points  
-**Cost:** 5/10/15 Character Points per 1d6, provisionally
+**Cost:** 5/10/15 Character Points per 1d6 for Cosmetic/Minor/Major Transform
 
-Changes a target into another form or condition. Its accumulated effect requires a replacement for BODY.
+Changes a target into another form or condition. Roll the Transform dice and count the dots, then subtract the target's Power Defense. Record the remaining points as accumulated Transform effect.
+
+A physical Transform takes effect when the accumulated total equals twice the target's Toughness. A Mental Transform uses twice the target's Mind; a Spirit Transform uses twice the target's Presence. An object uses twice its Durability. Transform effect from different Powers does not combine.
+
+The reversal method is defined when the Transform is purchased. If the Transform heals normally, remove accumulated Transform effect equal to half the target's Toughness each month, with a minimum of 1.
 
 ## Tunneling
 
