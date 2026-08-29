@@ -3,8 +3,6 @@ created: 2026-08-29
 modified: 2026-08-29
 ---
 
-[[../Phasmonic Conversion|The Phasmonic Conversion]] | [[../Appendix 1 - Hero System 5e/Appendix 1 - Hero System 5e|Hero System 5e]]
-
 # Table Of Contents
 
 - [[00 - Introduction|Introduction]]
@@ -18,6 +16,24 @@ modified: 2026-08-29
   - [[01 - Chapter One - Character Creation#Mental Defense|Mental Defense]]
   - [[01 - Chapter One - Character Creation#Normal Characteristic Maxima|Normal Characteristic Maxima]]
   - [[01 - Chapter One - Character Creation#Permanent And Temporary Changes|Permanent And Temporary Changes]]
+  - [[01 - Chapter One - Character Creation#Skills|Skills]]
+    - [[01 - Chapter One - Character Creation#Characteristic-Based Skills And Perception|Characteristic-Based Skills And Perception]]
+    - [[01 - Chapter One - Character Creation#Mental Powers And EGO-Based Rolls|Mental Powers And EGO-Based Rolls]]
+    - [[01 - Chapter One - Character Creation#Toughness Rolls|Toughness Rolls]]
+    - [[01 - Chapter One - Character Creation#Combat Skill Levels And Damage|Combat Skill Levels And Damage]]
+    - [[01 - Chapter One - Character Creation#Paramedics|Paramedics]]
+  - [[01 - Chapter One - Character Creation#Talents|Talents]]
+    - [[01 - Chapter One - Character Creation#Talent Conversions|Talent Conversions]]
+    - [[01 - Chapter One - Character Creation#Combat Luck|Combat Luck]]
+    - [[01 - Chapter One - Character Creation#Simulate Death|Simulate Death]]
+  - [[01 - Chapter One - Character Creation#Disadvantages|Disadvantages]]
+    - [[01 - Chapter One - Character Creation#General Disadvantage Conversions|General Disadvantage Conversions]]
+    - [[01 - Chapter One - Character Creation#Age|Age]]
+    - [[01 - Chapter One - Character Creation#Dependence|Dependence]]
+    - [[01 - Chapter One - Character Creation#Enraged And Berserk|Enraged And Berserk]]
+    - [[01 - Chapter One - Character Creation#Psychological Limitation|Psychological Limitation]]
+    - [[01 - Chapter One - Character Creation#Susceptibility|Susceptibility]]
+    - [[01 - Chapter One - Character Creation#Vulnerability|Vulnerability]]
 - **Chapter Two: Combat And Adventuring**
   - [[02 - Chapter Two - Combat And Adventuring#Order Of Play|Order Of Play]]
   - [[02 - Chapter Two - Combat And Adventuring#Holding An Action|Holding An Action]]
@@ -29,7 +45,6 @@ modified: 2026-08-29
   - [[02 - Chapter Two - Combat And Adventuring#Damage|Damage]]
     - [[02 - Chapter Two - Combat And Adventuring#Damage Type|Damage Type]]
     - [[02 - Chapter Two - Combat And Adventuring#Applying Damage|Applying Damage]]
-    - [[02 - Chapter Two - Combat And Adventuring#Dice Count|Dice Count]]
     - [[02 - Chapter Two - Combat And Adventuring#Damage Classes|Damage Classes]]
     - [[02 - Chapter Two - Combat And Adventuring#Normal Damage|Normal Damage]]
     - [[02 - Chapter Two - Combat And Adventuring#Killing Damage|Killing Damage]]

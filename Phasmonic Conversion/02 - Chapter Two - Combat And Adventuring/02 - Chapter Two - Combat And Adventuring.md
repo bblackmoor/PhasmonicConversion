@@ -3,8 +3,6 @@ created: 2026-06-07T20:40:06-04:00
 modified: 2026-08-29
 ---
 
-[[../Phasmonic Conversion|The Phasmonic Conversion]] | [[../000 - Table Of Contents/000 - Table Of Contents|Table Of Contents]] | [[../Appendix 1 - Hero System 5e/02 - Chapter Two - Combat And Adventuring|Hero System Chapter Two]]
-
 # CHAPTER TWO: COMBAT AND ADVENTURING
 
 # Combat
@@ -99,15 +97,11 @@ Roll the attack's damage dice and add the face values shown on the dice. This to
 
 Normal and Killing Damage are rolled in exactly the same way and are reduced by the same Defense. There is no separate resistant defense.
 
-### Dice Count
-
-Some standard Hero System rules use the BODY rolled on an attack or effect. Phasmonic does not roll or count BODY. When one of the rules below calls for a **Dice Count**, use the number of full dice in the attack or effect. Each full d6 counts as 1, regardless of the numbers rolled.
-
-For example, a 10d6 attack has a Dice Count of 10. Its Stamina damage is still determined by rolling the dice and counting the dots. Dice Count never causes Stamina damage and never changes how Normal or Killing Damage is rolled.
-
 ### Damage Classes
 
-The [[../Appendix 1 - Hero System 5e/02 - Chapter Two - Combat And Adventuring#Damage Class|standard Damage Class table]] is replaced. For an unadvantaged damaging attack, 5 Active Points equals one **Damage Class (DC)** and buys 1d6. Normal and Killing Damage use the same progression.
+For an ordinary damaging attack, 5 Active Points equals one **Damage Class (DC)** and buys 1d6. Normal and Killing Damage use the same progression.
+
+Damage Class is also Phasmonic's replacement for BODY when a standard rule uses BODY rolled as a measure of an attack's force, penetration, or structural effect. Use the attack or effect's DC instead; do not roll or count BODY. A DC used this way is a fixed magnitude, not Stamina damage, and is not reduced merely because the damage roll is low. BODY listed as an object's capacity becomes Durability instead.
 
 - Each full 5 STR provides 1 DC of unarmed damage and adds 1d6 to a Hand-to-Hand Attack or other hand-to-hand attack that permits STR to add damage. Leftover STR does not add damage.
 - A Martial Maneuver adds its listed DCs, including applicable Extra Damage Classes, directly: +1 DC adds +1d6, regardless of whether the attack does Normal or Killing Damage.
@@ -120,7 +114,7 @@ Advantages increase Active Points normally:
 
 For damage calculations, an Advantaged attack's DCs equal the Active Points contributed by its base damage and damage-affecting Advantages, divided by 5. Ignore Advantages that do not directly affect damage. Combine bonuses expressed in DCs before converting them to dice. Martial Maneuver and Combat Skill Level bonuses are not reduced for Advantages; they add their DCs directly. For STR and other bonuses, each DC supplies 5 Active Points toward the Advantaged cost of additional dice.
 
-Half dice are retained. A purchased ½d6 costs 3 Active Points before Advantages and counts as ½ DC when determining base damage and the doubling limit. Roll it separately, halve the face value, and round up. A half die does not increase Dice Count. When added DCs do not produce a whole number of dice after accounting for Advantages, retain a remaining half die but discard any smaller fraction. Half DCs are used only for half dice; Phasmonic does not use smaller partial Damage Classes.
+Half dice are retained. A purchased ½d6 costs 3 Active Points before Advantages and counts as ½ DC when determining base damage, structural effect, and the doubling limit. Roll it separately, halve the face value, and round up. When added DCs do not produce a whole number of dice after accounting for Advantages, retain a remaining half die but discard any smaller fraction. Half DCs are used only for half dice; Phasmonic does not use smaller partial Damage Classes.
 
 ### Normal Damage
 
@@ -131,8 +125,6 @@ Roll the damage dice and count the dots. The total is the Stamina damage inflict
 Roll Killing Damage and count the dots, exactly as for Normal Damage. The total is the Stamina damage inflicted before Defense. Killing Damage differs in what may happen when it reduces a character to 0 Stamina or less.
 
 ## Stunning
-
-The standard framework appears under [[../Appendix 1 - Hero System 5e/02 - Chapter Two - Combat And Adventuring#Stunning|Stunning]] and [[../Appendix 1 - Hero System 5e/02 - Chapter Two - Combat And Adventuring#Recovering From Being Stunned|Recovering From Being Stunned]] in Appendix 1. The following rules replace it for Phasmonic.
 
 If a single attack or other effect causes a character to lose more Stamina than their current Toughness, after applying Defense or another applicable defense, the character is **Stunned**. Separate attacks do not add their Stamina loss together for this purpose unless a rule, such as Coordinated Attacks, explicitly treats them as one attack. A character reduced to 0 Stamina or less is unconscious instead; becoming unconscious supersedes being Stunned.
 
@@ -154,7 +146,7 @@ An unconscious character does not also have to recover from being Stunned. If th
 
 An attack causes Knockback only if its special effect strikes the target with direct physical force. Normal and Killing Damage use the same Knockback rule.
 
-Roll 2d6 and subtract the result from the attack's Dice Count:
+Roll 2d6 and subtract the result from the attack's DC:
 
 - A negative result causes no Knockback.
 - A result of 0 Knocks the target Down.
@@ -176,13 +168,13 @@ An Entangle is not an opposed STR contest. A character breaks an Entangle by dam
 
 ## Breaking Objects
 
-Objects use **Durability** instead of BODY. When using a standard Hero System object, wall, vehicle, or equipment table, read its listed BODY as Durability without changing the number.
+Objects use **Durability** instead of BODY. When using a standard system object, wall, vehicle, or equipment table, read its listed BODY as Durability without changing the number.
 
-To damage an object, subtract its Defense from the attack's Dice Count. Subtract any remainder from the object's Durability. Normal and Killing Damage affect objects in the same way unless the special effect clearly makes an attack more or less effective.
+To damage an object, subtract its Defense from the attack's DC. Subtract any remainder from the object's Durability. Normal and Killing Damage affect objects in the same way unless the special effect clearly makes an attack more or less effective.
 
 An object reduced to 0 Durability is broken and no longer functions. An object reduced to negative Durability equal to its normal maximum Durability is destroyed. The GM may rule that a partially damaged object functions poorly or unreliably.
 
-An improvised weapon can add no more damage dice than its Defense plus Durability. If the wielder attempts to exceed that limit, the object inflicts damage at the limit and then breaks.
+An improvised weapon can add no more DCs than its Defense plus Durability. If the wielder attempts to exceed that limit, the object inflicts damage at the limit and then breaks.
 
 ## Recovery
 

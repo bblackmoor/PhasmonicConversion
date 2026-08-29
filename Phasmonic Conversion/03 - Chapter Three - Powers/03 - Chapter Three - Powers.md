@@ -3,11 +3,9 @@ created: 2026-08-29
 modified: 2026-08-29
 ---
 
-[[../Phasmonic Conversion|The Phasmonic Conversion]] | [[../000 - Table Of Contents/000 - Table Of Contents|Table Of Contents]] | [[../Appendix 1 - Hero System 5e/01 - Chapter One - Character Creation#Powers|Hero System Powers]]
-
 # CHAPTER THREE: POWERS
 
-This chapter provides a working entry for each Phasmonic Power, using the standard Hero System Powers as its starting point. Each entry gives the base cost and essential descriptors needed for later revision. Detailed rules continue to use the standard Hero System text except where this chapter or another Phasmonic rule says otherwise.
+This chapter provides a working entry for each Phasmonic Power. Each entry gives the base cost and essential descriptors needed for later revision. Detailed rules continue to use the standard system text except where this chapter or another Phasmonic rule says otherwise.
 
 # General Power Rules
 
@@ -16,7 +14,7 @@ This chapter provides a working entry for each Phasmonic Power, using the standa
 - Powers may affect only the seven Phasmonic Characteristics: STR, DEX, TGH, MND, PRE, DEF, and STA.
 - References to PD, ED, resistant PD, or resistant ED become **Defense**.
 - References to INT or EGO become **Mind** when they describe intellect, will, Mental Combat Value, or resistance to Mental Powers.
-- References to BODY rolled on attack or effect dice use **Dice Count** as defined in Chapter Two. The dice are not rolled or interpreted a second time.
+- References to BODY rolled as a measure of an attack or effect use its **Damage Class** as defined in Chapter Two. The dice are not rolled or interpreted a second time.
 - Constant attacks use the timing and maintenance rules in [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Constant Attacks|Constant Attacks]].
 - A standard rule that depends on a removed Characteristic is not automatically converted unless the relevant entry says how it works.
 
@@ -37,7 +35,7 @@ Damaging Powers use one of two basic forms:
 - **Energy Blast** has Range and does not add the character's STR damage.
 - **Hand-to-Hand Attack** has No Range and adds the character's STR damage. The lack of Range and the addition of STR damage balance each other, so neither applies a Power Modifier.
 
-Any standard Hero System reference to **HKA** becomes Hand-to-Hand Attack bought as Killing Damage. Any reference to **RKA** becomes Energy Blast bought as Killing Damage.
+Any standard system reference to **HKA** becomes Hand-to-Hand Attack bought as Killing Damage. Any reference to **RKA** becomes Energy Blast bought as Killing Damage.
 
 ## Conversion Status
 
@@ -59,7 +57,7 @@ Any standard Hero System reference to **HKA** becomes Hand-to-Hand Attack bought
 **Range:** Self  
 **Cost:** 5 Character Points per 1d6
 
-When the character is struck by an eligible attack, the amount available to Absorb equals the attack's Dice Count before Defense. Roll the Absorption dice and count the dots. The character gains Character Points equal to the lower of the Dice Count or the Absorption roll. These points go to the Phasmonic Characteristic or Power chosen when Absorption was purchased.
+When the character is struck by an eligible attack, the amount available to Absorb equals the attack's DC before Defense. Roll the Absorption dice and count the dots. The character gains Character Points equal to the lower of the attack's DC or the Absorption roll. These points go to the Phasmonic Characteristic or Power chosen when Absorption was purchased.
 
 Absorption does not reduce the attack's Stamina damage. Its maximum is 6 Character Points per die of Absorption, and absorbed points fade at the standard rate of 5 Character Points per Turn.
 
@@ -288,15 +286,15 @@ Purchases additional senses or improves existing senses using the standard sense
 **Range:** 5″ × Active Points  
 **Cost:** 10 Character Points per 1d6 of Entangle; each die provides 1 Durability and 1 Defense
 
-An Entangle begins with Durability equal to its number of dice; do not roll the dice to determine Durability. Additional +1 Durability or +1 Defense costs 5 Character Points.
+An Entangle begins with Durability equal to half its base DC, normally 1 Durability per 1d6 purchased. Do not roll the dice to determine Durability. Additional +1 Durability or +1 Defense costs 5 Character Points.
 
 An Entangled character ordinarily has DCV 0 and cannot move or use an ability that requires the restrained parts of their body. The exact restrictions and means of escape depend on the Entangle's special effect.
 
-To damage an Entangle, subtract its Defense from the attack's Dice Count and subtract any remainder from its Durability. The Entangle is destroyed when its Durability reaches 0. An Entangled character does not make an Attack Roll to hit the Entangle restraining them.
+To damage an Entangle, subtract its Defense from the attack's DC and subtract any remainder from its Durability. The Entangle is destroyed when its Durability reaches 0. An Entangled character does not make an Attack Roll to hit the Entangle restraining them.
 
 On an attempt to break free, compare the Durability damage inflicted after Defense with the Entangle's Durability before the attempt. If the damage is at least twice that Durability, the character breaks free without using any of their Phase. If it is at least the remaining Durability but less than twice that amount, the character breaks free and may take a Half Phase Action. If it is less than the remaining Durability, the character remains Entangled and may take no further Action that Phase.
 
-When an attack is directed at an Entangled character, the Entangle takes the attack first. If the attack's Dice Count does not exceed the Entangle's Defense plus its current Durability, the character takes no Stamina damage; apply any Dice Count above the Entangle's Defense to its Durability. If the Dice Count exceeds that total, the Entangle is destroyed and the attack continues to the character. Subtract the Entangle's Defense plus its Durability before the attack from the attack's Stamina damage, to a minimum of 0, and then apply the character's own Defense.
+When an attack is directed at an Entangled character, the Entangle takes the attack first. If the attack's DC does not exceed the Entangle's Defense plus its current Durability, the character takes no Stamina damage; apply any DC above the Entangle's Defense to its Durability. If the DC exceeds that total, the Entangle is destroyed and the attack continues to the character. Subtract the Entangle's Defense plus its Durability before the attack from the attack's Stamina damage, to a minimum of 0, and then apply the character's own Defense.
 
 Simultaneous Entangles use the highest Defense and the highest Durability among them, plus 1 Durability for each additional Entangle. When a new Entangle is added to a damaged one, use the higher of the existing Entangle's current Durability or the new Entangle's Durability, then add 1. Use the higher Defense.
 
@@ -405,13 +403,13 @@ Force Field is not a separate Power. Buy Defense; apply Nonpersistent (-¼) if i
 
 Creates a 1" long and 1" high defensive barrier at range. A Force Wall has no Durability. Choose the Defense and any Flash, Mental, or Power Defense it provides when the Power is purchased.
 
-An attack must breach the applicable Force Wall defense to reach anything behind it. Compare the attack's Dice Count with that defense. For a Flash, Mental Power, Adjustment Power, or another attack that does not inflict Stamina damage, use the number of full effect dice as its Dice Count.
+An attack must breach the applicable Force Wall defense to reach anything behind it. Compare the attack's DC with that defense. For a Flash, Mental Power, Adjustment Power, or another attack that does not inflict Stamina damage, calculate its DC from the Active Points that produce the attack's effect, at 1 DC per 5 Active Points. Ignore non-effect Advantages for this calculation.
 
-- If the Dice Count is equal to or less than the applicable defense, the Wall blocks the entire attack and remains in place.
-- If the Dice Count exceeds the applicable defense, the Wall breaks and the attack continues through it. Subtract the applicable Wall defense from the attack's Stamina damage or effect total, to a minimum of 0. The target may then apply their own appropriate defenses.
+- If the DC is equal to or less than the applicable defense, the Wall blocks the entire attack and remains in place.
+- If the DC exceeds the applicable defense, the Wall breaks and the attack continues through it. Subtract the applicable Wall defense from the attack's Stamina damage or effect total, to a minimum of 0. The target may then apply their own appropriate defenses.
 - An attack against which the Wall provides no applicable defense passes through without breaking the Wall.
 
-For Knockback through a Force Wall, subtract the applicable Wall Defense from the attack's Dice Count before determining Knockback. A broken Force Wall provides no further protection. Reactivating it requires a Zero Phase Action; the GM may prohibit reactivation during the Segment in which it broke.
+For Knockback through a Force Wall, subtract the applicable Wall Defense from the attack's DC before determining Knockback. A broken Force Wall provides no further protection. Reactivating it requires a Zero Phase Action; the GM may prohibit reactivation during the Segment in which it broke.
 
 A Force Wall blocks attacks in either direction. Its standard placement, shape, movement, englobing, and transparency rules otherwise remain unchanged.
 
@@ -560,7 +558,7 @@ Provides dice used by the GM to introduce fortunate circumstances.
 
 Protects against Mental Powers. Base Mental Defense equals MND/5, using standard Phasmonic rounding. Purchased Mental Defense costs 1 Character Point per +1.
 
-Unlike the standard Hero System rule, every character receives this base Mental Defense without purchasing the Power. Temporary changes to MND do not change Mental Defense. This entry is therefore **Revised**, not Retained.
+Unlike the standard system rule, every character receives this base Mental Defense without purchasing the Power. Temporary changes to MND do not change Mental Defense. This entry is therefore **Revised**, not Retained.
 
 ## Mental Illusions
 
@@ -861,7 +859,7 @@ Hardened applies only to the defense for which it was purchased. Against Armor P
 After applying Defense normally, a Penetrating attack inflicts Stamina damage equal to the greater of:
 
 - the Stamina damage remaining after Defense; or
-- the attack's Dice Count.
+- the attack's DC.
 
 Penetrating cannot be applied to a No Normal Defense attack. Hardened negates the minimum effect but does not reduce any damage that would ordinarily pass through Defense. Additional levels of Penetrating serve only to overcome additional levels of Hardened.
 
@@ -895,16 +893,16 @@ Phasmonic has no separate BODY damage. For a damaging Power that must be capable
 **Status:** Revised  
 **Value:** +¼ Advantage
 
-An attack or other offensive Power that does not ordinarily cause Knockback may use the Phasmonic Knockback rules. Use the Power's Dice Count when determining Knockback, even if the Power does not inflict Stamina damage.
+An attack or other offensive Power that does not ordinarily cause Knockback may use the Phasmonic Knockback rules. Use the Power's DC when determining Knockback, even if the Power does not inflict Stamina damage.
 
 ## Double Knockback
 
 **Status:** Revised  
 **Value:** +¾ Advantage
 
-Double the attack's Dice Count before subtracting the 2d6 Knockback roll. This increases both the likelihood and distance of Knockback. Double Knockback may be purchased only once for a Power.
+Double the attack's DC before subtracting the 2d6 Knockback roll. This increases both the likelihood and distance of Knockback. Double Knockback may be purchased only once for a Power.
 
-At the GM's option, **One-And-A-Half Knockback** is a +½ Advantage and multiplies Dice Count by 1½ before the Knockback roll. Apply standard Phasmonic rounding after multiplying.
+At the GM's option, **One-And-A-Half Knockback** is a +½ Advantage and multiplies DC by 1½ before the Knockback roll. Apply standard Phasmonic rounding after multiplying.
 
 ## No Knockback
 
@@ -918,7 +916,7 @@ The Power never causes Knockback or Knockdown. This Limitation may be applied on
 **Status:** Removed  
 **Value:** Removed
 
-Phasmonic does not roll a STUN Multiplier. Remove this Advantage when converting a standard Hero System attack. Points formerly spent on it may be reassigned to damage dice or another appropriate modifier.
+Phasmonic does not roll a STUN Multiplier. Remove this Advantage when converting a standard system attack. Points formerly spent on it may be reassigned to additional DCs or another appropriate modifier.
 
 ## Reduced Penetration
 
@@ -927,7 +925,7 @@ Phasmonic does not roll a STUN Multiplier. Remove this Advantage when converting
 
 After adding any STR damage or other damage bonuses, divide the attack's dice, partial dice, and added points into two pools as evenly as possible. If they cannot be divided exactly, assign the larger portion to either pool. Make one Attack Roll. On a hit, roll both damage pools separately and apply the target's Defense separately to each result. Add the Stamina damage remaining from both pools; it is one attack and one instance of Stamina loss for Stunning and other effects.
 
-Determine Knockback using the Dice Count of the larger pool. A Reduced Penetration attack can affect only one target unless another rule says otherwise.
+Determine Knockback using the DC of the larger pool. A Reduced Penetration attack can affect only one target unless another rule says otherwise.
 
 ## Damage Shield
 
