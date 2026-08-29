@@ -54,7 +54,7 @@ modified: 2026-08-29
   - [[02 - Chapter Two - Combat And Adventuring#Grabs, Disarms, And Breaking Free|Grabs, Disarms, And Breaking Free]]
   - [[02 - Chapter Two - Combat And Adventuring#Breaking Objects|Breaking Objects]]
   - [[02 - Chapter Two - Combat And Adventuring#Recovery|Recovery]]
-    - [[02 - Chapter Two - Combat And Adventuring#No Post-Segment 12 Recovery|No Post-Segment 12 Recovery]]
+    - [[02 - Chapter Two - Combat And Adventuring#No End-Of-Turn Recovery|No End-Of-Turn Recovery]]
     - [[02 - Chapter Two - Combat And Adventuring#Assistance And Medical Care|Assistance And Medical Care]]
   - [[02 - Chapter Two - Combat And Adventuring#Unconsciousness|Unconsciousness]]
   - [[02 - Chapter Two - Combat And Adventuring#Death And Dying|Death And Dying]]

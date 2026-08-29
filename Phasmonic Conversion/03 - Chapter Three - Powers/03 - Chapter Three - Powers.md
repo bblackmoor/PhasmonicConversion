@@ -70,7 +70,7 @@ Absorption does not reduce the attack's Stamina damage. Its maximum is 6 Charact
 **Range:** No Range  
 **Cost:** 10 Character Points for every 1d6 of Aid
 
-Temporarily increases an existing Phasmonic Characteristic or Power. Removed Characteristics cannot be Aided.
+Temporarily increases an existing Phasmonic Characteristic or Power.
 
 ## Armor
 
@@ -103,7 +103,7 @@ Creates a defined environmental condition within an area. Its standard effect an
 **Range:** Self  
 **Cost:** Use the Phasmonic Characteristic costs
 
-Buys STR, DEX, TGH, MND, PRE, DEF, or STA at their Phasmonic Characteristic costs. Removed Characteristics cannot be purchased.
+Buys STR, DEX, TGH, MND, PRE, DEF, or STA at their Phasmonic Characteristic costs.
 
 ## Clairsentience
 
@@ -220,7 +220,7 @@ Attempts to end an active Power.
 **Range:** No Range  
 **Cost:** 10 Character Points for every 1d6 of Drain
 
-Temporarily reduces an existing Phasmonic Characteristic or Power. Removed Characteristics cannot be Drained.
+Temporarily reduces an existing Phasmonic Characteristic or Power.
 
 ## Duplication
 
@@ -246,14 +246,7 @@ A Mental Attack that inflicts Stamina damage against Mental Defense. Mental Comb
 
 ## Endurance Reserve
 
-**Status:** Removed  
-**Type:** Special  
-**Duration:** Persistent  
-**Target:** Self Only  
-**Range:** Self  
-**Cost:** Removed
-
-Removed because END and REC have been removed.
+**Status:** Removed
 
 ## Energy Blast
 
@@ -717,14 +710,7 @@ Creates or calls one or more beings built with Phasmonic Characteristics.
 
 ## Succor
 
-**Status:** Removed  
-**Type:** Adjustment  
-**Duration:** Constant  
-**Target:** Target's DCV  
-**Range:** No Range  
-**Cost:** Removed
-
-Removed because its effect exists only while END is continuously paid.
+**Status:** Removed
 
 ## Suppress
 
@@ -735,7 +721,7 @@ Removed because its effect exists only while END is continuously paid.
 **Range:** 5″ × Active Points  
 **Cost:** 5 Character Points for every 1d6 of Suppress
 
-Temporarily suppresses an existing Power or Phasmonic Characteristic. Removed Characteristics cannot be Suppressed.
+Temporarily suppresses an existing Power or Phasmonic Characteristic.
 
 ## Swimming
 
@@ -801,7 +787,7 @@ Moves the character instantly without crossing the intervening space.
 **Range:** No Range  
 **Cost:** 15 Character Points for every 1d6 of Transfer
 
-Temporarily removes points from one valid Characteristic or Power and adds them to another. Removed Characteristics are invalid targets.
+Temporarily removes points from one valid Characteristic or Power and adds them to another.
 
 ## Transform
 
@@ -883,10 +869,7 @@ A damaging AVLD ordinarily does Normal Damage. It may do Killing Damage only wit
 
 ## Does BODY
 
-**Status:** Removed  
-**Value:** Removed
-
-Phasmonic has no separate BODY damage. For a damaging Power that must be capable of causing dying or death, buy it as Killing Damage. This includes NND, AVLD, and Mental attacks when the GM permits them to inflict Killing Damage.
+**Status:** Removed
 
 ## Does Knockback
 
@@ -913,10 +896,7 @@ The Power never causes Knockback or Knockdown. This Limitation may be applied on
 
 ## Increased STUN Multiplier
 
-**Status:** Removed  
-**Value:** Removed
-
-Phasmonic does not roll a STUN Multiplier. Remove this Advantage when converting a standard system attack. Points formerly spent on it may be reassigned to additional DCs or another appropriate modifier.
+**Status:** Removed
 
 ## Reduced Penetration
 

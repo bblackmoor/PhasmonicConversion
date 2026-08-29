@@ -53,7 +53,7 @@ An Action with **Delayed Phase** takes effect after all ordinary Actions in the 
 
 An Action requiring an **Extra Segment** begins on the character's Phase and takes effect after all ordinary Actions in the following Segment. An Action requiring an **Extra Phase** uses the character's current Phase and their Phase in the following Segment, and takes effect when that second Phase occurs. Longer periods of Extra Time use their stated durations normally.
 
-For Extra Time and other timing rules, one Turn means six complete Segments. A standard system reference to Post-Segment 12 as a timing point means the end of the Turn; it does not grant a Recovery.
+For Extra Time and other timing rules, one Turn means six complete Segments. A standard system reference to Post-Segment 12 as a timing point means the end of the Turn.
 
 A character must choose the target and other use conditions when beginning a delayed or Extra-Time Action. If the target moves so the Action is no longer valid, or the character is Stunned, Knocked Out, or otherwise interrupted before it takes effect, the Action fails. Aborting before it takes effect also cancels it.
 
@@ -180,9 +180,9 @@ If the character suffers any Stamina damage after Defense, becomes Stunned, is K
 
 During combat, an unconscious character makes a Recovery Roll at the end of each Turn. This automatic roll is not a Phase and is not interrupted merely because the character took damage earlier in the Turn.
 
-### No Post-Segment 12 Recovery
+### No End-Of-Turn Recovery
 
-The standard Post-Segment 12 Recovery is abolished. There is no automatic Recovery for conscious characters at the end of a Turn. The end-of-Turn Recovery Rolls for unconscious and dying characters are specific exceptions.
+There is no automatic Recovery for conscious characters at the end of a Turn. The end-of-Turn Recovery Rolls for unconscious and dying characters are specific exceptions.
 
 ### Assistance And Medical Care
 

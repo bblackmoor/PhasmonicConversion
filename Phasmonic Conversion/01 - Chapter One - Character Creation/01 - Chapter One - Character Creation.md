@@ -241,7 +241,7 @@ The Loss Of Power and Incompetence options retain their standard values. Weaknes
 
 Use the standard circumstance, activation, recovery, and Berserk values. Test the listed chance in each Phase in which the triggering circumstance applies. An Enraged character cannot use defensive maneuvers or assign Combat Skill Levels to DCV and ordinarily uses their familiar attack at full strength. A Berserk character cannot distinguish friend from foe and must assign all applicable Combat Skill Levels to OCV or damage.
 
-The character may attempt the listed recovery roll after the provoking target is defeated or unavailable, when another character tries to calm them, or when another circumstance could reasonably end the frenzy. The removed END rules do not provide a recovery attempt. If the character has made no recovery attempt during the Turn, they receive one free attempt at the end of the Turn instead of in Post-Segment 12.
+The character may attempt the listed recovery roll after the provoking target is defeated or unavailable, when another character tries to calm them, or when another circumstance could reasonably end the frenzy. If the character has made no recovery attempt during the Turn, they receive one free attempt at the end of the Turn.
 
 ## Psychological Limitation
 
