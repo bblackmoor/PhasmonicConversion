@@ -14,6 +14,7 @@ THE PHASMONIC CONVERSION (pronounced _faz-MON-ik_) is a set of house rules for t
 - **[[01 - Chapter One - Character Creation]]**
 - **[[02 - Chapter Two - Combat And Adventuring]]**
 - **[[03 - Chapter Three - Powers]]**
+- **[[04 - Chapter Four - Equipment And Environment]]**
 - **[[07 - Chapter Seven - Changing The System]]**
 - **[[Appendix 1 - Hero System 5e]]**
 

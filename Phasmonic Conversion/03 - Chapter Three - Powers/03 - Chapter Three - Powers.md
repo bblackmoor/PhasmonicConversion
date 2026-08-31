@@ -527,7 +527,7 @@ Increases the character's leap distance.
 **Range:** Self  
 **Cost:** Variable; use the standard Life Support table
 
-Protects against selected environmental conditions and life-support requirements.
+Protects against selected environmental conditions and life-support requirements. See [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Breathing, Drowning, And Exposure|Breathing, Drowning, And Exposure]] and [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Fire, Electricity, Chemicals, Poison, And Radiation|environmental hazards]] for the converted effects.
 
 ## Luck
 

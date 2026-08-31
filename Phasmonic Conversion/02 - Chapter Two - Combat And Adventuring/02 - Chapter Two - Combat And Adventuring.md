@@ -162,13 +162,15 @@ An Entangle is not an opposed STR contest. A character breaks an Entangle by dam
 
 ## Breaking Objects
 
-Objects use **Durability** instead of BODY. When using a standard system object, wall, vehicle, or equipment table, read its listed BODY as Durability without changing the number.
+Objects use **Durability** instead of BODY. Durability is an object's current and maximum structural capacity; it is not Stamina, is not rolled, and does not make Recovery or Characteristic Rolls. When using a standard system object, wall, vehicle, or equipment table, read its listed BODY as maximum Durability without changing the number.
 
 To damage an object, subtract its Defense from the attack's DC. Subtract any remainder from the object's Durability. Normal and Killing Damage affect objects in the same way unless the special effect clearly makes an attack more or less effective.
 
 An object reduced to 0 Durability is broken and no longer functions. An object reduced to negative Durability equal to its normal maximum Durability is destroyed. The GM may rule that a partially damaged object functions poorly or unreliably.
 
-An improvised weapon can add no more DCs than its Defense plus Durability. If the wielder attempts to exceed that limit, the object inflicts damage at the limit and then breaks.
+An improvised weapon can add no more DCs than its Defense plus current Durability. If the wielder attempts to exceed that limit, the object inflicts damage at the limit and then breaks.
+
+See [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Objects And Walls|Objects And Walls]] for partial damage, malfunction, repair, wall sections, vehicles, bases, and structural automatons.
 
 ## Recovery
 
