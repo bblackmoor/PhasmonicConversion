@@ -24,13 +24,13 @@ The standard system bought 1d6 of Killing Damage for 15 Active Points. Phasmonic
 | Standard Killing Damage | Phasmonic Killing Damage | DC |
 | ---: | ---: | ---: |
 | 1 point | 1d6 | 1 |
-| 1d6-1 or 1/2d6 | 2d6 | 2 |
+| 1d6-1 or ½d6 | 2d6 | 2 |
 | 1d6 | 3d6 | 3 |
 | 1d6+1 | 4d6 | 4 |
-| 1 1/2d6 | 5d6 | 5 |
+| 1½d6 | 5d6 | 5 |
 | 2d6 | 6d6 | 6 |
 | 2d6+1 | 7d6 | 7 |
-| 2 1/2d6 | 8d6 | 8 |
+| 2½d6 | 8d6 | 8 |
 | 3d6 | 9d6 | 9 |
 
 For larger attacks, calculate the standard attack's DCs: each full d6 supplies 3 DCs, a trailing +1 supplies 1 DC, a half die supplies 2 DCs, and a trailing -1 subtracts 1 DC. The Phasmonic attack rolls that many d6 of Killing Damage. Standard Normal Damage dice do not change.
@@ -53,9 +53,9 @@ The listed Active and Real Costs normally remain unchanged because this conversi
 
 ## Strength Minimum And Added Damage
 
-STR Minimum remains a weapon-handling requirement. For every full 5 points by which a wielder's STR is below the minimum, they suffer -1 OCV and -1 DC with the weapon. Do not charge extra Stamina or END.
+STR Minimum remains a weapon-handling requirement. For every full 5 points by which a wielder's Strength is below the minimum, they suffer -1 OCV and -1 DC with the weapon. Do not charge extra Stamina or END.
 
-Each full 5 STR adds 1 DC to an appropriate hand-to-hand attack. For a weapon taken directly from a standard table with STR Minimum, only STR above that minimum adds damage, as specified by the table's Adding Damage notes. Apply the normal doubling limit: STR, Martial Maneuvers, Combat Skill Levels, movement, and similar bonuses combined cannot add more DCs than the weapon's base DCs unless a rule specifically says otherwise. Muscle-powered ranged weapons use their own standard STR rules, expressed in DC rather than standard Killing dice.
+Each full 5 Strength adds 1 DC to an appropriate hand-to-hand attack. For a weapon taken directly from a standard table with STR Minimum, only Strength above that minimum adds damage, as specified by the table's Adding Damage notes. Apply the normal doubling limit: Strength, Martial Maneuvers, Combat Skill Levels, movement, and similar bonuses combined cannot add more DCs than the weapon's base DCs unless a rule specifically says otherwise. Muscle-powered ranged weapons use their own standard Strength rules, expressed in DC rather than standard Killing dice.
 
 ## Explosives And Poisons
 
@@ -102,13 +102,13 @@ On Earth, a falling character gains 5 inches of downward velocity per Segment, t
 
 A successful Breakfall Roll halves the impact DC, rounded in the character's favor. Success by half or more avoids all damage. The standard Breakfall penalty of -1 per 2 inches fallen remains.
 
-A catcher subtracts 1 DC from the fall for every full 5 STR. Roll any remaining damage against both characters. The catcher must also satisfy the standard positioning and STR requirements.
+A catcher subtracts 1 DC from the fall for every full 5 Strength. Roll any remaining damage against both characters. The catcher must also satisfy the standard positioning and Strength requirements.
 
 Grabbing a projecting object removes DCs equal to the object's Defense plus its current Durability, to a maximum of the fall's DC. If the full amount is used, the object breaks. Each inch of vertical Leaping subtracts 1 DC. Other methods that reduce actual velocity reduce the fall's DC by the same amount.
 
 ## Dropped Objects
 
-A dropped object uses the same distance or velocity calculation as a falling character. The maximum DC it can inflict equals its Defense plus its current Durability. If the calculated impact exceeds that limit, use the limit and break the object. The GM may treat a soft, broad object as Normal Damage and a dense, sharp, or very heavy object as Killing Damage.
+A dropped object uses the same distance or velocity calculation as a falling character. The maximum DC it can inflict equals its Defense plus its current Durability. If the calculated impact equals or exceeds that limit, use the limit and break the object. The GM may treat a soft, broad object as Normal Damage and a dense, sharp, or very heavy object as Killing Damage.
 
 ## Collisions
 
@@ -116,7 +116,7 @@ For a sideswipe or glancing collision, use the standard Move By calculation. For
 
 > **Collision DC = full STR/5 + velocity/3**, with the same rounding used by the maneuver.
 
-Use only the vehicle's STR from its base and Size, not extra lifting STR. A sideswipe or controlled low-speed collision normally inflicts Normal Damage. A head-on, crushing, sharp, or high-speed collision normally inflicts Killing Damage.
+Use only the vehicle's Strength from its base and Size, not extra lifting Strength. A sideswipe or controlled low-speed collision normally inflicts Normal Damage. A head-on, crushing, sharp, or high-speed collision normally inflicts Killing Damage.
 
 The struck target takes the full collision DC. The striking vehicle suffers structural damage from one-third of that DC for a sideswipe or one-half for a full collision, rounded in its favor. Resolve that reduced DC against the vehicle's Defense and Durability. Occupants roll the same reduced number of damage dice against Stamina; effective seatbelts, airbags, crash couches, or similar restraints halve those dice again.
 
@@ -134,7 +134,7 @@ The same procedure covers drowning, choking, smoke displacement, vacuum, and oth
 
 After 24 hours without water, a character takes 1d6 Normal Damage that bypasses Defense every six hours. Each Temperature Level above the comfort range adds 1d6. Stamina lost to dehydration cannot be Recovered until the character drinks enough water and rests. If the character is already at 0 Stamina or less, further dehydration damage is Killing Damage.
 
-After two to three days without food, a character takes 1d6 Normal Damage that bypasses Defense each day and suffers -1 STR, DEX, and TGH. Repeat both effects each day. The penalties are temporary Adjustment effects and recover after adequate food and rest at a rate set by the GM. Stamina lost to starvation cannot be Recovered until the character eats. Further starvation damage at 0 Stamina or less is Killing Damage.
+After two to three days without food, a character takes 1d6 Normal Damage that bypasses Defense each day and suffers -1 Strength, Dexterity, and Toughness. Repeat both effects each day. The penalties are temporary Adjustment effects and recover after adequate food and rest at a rate set by the GM. Stamina lost to starvation cannot be Recovered until the character eats. Further starvation damage at 0 Stamina or less is Killing Damage.
 
 ## Temperature
 
@@ -146,15 +146,15 @@ Appropriate clothing, shelter, and equipment shift the effective Temperature Lev
 
 ## Pressure, Weather, And Visibility
 
-Darkness, fog, precipitation, and wind retain their standard Perception, OCV, DCV, movement, and Knockback effects. All ordinary Perception Rolls are MND-based in Phasmonic.
+Darkness, fog, precipitation, and wind retain their standard Perception, OCV, DCV, movement, and Knockback effects. All ordinary Perception Rolls are Mind-based in Phasmonic.
 
-Low oxygen and vacuum use the holding-breath rules. Severe low or high pressure may additionally inflict Killing Damage that bypasses ordinary Defense unless the character has a sealed pressure suit, Force Field, or appropriate Life Support. Decompression sickness is normally a TGH Drain or delayed Killing Damage. Magnetic fields and other unusual environments keep their standard special effects, translated to Phasmonic Characteristics.
+Low oxygen and vacuum use the holding-breath rules. Severe low or high pressure may additionally inflict Killing Damage that bypasses ordinary Defense unless the character has a sealed pressure suit, Force Field, or appropriate Life Support. Decompression sickness is normally a Toughness Drain or delayed Killing Damage. Magnetic fields and other unusual environments keep their standard special effects, translated to Phasmonic Characteristics.
 
 # Fire, Electricity, Chemicals, Poison, And Radiation
 
 ## General Hazard Rule
 
-Decide whether a hazard acts once, once per Segment, once per Phase, or over a longer interval. State how it ends and what defense applies. A hazard capable of killing uses Killing Damage; a merely exhausting or incapacitating hazard uses Normal Damage. Damage over time is rolled separately at each interval.
+Decide whether a hazard acts once, once per Segment, once per Phase, or over a longer interval. Unless a particular hazard says otherwise, a hazard that acts once per Phase does so at the beginning of each exposed character's regular Phase. State how the hazard ends and what defense applies. A hazard capable of killing uses Killing Damage; a merely exhausting or incapacitating hazard uses Normal Damage. Damage over time is rolled separately at each interval.
 
 ## Chemicals
 
@@ -162,7 +162,7 @@ Direct contact with a caustic chemical inflicts Killing Damage each Segment unti
 
 | Chemical | Killing Damage Per Segment |
 | --- | ---: |
-| Diluted, weak | 1/2d6 |
+| Diluted, weak | ½d6 |
 | Concentrated, weak | 1d6 |
 | Diluted, strong | 2d6 |
 | Concentrated, strong | 4d6 |
@@ -214,7 +214,7 @@ Ingested, inhaled, injected, and contact poisons define their own delivery condi
 
 ## Radiation
 
-Radiation exposure is usually best handled as a delayed plot effect. When immediate rules are needed, radiation burns inflict Killing Damage with NND; appropriate Life Support or shielding is the defense. A standard 1/2d6 NND Killing radiation burn becomes 2d6 Killing Damage. Radiation sickness may Drain TGH, STR, or maximum STA with a long recovery interval. Scarring is Transform. Do not Drain CON, BODY, STUN, or COM.
+Radiation exposure is usually best handled as a delayed plot effect. When immediate rules are needed, radiation burns inflict Killing Damage with NND; appropriate Life Support or shielding is the defense. A standard ½d6 NND Killing radiation burn becomes 2d6 Killing Damage. Radiation sickness may Drain Toughness, Strength, or maximum Stamina with a long recovery interval. Scarring is Transform. Do not Drain CON, BODY, STUN, or COM.
 
 # Objects And Walls
 
@@ -254,13 +254,13 @@ The GM may substitute a specific damaged subsystem for the roll. A successful ap
 
 ## Objects As Weapons
 
-An improvised weapon can contribute no more DCs than its Defense plus current Durability. If the wielder tries to exceed that limit, it inflicts damage at the limit and then breaks. An object's own falling or collision damage uses the same cap.
+An improvised weapon can contribute no more DCs than its Defense plus current Durability. If it contributes DCs equal to that limit, or the wielder attempts to exceed the limit, it inflicts damage at the limit and then breaks. An object's own falling or collision damage uses the same cap.
 
 # Vehicles And Bases
 
 ## Vehicle Characteristics
 
-A vehicle has Size, STR, DEX, Durability, Defense, and one or more Movement Powers. It has no SPD, REC, END, STUN, or BODY.
+A vehicle has Size, Strength, Dexterity, Durability, Defense, and one or more Movement Powers. It has no SPD, REC, END, STUN, or BODY.
 
 | Characteristic | Starting Value | Cost |
 | --- | ---: | ---: |
@@ -270,9 +270,9 @@ A vehicle has Size, STR, DEX, Durability, Defense, and one or more Movement Powe
 | Durability | 10 | 1 point per +1 |
 | Defense | 2 | 2 points per +1 |
 
-Use the standard Vehicle Size Table with BODY relabeled Durability. Its STR, mass, DCV, Knockback, dimensions, and Size costs remain unchanged.
+Use the standard Vehicle Size Table with BODY relabeled Durability. Its Strength, mass, DCV, Knockback, dimensions, and Size costs remain unchanged.
 
-A controlled vehicle may move once per Segment when its driver uses the required Phase or Half Phase. Use the lower of the driver's DEX and the vehicle's DEX for vehicle maneuvers. An autonomous vehicle uses its controller's or computer's DEX. An uncontrolled vehicle continues at its current velocity and heading when physically appropriate.
+A controlled vehicle may move once per Segment when its driver uses the required Phase or Half Phase. Use the lower of the driver's Dexterity and the vehicle's Dexterity for vehicle maneuvers. An autonomous vehicle uses its controller's or computer's Dexterity. An uncontrolled vehicle continues at its current velocity and heading when physically appropriate.
 
 Vehicle Powers do not cost END. Fuel, ammunition, Charges, maintenance, and power-plant failures remain valid story and equipment limits.
 
@@ -303,7 +303,7 @@ A base has Size, Durability, and Defense. It has no SPD, REC, END, STUN, or BODY
 
 Durability applies separately to each wall, roof, ceiling, floor, door, or other structural section; it is not one pool depleted by damage anywhere in the base. Defense protects each covered section. Partial Coverage applies normally to improved Defense or Durability in a smaller area.
 
-Base Powers and equipment do not cost END. Labs grant their standard Skill bonuses, but INT-based Skills are MND-based. Cells use Defense and Durability. Sensors, computers, personnel, grounds, locations, and the standard outfitting rules otherwise remain unchanged.
+Base Powers and equipment do not cost END. Labs grant their standard Skill bonuses, but INT-based Skills are Mind-based. Cells use Defense and Durability. Sensors, computers, personnel, grounds, locations, and the standard outfitting rules otherwise remain unchanged.
 
 # Automatons
 
@@ -315,16 +315,16 @@ A character automaton has the seven Phasmonic Characteristics and uses Defense a
 
 Cannot Be Stunned remains a 15-point Automaton Power. Does Not Bleed has no effect because Phasmonic has no general bleeding rule and costs 0. No Hit Locations is used only if the campaign retains optional Hit Locations.
 
-An unintelligent automaton normally has MND 0, cannot make MND-based rolls, and follows its programs. Whether Mental Powers can affect it depends on whether the effect can target machine, undead, or other appropriate minds. Sentient automatons buy MND normally and do not receive blanket immunity merely for being artificial.
+An unintelligent automaton normally has Mind 0, cannot make Mind-based rolls, and follows its programs. Whether Mental Powers can affect it depends on whether the effect can target machine, undead, or other appropriate minds. Sentient automatons buy Mind normally and do not receive blanket immunity merely for being artificial.
 
 ## Structural Automaton
 
-A Structural Automaton has Defense and Durability instead of Stamina and uses the object damage rules. This replaces Takes No STUN. It otherwise retains the seven-characteristic chassis, but its starting maximum Durability equals the maximum Stamina it would derive from TGH. Additional Durability costs 1 Character Point per +1, like additional Stamina; it never receives both tracks.
+A Structural Automaton has Defense and Durability instead of Stamina and uses the object damage rules. This replaces Takes No STUN. It otherwise retains the seven-characteristic chassis, but its starting maximum Durability equals the maximum Stamina it would derive from Toughness. Additional Durability costs 1 Character Point per +1, like additional Stamina; it never receives both tracks.
 
-- **45 points:** each time the automaton loses at least 1 Durability, it also loses one system chosen by the GM: its largest Power, a sense, a movement mode, 10 STR, or 5 DEX.
+- **45 points:** each time the automaton loses at least 1 Durability, it also loses one system chosen by the GM: its largest Power, a sense, a movement mode, 10 Strength, or 5 Dexterity.
 - **60 points:** the automaton loses no systems from structural damage until it reaches 0 Durability.
 
-At 0 Durability it is disabled. At negative maximum Durability it is destroyed. It cannot take Recoveries; it regains Durability only through repair. It cannot be Stunned, Knocked Out, drowned, poisoned, or affected by hazards that require living physiology, but it remains vulnerable to suitable electrical, chemical, radiation, heat, and pressure effects.
+At 0 Durability it is disabled. At negative maximum Durability it is destroyed. It cannot take Recoveries; it regains Durability only through repair. It cannot be Stunned, rendered unconscious, drowned, poisoned, or affected by hazards that require living physiology, but it remains vulnerable to suitable electrical, chemical, radiation, heat, and pressure effects.
 
 # Animals And Standard NPCs
 
@@ -352,7 +352,7 @@ Remove COM, SPD, REC, and END. Recalculate OCV, DCV, MCV, rolls, and Character P
 | Skilled Normal | 13 | 11 | 12 | 10 | 10 | 4 | 24 | Profession and hobby Skills plus 8 points of Familiarities, Skills, Weapon Familiarities, or Skill Levels |
 | Competent Normal | 13 | 14 | 12 | 12 | 13 | 5 | 25 | One 5-point Skill Level, profession and hobby Skills, two Characteristic-based Skills at +1, and 12 further points of Skills or Talents |
 
-All have one Phase each Segment. Their Perception and knowledge rolls are MND-based, physical-resistance rolls are TGH-based, and any Mental Power rolls are MND-based.
+All have one Phase each Segment. Their Perception and knowledge rolls are Mind-based, physical-resistance rolls are Toughness-based, and any Mental Power rolls are Mind-based.
 
 ## Example Animals
 
@@ -362,8 +362,8 @@ All have one Phase each Segment. Their Perception and knowledge rolls are MND-ba
 | Lion | 23 | 18 | 17 | 7 | 20 | 8 | 36 | Running 7, Leaping 5 |
 | Light warhorse | 25 | 18 | 18 | 7 | 16 | 6 | 39 | Running 12, Leaping 5 |
 
-The bear's bite is a 3d6 base Killing Hand-to-Hand Attack, 6d6 with STR. Its claws are a 4d6 base Killing Hand-to-Hand Attack, 8d6 with STR, with Reduced Penetration.
+The bear's bite is a 3d6 base Killing Hand-to-Hand Attack, 6d6 with Strength. Its claws are a 4d6 base Killing Hand-to-Hand Attack, 8d6 with Strength, with Reduced Penetration.
 
-The lion's bite is a 5d6 base Killing Hand-to-Hand Attack, 9d6 with STR. Its claws are a 4d6 base Killing Hand-to-Hand Attack, 8d6 with STR, with Reduced Penetration.
+The lion's bite is a 5d6 base Killing Hand-to-Hand Attack, 9d6 with Strength. Its claws are a 4d6 base Killing Hand-to-Hand Attack, 8d6 with Strength, with Reduced Penetration.
 
-The horse's bite is a 1d6 base Killing Hand-to-Hand Attack, 2d6 with STR. Its kick is a +3d6 Normal Hand-to-Hand Attack, 6d6 with STR. Retain the animals' standard senses, movement, Skills, Talents, Physical Limitations, and behavioral Disadvantages after applying the normal Phasmonic terminology changes. Recalculate their point totals if costs matter.
+The horse's bite is a 1d6 base Killing Hand-to-Hand Attack, 2d6 with Strength. Its kick is a +3d6 Normal Hand-to-Hand Attack, 6d6 with Strength. Retain the animals' standard senses, movement, Skills, Talents, Physical Limitations, and behavioral Disadvantages after applying the normal Phasmonic terminology changes. Recalculate their point totals if costs matter.

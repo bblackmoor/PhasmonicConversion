@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-08-29
+modified: 2026-08-31
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -9,14 +9,11 @@ modified: 2026-08-29
 
 ## Order Of Play
 
-Each Segment:
+Characters act by side. At the beginning of combat, the side that initiated the conflict acts first. If neither side clearly initiated, the players' side acts first. A side that is Surprised acts second. The sequence established in the first Segment is repeated in every subsequent Segment.
 
-- The players decide who among them goes first.
-- Each player uses their Phase.
-- The GM uses the Phases of the NPCs.
-- Repeat.
+If more than two independent sides are involved, the GM establishes their order at the beginning of combat.
 
-## Structure of Time
+## Structure Of Time
 
 - Every character has one Phase in each Segment.
 - Each Segment lasts roughly two seconds.
@@ -25,11 +22,12 @@ Each Segment:
 
 ## Action Order Details
 
-- Players always choose their own action order.
-- The GM decides the action order for NPCs.
-- Identical NPC groups may act at the same time.
-- Held Actions, Aborts, and interrupts occur when allowed.
-- Interrupts bypass the normal side-by-side action order.
+Each Segment:
+
+- The first side chooses one of its characters to use their Phase, then continues until each character on that side has used or forfeited their Phase.
+- The next side does the same. Continue in the established order until every side has acted.
+- The players decide the order in which player characters act. The GM decides the order in which NPCs act and may change that order from one Segment to the next. A group of identical NPCs may act together.
+- Held Actions, Aborts, and other interrupts occur when their rules allow, regardless of which side is currently acting.
 
 ## Holding An Action
 
@@ -37,7 +35,7 @@ A character may Hold all of their Phase, or take a Half Phase Action and Hold th
 
 A Held Action may be used later in the same Segment. If it is carried into the next Segment, using it replaces the character's normal Phase in that Segment. A character can never use a Held Action to gain two Phases in one Segment. An unused Held Action is lost when the character's next regular Phase begins.
 
-When a Held Action interrupts another Action, the interrupting character acts first if the Held Action is defensive. Otherwise, the characters make opposed DEX Rolls. The character who succeeds by the greater amount acts first; a tie is simultaneous.
+When a Held Action interrupts another Action, the interrupting character acts first if the Held Action is defensive. Otherwise, the characters make opposed Dexterity Rolls. The character who succeeds by the greater amount acts first; a tie is simultaneous.
 
 ## Aborting
 
@@ -49,13 +47,13 @@ A character who Aborts cannot act or Abort again until the forfeited Phase has p
 
 ## Delayed And Extra-Time Actions
 
-An Action with **Delayed Phase** takes effect after all ordinary Actions in the current Segment, before end-of-Segment effects. If several Delayed Phase Actions take effect together, resolve them in descending DEX order; tied characters make opposed DEX Rolls.
+An Action with **Delayed Phase** takes effect after all ordinary Actions in the current Segment, before end-of-Segment effects. If several Delayed Phase Actions take effect together, resolve them in descending Dexterity order; tied characters make opposed Dexterity Rolls.
 
 An Action requiring an **Extra Segment** begins on the character's Phase and takes effect after all ordinary Actions in the following Segment. An Action requiring an **Extra Phase** uses the character's current Phase and their Phase in the following Segment, and takes effect when that second Phase occurs. Longer periods of Extra Time use their stated durations normally.
 
 For Extra Time and other timing rules, one Turn means six complete Segments. A standard system reference to Post-Segment 12 as a timing point means the end of the Turn.
 
-A character must choose the target and other use conditions when beginning a delayed or Extra-Time Action. If the target moves so the Action is no longer valid, or the character is Stunned, Knocked Out, or otherwise interrupted before it takes effect, the Action fails. Aborting before it takes effect also cancels it.
+A character must choose the target and other use conditions when beginning a delayed or Extra-Time Action. If the target moves so the Action is no longer valid, or the character is Stunned, unconscious, or otherwise interrupted before it takes effect, the Action fails. Aborting before it takes effect also cancels it.
 
 ## Effects Lasting Until The Next Phase
 
@@ -97,26 +95,26 @@ For an ordinary damaging attack, 5 Active Points equals one **Damage Class (DC)*
 
 Damage Class is also Phasmonic's replacement for BODY when a standard rule uses BODY rolled as a measure of an attack's force, penetration, or structural effect. Use the attack or effect's DC instead; do not roll or count BODY. A DC used this way is a fixed magnitude, not Stamina damage, and is not reduced merely because the damage roll is low. BODY listed as an object's capacity becomes Durability instead.
 
-- Each full 5 STR provides 1 DC of unarmed damage and adds 1d6 to a Hand-to-Hand Attack or other hand-to-hand attack that permits STR to add damage. Leftover STR does not add damage.
+- Each full 5 Strength provides 1 DC of unarmed damage and adds 1d6 to a Hand-to-Hand Attack or other hand-to-hand attack that permits Strength to add damage. Leftover Strength does not add damage.
 - A Martial Maneuver adds its listed DCs, including applicable Extra Damage Classes, directly: +1 DC adds +1d6, regardless of whether the attack does Normal or Killing Damage.
 - Two applicable Combat Skill Levels may be assigned to add +1 DC, or +1d6, instead of improving OCV or DCV. A single Combat Skill Level cannot add half a DC.
-- Damage added from STR, Martial Maneuvers, Combat Skill Levels, movement, and other sources combined cannot exceed the attack's base DCs; in other words, they cannot more than double its base damage unless a specific rule says otherwise.
+- Damage added from Strength, Martial Maneuvers, Combat Skill Levels, movement, and other sources combined cannot exceed the attack's base DCs; in other words, they cannot more than double its base damage unless a specific rule says otherwise.
 
 Advantages increase Active Points normally:
 
 > **Active Points per 1d6 = 5 × (1 + damage-affecting Advantages)**
 
-For damage calculations, an Advantaged attack's DCs equal the Active Points contributed by its base damage and damage-affecting Advantages, divided by 5. Ignore Advantages that do not directly affect damage. Combine bonuses expressed in DCs before converting them to dice. Martial Maneuver and Combat Skill Level bonuses are not reduced for Advantages; they add their DCs directly. For STR and other bonuses, each DC supplies 5 Active Points toward the Advantaged cost of additional dice.
+For damage calculations, an Advantaged attack's DCs equal the Active Points contributed by its base damage and damage-affecting Advantages, divided by 5. Ignore Advantages that do not directly affect damage. Combine bonuses expressed in DCs before converting them to dice. Martial Maneuver and Combat Skill Level bonuses are not reduced for Advantages; they add their DCs directly. For Strength and other bonuses, each DC supplies 5 Active Points toward the Advantaged cost of additional dice.
 
 Half dice are retained. A purchased ½d6 costs 3 Active Points before Advantages and counts as ½ DC when determining base damage, structural effect, and the doubling limit. Roll it separately, halve the face value, and round up. When added DCs do not produce a whole number of dice after accounting for Advantages, retain a remaining half die but discard any smaller fraction. Half DCs are used only for half dice; Phasmonic does not use smaller partial Damage Classes.
 
 ### Normal Damage
 
-Roll the damage dice and count the dots. The total is the Stamina damage inflicted before Defense. For example, a roll of 3 and 5 inflicts 8 Stamina damage before Defense.
+Roll the damage dice and add the face values. The total is the Stamina damage inflicted before Defense. For example, a roll of 3 and 5 inflicts 8 Stamina damage before Defense.
 
 ### Killing Damage
 
-Roll Killing Damage and count the dots, exactly as for Normal Damage. The total is the Stamina damage inflicted before Defense. Killing Damage differs in what may happen when it reduces a character to 0 Stamina or less.
+Roll Killing Damage and add the face values, exactly as for Normal Damage. The total is the Stamina damage inflicted before Defense. Killing Damage differs in what may happen when it reduces a character to 0 Stamina or less.
 
 ## Stunning
 
@@ -124,7 +122,7 @@ If a single attack or other effect causes a character to lose more Stamina than 
 
 A Stunned character's DCV is halved immediately. They cannot act, move, Abort, take a Recovery, or use a Held Action. A Held Action is lost when the character becomes Stunned. They cannot be affected by Presence Attacks while Stunned or while recovering from being Stunned.
 
-At the end of the Segment, the character's Non-persistent Powers and Skill Levels turn off. The character ordinarily retains objects they are holding. A character maintaining a Grab must make a Mind Roll at the end of the Segment to retain it, with a -1 penalty for every 10 Stamina lost from the effect that Stunned them, or fraction thereof. On a failure, they release the Grab.
+At the end of the Segment, the character's Nonpersistent Powers and Skill Levels turn off. The character ordinarily retains objects they are holding. A character maintaining a Grab must make a Mind Roll at the end of the Segment to retain it, with a -1 penalty for every 10 Stamina lost from the effect that Stunned them, or fraction thereof. On a failure, they release the Grab.
 
 ### Recovering From Being Stunned
 
@@ -154,11 +152,11 @@ The separate optional Knockdown rules based on Hit Locations, wounds, or BODY ar
 
 ## Grabs, Disarms, And Breaking Free
 
-Whenever the standard system rules call for characters to roll STR damage and compare BODY, make an opposed STR Roll instead. Each character rolls 3d6 against their standard STR Roll. If both succeed, the character who succeeds by the greater amount wins. If only one succeeds, that character wins.
+Whenever the standard system rules call for characters to roll Strength damage and compare BODY, make an opposed Strength Roll instead. Each character rolls 3d6 against their standard Strength Roll. If both succeed, the character who succeeds by the greater amount wins. If only one succeeds, that character wins.
 
 Ties favor the attacker when attempting a Disarm. Ties favor the Grabber when a character attempts to escape a Grab. All other Grab and Disarm rules remain unchanged.
 
-An Entangle is not an opposed STR contest. A character breaks an Entangle by damaging its Durability as described under the Entangle Power.
+An Entangle is not an opposed Strength contest. A character breaks an Entangle by damaging its Durability as described under the Entangle Power.
 
 ## Breaking Objects
 
@@ -168,7 +166,7 @@ To damage an object, subtract its Defense from the attack's DC. Subtract any rem
 
 An object reduced to 0 Durability is broken and no longer functions. An object reduced to negative Durability equal to its normal maximum Durability is destroyed. The GM may rule that a partially damaged object functions poorly or unreliably.
 
-An improvised weapon can add no more DCs than its Defense plus current Durability. If the wielder attempts to exceed that limit, the object inflicts damage at the limit and then breaks.
+An improvised weapon can add no more DCs than its Defense plus current Durability. If it contributes DCs equal to that limit, or the wielder attempts to exceed the limit, the object inflicts damage at the limit and then breaks.
 
 See [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Objects And Walls|Objects And Walls]] for partial damage, malfunction, repair, wall sections, vehicles, bases, and structural automatons.
 

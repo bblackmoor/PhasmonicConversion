@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-08-29
+modified: 2026-08-31
 ---
 
 # CHAPTER THREE: POWERS
@@ -11,7 +11,7 @@ This chapter provides a working entry for each Phasmonic Power. Each entry gives
 
 - Powers do not cost END to activate or maintain.
 - Point costs are base costs before Advantages and Limitations.
-- Powers may affect only the seven Phasmonic Characteristics: STR, DEX, TGH, MND, PRE, DEF, and STA.
+- Powers may affect only the seven Phasmonic Characteristics: Strength, Dexterity, Toughness, Mind, Presence, Defense, and Stamina.
 - References to PD, ED, resistant PD, or resistant ED become **Defense**.
 - References to INT or EGO become **Mind** when they describe intellect, will, Mental Combat Value, or resistance to Mental Powers.
 - References to BODY rolled as a measure of an attack or effect use its **Damage Class** as defined in Chapter Two. The dice are not rolled or interpreted a second time.
@@ -20,20 +20,20 @@ This chapter provides a working entry for each Phasmonic Power. Each entry gives
 
 ## Adjustment Powers And Characteristics
 
-Permanent and temporary changes to TGH, MND, and STA use the rules in [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Permanent And Temporary Changes|Permanent And Temporary Changes]]. In particular, temporary changes to TGH do not alter Defense or maximum Stamina, and temporary changes to MND do not alter Mental Defense.
+Permanent and temporary changes to Toughness, Mind, and Stamina use the rules in [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Permanent And Temporary Changes|Permanent And Temporary Changes]]. In particular, temporary changes to Toughness do not alter Defense or maximum Stamina, and temporary changes to Mind do not alter Mental Defense.
 
 ## Buying Damaging Attacks
 
 Every Power that inflicts Stamina damage deals either **Normal Damage** or **Killing Damage**. Choose the damage type when the Power is purchased. This choice does not change from one use to another. If a Power has multiple attack modes, choose the damage type of each mode separately.
 
-Normal and Killing Damage use the same dice and point cost. For either type, roll the damage dice and count the dots to determine Stamina damage. Both are reduced by Defense. Normal Damage does not cause dying; Killing Damage may cause a character reduced to 0 Stamina or less to begin dying. See [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Damage|Damage]].
+Normal and Killing Damage use the same dice and point cost. For either type, roll the damage dice and add the face values to determine Stamina damage. Both are reduced by Defense. Normal Damage does not cause dying; Killing Damage may cause a character reduced to 0 Stamina or less to begin dying. See [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Damage|Damage]].
 
-Damage bonuses from STR, Martial Maneuvers, Combat Skill Levels, and other sources use [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Damage Classes|Damage Classes]].
+Damage bonuses from Strength, Martial Maneuvers, Combat Skill Levels, and other sources use [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Damage Classes|Damage Classes]].
 
 Damaging Powers use one of two basic forms:
 
-- **Energy Blast** has Range and does not add the character's STR damage.
-- **Hand-to-Hand Attack** has No Range and adds the character's STR damage. The lack of Range and the addition of STR damage balance each other, so neither applies a Power Modifier.
+- **Energy Blast** has Range and does not add the character's Strength damage.
+- **Hand-to-Hand Attack** has No Range and adds the character's Strength damage. The lack of Range and the addition of Strength damage balance each other, so neither applies a Power Modifier.
 
 Any standard system reference to **HKA** becomes Hand-to-Hand Attack bought as Killing Damage. Any reference to **RKA** becomes Energy Blast bought as Killing Damage.
 
@@ -41,6 +41,7 @@ Any standard system reference to **HKA** becomes Hand-to-Hand Attack bought as K
 
 - **Retained:** Uses its standard rules, subject to the general Phasmonic rules.
 - **Revised:** Has a defined Phasmonic change.
+- **Folded:** Replaced by another Power or Characteristic.
 - **Folded into Defense:** No longer exists as a separate Power.
 - **Provisional:** Included at its standard cost, but an essential interaction still requires a design decision.
 - **Removed:** Not available in Phasmonic.
@@ -57,7 +58,7 @@ Any standard system reference to **HKA** becomes Hand-to-Hand Attack bought as K
 **Range:** Self  
 **Cost:** 5 Character Points per 1d6
 
-When the character is struck by an eligible attack, the amount available to Absorb equals the attack's DC before Defense. Roll the Absorption dice and count the dots. The character gains Character Points equal to the lower of the attack's DC or the Absorption roll. These points go to the Phasmonic Characteristic or Power chosen when Absorption was purchased.
+When the character is struck by an eligible attack, the amount available to Absorb equals the attack's DC before Defense. Roll the Absorption dice and add the face values. The character gains Character Points equal to the lower of the attack's DC or the Absorption roll. These points go to the Phasmonic Characteristic or Power chosen when Absorption was purchased.
 
 Absorption does not reduce the attack's Stamina damage. Its maximum is 6 Character Points per die of Absorption, and absorbed points fade at the standard rate of 5 Character Points per Turn.
 
@@ -89,7 +90,7 @@ Armor is not a separate Power. Buy Defense and apply Focus and other appropriate
 **Type:** Standard  
 **Duration:** Constant  
 **Target:** Hex  
-**Range:** 5″ × Active Points  
+**Range:** 5" × Active Points  
 **Cost:** 5 Character Points to Change Environment in 1" radius area; double the area for every +5 Points
 
 Creates a defined environmental condition within an area. Its standard effect and area rules remain in use.
@@ -103,7 +104,7 @@ Creates a defined environmental condition within an area. Its standard effect an
 **Range:** Self  
 **Cost:** Use the Phasmonic Characteristic costs
 
-Buys STR, DEX, TGH, MND, PRE, DEF, or STA at their Phasmonic Characteristic costs.
+Buys Strength, Dexterity, Toughness, Mind, Presence, Defense, or Stamina at their Phasmonic Characteristic costs.
 
 ## Clairsentience
 
@@ -111,7 +112,7 @@ Buys STR, DEX, TGH, MND, PRE, DEF, or STA at their Phasmonic Characteristic cost
 **Type:** Standard/Sensory  
 **Duration:** Constant  
 **Target:** Hex  
-**Range:** 5″ × Active Points  
+**Range:** 5" × Active Points  
 **Cost:** 20 Character Points for a PER Roll with one Sense Group, +10 Points per additional Sense Group
 
 Allows perception at a distant location through one or more selected Sense Groups.
@@ -138,6 +139,12 @@ Allows the character to cling to surfaces and resist removal with the purchased 
 
 Reduces remaining Stamina damage after Defense. There is only one form; it applies to both Normal and Killing Damage.
 
+## Damage Resistance
+
+**Status:** Removed
+
+Phasmonic has no resistant-defense distinction. Defense protects against both Normal and Killing Damage without Damage Resistance.
+
 ## Defense
 
 **Status:** New  
@@ -155,7 +162,7 @@ Provides the unified Defense Characteristic. It protects against both Normal and
 **Type:** Standard/Attack/Sense-Affecting  
 **Duration:** Constant  
 **Target:** Hex  
-**Range:** 5″ × Active Points  
+**Range:** 5" × Active Points  
 **Cost:** Variable; use the standard Darkness table
 
 Blocks one or more Sense Groups within an area.
@@ -163,13 +170,13 @@ Blocks one or more Sense Groups within an area.
 ## Density Increase
 
 **Status:** Revised  
-**Type:** Standard/Body  
+**Type:** Standard/Body-Affecting  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
 **Cost:** 5 Character Points per level
 
-Each level doubles the character's mass and provides +5 STR, +1 Defense, and 1" of Knockback Resistance. Density Increase does not change Toughness or Stamina. The STR may be used normally and does not reduce STR-based movement.
+Each level doubles the character's mass and provides +5 Strength, +1 Defense, and 1" of Knockback Resistance. Density Increase does not change Toughness or Stamina. The Strength may be used normally and does not reduce Strength-based movement.
 
 | Points | Mass | STR | Defense | Knockback |
 | ---: | ---: | ---: | ---: | ---: |
@@ -192,7 +199,7 @@ Density Increase is for characters who can alter their density. A character who 
 ## Desolidification
 
 **Status:** Retained  
-**Type:** Standard/Body  
+**Type:** Standard/Body-Affecting  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
@@ -206,7 +213,7 @@ Makes the character intangible except to attacks defined as affecting the Desoli
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
-**Range:** 5″ × Active Points  
+**Range:** 5" × Active Points  
 **Cost:** 3 Character Points for every 1d6 of Dispel
 
 Attempts to end an active Power.
@@ -225,24 +232,13 @@ Temporarily reduces an existing Phasmonic Characteristic or Power.
 ## Duplication
 
 **Status:** Retained  
-**Type:** Special/Body  
+**Type:** Special/Body-Affecting  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
 **Cost:** 1 Character Point for every 5 Character Points in Duplicate; 2x the number of Duplicates for +5 points
 
 Creates one or more independently acting duplicates built on the purchased point total.
-
-## Ego Attack
-
-**Status:** Revised  
-**Type:** Mental/Attack  
-**Duration:** Instant  
-**Target:** Target's Mental CV  
-**Range:** Line Of Sight  
-**Cost:** 10 Character Points per 1d6
-
-A Mental Attack that inflicts Stamina damage against Mental Defense. Mental Combat Values are based on Mind.
 
 ## Endurance Reserve
 
@@ -254,10 +250,10 @@ A Mental Attack that inflicts Stamina damage against Mental Defense. Mental Comb
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
-**Range:** 5″ × Active Points  
+**Range:** 5" × Active Points  
 **Cost:** 5 Character Points per 1d6
 
-The basic ranged damaging Power. It does not add the character's STR damage. Choose Normal or Killing Damage when the Power is purchased. Roll the damage dice and count the dots to determine Stamina damage.
+The basic ranged damaging Power. It does not add the character's Strength damage. Choose Normal or Killing Damage when the Power is purchased. Roll the damage dice and add the face values to determine Stamina damage.
 
 ## Enhanced Senses
 
@@ -276,7 +272,7 @@ Purchases additional senses or improves existing senses using the standard sense
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
-**Range:** 5″ × Active Points  
+**Range:** 5" × Active Points  
 **Cost:** 10 Character Points per 1d6 of Entangle; each die provides 1 Durability and 1 Defense
 
 An Entangle begins with Durability equal to half its base DC, normally 1 Durability per 1d6 purchased. Do not roll the dice to determine Durability. Additional +1 Durability or +1 Defense costs 5 Character Points.
@@ -307,7 +303,7 @@ Moves the character between dimensions, through time, or both, as defined when p
 ## Extra Limbs
 
 **Status:** Retained  
-**Type:** Special/Body  
+**Type:** Special/Body-Affecting  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
@@ -343,7 +339,7 @@ Finds a weakness in the target's unified Defense; successful use applies the sta
 **Type:** Standard/Attack/Sense-Affecting  
 **Duration:** Instant  
 **Target:** Target's DCV  
-**Range:** 5″ × Active Points  
+**Range:** 5" × Active Points  
 **Cost:** 5 Character Points per 1d6 against a Targeting Sense Group; 3 Character Points per 1d6 against a Nontargeting Sense Group
 
 Temporarily disables one or more senses. The duration equals the number of Flash dice minus the target's applicable Flash Defense, to a minimum of 0 Segments. Do not roll the Flash dice to determine duration.
@@ -391,8 +387,8 @@ Force Field is not a separate Power. Buy Defense; apply Nonpersistent (-¼) if i
 **Type:** Standard/Defense  
 **Duration:** Constant  
 **Target:** Hex  
-**Range:** 5″ × Active Points  
-**Cost:** 5 Character Points per +1 Defense or +2 Flash, Mental, or Power Defense; +2 Character Points per additional 1″ of length or height
+**Range:** 5" × Active Points  
+**Cost:** 5 Character Points per +1 Defense or +2 Flash, Mental, or Power Defense; +2 Character Points per additional 1" of length or height
 
 Creates a 1" long and 1" high defensive barrier at range. A Force Wall has no Durability. Choose the Defense and any Flash, Mental, or Power Defense it provides when the Power is purchased.
 
@@ -420,15 +416,15 @@ Provides three-dimensional movement that depends on gravity, altitude, or anothe
 ## Growth
 
 **Status:** Revised  
-**Type:** Size/Body  
+**Type:** Size/Body-Affecting  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
 **Cost:** 5 Character Points per +5 STR, +1 TGH, +1 STA, -1" Knockback, and ×2 mass; every 15 Character Points also gives -2 DCV, +2 to PER Rolls made to perceive the character, ×2 height and width, and ×2 reach
 
-Growth increases the character's size and physical capabilities. Every 5 Character Points provides +5 STR, +1 TGH, +1 maximum STA, 1" of Knockback Resistance, and twice the mass. Every 15 Character Points also doubles height, width, and reach, imposes -2 DCV, and gives others +2 on PER Rolls to perceive the character.
+Growth increases the character's size and physical capabilities. Every 5 Character Points provides +5 Strength, +1 Toughness, +1 maximum Stamina, 1" of Knockback Resistance, and twice the mass. Every 15 Character Points also doubles height, width, and reach, imposes -2 DCV, and gives others +2 on PER Rolls to perceive the character.
 
-The TGH granted by Growth affects TGH Rolls and the threshold for becoming Stunned. It does not recalculate Defense or Stamina; Growth supplies its listed Stamina directly. Treat that Stamina as a separate pool. Add it to both current and maximum STA while Grown, and apply damage to it before the character's ordinary STA. When Growth ends, remove any granted STA that remains. Damage assigned to granted STA reappears if the character Grows again before it would have recovered normally.
+The Toughness granted by Growth affects Toughness Rolls and the threshold for becoming Stunned. It does not recalculate Defense or Stamina; Growth supplies its listed Stamina directly. Treat that Stamina as a separate pool. Add it to both current and maximum Stamina while Grown, and apply damage to it before the character's ordinary Stamina. When Growth ends, remove any granted Stamina that remains, but continue tracking Stamina missing from that pool. Each successful Recovery Roll restores 1 Stamina as usual; the character may apply it to ordinary Stamina or missing Growth Stamina. When the character Grows again, the Growth Stamina pool returns at its recorded current value.
 
 | Points | Height | Width | Mass | TGH | STA | DCV | PER Rolls Against | Additional Reach | STR | Knockback |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -439,7 +435,7 @@ The TGH granted by Growth affects TGH Rolls and the threshold for becoming Stunn
 | 60 | 32 m (16") | 16 m (8") | 400,000 kg | +12 | +12 | -8 | +8 | +8" | +60 | -12" |
 | 75 | 64 m (32") | 32 m (16") | 3,200,000 kg | +15 | +15 | -10 | +10 | +16" | +75 | -15" |
 
-Growth increases reach but does not make the character's attacks Area Of Effect. If the GM permits growth momentum, it adds +1d6 damage for every -1 DCV imposed by Growth, in addition to the damage from the extra STR. Other standard Growth rules remain unchanged.
+Growth increases reach but does not make the character's attacks Area Of Effect. If the GM permits growth momentum, it adds +1d6 damage for every -1 DCV imposed by Growth, in addition to the damage from the extra Strength. Other standard Growth rules remain unchanged.
 
 ## Hand-to-Hand Attack (HA)
 
@@ -450,7 +446,7 @@ Growth increases reach but does not make the character's attacks Area Of Effect.
 **Range:** No Range  
 **Cost:** 5 Character Points per 1d6
 
-The basic hand-to-hand damaging Power. It has No Range and adds the character's STR damage. This is part of the Power and applies no Advantage or Limitation. Choose Normal or Killing Damage when the Power is purchased; the added STR damage uses the same damage type. Roll all the damage dice and count the dots to determine Stamina damage.
+The basic hand-to-hand damaging Power. It has No Range and adds the character's Strength damage. This is part of the Power and applies no Advantage or Limitation. Choose Normal or Killing Damage when the Power is purchased; the added Strength damage uses the same damage type. Roll all the damage dice and add the face values to determine Stamina damage.
 
 ## Healing
 
@@ -469,7 +465,7 @@ Restores lost Stamina or points lost from a Phasmonic Characteristic or Power, s
 **Type:** Standard/Attack/Sense-Affecting  
 **Duration:** Constant  
 **Target:** Hex  
-**Range:** 5″ × Active Points  
+**Range:** 5" × Active Points  
 **Cost:** Variable; use the standard Images table
 
 Creates perceivable sensory images within an area.
@@ -484,6 +480,12 @@ Creates perceivable sensory images within an area.
 **Cost:** Variable; use the standard Invisibility table
 
 Makes the character imperceptible to selected Sense Groups.
+
+## Killing Attack
+
+**Status:** Folded into Energy Blast or Hand-to-Hand Attack
+
+Killing Attack is not a separate Phasmonic Power. Buy Energy Blast for a ranged Killing Damage attack or Hand-to-Hand Attack for a Killing Damage attack that has No Range and adds the character's Strength damage.
 
 ## Knockback Resistance
 
@@ -549,53 +551,64 @@ Provides dice used by the GM to introduce fortunate circumstances.
 **Range:** Self  
 **Cost:** 1 Character Point per +1 Mental Defense
 
-Protects against Mental Powers. Base Mental Defense equals MND/5, using standard Phasmonic rounding. Purchased Mental Defense costs 1 Character Point per +1.
+Protects against Mental Powers. Base Mental Defense equals Mind/5, using standard Phasmonic rounding. Purchased Mental Defense costs 1 Character Point per +1.
 
-Unlike the standard system rule, every character receives this base Mental Defense without purchasing the Power. Temporary changes to MND do not change Mental Defense. This entry is therefore **Revised**, not Retained.
+Unlike the standard system rule, every character receives this base Mental Defense without purchasing the Power. Temporary changes to Mind do not change Mental Defense. This entry is therefore **Revised**, not Retained.
+
+## Mental Attack (formerly Ego Attack)
+
+**Status:** Revised  
+**Type:** Mental/Attack  
+**Duration:** Instant  
+**Target:** Target's MCV  
+**Range:** Line Of Sight  
+**Cost:** 10 Character Points per 1d6
+
+A Mental Attack that inflicts Stamina damage against Mental Defense. Mental Combat Value is based on Mind.
 
 ## Mental Illusions
 
 **Status:** Revised  
 **Type:** Mental/Attack  
 **Duration:** Instant  
-**Target:** Target's Mental CV  
+**Target:** Target's MCV  
 **Range:** Line Of Sight  
 **Cost:** 5 Character Points for every 1d6 of Mental Illusions
 
-Creates illusions directly in a target's mind. Replace references to EGO with MND.
+Creates illusions directly in a target's mind. Replace references to EGO with Mind.
 
 ## Mind Control
 
 **Status:** Revised  
 **Type:** Mental/Attack  
 **Duration:** Instant  
-**Target:** Target's Mental CV  
+**Target:** Target's MCV  
 **Range:** Line Of Sight  
 **Cost:** 5 Character Points for every 1d6 of Mind Control
 
-Compels a target through a Mental Attack. Replace references to EGO with MND.
+Compels a target through a Mental Attack. Replace references to EGO with Mind.
 
 ## Mind Link
 
 **Status:** Revised  
 **Type:** Mental  
 **Duration:** Persistent  
-**Target:** Target's Mental CV  
+**Target:** Target's MCV  
 **Range:** Line Of Sight  
 **Cost:** Variable; use the standard Mind Link table
 
-Creates a persistent mental communications link. Mental Combat Values are based on Mind.
+Creates a persistent mental communications link. Mental Combat Value is based on Mind.
 
 ## Mind Scan
 
 **Status:** Revised  
 **Type:** Mental/Sensory  
 **Duration:** Constant  
-**Target:** Target's Mental CV  
+**Target:** Target's MCV  
 **Range:** Special  
 **Cost:** 5 Character Points for every 1d6 of Mind Scan
 
-Locates and establishes mental contact with minds at a distance. Mental Combat Values are based on Mind.
+Locates and establishes mental contact with minds at a distance. Mental Combat Value is based on Mind.
 
 ## Missile Deflection & Reflection
 
@@ -611,7 +624,7 @@ Deflects ranged attacks and, when purchased, reflects them toward another target
 ## Multiform
 
 **Status:** Revised  
-**Type:** Standard/Body  
+**Type:** Standard/Body-Affecting  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
@@ -644,7 +657,7 @@ Increases ground movement.
 ## Shape Shift
 
 **Status:** Retained  
-**Type:** Standard/Body  
+**Type:** Standard/Body-Affecting  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
@@ -655,7 +668,7 @@ Changes the character's perceived physical or sensory form.
 ## Shrinking
 
 **Status:** Retained  
-**Type:** Size/Body  
+**Type:** Size/Body-Affecting  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
@@ -673,7 +686,7 @@ Each level halves the character's height, reduces mass to one-eighth its previou
 | 50 | 0.124-0.064 m | 0.024-0.0032 kg | -10 | +10 | +15" |
 | 60 | 0.063-0.032 m | 0.0031-0.0004 kg | -12 | +12 | +18" |
 
-Shrinking does not change STR, movement, or other abilities. A character who grows from a Shrunk size to normal size may use growth momentum as a Strike, adding +1d6 Normal Damage for each +1 DCV provided by Shrinking. Doing so ends Shrinking and leaves the character at normal size until at least their next Phase. Other standard Shrinking rules remain unchanged.
+Shrinking does not change Strength, movement, or other abilities. A character who grows from a Shrunk size to normal size may use growth momentum as a Strike, adding +1d6 Normal Damage for each +1 DCV provided by Shrinking. Doing so ends Shrinking and leaves the character at normal size until at least their next Phase. Other standard Shrinking rules remain unchanged.
 
 ## Skills
 
@@ -689,7 +702,7 @@ Purchases a Skill as a Power so it can interact with Power Modifiers where appro
 ## Stretching
 
 **Status:** Retained  
-**Type:** Standard/Body  
+**Type:** Standard/Body-Affecting  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
@@ -718,7 +731,7 @@ Creates or calls one or more beings built with Phasmonic Characteristics.
 **Type:** Adjustment/Attack  
 **Duration:** Constant  
 **Target:** Target's DCV  
-**Range:** 5″ × Active Points  
+**Range:** 5" × Active Points  
 **Cost:** 5 Character Points for every 1d6 of Suppress
 
 Temporarily suppresses an existing Power or Phasmonic Characteristic.
@@ -751,21 +764,21 @@ Provides movement by swinging from an attachment point.
 **Type:** Standard/Attack  
 **Duration:** Constant  
 **Target:** Target's DCV  
-**Range:** 5″ × Active Points  
+**Range:** 5" × Active Points  
 **Cost:** 3 Character Points for every 2 points of Telekinetic STR
 
-Applies STR at range.
+Applies Strength at range.
 
 ## Telepathy
 
 **Status:** Revised  
 **Type:** Mental  
 **Duration:** Instant  
-**Target:** Target's Mental CV  
+**Target:** Target's MCV  
 **Range:** Line Of Sight  
 **Cost:** 5 Character Points for every 1d6 of Telepathy
 
-Reads or transmits thoughts through a Mental Attack. Replace references to EGO with MND.
+Reads or transmits thoughts through a Mental Attack. Replace references to EGO with Mind.
 
 ## Teleportation
 
@@ -795,16 +808,16 @@ Temporarily removes points from one valid Characteristic or Power and adds them 
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
-**Range:** 5″ × Active Points  
+**Range:** 5" × Active Points  
 **Cost:** 5/10/15 Character Points per 1d6 for Cosmetic/Minor/Major Transform
 
-Changes a target into another form or condition. Roll the Transform dice and count the dots, then subtract the target's Power Defense. Record the remaining points as accumulated Transform effect. Power Defense applies separately to each use before its effect is added to any previous accumulation.
+Changes a target into another form or condition. Roll the Transform dice and add the face values, then subtract the target's Power Defense. Record the remaining points as accumulated Transform effect. Power Defense applies separately to each use before its effect is added to any previous accumulation.
 
 A physical Transform takes effect when the accumulated total equals twice the target's normal, unadjusted Toughness. A Mental Transform uses twice the target's normal Mind; a Spirit Transform uses twice the target's normal Presence. An object uses twice its normal Durability. Transform effect from different Powers does not combine.
 
 An incomplete Transform may cause perceptible cosmetic changes but has no mechanical effect. The reversal method is defined when the Transform is purchased. If the Transform heals normally, remove accumulated Transform effect equal to half the target's normal Toughness each month, using standard Phasmonic rounding and a minimum of 1.
 
-Transform cannot be used on the character who possesses it, cannot kill or directly injure a target, and cannot give life to an inanimate object. Its standard rules for the scope of the result, adding or removing abilities, and methods of reversal otherwise remain unchanged, with BODY replaced by TGH for living physical targets, EGO replaced by MND for Mental Transforms, PRE retained for Spirit Transforms, and BODY replaced by Durability for objects.
+Transform cannot be used on the character who possesses it, cannot kill or directly injure a target, and cannot give life to an inanimate object. Its standard rules for the scope of the result, adding or removing abilities, and methods of reversal otherwise remain unchanged, with BODY replaced by Toughness for living physical targets, EGO replaced by Mind for Mental Transforms, Presence retained for Spirit Transforms, and BODY replaced by Durability for objects.
 
 ## Tunneling
 
@@ -903,7 +916,7 @@ The Power never causes Knockback or Knockdown. This Limitation may be applied on
 **Status:** Revised  
 **Value:** -¼ Limitation
 
-After adding any STR damage or other damage bonuses, divide the attack's dice, partial dice, and added points into two pools as evenly as possible. If they cannot be divided exactly, assign the larger portion to either pool. Make one Attack Roll. On a hit, roll both damage pools separately and apply the target's Defense separately to each result. Add the Stamina damage remaining from both pools; it is one attack and one instance of Stamina loss for Stunning and other effects.
+After adding any Strength damage or other damage bonuses, divide the attack's dice, partial dice, and added points into two pools as evenly as possible. If they cannot be divided exactly, assign the larger portion to either pool. Make one Attack Roll. On a hit, roll both damage pools separately and apply the target's Defense separately to each result. Add the Stamina damage remaining from both pools; it is one attack and one instance of Stamina loss for Stunning and other effects.
 
 Determine Knockback using the DC of the larger pool. A Reduced Penetration attack can affect only one target unless another rule says otherwise.
 

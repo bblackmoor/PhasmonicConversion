@@ -2,83 +2,78 @@
 
 THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for the fifth edition of the world's greatest superhero roleplaying game.
 
+The conversion reduces bookkeeping while retaining the standard system's point construction, Skills, combat maneuvers, Powers, Advantages, Limitations, and source material wherever a Phasmonic rule does not replace them.
+
 # Characteristics
 
-Characters have five primary characteristics and two figured characteristics. These characteristics may each be increased at a fixed cost.
+Characters have five primary characteristics and two figured characteristics.
 
-- **Strength** 10, 1 point per +1
-- **Dexterity** 10, 3 points per +1
-- **Toughness** 10, 3 points per +1
-- **Mind** 10, 2 points per +1
-- **Presence** 10, 1 point per +1<br><br>
+| Characteristic | Abbreviation | Starting Value | Cost | Normal Maximum |
+| --- | --- | ---: | ---: | ---: |
+| Strength | STR | 10 | 1 point per +1 | 20 |
+| Dexterity | DEX | 10 | 3 points per +1 | 20 |
+| Toughness | TGH | 10 | 3 points per +1 | 20 |
+| Mind | MND | 10 | 2 points per +1 | 20 |
+| Presence | PRE | 10 | 1 point per +1 | 20 |
+| Defense | DEF | TGH/5 | 2 points per +1 | 8 |
+| Stamina | STA | TGH x2 | 1 point per +1 | 50 |
 
-- **Stamina** (Toughness x2), 1 point per +1
-- **Defense** (Toughness / 5), 2 points per+1
+The fourteen standard characteristics are converted as follows:
 
-## Changes
-
-The fourteen standard characteristics have been reduced to seven.
-
-- **Speed**, **Recovery**, and **Endurance** have been removed.<br><br>
-
-- **Constitution** and **Body** are combined into **Toughness** (TGH).
-- **Intelligence** and **Ego** are combined into **Mind** (MND).
-- **Presence** and **Comeliness** are combined into **Presence** (PRE)
-- **Body** and **Stun** are combined into **Stamina** (STA).
-- **Physical Defense** and **Energy Defense** are combined into **Defense** (DEF).<br><br>
-
-- **Strength** (STR) and **Dexterity** (DEX) are unchanged.
+- Constitution and the living-durability role of Body become Toughness.
+- Intelligence and Ego become Mind.
+- Presence and Comeliness become Presence.
+- Injury formerly tracked through Body and Stun is tracked through Stamina.
+- BODY rolled on attacks becomes the attack's fixed Damage Class.
+- An object's BODY score becomes Durability.
+- Physical Defense, Energy Defense, and resistant defenses become unified Defense.
+- Strength and Dexterity are unchanged.
+- Speed, Recovery, and Endurance are removed.
 
 # Combat
 
-## Order of Play
+Every character has one Phase in each Segment. Each Segment lasts roughly two seconds, six Segments compose a Turn, and five Turns make one minute.
 
-Each Segment:
+At the beginning of combat, the side that initiated the conflict acts first. If neither side clearly initiated, the players' side acts first. A side that is Surprised acts second. The sequence established in the first Segment is repeated in every subsequent Segment.
 
-- The players decide who among them goes first.
-- Each player uses their Phase.
-- The GM uses the Phases of the NPCs
-- Repeat.
+Each side uses or forfeits all its characters' Phases before the next side acts. The players decide the order of player characters, and the GM decides the order of NPCs. If more than two independent sides participate, the GM establishes their order at the beginning of combat. Held Actions, Aborts, and other interrupts occur whenever their rules allow.
 
-Each Segment is roughly two seconds, with six Segments composing a Turn, five Turns making a minute, and so on.
+# Damage
 
-## Damage
+Every damaging attack inflicts either Normal Damage or Killing Damage. Both use the same dice, point costs, and Defense.
 
-When rolling normal damage, the dots on the dice are counted as Stamina damage.
+Roll the damage dice and add the face values. Subtract the target's Defense, to a minimum of 0, and subtract the remaining damage from Stamina.
 
-The character's Defense is subtracted from the damage, and the remaining damage is subtracted from the character's Stamina.
+One Damage Class equals 5 Active Points and ordinarily buys 1d6. Damage Class also replaces BODY rolled when a standard rule uses BODY as a fixed measure of force, penetration, or structural effect.
 
-## Recovery
+Normal Damage causes unconsciousness at 0 Stamina but does not cause dying. Killing Damage may cause a character reduced to 0 Stamina or less to begin dying.
 
-As a Full Phase action, a character may make a Toughness Roll to attempt a Recovery. Success restores 1 Stamina and stabilizes their condition. Failure has no effect.
+If one effect causes a character to lose more Stamina than their current Toughness after Defense, the character is Stunned. Recovering from being Stunned uses the character's next regular Phase but does not restore Stamina.
 
-An unconscious character makes a roll for Recovery at the end of each Turn.
+# Recovery, Unconsciousness, And Death
 
-## Unconsciousness
+A Recovery Roll is a Toughness Roll. Success restores 1 Stamina and stabilizes a dying character. A conscious character may spend a Full Phase taking a Recovery. An unconscious character makes a Recovery Roll automatically at the end of each Turn.
 
-A character reduced to 0 Stamina or less by a normal attack is unconscious.
+A character reduced to 0 Stamina or less by Normal Damage is unconscious but stable unless they were already dying.
 
-At the end of each Turn, an unconscious character automatically makes a roll for Recovery. If this restores their Stamina above 0, they regain consciousness and may act normally on their next Phase.
+A character reduced to 0 Stamina or less by Killing Damage is unconscious. Unless the damage kills them instantly, they make a Toughness Roll. Failure means they are dying; success means they are stable. A dying character loses 1 Stamina at the end of each Turn before making a Recovery Roll.
 
-An adjacent ally may spend a Half Phase attempting to revive an unconscious character. This grants the unconscious character a +1 modifier to their next roll for Recovery.
-
-## Death and Dying
-
-A character reduced to 0 Stamina or less by a Killing Attack is unconscious and immediately makes a Toughness Roll. Failure means the character is dying. Success means the character is stable.
-
-A dying character loses 1 Stamina at the end of each Turn and then makes a roll for Recovery. Once stabilized, the character follows the normal rules for unconsciousness.
-
-An adjacent ally may spend a Half Phase stabilizing a dying character. No roll is required.
-
-A character dies when their Stamina is reduced to a negative value equal to their maximum Stamina.
+A character dies when their Stamina reaches negative maximum Stamina or lower, using their normal, unadjusted maximum Stamina.
 
 # Powers
 
-## Defense Powers
+Powers do not cost END to activate or maintain. Armor and Force Field are folded into Defense, which costs 2 Character Points per +1. Damage Resistance is removed because Defense protects against both Normal and Killing Damage. Mental Attack replaces Ego Attack. Ranged and hand-to-hand attacks may each be bought as either Normal or Killing Damage.
 
-As a result of combining PD and ED (and resistant PD and resistant ED) into Defense, Powers which grant Defense cost twice as much per point.
+The Power catalog supplies a Phasmonic entry for each retained, revised, folded, removed, or new Power and explains the converted Power Modifiers.
 
-- **Armor** costs 3 points for +1 Defense
-- **Damage Resistance** has been removed
-- **Force Field** costs 2 points per +1 Defense
-- **Force Wall** costs 5 points per +4 Defense, +2 Flash Defense, +2 Mental Defense, or +2 Power Defense
+# Equipment, Objects, And The Environment
+
+Chapter Four converts weapons, armor, falling, collisions, drowning, exposure, environmental hazards, objects, walls, vehicles, bases, automatons, animals, and standard NPCs.
+
+Unliving structures use Defense and Durability. Subtract Defense from an attack's fixed Damage Class and subtract any remainder from Durability. At 0 Durability, the object is broken or nonfunctional. At negative maximum Durability, it is destroyed beyond ordinary repair.
+
+# Files
+
+- `Phasmonic Conversion/` contains the current conversion rules.
+- `Phasmonic Conversion/000 - Table Of Contents/` contains the complete table of contents.
+- `Phasmonic Conversion/Appendix 1 - Hero System 5e/` contains the unchanged standard reference text. Its original terminology remains intact.
