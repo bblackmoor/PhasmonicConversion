@@ -813,7 +813,7 @@ Lack Of Weakness conceals structural vulnerabilities. Subtract it from every Fin
 **Range:** Self  
 **Cost:** 1 Character Point for every +1" Leap
 
-Leaping increases the distance of a controlled jump. A Full Move covers the purchased horizontal inches; a Half Move covers half. A standing leap normally reaches half that distance, and an upward leap reaches half the horizontal distance. The character chooses a landing point they can perceive and makes any Attack Roll or Skill Roll required by terrain or precision. Leaping does not permit Hovering or a midair change of direction. If the leap ends without a safe landing, resolve a fall from the remaining height or velocity.
+Leaping increases the distance of a controlled jump. A Full Move covers the character's current horizontal Leap, including the starting distance from Strength; a Half Move covers half. A standing leap normally reaches half that distance, and an upward leap reaches half the horizontal distance. The character chooses a landing point they can perceive and makes any Attack Roll or Skill Roll required by terrain or precision. Leaping does not permit Hovering or a midair change of direction. If the leap ends without a safe landing, resolve a fall from the remaining height or velocity.
 
 ## Life Support
 
@@ -1090,7 +1090,7 @@ Power Defense protects against Adjustment Powers, Transform, and other effects t
 **Range:** Self  
 **Cost:** 2 Character Points for every +1" of Running
 
-Running increases controlled ground movement. A Half Move covers half the character's current Running; a Full Move covers all of it, and Noncombat Movement normally doubles that distance. Running requires a surface the character can push against and follows the normal acceleration, deceleration, and Turn Mode rules. Treacherous terrain may reduce movement or require an appropriate Skill Roll.
+Running increases controlled ground movement. A Half Move covers half the character's current Running; a Full Move covers all of it, and Noncombat Movement normally doubles that distance. Running requires a surface the character can push against and follows the normal acceleration and deceleration rules. It has no Turn Mode under ordinary conditions, though treacherous terrain may restrict turning, reduce movement, or require an appropriate Skill Roll.
 
 ## Shape Shift
 
@@ -1143,6 +1143,8 @@ Each level halves the character's height, reduces mass to one-eighth its previou
 | 60 | 0.063-0.032 m | 0.0031-0.0004 kg | -12 | +12 | +18" |
 
 Shrinking does not change Strength, movement, reach, or other abilities. The character occupies the reduced space shown by height and mass, may fit through appropriately small openings, and may have difficulty manipulating normal-sized objects. The PER penalty applies only to locating or noticing the character and does not hinder attacks after the character has been perceived. A character who grows from a Shrunk size to normal size may use growth momentum as a Strike, adding +1d6 Normal Damage for each +1 DCV provided by Shrinking. Doing so ends Shrinking and leaves the character at normal size until at least their next Phase.
+
+If a Grabbed character Shrinks to half their unshrunk height or less, they may slip free by winning opposed Dexterity Rolls against the Grabber. At the GM's option, the shrinking character may use Power: Shrinking Tricks instead of a Dexterity Roll. Use the height ranges in the Shrinking table exactly when deciding whether the character has reached half height.
 
 ## Skills
 
