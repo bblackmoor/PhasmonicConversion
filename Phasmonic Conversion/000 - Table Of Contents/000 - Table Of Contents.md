@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-08-31
+modified: 2026-09-01
 ---
 
 # Table Of Contents
@@ -127,9 +127,14 @@ modified: 2026-08-31
       - [[03 - Chapter Three - Powers#Variable Power Pool|Variable Power Pool]]
 - **Chapter Four: Equipment And Environment**
   - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#General Conversion Rules|General Conversion Rules]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Building And Buying Equipment|Building And Buying Equipment]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Converting Standard Killing Damage Dice|Converting Standard Killing Damage Dice]]
   - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Weapons And Armor|Weapons And Armor]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Reading The Standard Weapon Tables|Reading The Standard Weapon Tables]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Weapon Table Key|Weapon Table Key]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Hand-To-Hand Weapons|Hand-To-Hand Weapons]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Muscle-Powered Ranged Weapons|Muscle-Powered Ranged Weapons]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Firearms And Other Ranged Weapons|Firearms And Other Ranged Weapons]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Strength Minimum And Added Damage|Strength Minimum And Added Damage]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Explosives And Poisons|Explosives And Poisons]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Armor|Armor]]
@@ -152,12 +157,26 @@ modified: 2026-08-31
   - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Objects And Walls|Objects And Walls]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Durability|Durability]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Object And Wall Tables|Object And Wall Tables]]
+      - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Common Objects|Common Objects]]
+      - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Durability By Mass|Durability By Mass]]
+      - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Materials Defense|Materials Defense]]
+      - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Wall Durability By Thickness|Wall Durability By Thickness]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Damaged Devices|Damaged Devices]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Objects As Weapons|Objects As Weapons]]
+  - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Concealment And Searches|Concealment And Searches]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Searching A Person|Searching A Person]]
+  - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Computers|Computers]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Constructing A Computer|Constructing A Computer]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Programs, Skills, And Actions|Programs, Skills, And Actions]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Artificial Intelligence|Artificial Intelligence]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#ECSP-7000 Shipboard Computer|ECSP-7000 Shipboard Computer]]
   - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Vehicles And Bases|Vehicles And Bases]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Vehicle Characteristics|Vehicle Characteristics]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Vehicle Combat|Vehicle Combat]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Vehicle Damage|Vehicle Damage]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Standard Vehicles|Standard Vehicles]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Bases|Bases]]
+    - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Outfitting A Vehicle Or Base|Outfitting A Vehicle Or Base]]
   - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Automatons|Automatons]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Character Automaton|Character Automaton]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Structural Automaton|Structural Automaton]]
@@ -165,5 +184,8 @@ modified: 2026-08-31
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Converting Existing Stat Blocks|Converting Existing Stat Blocks]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Standard Normal NPCs|Standard Normal NPCs]]
     - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Example Animals|Example Animals]]
+      - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#American Black Bear|American Black Bear]]
+      - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Lion|Lion]]
+      - [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Light Warhorse|Light Warhorse]]
 - **Chapter Seven: Changing The System**
   - [[07 - Chapter Seven - Changing The System#Rationale|Rationale]]
