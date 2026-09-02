@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-08-31
+modified: 2026-09-02
 ---
 
 # CHAPTER THREE: POWERS
@@ -370,6 +370,8 @@ The base purchase creates one Duplicate. Each additional 5 Character Points doub
 ## Endurance Reserve
 
 **Status:** Removed
+
+Phasmonic has no END to store, spend, or recover. Refund the Reserve and every Advantage, Limitation, or separate ability whose only function is to supply or manage it. A finite power supply may instead use Charges, fuel as an equipment requirement, Extra Time to recharge, Activation Roll, Burnout, or another concrete restriction appropriate to the special effect. Do not require a character to buy a replacement unless the finite supply actually limits the ability in play.
 
 ## Energy Blast
 
@@ -1189,6 +1191,8 @@ Unless made Amicable, the being initially regards the summoner neutrally. To com
 
 **Status:** Removed
 
+Succor's discount depends on paying END continuously to maintain its effect, so it cannot retain its source-system cost after END is removed. Use Aid for a boost that fades normally. If the boost should end as soon as its source stops concentrating, touching the target, operating a device, or satisfying another maintenance condition, apply an appropriate GM-approved Limitation to Aid and state the required Action and ending condition explicitly. Refund an existing Succor purchase and rebuild it this way.
+
 ## Suppress
 
 **Status:** Revised  
@@ -1402,6 +1406,8 @@ A damaging AVLD ordinarily does Normal Damage. It may do Killing Damage only wit
 
 **Status:** Removed
 
+Every damaging Phasmonic Power already inflicts Stamina damage and is bought as either Normal or Killing Damage. Does BODY therefore grants no additional effect. Remove it and recalculate the Power's Active and Real Costs. A damaging NND or AVLD may inflict Killing Damage only with the GM's permission; it does not purchase Does BODY.
+
 ## Does Knockback
 
 **Status:** Revised  
@@ -1428,6 +1434,8 @@ The Power never causes Knockback or Knockdown. This Limitation may be applied on
 ## Increased STUN Multiplier
 
 **Status:** Removed
+
+Phasmonic does not roll a STUN Multiplier or maintain a separate STUN damage total. Remove this Advantage and recalculate the Power's Active and Real Costs. If the original concept is simply more effective at incapacitating without becoming lethal, buy additional Normal Damage dice or another approved effect that directly produces that result.
 
 ## Reduced Penetration
 

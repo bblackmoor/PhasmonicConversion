@@ -1,12 +1,13 @@
 ---
 current view: live
-modified: 2026-08-29T07:41:37-04:00
+modified: 2026-09-02
 created: 2026-06-07T20:40:06-04:00
 ---
-[Gaming](../Gaming.md)
 # THE PHASMONIC CONVERSION
 
 THE PHASMONIC CONVERSION (pronounced _faz-MON-ik_) is a set of house rules for the fifth edition of the world's greatest superhero roleplaying game.
+
+Begin with [[00 - Introduction|Introduction]] and use the [[000 - Table Of Contents|Table Of Contents]] to reach every active rule. Appendix 1 is the unchanged source-system reference; Chapters Five and Six remain reference advice and use the conversion rules from active Chapters One through Four whenever mechanics appear.
 
 %% Begin Waypoint %%
 - **[[00 - Introduction]]**

@@ -1,6 +1,6 @@
 ---
 created: 2026-08-31
-modified: 2026-09-01
+modified: 2026-09-02
 ---
 
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
@@ -938,7 +938,7 @@ A vehicle has Size, Strength, Dexterity, Durability, Defense, and one or more Mo
 
 | Characteristic | Starting Value | Cost |
 | --- | ---: | ---: |
-| Size | 1 hex or less | Standard Vehicle Size Table |
+| Size | 1 hex or less | Vehicle Size Table below |
 | STR | 10 | 1 point per +1 |
 | DEX | 10 | 3 points per +1 |
 | Durability | 10 | 1 point per +1 |
@@ -1072,7 +1072,7 @@ A base has Size, Durability, and Defense. It has no SPD, REC, END, STUN, or BODY
 
 | Characteristic | Starting Value | Cost |
 | --- | ---: | ---: |
-| Size | 8 hexes | Standard Base Size Table |
+| Size | 8 hexes | Base Size Table below |
 | Durability | 2 per structural section | 1 point per +1 |
 | Defense | 2 | 2 points per +1 |
 

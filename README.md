@@ -4,6 +4,8 @@ THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for t
 
 The conversion reduces bookkeeping while retaining the standard system's point construction, Skills, combat maneuvers, Powers, Advantages, Limitations, and source material wherever a Phasmonic rule does not replace them.
 
+Active conversion chapters cover character creation, combat and adventuring, Powers, equipment and the environment, and changing the system. The source system's genre and gamemastering chapters remain available in the unchanged Appendix; translate any mechanics or examples in them through the active rules.
+
 # Characteristics
 
 Characters have five primary characteristics and two figured characteristics.
@@ -75,5 +77,5 @@ Unliving structures use Defense and Durability. Subtract Defense from an attack'
 # Files
 
 - `Phasmonic Conversion/` contains the current conversion rules.
-- `Phasmonic Conversion/000 - Table Of Contents/` contains the complete table of contents.
+- `Phasmonic Conversion/000 - Table Of Contents/` contains the complete table of contents, including individual Skills, Talents, combat maneuvers, and Powers.
 - `Phasmonic Conversion/Appendix 1 - Hero System 5e/` contains the unchanged standard reference text. Its original terminology remains intact.
