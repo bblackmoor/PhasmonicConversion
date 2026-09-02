@@ -235,7 +235,7 @@ Weapon Length is **S** for short, **M** for medium, **L** for long, and **L2** f
 | Micro-rocket launcher | 0 | 0 | 9d6 K | 6 | 5 | 45/11 | — |
 | Bolo gun | 0 | 0 | 6d6 Entangle | 6 | 10 | 60/13 | 2H |
 | Fragmentation grenade | +0 | +0 | 6d6 K, EX | 1 | — | 45/10 | RBS |
-| Concussive grenade | +0 | +0 | 8d6 N, EX | 1 | — | 45/10 | RBS |
+| Concussion grenade | +0 | +0 | 6d6 N, EX | 1 | — | 45/10 | RBS |
 
 Reloading an empty firearm normally takes one Phase unless its description says otherwise. A weapon marked **AF5 only** cannot fire single shots.
 
@@ -408,7 +408,7 @@ A character can safely hold their breath for a number of Turns equal to their cu
 
 After the safe duration expires, the character loses 1 Stamina at the end of each of their Phases. This loss bypasses Defense. It is Normal Damage while the character has positive Stamina. Once the character is at 0 Stamina or less, further loss is Killing Damage and uses the normal Death And Dying rules.
 
-The same procedure covers drowning, choking, smoke displacement, vacuum, and other lack of breathable air. Self-Contained Breathing prevents it. Extended Breathing moves the safe duration one step down the standard Time Chart for each point purchased.
+The same procedure covers drowning, choking, smoke displacement, vacuum, and other lack of breathable air. Self-Contained Breathing prevents suffocation but does not protect against vacuum pressure; that requires Safe Environment: Low Pressure/Vacuum or equivalent sealed protection. Extended Breathing moves the safe duration one step down the standard Time Chart for each point purchased.
 
 ## Dehydration And Starvation
 
@@ -418,7 +418,7 @@ After two to three days without food, a character takes 1d6 Normal Damage that b
 
 ## Temperature
 
-Comfortable conditions are Level 0. For humanlike beings, the ordinary comfort zone is about 10-27°C or 50-80°F. Positive levels are hotter and negative levels colder. Each level normally represents roughly 3-5°C or 10-20°F beyond the comfort zone, adjusted for sun, humidity, wind, and local adaptation. At the end of each 20 minutes spent outside the comfort range, make a Toughness Roll at a penalty equal to the absolute Temperature Level.
+Comfortable conditions are Level 0. For humanlike beings, the ordinary comfort zone is about 10-27°C or 50-80°F. Positive levels are hotter and negative levels colder. Each level normally represents roughly 3-5°C (approximately 5-9°F) beyond the comfort zone, adjusted for sun, humidity, wind, and local adaptation. At the end of each 20 minutes spent outside the comfort range, make a Toughness Roll at a penalty equal to the absolute Temperature Level.
 
 | Effective Temperature Level | Toughness Roll Penalty | Stamina Lost On Failure |
 | ---: | ---: | ---: |
@@ -585,11 +585,20 @@ To damage a structure:
 2. Subtract the object's Defense from the DC, to a minimum of 0.
 3. Subtract the remainder from current Durability.
 
+Apply attack modifiers as follows:
+
+- **Armor Piercing and Hardened:** Armor Piercing halves non-Hardened structural Defense as normal. Each applicable level of Hardened counters one level of Armor Piercing or Penetrating.
+- **Penetrating:** After applying Defense, the structure loses the greater of the normal Durability loss or the attack's DC. Applicable Hardened Defense negates this minimum but not any Durability loss that would ordinarily pass through Defense.
+- **Reduced Penetration:** Divide the attack's total DC into two pools as evenly as possible, apply structural Defense separately to each pool, and add the resulting Durability loss.
+- **Vulnerability:** Multiply the attack's fixed DC by the structure's Vulnerability before applying structural Defense.
+
 Normal and Killing Damage affect structures identically unless the special effect is clearly unsuitable or especially effective. A small bullet may fail against a massive earthen bank; a cutting torch may be more effective against a metal lock than against stone.
 
 For an unlisted object, use the mass table for Durability and the weakest major material essential to its function for Defense. A composite machine may have separate values for its casing, controls, motor, and other important parts.
 
 At 0 Durability, the object is broken, breached, or nonfunctional. At negative maximum Durability, it is destroyed beyond ordinary repair. Damage between those points represents worsening destruction but does not create a second structural track.
+
+A functional object with maximum Durability 0 begins intact as a special exception. Any attack that inflicts at least 1 structural damage after Defense destroys it immediately; it has no partially damaged state.
 
 ## Object And Wall Tables
 
@@ -1032,7 +1041,7 @@ Lost Characteristics and systems remain impaired until repaired. At 0 Durability
 
 **Move** lists Combat Movement × Noncombat multiplier. The old SPD-derived maximum-per-Turn and costs are omitted because Phasmonic gives every vehicle one possible movement each Segment and removes SPD; recalculate exact vehicle costs from the converted characteristics and equipment when they matter.
 
-| Vehicle | Size | DCV | Mass (KB) | STR | DEF | DUR | DEX | Move | Notes |
+| Vehicle | Size | Size DCV Modifier | Mass (KB) | STR | DEF | DUR | DEX | Move | Notes |
 | --- | --- | ---: | --- | ---: | ---: | ---: | ---: | --- | --- |
 | Compact car | 2\"×1\" | -2 | 800kg (-3) | 25 | 3 | 13 | 15 | 18\"×4 | — |
 | Midsize car | 2.5\"×1.25\" | -2 | 1.6t (-4) | 30 | 3 | 14 | 15 | 25\"×4 | — |

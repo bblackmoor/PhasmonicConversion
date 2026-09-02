@@ -11,7 +11,7 @@ Phasmonic deliberately removes rules whose bookkeeping outweighs the distinction
 
 **Endurance** is also removed. It nominally limits repeated Powers and high-Speed characters, but most builds avoid meaningful END costs. With Speed already gone, END adds arithmetic without doing enough useful work. Powers therefore cost no END, and Charges, Extra Time, Concentration, Activation Rolls, Focus, Side Effects, maintenance, fuel, and other concrete restrictions carry the burden when an ability needs a practical limit.
 
-The universal benefit is that damage dice need to be counted only once. The same roll determines Stamina damage, while the attack's DC handles Stunning, Knockback, barriers, Absorption limits, and other fixed-magnitude questions.
+The universal benefit is that damage dice need to be counted only once. The same roll determines Stamina damage, and the Stamina loss remaining after Defense determines Stunning. The attack's DC handles Knockback, barriers, Absorption limits, and other fixed-magnitude questions.
 
 This chapter explains how to extend or alter Phasmonic without accidentally restoring the complexity it removed or breaking relationships among its remaining rules.
 

@@ -853,3 +853,5 @@ A Susceptibility bought twice may inflict Killing Damage from the first exposure
 Vulnerability multiplies the attack's rolled Stamina damage by 1½ or 2 before applying Defense. There are no separate BODY and STUN Vulnerabilities, and a character cannot buy both against the same attack form. When converting a character that has both, retain one multiplier and recalculate the Disadvantage points. The attack remains Normal or Killing Damage as originally defined.
 
 Vulnerability does not alter the attack's DC, Knockback, or Active Points. Against a non-damaging attack, multiply the rolled effect total instead. The standard commonness and multiplier values remain unchanged.
+
+Against a structure, multiply the attack's fixed DC before applying structural Defense.

@@ -101,7 +101,7 @@ Because Phasmonic has no END, an attacker cannot spend END to prevent the progre
 | Invisibility | Retained | Sense-Affecting | 20 Points per Targeting Group or 10 per Nontargeting Group |
 | Killing Attack | Folded | Attack | Buy Energy Blast or Hand-to-Hand Attack as Killing Damage |
 | Knockback Resistance | Retained | Defense | 2 Character Points per -1 inch of Knockback |
-| Lack of Weakness | Retained | Defense | 1 Character Point per +1 |
+| Lack Of Weakness | Retained | Defense | 1 Character Point per +1 |
 | Leaping | Retained | Movement | 1 Character Point per +1 inch |
 | Life Support | Retained | Standard | See Life Support tables |
 | Luck | Retained | Special | 5 Character Points per 1d6 |
@@ -465,7 +465,7 @@ A Targeting Sense provides location, not capabilities alien to that Sense: Targe
 **Range:** 5" × Active Points  
 **Cost:** 10 Character Points per 1d6 of Entangle; each die provides 1 Durability and 1 Defense
 
-An Entangle begins with Durability equal to half its base DC, normally 1 Durability per 1d6 purchased. Do not roll the dice to determine Durability. Additional +1 Durability or +1 Defense costs 5 Character Points.
+An Entangle begins with Durability and Defense each equal to half its base DC, normally 1 Durability and 1 Defense per 1d6 purchased. Do not roll the dice to determine either value. Additional +1 Durability or +1 Defense costs 5 Character Points.
 
 An Entangled character ordinarily has DCV 0 and cannot move or use an ability that requires the restrained parts of their body. The exact restrictions and means of escape depend on the Entangle's special effect.
 
@@ -795,7 +795,7 @@ Killing Attack is not a separate Phasmonic Power. Buy Energy Blast for a ranged 
 
 Subtract Knockback Resistance from the number of inches a character would be moved by Knockback, to a minimum of 0. It does not reduce the attack's Stamina damage, prevent Knockdown caused by some other rule, or help the character resist being pushed, thrown, or Telekinetically moved unless the GM rules that the special effect applies.
 
-## Lack of Weakness
+## Lack Of Weakness
 
 **Status:** Retained  
 **Type:** Special/Defense  
@@ -1384,6 +1384,8 @@ After applying Defense normally, a Penetrating attack inflicts Stamina damage eq
 
 Penetrating cannot be applied to a No Normal Defense attack. Hardened negates the minimum effect but does not reduce any damage that would ordinarily pass through Defense. Additional levels of Penetrating serve only to overcome additional levels of Hardened.
 
+Against a structure, replace Stamina damage with Durability loss in the procedure above: after applying structural Defense, the attack removes Durability equal to the greater of the loss remaining after Defense or the attack's DC. Applicable Hardened Defense negates the DC minimum.
+
 ## No Normal Defense (NND)
 
 **Status:** Revised  
@@ -1445,6 +1447,8 @@ Phasmonic does not roll a STUN Multiplier or maintain a separate STUN damage tot
 After adding any Strength damage or other damage bonuses, divide the attack's dice, partial dice, and added points into two pools as evenly as possible. If they cannot be divided exactly, assign the larger portion to either pool. Make one Attack Roll. On a hit, roll both damage pools separately and apply the target's Defense separately to each result. Add the Stamina damage remaining from both pools; it is one attack and one instance of Stamina loss for Stunning and other effects.
 
 Determine Knockback using the DC of the larger pool. A Reduced Penetration attack can affect only one target unless another rule says otherwise.
+
+Against a structure, divide the attack's total DC into two pools as evenly as possible, apply structural Defense separately to each pool, and add the resulting Durability loss.
 
 ## Damage Shield
 
