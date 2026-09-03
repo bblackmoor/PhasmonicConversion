@@ -45,6 +45,7 @@ Whenever Appendix 1 uses an eliminated element, apply the matching active rule r
 - Characteristic and Skill Rolls use 3d6, roll equal to or under the target number.
 - One inch represents one two-meter hex unless a campaign explicitly changes the scale.
 - One Damage Class equals 5 Active Points and ordinarily adds 1d6 to either Normal or Killing Damage.
+- Durability is the structural damage capacity used by objects, walls, vehicles, bases, and Structural Automatons.
 - Capitalized game terms refer to defined rules. Ordinary-language uses are not necessarily game terms.
 - If two active chapters appear to conflict, use the more specific rule. Chapter Seven explains how to document and test any campaign ruling that remains necessary.
 

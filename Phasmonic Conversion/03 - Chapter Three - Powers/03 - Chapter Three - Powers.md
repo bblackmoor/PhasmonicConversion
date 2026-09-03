@@ -75,17 +75,17 @@ Because Phasmonic has no END, an attacker cannot spend END to prevent the progre
 | Damage Resistance | Removed | — | — |
 | Defense | New | Defense | 2 Character Points per +1 Defense |
 | Darkness | Retained | Attack/Sense-Affecting | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-inch radius |
-| Density Increase | Revised | Body-Affecting | 5 Character Points per level |
-| Desolidification | Retained | Body-Affecting | 40 Character Points |
+| Density Increase | Revised | Physical Alteration | 5 Character Points per level |
+| Desolidification | Retained | Physical Alteration | 40 Character Points |
 | Dispel | Retained | Attack | 3 Character Points per 1d6 |
 | Drain | Revised | Adjustment/Attack | 10 Character Points per 1d6 |
-| Duplication | Retained | Body-Affecting | 1 Point per 5 Points in Duplicate; double number for +5 Points |
+| Duplication | Retained | Physical Alteration | 1 Point per 5 Points in Duplicate; double number for +5 Points |
 | Endurance Reserve | Removed | — | — |
 | Energy Blast | Revised | Attack | 5 Character Points per 1d6 |
 | Enhanced Senses | Retained | Sensory | See Enhanced Senses tables |
 | Entangle | Revised | Attack | 10 Points per 1d6; each die gives 1 Durability and 1 Defense |
 | Extra-Dimensional Movement | Retained | Movement | 20 Character Points for one fixed location in one dimension |
-| Extra Limbs | Retained | Body-Affecting | 5 Character Points for any number |
+| Extra Limbs | Retained | Physical Alteration | 5 Character Points for any number |
 | Faster-Than-Light (FTL) Travel | Retained | Movement | 10 Character Points at light speed; +2 per velocity doubling |
 | Find Weakness | Revised | Sensory | 10 Points for 11- with one attack; +10 per broader attack group; +5 per +1 roll |
 | Flash | Revised | Attack/Sense-Affecting | 5 Points per 1d6 Targeting Group; 3 Points per 1d6 Nontargeting Group |
@@ -94,12 +94,12 @@ Because Phasmonic has no END, an attacker cannot spend END to prevent the progre
 | Force Field | Folded into Defense | Defense | Buy Defense at 2 Character Points per +1 |
 | Force Wall | Revised | Defense | 5 Points per +1 Defense or +2 unusual Defense; +2 per extra inch |
 | Gliding | Retained | Movement | 1 Character Point per 1 inch |
-| Growth | Revised | Size/Body-Affecting | 5 Character Points per level; see Growth table |
+| Growth | Revised | Size/Physical Alteration | 5 Character Points per level; see Growth table |
 | Hand-to-Hand Attack (HA) | Revised | Attack | 5 Character Points per 1d6 |
 | Healing | Revised | Adjustment | 10 Character Points per 1d6 |
 | Images | Retained | Attack/Sense-Affecting | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-inch radius |
 | Invisibility | Retained | Sense-Affecting | 20 Points per Targeting Group or 10 per Nontargeting Group |
-| Killing Attack | Folded | Attack | Buy Energy Blast or Hand-to-Hand Attack as Killing Damage |
+| Killing Attack | Folded into Energy Blast or Hand-to-Hand Attack | Attack | Buy Energy Blast or Hand-to-Hand Attack as Killing Damage |
 | Knockback Resistance | Retained | Defense | 2 Character Points per -1 inch of Knockback |
 | Lack Of Weakness | Retained | Defense | 1 Character Point per +1 |
 | Leaping | Retained | Movement | 1 Character Point per +1 inch |
@@ -112,13 +112,13 @@ Because Phasmonic has no END, an attacker cannot spend END to prevent the progre
 | Mind Link | Revised | Mental | 5 Character Points for one specified mind |
 | Mind Scan | Revised | Mental/Sensory | 5 Character Points per 1d6 |
 | Missile Deflection & Reflection | Retained | Defense | 5-20 Points for Deflection; +20 or +30 for Reflection |
-| Multiform | Revised | Body-Affecting | 1 Point per 5 Points in largest form; double forms for +5 Points |
+| Multiform | Revised | Physical Alteration | 1 Point per 5 Points in largest form; double forms for +5 Points |
 | Power Defense | Retained | Defense | 1 Character Point per +1 |
 | Running | Retained | Movement | 2 Character Points per +1 inch |
-| Shape Shift | Retained | Body-Affecting | 10 Points per Targeting Group or 5 per Nontargeting Group and one shape |
-| Shrinking | Retained | Size/Body-Affecting | 10 Character Points per level |
+| Shape Shift | Retained | Physical Alteration | 10 Points per Targeting Group or 5 per Nontargeting Group and one shape |
+| Shrinking | Retained | Size/Physical Alteration | 10 Character Points per level |
 | Skills | Retained | Special | Skill's normal Character Point cost |
-| Stretching | Retained | Body-Affecting | 5 Character Points per 1 inch |
+| Stretching | Retained | Physical Alteration | 5 Character Points per 1 inch |
 | Summon | Revised | Standard | 1 Point per 5 Points in being; double number for +5 Points |
 | Succor | Removed | — | — |
 | Suppress | Revised | Adjustment/Attack | 5 Character Points per 1d6 |
@@ -287,7 +287,7 @@ Place the field with an Attack Roll against the target hex. It remains while mai
 ## Density Increase
 
 **Status:** Revised  
-**Type:** Standard/Body-Affecting  
+**Type:** Standard/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
@@ -316,7 +316,7 @@ Density Increase is for characters who can alter their density. A character who 
 ## Desolidification
 
 **Status:** Retained  
-**Type:** Standard/Body-Affecting  
+**Type:** Standard/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
@@ -355,7 +355,7 @@ The maximum removed is 6 Character Points per die. Drained points return at 5 Ch
 ## Duplication
 
 **Status:** Retained  
-**Type:** Special/Body-Affecting  
+**Type:** Special/Physical Alteration  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
@@ -526,7 +526,7 @@ Time travel requires GM approval and is not a method for repeating failed combat
 ## Extra Limbs
 
 **Status:** Retained  
-**Type:** Special/Body-Affecting  
+**Type:** Special/Physical Alteration  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
@@ -675,7 +675,7 @@ Gliding provides three-dimensional movement sustained by gravity, altitude, wind
 ## Growth
 
 **Status:** Revised  
-**Type:** Size/Body-Affecting  
+**Type:** Size/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
@@ -776,7 +776,7 @@ Invisibility makes the character, clothing, carried personal equipment, and inac
 
 An Invisible character normally has a Fringe perceptible with the affected Sense on a successful PER Roll from 1 inch or less. **Bright Fringe** (-¼) is perceptible normally from 8 inches and at +2 PER within 2 inches. **Chameleon** (-½) functions only while the character remains motionless.
 
-Invisibility does not make an Attack Power's perceivable special effects invisible. Unarmed Strength and closely body-integrated attacks may remain covered when appropriate, but a carried weapon becomes perceptible for the Segment in which it attacks unless it has Invisible Power Effects. The character's location may then be attacked with the normal penalties for an unseen target. Body-Affecting and Movement Powers remain covered only when their special effects produce no separately perceptible phenomenon.
+Invisibility does not make an Attack Power's perceivable special effects invisible. Unarmed Strength and closely body-integrated attacks may remain covered when appropriate, but a carried weapon becomes perceptible for the Segment in which it attacks unless it has Invisible Power Effects. The character's location may then be attacked with the normal penalties for an unseen target. Physical Alteration and Movement Powers remain covered only when their special effects produce no separately perceptible phenomenon.
 
 ## Killing Attack
 
@@ -1060,7 +1060,7 @@ Reflection requires a second ordinary Attack Roll using the reflector's OCV, wit
 ## Multiform
 
 **Status:** Revised  
-**Type:** Standard/Body-Affecting  
+**Type:** Standard/Physical Alteration  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
@@ -1097,7 +1097,7 @@ Running increases controlled ground movement. A Half Move covers half the charac
 ## Shape Shift
 
 **Status:** Retained  
-**Type:** Standard/Body-Affecting  
+**Type:** Standard/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
@@ -1126,7 +1126,7 @@ Without Imitation, Shape Shift may copy broad features but requires Disguise or 
 ## Shrinking
 
 **Status:** Retained  
-**Type:** Size/Body-Affecting  
+**Type:** Size/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
@@ -1162,7 +1162,7 @@ Purchases a Skill through a Power construction, allowing appropriate Power Modif
 ## Stretching
 
 **Status:** Retained  
-**Type:** Standard/Body-Affecting  
+**Type:** Standard/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
