@@ -1,13 +1,13 @@
 ---
 current view: live
-modified: 2026-09-02
+modified: 2026-09-03
 created: 2026-06-07T20:40:06-04:00
 ---
 # THE PHASMONIC CONVERSION
 
 THE PHASMONIC CONVERSION (pronounced _faz-MON-ik_) is a set of house rules for the fifth edition of the world's greatest superhero roleplaying game.
 
-Begin with [[00 - Introduction|Introduction]] and use the [[000 - Table Of Contents|Table Of Contents]] to reach every active rule. Appendix 1 is the unchanged source-system reference; Chapters Five and Six remain reference advice and use the conversion rules from active Chapters One through Four whenever mechanics appear.
+Begin with [[00 - Introduction|Introduction]] and use the [[000 - Table Of Contents|Table Of Contents]] to reach every active rule. The active chapters contain the rules needed for ordinary play. Appendix 1 preserves the unchanged source-system text for reference; its genre and gamemastering chapters remain optional advice and do not become separate Phasmonic chapters.
 
 %% Begin Waypoint %%
 - **[[00 - Introduction]]**
@@ -16,7 +16,8 @@ Begin with [[00 - Introduction|Introduction]] and use the [[000 - Table Of Conte
 - **[[02 - Chapter Two - Combat And Adventuring]]**
 - **[[03 - Chapter Three - Powers]]**
 - **[[04 - Chapter Four - Equipment And Environment]]**
-- **[[07 - Chapter Seven - Changing The System]]**
+- **[[05 - Chapter Five - Changing The System]]**
 - **[[Appendix 1 - Hero System 5e]]**
+- **[[Appendix 2 - Phasmonic Character Sheet]]**
 
 %% End Waypoint %%

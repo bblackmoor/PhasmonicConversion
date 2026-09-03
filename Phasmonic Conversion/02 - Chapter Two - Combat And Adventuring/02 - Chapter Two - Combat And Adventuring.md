@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-08-31
+modified: 2026-09-03
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -370,7 +370,7 @@ A character may drop prone as a Zero Phase defensive Action, including by Aborti
 
 Any character may use the standard maneuvers. Optional maneuvers are available only if the GM uses them. Declare the maneuver before rolling. Its OCV and DCV modifiers last until the beginning of the character's next regular Phase unless the description gives another duration.
 
-The Phase column gives the Action required. The dagger (†) means the maneuver requires at least 1" of movement and is often performed at the end of a Full Move. “Half” in a CV column means halve the final value after flat modifiers.
+The Phase column gives the Action required. The dagger (†) means the maneuver requires at least 1" of movement and is often performed at the end of a Full Move. "Half" in a CV column means halve the final value after flat modifiers.
 
 ## Standard Combat Maneuvers Table
 
@@ -445,7 +445,7 @@ Spend a Full Phase aiming at one visible target with a Ranged attack. Beginning 
 
 ### Strike And Other Attacks
 
-Strike is the default attack with Strength, a weapon, or a Power. An unarmed Strike inflicts 1d6 per full 5 Strength. “Other Attack” uses the same +0 OCV and +0 DCV when no specific maneuver applies.
+Strike is the default attack with Strength, a weapon, or a Power. An unarmed Strike inflicts 1d6 per full 5 Strength. "Other Attack" uses the same +0 OCV and +0 DCV when no specific maneuver applies.
 
 Disarm, Grab, and escape rules appear under **Grabs, Disarms, And Breaking Free** below.
 

@@ -1,9 +1,73 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-08-31
+modified: 2026-09-03
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
+
+# Character Creation Basics
+
+Characters are constructed with **Character Points**. The GM establishes each character's Base Points and the maximum number of additional points that may come from Disadvantages. A character's total available points equal Base Points plus the value of approved Disadvantages. Unspent points may be saved and later spent like Experience Points.
+
+Character Points buy Characteristics, Skills, Perks, Talents, Powers, and equipment that the campaign requires characters to purchase. Disadvantages award points in exchange for genuine complications. Every purchase and Disadvantage is subject to the GM's campaign limits, special-effect requirements, and approval.
+
+## Character Types And Point Totals
+
+These values are starting guidelines. The GM may choose any total appropriate to the campaign.
+
+| Character Type | Base Points | Maximum Disadvantage Points | Maximum From One Disadvantage Type | Total |
+| --- | ---: | ---: | ---: | ---: |
+| Incompetent Normal | -25 | 25 | 25 or less | 0 or less |
+| Standard Normal | 0 | 25 | 25 | 25 |
+| Skilled Normal | 25 | 25 | 25 | 50 |
+| Competent Normal | 50 | 50 | 25 | 100 |
+| Standard Heroic | 75 | 75 | 25 | 150 |
+| Powerful Heroic | 100 | 100 | 25 | 200 |
+| Very Powerful Heroic | 125 | 125 | 40 | 250 |
+| Low-Powered Superheroic | 150 | 100 | 50 | 250 |
+| Standard Superheroic | 200 | 150 | 50 | 350 |
+| High-Powered Superheroic | 300 | 150 | 60 | 450 |
+| Very High-Powered Superheroic | 400 | 200 | 75 | 600 |
+| Cosmically Powerful | 500 or more | 200 or more | 75 or more | 700 or more |
+
+The point total alone does not determine whether a campaign is Heroic or Superheroic. The distinction concerns how characters obtain equipment and how freely they may buy extraordinary abilities.
+
+## Heroic And Superheroic Campaigns
+
+In a **Heroic campaign**, characters ordinarily pay Character Points for Characteristics, Skills, Perks, Talents, and innate or extraordinary abilities. They acquire ordinary equipment with money, authority, contacts, or events in play. Normal Characteristic Maxima usually apply. The GM decides which Powers are available and whether they represent magic, unusual training, species abilities, technology, or another permitted source.
+
+In a **Superheroic campaign**, characters ordinarily pay Character Points for every important recurring ability and item, including significant mundane equipment. Normal Characteristic Maxima usually do not apply. Temporary objects obtained during play may be used without an immediate point expenditure, but a character must pay for an item or ability that becomes a dependable part of the character.
+
+The GM may mix these assumptions. Any exception should apply consistently to characters whose abilities have comparable practical effects.
+
+## Restrictions And Campaign Approval
+
+Phasmonic imposes no universal percentage limits on Characteristics, Skills, Powers, or other purchases. The GM should instead announce the campaign's point total, maximum Active Points, expected Damage Classes and defenses, Normal Characteristic Maxima, equipment rules, available Powers, and any genre restrictions before characters are built.
+
+The GM may reject a technically legal construction that exceeds campaign standards, makes another character's specialty irrelevant, depends on a negligible Limitation, or conflicts with the setting. A character should be effective in the intended campaign without depending on a rules interaction the group finds unclear or disruptive.
+
+# Character Conception And Package Deals
+
+Begin with a clear idea of the character's role, background, capabilities, motives, and complications. Discuss the campaign with the GM before assigning points. A character should fit the setting, contribute to the group, and possess both useful abilities and playable limitations.
+
+## Package Deals
+
+A **Package Deal** is a campaign-approved list of abilities and Disadvantages associated with a profession, organization, culture, species, or other background. It is a construction aid, not a discount: add the normal costs of its Characteristics, Skills, Perks, Talents, and Powers, then record its Disadvantages separately. Package Disadvantages count against the campaign's maximum Disadvantage Points.
+
+A Package Deal should contain only abilities or restrictions common to substantially every member. Professional Packages ordinarily emphasize Skills, Familiarities, Contacts, licenses, and obligations. Species Packages may include Characteristics, Senses, Movement, Life Support, or other inherent abilities. Cultural training should not be treated as biologically universal, and a Package should not dictate personality unless the setting genuinely imposes that restriction.
+
+Most ordinary Packages should cost about 3-10 Character Points before Disadvantages, with 15 points as a useful upper guideline. Highly trained professions and species with substantial innate abilities may cost more. The GM approves every Package and may require a character to meet fictional prerequisites before acquiring one during play.
+
+## Character Creation Checklist
+
+1. Establish the character's conception and role in the campaign.
+2. Select any appropriate Package Deals.
+3. Buy Characteristics and calculate Combat Values, rolls, Defense, Mental Defense, and Stamina.
+4. Buy Skills, Perks, Talents, Powers, and paid equipment.
+5. Choose genuine Disadvantages within the campaign limits.
+6. Confirm Active Points, Damage Classes, defenses, movement, and other campaign benchmarks.
+7. Record ordinary equipment obtained without Character Points, if the campaign permits it.
+8. Balance the final cost against available Character Points and obtain GM approval.
 
 # Characteristics
 
@@ -644,6 +708,125 @@ Each Skill Enhancer costs 3 Character Points, may be purchased once, and reduces
 | Traveler | Area, City, and Cultural Knowledge learned through experience |
 | Well-Connected | Contacts and Favors; two Favors may be bought for 1 point |
 
+# Perks
+
+Perks represent useful access, authority, relationships, resources, and social advantages. They are not innate abilities and may change through events in play. A Perk that ceases to provide a meaningful benefit should be replaced, refunded, or converted with the GM's approval.
+
+## Perk Summary
+
+| Perk | Cost | Effect |
+| --- | ---: | --- |
+| Access | 1-5 | Special access to a secured place or restricted information |
+| Anonymity | 3+ | Few or no useful official records of the character exist |
+| Computer Link | 1-10 | Authorized access to a useful computer or information system |
+| Contact | 1+ | A person or organization sometimes provides information or assistance |
+| Deep Cover | 2 | A documented and thoroughly supported alternate identity |
+| Favor | 1 | A person or organization owes one significant favor |
+| Follower | 1 per 5 points | A loyal supporting character |
+| Fringe Benefit | Varies | Membership, license, rank, legal authority, or privilege |
+| Money | 0-15 | Wealth and dependable income above or below the campaign norm |
+| Reputation | Varies | A beneficial reputation among a defined population |
+| Vehicle Or Base | 1 per 5 points | A special vehicle or facility built under Chapter Four |
+
+## Access
+
+Access permits entry to one restricted place or category of information. One point grants minor or narrow access; 3 points grants substantial institutional access; 5 points grants extraordinary access to highly protected locations or secrets. Access does not provide legal authority, security clearance, or cooperation beyond what was purchased.
+
+## Anonymity
+
+For 3 Character Points, ordinary searches find no useful official records of the character. Each additional point imposes -1 on attempts to reconstruct the character's identity or history. Anonymity does not erase eyewitnesses, evidence created during play, or records the character deliberately creates.
+
+## Computer Link
+
+A Computer Link provides legitimate remote or direct access to one computer system. A minor local system costs 1 point; an important institutional system normally costs 3-5; a national, planetary, or comparably powerful network may cost 6-10. The Perk supplies authorization, not the Skills needed to operate, search, or alter the system.
+
+## Contact
+
+A Contact is a person or organization that may provide information, introductions, resources, or limited assistance. Roll the Contact's frequency when the character attempts to locate or reach the Contact. Once reached, the Contact decides what assistance is reasonable; an additional roll may be required when the request is costly, dangerous, or improper.
+
+| Cost | Contact Feature |
+| ---: | --- |
+| 1 | Basic 8- Contact |
+| 2 | Basic 11- Contact |
+| +1 | +1 to the Contact Roll |
+| -1 | Available only to one identity |
+| +1 to +2 | Very useful Skills or resources |
+| +3 | Extremely useful Skills or resources |
+| +1 | Access to major institutions |
+| +1 | Significant Contacts of their own |
+| +1 to +2 | Good relationship with the character |
+| +3 | Exceptionally loyal |
+| -2 | Unfriendly or resentful |
+| x3 final cost | Organization Contact |
+
+Well-Connected reduces each Contact's final cost by 1 point, to a minimum of 1. Circumstances modify attempts to obtain help: a beneficial request may grant +1 or +2; a harmful request imposes -1 to -5; gifts, leverage, Persuasion, and the depth of the relationship may modify the roll as the GM considers appropriate.
+
+## Deep Cover
+
+For 2 Character Points, the character possesses one alternate identity supported by records, identification, employment history, and ordinary background checks. Deep Cover does not include Skills, authority, wealth, or immunity from investigation. An especially elaborate or powerful identity may also require Fringe Benefits, Contacts, Money, or other Perks.
+
+## Favor
+
+A Favor costs 1 Character Point and represents one significant service owed by a person or organization. It is normally expended when used. A request exceeding the debtor's ability, authority, or original obligation may be refused or may require additional negotiation. Well-Connected permits two ordinary Favors for 1 point.
+
+## Follower
+
+A Follower costs 1 Character Point per 5 Character Points used to build the Follower. The GM reviews the Follower as a character and may require the normal doubling rule for several similar Followers. Followers are loyal but remain independent characters with their own perceptions, motives, and limitations. They do not grant their Actions, Skills, or knowledge directly to the purchasing character.
+
+A Follower more powerful than the purchasing character requires special GM permission. If a Follower is permanently lost through ordinary play, the GM should normally permit replacement, recovery, or reassignment of the invested points when the fiction allows.
+
+## Fringe Benefit
+
+Fringe Benefits grant recognized status, membership, licenses, privileges, or legal authority. The GM sets their value according to their usefulness in the campaign.
+
+| Cost | Representative Fringe Benefit |
+| ---: | --- |
+| 1 | Professional license, passport, press credentials, ordinary membership, or weapon permit |
+| 2 | Concealed-weapon permit, private-investigator license, local police powers, knight, or lower nobility |
+| 3 | National police powers, low justice, or specialized interstellar license |
+| 5 | Diplomatic immunity, international police powers, or high nobility |
+| 10 | Head of state, license to kill, or comparable extraordinary authority |
+| 1-10 | Security clearance or graded organizational membership |
+
+A Fringe Benefit supplies only the authority normally attached to it. Rank does not automatically provide Followers, equipment, wealth, or obedience outside the institution's reach.
+
+## Money
+
+Money represents dependable income, credit, property, and liquid resources relative to the campaign. The GM defines the campaign's ordinary income and currency. Wealth can purchase things normally sold in the setting, but cannot replace a Skill, Power, Perk, or Character Point expenditure the campaign requires.
+
+| Cost | Financial Position |
+| ---: | --- |
+| -10 | Destitute; survival needs are uncertain |
+| -5 | Poor; major purchases are generally impossible |
+| 0 | Campaign-standard income and possessions |
+| 1-5 | Well off; increasingly frequent major purchases |
+| 6-10 | Wealthy; millionaire or setting equivalent |
+| 15 | Filthy rich; effectively unlimited personal wealth |
+
+Negative values are Disadvantages and count against the campaign's Disadvantage limit. Major changes in a character's lasting financial position should be reflected by buying, selling, or replacing this trait with the GM's approval.
+
+## Reputation Perk
+
+A beneficial Reputation grants +1 per level to relevant Interaction Skills, Characteristic Rolls, and +1d6 per level to suitable Presence Attacks when the Reputation is known and helpful. Buy each distinct Reputation separately.
+
+| Cost Per Level | Population Or Area |
+| ---: | --- |
+| 0 | Small group or neighborhood |
+| 1 | Medium group, city, state, or region |
+| 2 | Large group, nation, world, or interstellar region |
+
+| Modifier | Recognition Frequency |
+| ---: | ---: |
+| -1 | 8- |
+| +0 | 11- |
+| +1 | 14- |
+
+The minimum cost is 1 Character Point per level. A Reputation that causes more difficulty than benefit is a Disadvantage instead. Different populations may justify separate beneficial and adverse Reputations.
+
+## Vehicles And Bases
+
+A Vehicle or Base costs 1 Character Point per 5 Character Points in its construction. Build it with the Chapter Four rules. Several similar Vehicles or Bases use the five-point doubling rule. A Vehicle or Base that exceeds the purchasing character's total Character Points requires GM permission and may cost additional points.
+
 # Talents
 
 ## Talent Summary
@@ -779,7 +962,29 @@ Universal Translator does not decode encryption, provide cultural context, read 
 
 # Disadvantages
 
-The standard system Disadvantages remain available at their standard values except where this section revises them.
+Disadvantages are recurring complications, restrictions, obligations, or vulnerabilities that award Character Points. The GM sets the maximum number of Disadvantage Points and may reject a Disadvantage that is unlikely to matter in the campaign. A description without a genuine limiting effect is worth no points.
+
+A character may normally buy off, reduce, or replace a Disadvantage with earned Experience Points when events in play justify the change. A Disadvantage imposed during play does not automatically award Character Points; the GM may instead grant a replacement Disadvantage, future Experience, or another appropriate benefit.
+
+## Disadvantage Summary
+
+| Disadvantage | Effect |
+| --- | --- |
+| Accidental Change | Involuntary change between forms or identities |
+| Age | Characteristic and movement limits from youth or old age |
+| Dependence | Harm from lacking a required substance or condition |
+| Dependent NPC | Responsibility for a vulnerable recurring character |
+| Distinctive Features | A recognizable physical, social, or supernatural feature |
+| Enraged And Berserk | Loss of control under defined circumstances |
+| Hunted | Pursuit or observation by an adversary or authority |
+| Physical Limitation | A recurring physical restriction |
+| Psychological Limitation | A recurring belief, compulsion, fear, or code |
+| Reputation | An adverse reputation among a defined population |
+| Rivalry | A recurring professional or romantic competition |
+| Social Limitation | A recurring restriction imposed by society |
+| Susceptibility | Harm from a normally harmless substance or circumstance |
+| Unluck | Harmful coincidences when events turn against the character |
+| Vulnerability | Increased effect from a defined attack form |
 
 ## General Disadvantage Conversions
 
@@ -794,6 +999,27 @@ The standard system Disadvantages remain available at their standard values exce
 | CON Roll | Toughness Roll |
 
 Normal and Killing Damage use the same dice and Defense. Their difference is what happens at 0 Stamina: Normal Damage causes unconsciousness but not dying, while Killing Damage can cause dying or death. Damage Class measures an attack or effect; it is not a second damage track.
+
+## Accidental Change
+
+**Status:** Retained
+
+The character involuntarily changes into another purchased form or identity when a defined circumstance occurs. Test once per Phase while the triggering circumstance applies. On a successful activation roll, the change occurs immediately. The character ordinarily cannot change back until the triggering circumstance ends or another defined condition permits it.
+
+| Value | Circumstance |
+| ---: | --- |
+| 5 | Uncommon |
+| 10 | Common |
+| 15 | Very Common |
+
+| Additional Value | Chance To Change |
+| ---: | ---: |
+| +0 | 8- |
+| +5 | 11- |
+| +10 | 14- |
+| +15 | Automatic |
+
+Accidental Change does not purchase the alternate form. Buy the form with Multiform, Shape Shift, Only In Heroic Identity, or another appropriate construction.
 
 ## Age
 
@@ -814,7 +1040,7 @@ Age remains available only when Normal Characteristic Maxima apply. Its values r
 | Swimming | 5" | 4" | 3" | 3" |
 | Leaping | 5" | 3" | 2" | 2" |
 
-The standard 20-point Normal Characteristic Maxima Disadvantage otherwise remains unchanged.
+The optional **Normal Characteristic Maxima** Disadvantage is worth 20 points and subjects a character to the Chapter One maxima in a campaign where they would not otherwise apply.
 
 ## Dependence
 
@@ -822,21 +1048,220 @@ The standard 20-point Normal Characteristic Maxima Disadvantage otherwise remain
 
 At each deprivation interval, a Dependence that inflicts damage rolls its listed dice as Normal Damage directly against Stamina; Defense does not apply. Once the character is at 0 Stamina or less, later deprivation intervals inflict Killing Damage instead, so continued deprivation can cause dying or death. The character cannot Recover Stamina lost to the Dependence until obtaining the required substance. When the substance is obtained, that Stamina ordinarily returns immediately, though the GM may require normal Recovery or medical care when appropriate to the special effect.
 
-The Loss Of Power and Incompetence options retain their standard values. Weakness applies -3 per interval to Strength, Dexterity, Toughness, Mind, Presence, Defense, and both current and maximum Stamina as temporary adjustments; it uses the normal rules for temporary Characteristic changes. Addiction uses Mind Rolls to resist cravings and to buy off the Disadvantage. The standard frequency, effect, and time values remain unchanged.
+Loss Of Power and Incompetence use the values below. Weakness applies -3 per interval to Strength, Dexterity, Toughness, Mind, Presence, Defense, and both current and maximum Stamina as temporary adjustments; it uses the normal rules for temporary Characteristic changes. Addiction uses Mind Rolls to resist cravings and to buy off the Disadvantage.
+
+| Base Value | Required Substance Or Condition |
+| ---: | --- |
+| 5 | Very common or easy to obtain |
+| 10 | Common or difficult to obtain |
+| 15 | Uncommon or extremely difficult to obtain |
+
+| Added Value | Effect At Each Interval |
+| ---: | --- |
+| +5 | 1d6 damage |
+| +10 | 2d6 damage |
+| +15 | 3d6 damage |
+| +5 | Powers receive a 14- Activation Roll |
+| +10 | Powers receive an 11- Activation Roll |
+| +5 | Incompetence: cumulative -1 to Skill and related rolls |
+| +5 | Weakness: cumulative -3 to affected Characteristics |
+
+| Added Value | Deprivation Interval |
+| ---: | --- |
+| +25 | Each Segment |
+| +20 | Each Phase |
+| +15 | Each Turn |
+| +10 | Each minute |
+| +5 | Each 5 minutes |
+| +0 | Each 20 minutes |
+| -5 | Each hour |
+| -10 | Each 6 hours |
+| -15 | Each day |
+| +5 | Addiction also applies |
+
+## Dependent NPC
+
+**Status:** Retained
+
+A Dependent NPC is a recurring character whom the PC must protect, support, rescue, or otherwise consider. The GM controls the DNPC. The DNPC must meaningfully complicate adventures when present; an NPC who reliably solves problems is a Follower or Contact instead.
+
+| Value | DNPC Competence |
+| ---: | --- |
+| 10 | Incompetent, built on -20 points or less |
+| 5 | Normal |
+| 0 | Slightly less powerful than the PC |
+| -5 | As powerful as the PC |
+| -5 | Has a useful noncombat position or Skills |
+| +5 | Unaware of the PC's adventuring identity or career |
+
+| Added Value | Appearance Frequency |
+| ---: | ---: |
+| +5 | 8- |
+| +10 | 11- |
+| +15 | 14- |
+
+Several DNPCs may be bought separately or as a group. A group should receive a suitable multiplier or increased frequency only when its members can create separate complications.
+
+## Distinctive Features
+
+**Status:** Retained
+
+Distinctive Features are unusual physical traits, behavior, clothing, aura, voice, registration, or other qualities that identify the character and produce a reaction. The feature must be recognizable by the defined observers or Senses.
+
+| Value | Concealability |
+| ---: | --- |
+| 5 | Easily concealed |
+| 10 | Concealable with Disguise or major effort |
+| 15 | Not concealable |
+
+| Added Value | Reaction |
+| ---: | --- |
+| +0 | Noticed and recognizable |
+| +5 | Always noticed and causes a major reaction or prejudice |
+| +10 | Causes an extreme reaction |
+
+| Modifier | Detectability |
+| ---: | --- |
+| +0 | Common Senses or virtually everyone |
+| -5 | Uncommon Senses, a large group, or simple tests |
+| -10 | Unusual Senses, a small group, technology, or major effort |
+| -5 | Not distinctive in some important cultures or societies |
 
 ## Enraged And Berserk
 
 **Status:** Revised
 
-Use the standard circumstance, activation, recovery, and Berserk values. Test the listed chance in each Phase in which the triggering circumstance applies. An Enraged character cannot use defensive maneuvers or assign Combat Skill Levels to DCV and ordinarily uses their familiar attack at full strength. A Berserk character cannot distinguish friend from foe and must assign all applicable Combat Skill Levels to OCV or damage.
+Test the listed chance in each Phase in which the triggering circumstance applies. An Enraged character cannot use defensive maneuvers or assign Combat Skill Levels to DCV and ordinarily uses their familiar attack at full strength. A Berserk character cannot distinguish friend from foe and must assign all applicable Combat Skill Levels to OCV or damage.
 
 The character may attempt the listed recovery roll after the provoking target is defeated or unavailable, when another character tries to calm them, or when another circumstance could reasonably end the frenzy. If the character has made no recovery attempt during the Turn, they receive one free attempt at the end of the Turn.
+
+| Base Value | Triggering Circumstance |
+| ---: | --- |
+| 5 | Uncommon |
+| 10 | Common |
+| 15 | Very Common |
+| +10 | Character becomes Berserk rather than Enraged |
+
+| Added Value | Chance To Become Enraged |
+| ---: | ---: |
+| +0 | 8- |
+| +5 | 11- |
+| +10 | 14- |
+
+| Added Value | Chance To Recover |
+| ---: | ---: |
+| +0 | 14- |
+| +5 | 11- |
+| +10 | 8- |
+
+## Hunted
+
+**Status:** Retained
+
+A Hunted is an individual or organization that pursues, monitors, obstructs, captures, or harms the character. The GM checks the frequency when deciding whether the Hunted appears or acts during an adventure. An appearance may be direct, indirect, or represented by agents, investigations, legal pressure, or interference.
+
+| Base Value | Hunter's Capabilities |
+| ---: | --- |
+| 5 | Less powerful than the PC |
+| 10 | As powerful as the PC |
+| 15 | More powerful than the PC |
+| +5 | Extensive noncombat influence |
+| -5 | Limited to a defined geographic area |
+| +5 | PC is publicly known or exceptionally easy to find |
+
+| Added Value | Appearance Frequency |
+| ---: | ---: |
+| +0 | 8- |
+| +5 | 11- |
+| +10 | 14- |
+
+| Modifier | Hunter's Intention |
+| ---: | --- |
+| -10 | Watch only |
+| -5 | Mild punishment, questioning, theft, fines, or deportation |
+| +0 | Harsh punishment, imprisonment, enslavement, or death |
+
+## Physical Limitation
+
+**Status:** Retained
+
+A Physical Limitation restricts what the character can physically do, perceive, endure, or access. Define the concrete effect and how often it matters. A condition already represented completely by reduced Characteristics or another purchased rule does not receive points again.
+
+| Base Value | Frequency |
+| ---: | --- |
+| 5 | Infrequently |
+| 10 | Frequently |
+| 15 | All the time |
+
+Increase or reduce the value by 5 points when the impairment is substantially more or less limiting than usual at that frequency. The GM may require a more exact Power, Sense, movement, or equipment construction when the limitation has complex mechanical effects.
 
 ## Psychological Limitation
 
 **Status:** Revised
 
-Every standard EGO Roll to resist or temporarily overcome a Psychological Limitation becomes a Mind Roll. Its frequency, intensity, and Character Point values are unchanged.
+Use a Mind Roll to resist or temporarily overcome a Psychological Limitation when the intensity permits one.
+
+| Base Value | Situation |
+| ---: | --- |
+| 5 | Uncommon |
+| 10 | Common |
+| 15 | Very Common |
+
+| Added Value | Intensity |
+| ---: | --- |
+| +0 | Moderate; a Mind Roll at +5 may overcome it temporarily |
+| +5 | Strong; an unmodified Mind Roll may overcome it temporarily |
+| +10 | Total; a Mind Roll at -5 may overcome it only when the GM permits |
+
+## Reputation Disadvantage
+
+**Status:** Retained
+
+An adverse Reputation causes distrust, fear, contempt, legal difficulty, or another negative reaction when recognized. Define what is believed, who might know it, and the usual consequence. A Reputation that is primarily helpful is a Perk.
+
+| Value | Recognition Frequency |
+| ---: | ---: |
+| 5 | 8- |
+| 10 | 11- |
+| 15 | 14- |
+| +5 | Extreme Reputation with correspondingly severe reactions |
+| -5 | Known only to a small or limited group |
+
+## Rivalry
+
+**Status:** Retained
+
+A Rivalry is an ongoing competition that materially affects the character's decisions. The rival is normally a recurring NPC, organization, or another PC. Define the object of competition, the rival's knowledge, relative position, and how far the character will go.
+
+| Value | Rivalry |
+| ---: | --- |
+| 5 | Professional or romantic |
+| 10 | Professional and romantic |
+| -5 | Rival is less powerful or in an inferior position |
+| +5 | Rival is more powerful or in a superior position |
+| +10 | Rival is significantly more powerful or in a very superior position |
+| +5 | Rival is another player character |
+| +5 | Character seeks to harm or kill the rival |
+| -5 | Rival is unaware of the rivalry |
+
+## Social Limitation
+
+**Status:** Retained
+
+A Social Limitation is a recurring restriction imposed by laws, customs, identity, status, prejudice, obligations, or public circumstances. It does not represent the character's own beliefs; use Psychological Limitation for those.
+
+| Base Value | Frequency |
+| ---: | ---: |
+| 5 | Occasionally, 8- |
+| 10 | Frequently, 11- |
+| 15 | Very Frequently, 14- |
+
+| Added Value | Restriction |
+| ---: | --- |
+| +0 | Minor inconvenience; losses are readily reversible |
+| +5 | Major danger or inconvenience; losses are difficult to reverse |
+| +10 | Severe risk of death or permanent loss |
+| -5 | Not limiting in some important cultures or societies |
 
 ## Susceptibility
 
@@ -844,7 +1269,44 @@ Every standard EGO Roll to resist or temporarily overcome a Psychological Limita
 
 On exposure and at each listed interval, roll the Susceptibility dice as Normal Damage directly against Stamina; Defense does not apply. The character cannot Recover Stamina lost to the Susceptibility while exposure continues. Once the character is at 0 Stamina or less, later occurrences inflict Killing Damage instead and can cause dying or death.
 
-A Susceptibility bought twice may inflict Killing Damage from the first exposure. This replaces the option to inflict both BODY and STUN. For a non-damaging effect, each listed 1d6 may still be replaced with 10 Active Points of an appropriate attack with the GM's permission. The standard condition, frequency, and dice values remain unchanged.
+A Susceptibility bought twice may inflict Killing Damage from the first exposure. This replaces the option to inflict both BODY and STUN. For a non-damaging effect, each listed 1d6 may still be replaced with 10 Active Points of an appropriate attack with the GM's permission.
+
+| Base Value | Condition |
+| ---: | --- |
+| 5 | Uncommon |
+| 10 | Common |
+| 15 | Very Common |
+
+| Added Value | Occurrence |
+| ---: | --- |
+| +0 | Instant exposure only |
+| +15 | Each Segment |
+| +10 | Each Phase |
+| +5 | Each Turn |
+| +0 | Each minute |
+| -5 | Each 5 minutes |
+
+| Added Value | Damage |
+| ---: | ---: |
+| +0 | 1d6 |
+| +5 | 2d6 |
+| +10 | 3d6 |
+
+## Unluck
+
+**Status:** Retained  
+**Value:** 5 Character Points per 1d6, to a usual maximum of 5d6
+
+The GM rolls Unluck when the character relies on favorable circumstances, takes success for granted, or when an unfortunate coincidence would create a meaningful complication. Each die showing 1 produces one level of Unluck. Ordinarily make no more than one Unluck Roll during an encounter.
+
+| Levels | Typical Result |
+| ---: | --- |
+| 1 | A minor accident, delay, lost clue, equipment problem, or inconvenient stranger |
+| 2 | A serious obstruction, failed equipment, lost opportunity, or danger to an ally |
+| 3 | A severe reversal, new enemy, major malfunction, or extraordinary coincidence |
+| 4 or more | A severe reversal affecting the character's companions or the entire situation |
+
+Unluck creates complications; it does not simply subtract from every roll or nullify a character's successes.
 
 ## Vulnerability
 
@@ -852,6 +1314,36 @@ A Susceptibility bought twice may inflict Killing Damage from the first exposure
 
 Vulnerability multiplies the attack's rolled Stamina damage by 1½ or 2 before applying Defense. There are no separate BODY and STUN Vulnerabilities, and a character cannot buy both against the same attack form. When converting a character that has both, retain one multiplier and recalculate the Disadvantage points. The attack remains Normal or Killing Damage as originally defined.
 
-Vulnerability does not alter the attack's DC, Knockback, or Active Points. Against a non-damaging attack, multiply the rolled effect total instead. The standard commonness and multiplier values remain unchanged.
+Vulnerability does not alter the attack's DC, Knockback, or Active Points. Against a non-damaging attack, multiply the rolled effect total instead.
 
 Against a structure, multiply the attack's fixed DC before applying structural Defense.
+
+| Base Value | Attack Form |
+| ---: | --- |
+| 5 | Uncommon |
+| 10 | Common |
+| 15 | Very Common |
+
+| Added Value | Multiplier |
+| ---: | ---: |
+| +0 | x1½ |
+| +5 | x2 |
+
+# Experience Points
+
+Experience Points represent improvement through play and function exactly like Character Points once awarded. A character may spend them to improve Characteristics, learn or improve Skills, buy Perks, Talents, Powers, or equipment, add or remove Power Modifiers, or buy off Disadvantages. New purchases require the same campaign approval as starting abilities and should have a reasonable explanation in the fiction.
+
+Characters normally spend Experience Points between adventures. The GM may permit an immediate expenditure during play when sudden insight, training, revelation, or another event justifies it. The GM may also assign bonus Experience to a particular Skill, Perk, or the removal of a specific Disadvantage, but characters should ordinarily receive some unassigned Experience they may direct themselves.
+
+| Situation | Experience |
+| --- | ---: |
+| Participation in a completed scenario | 1 |
+| Very long or involved adventure | 2 |
+| Each session beyond the first | +1 |
+| Especially difficult adventure | +1 |
+| Characters were heavily outnumbered or disadvantaged | +1 |
+| Clever, inventive, subtle, or excellent roleplaying | Optional +1 |
+| Solved a substantial mystery | Optional +1 |
+| Resounding success | Optional +1 |
+
+A one-session adventure is ordinarily worth about 2 Experience Points. Failure does not erase what characters learned, and the GM should not remove previously awarded Experience Points. In a Superheroic campaign, review improvements carefully against Active Point, Damage Class, defense, and niche-protection limits.

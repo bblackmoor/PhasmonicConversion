@@ -1,15 +1,15 @@
 ---
 created: 2026-08-31
-modified: 2026-09-02
+modified: 2026-09-03
 ---
 
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
 
-This chapter converts the standard equipment, environmental, object, vehicle, base, automaton, animal, and ordinary NPC rules. Rules not changed here remain as written in Appendix 1.
+This chapter supplies the Phasmonic equipment, environmental, object, vehicle, base, automaton, animal, and ordinary NPC rules needed for play. Appendix 1 remains available to compare the original source constructions.
 
 # General Conversion Rules
 
-Use these rules whenever a standard table or description has not been reproduced below.
+Apply these conversions whenever outside source material uses an element that Phasmonic replaces.
 
 - Replace **BODY rolled** for an attack or hazard with the effect's fixed **Damage Class (DC)**. Do not roll the dice or count BODY.
 - Replace an object's, wall's, vehicle's, base's, or structural automaton's **BODY score** with **Durability** at the same numerical value.
@@ -45,9 +45,9 @@ For larger attacks, calculate the standard attack's DCs: each full d6 supplies 3
 
 # Weapons And Armor
 
-## Reading The Standard Weapon Tables
+## Reading The Weapon Tables
 
-Use the standard hand-to-hand weapon, muscle-powered ranged weapon, firearm, explosive, and vehicle weapon tables with these changes:
+The tables below reproduce the hand-to-hand weapon, muscle-powered ranged weapon, firearm, explosive, and vehicle weapon rules with these changes already applied:
 
 - Keep OCV, Range Modifier, Shots, STR Minimum, Length, mass, Areas Of Effect, Charges, and weapon notes.
 - Delete the STUNx column and any Increased or Reduced STUN Multiplier notation.
@@ -433,7 +433,7 @@ Comfortable conditions are Level 0. For humanlike beings, the ordinary comfort z
 
 On a failure, lose Stamina equal to the absolute Temperature Level; this bypasses Defense. The loss is Killing Damage if the roll fails by 5 or more, or if the character is already at 0 Stamina or less. Frostbite, heatstroke, sunburn, and lasting injury may also be represented by Transform, Drain, or a Physical Limitation when dramatically appropriate.
 
-Appropriate clothing, shelter, and equipment shift the effective Temperature Level toward 0 as described in the standard rules. Life Support for Safe Environment protects against the selected extremes.
+Appropriate clothing, shelter, and equipment shift the effective Temperature Level toward 0 when their protection plausibly applies. The GM determines the number of levels shifted from the item's quality and the conditions. Life Support for Safe Environment protects against the selected extremes.
 
 | Protection Or Condition | Change To Effective Level |
 | --- | --- |

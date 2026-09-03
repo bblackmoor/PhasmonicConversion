@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-09-02
+modified: 2026-09-03
 ---
 
 # CHAPTER THREE: POWERS
@@ -1354,6 +1354,119 @@ The tunnel remains open until collapsed, filled, or altered. **Fill In** costs +
 
 # Power Modifiers And Related Rules
 
+Power Advantages increase a Power's Active Points. Power Limitations reduce its Real Cost. Adders increase base cost before Advantages are applied.
+
+> **Active Points = (base cost + Adders) x (1 + total Advantages)**  
+> **Real Cost = Active Points / (1 + total Limitations)**
+
+Round each final cost in the character's favor. Calculate Advantages and Limitations separately; never cancel one against the other. A Power's Active Points measure its strength for campaign limits, Dispel, Adjustment Powers, and similar rules. Its Real Cost is the number of Character Points paid.
+
+An Advantage is normally mandatory whenever the Power is used. The GM may permit a lesser purchased effect when the special effect makes that reasonable, but doing so never reduces cost. A Limitation is worth points only when it materially restricts the Power in the actual campaign. The same circumstance cannot receive Limitation value twice under different names.
+
+A Modifier may apply to only part of a Power if the affected portion and cost are recorded separately. A **Naked Advantage** is bought without owning the underlying Power. For one specified Power, calculate the Power's Real Cost with the Advantage and subtract its Real Cost without it. For a defined group of Powers, apply the Advantage to the maximum Active Points it can affect and subtract that maximum. A Naked Advantage is a separate Special Power, requires GM approval, and cannot ordinarily modify a Framework slot.
+
+## Power Advantage Summary
+
+| Advantage | Value |
+| --- | ---: |
+| Affects Desolidified | +¼ for one defined special effect; +½ for all Desolidification |
+| Area Of Effect | +½ One Hex; +1 Radius, Cone, Line, or Any Area; options vary |
+| Armor Piercing | +½ |
+| Attack Versus Limited Defense | +¾ or +1½ |
+| Autofire | +¼ for 2-3 shots; +½ for 5; +½ per doubling thereafter |
+| Based On Mental Combat Value | +1, with options |
+| Charges | Varies; see Charges |
+| Cumulative | +½; +¼ per doubling of maximum accumulation |
+| Damage Shield | +½; additional +¼ to trigger on the user's other hand-to-hand hits |
+| Delayed Effect | +¼ |
+| Difficult To Dispel | +¼ per doubling |
+| Does BODY | Removed |
+| Does Knockback | +¼ |
+| Double Knockback | +¾ |
+| Continuous | +1 |
+| Persistent | +½ |
+| Inherent | +¼ |
+| Explosion | +½; +¼ per slower step of falloff |
+| Hardened | +¼ |
+| Indirect | +¼ to +¾ |
+| Invisible Power Effects | +¼ to +1 or more |
+| MegaScale | +¼ or more |
+| No Normal Defense | +½ or +1 |
+| Penetrating | +½ |
+| Personal Immunity | +¼ |
+| Increased Maximum Range | +¼ per x5 range |
+| Line Of Sight | +½ |
+| No Range Modifier | +½ |
+| Ranged | +½ |
+| Sticky | +½; +¼ if freeing one target frees all |
+| Time Delay | +¼ |
+| Transdimensional | +½ to +1 |
+| Trigger | +¼ or +½, with options |
+| Uncontrolled | +½ |
+| Usable On Others | +¼, +½, or +1, with options |
+| Variable Advantage | Twice the maximum Advantage value; -¼ for a limited group |
+| Variable Special Effects | +¼ limited group; +½ any special effect |
+
+## Power Limitation Summary
+
+| Limitation | Value |
+| --- | ---: |
+| Activation Roll | -¼ to -2½ |
+| Always On | -½ |
+| Charges | Varies |
+| Concentration | -¼ or more |
+| Costs Endurance and Increased Endurance | Removed |
+| Extra Time | -¼ to -7½ or more |
+| Focus | -¼ to -1 before additional options |
+| Gestures | -¼ or more |
+| Gradual Effect | -¼ to -2¼ or more |
+| Incantations | -¼ or more |
+| Independent | -2 |
+| Instant | -½ |
+| Limited Power | Varies |
+| Linked | -¼ or -½ |
+| Lockout | -½ |
+| No Conscious Control | -1 or -2 |
+| Nonpersistent | -¼ |
+| Only In Heroic Identity | -¼ |
+| Physical Manifestation | -¼ |
+| Limited Range | -¼ |
+| No Range | -½ |
+| Range Based On Strength | -¼ |
+| Reduced By Range | -¼ |
+| Subject To Range Modifier | -¼ |
+| Reduced Penetration | -¼ |
+| Requires A Skill Roll | -½ or more |
+| Requires Multiple Users | -¼ or more |
+| Restrainable | -¼ or -½ |
+| Side Effects | -¼ to -1 or more |
+| Variable Limitations | Twice the maximum Limitation value |
+| Visible | -¼ |
+
+## Affects Desolidified
+
+**Status:** Retained  
+**Value:** +¼ for one defined special effect of Desolidification; +½ for all Desolidification
+
+The Power affects Desolidified characters as well as ordinary targets. The limited form must define the affected special effect when purchased. A defensive barrier with this Advantage also blocks the corresponding Desolidified movement.
+
+## Area Of Effect
+
+**Status:** Retained  
+**Value:** +½ for One Hex; +1 for Radius, Cone, Line, or Any Area
+
+Choose the area's shape and maximum size when the Power is purchased. Area attacks target a hex and use the Chapter Two rules for placement, misses, and attacks against occupants. A target is affected only once by one use, regardless of how many affected hexes it occupies.
+
+| Form | Area |
+| --- | --- |
+| One Hex | One two-meter hex |
+| Radius | A circle with radius equal to Active Points/10 inches |
+| Cone | A 60-degree cone Active Points/5 inches long |
+| Line | A line 1 inch wide and Active Points/5 inches long |
+| Any Area | Any connected shape containing no more hexes than a same-cost Radius |
+
+**Nonselective** reduces the Advantage by ¼ and requires a separate Attack Roll against each target. **Selective** adds +¼ and lets the user choose affected targets after placement, with an Attack Roll against each chosen target. **Conforming** adds +½ and lets the area follow surfaces and openings. **Mobile** adds +1 and lets the area move up to 6 inches per Phase under the user's control. A two-dimensional area reduces the Advantage by ¼ when that meaningfully limits it.
+
 ## Armor Piercing
 
 **Status:** Retained  
@@ -1371,6 +1484,41 @@ Armor Piercing may be bought more than once, but never reduces Defense below hal
 Hardened protects a defense against Armor Piercing and Penetrating. One level of Hardened negates one applicable level of either Advantage. Additional levels may be purchased to counter additional levels or both Advantages on the same attack.
 
 Hardened applies only to the defense for which it was purchased. Against Armor Piercing, applicable Hardened Defense retains its full value and non-Hardened Defense is halved. Any applicable Hardened Defense negates Penetrating's minimum effect. One level of Hardened counters one level of Armor Piercing or Penetrating; if an attack has both Advantages, separate levels are required to counter both. Hardened does not stop NND or AVLD unless it is one of the expressly defined defenses.
+
+## Autofire
+
+**Status:** Retained  
+**Value:** +¼ for 2-3 shots; +½ for 5 shots; each additional +½ doubles the maximum
+
+Autofire uses the Chapter Two rules for repeated attacks and sprayfire. The user declares the number of shots before rolling and cannot exceed the purchased maximum or available Charges. Apply defenses separately to each hit. Autofire costs an additional +1 when applied to an attack that uses an unusual defense, does not require an ordinary Attack Roll, or would otherwise gain disproportionate benefit from repeated effect.
+
+## Based On Mental Combat Value
+
+**Status:** Revised  
+**Value:** +1; reduce by ¼ if the normal Range Modifier applies or if the target chooses between the ordinary defense and Mental Defense; add +½ if the attacker chooses between them
+
+The Power uses the attacker's MCV against the target's MCV, requires Line Of Sight, and applies against Mental Defense instead of its ordinary defense. Physical Combat Modifiers do not apply unless they interfere with Line Of Sight or the Power's special effect. This replaces every source reference to Based On Ego Combat Value.
+
+## Cumulative
+
+**Status:** Retained  
+**Value:** +½; each additional +¼ doubles the maximum accumulated effect
+
+Repeated successful uses may add their effect totals against the same target. The base maximum equals the highest effect one ordinary maximum roll could produce. Accumulated points fade, break out, or end according to the underlying Power. Cumulative does not let separate damaging attacks combine for Stunning or bypass a Power's normal maximum.
+
+## Delayed Effect
+
+**Status:** Revised  
+**Value:** +¼
+
+The character prepares a Power in advance and later activates it as a Zero Phase Action. Preparing it takes the Power's normal activation time and requires all normal rolls and conditions. A character may have one Delayed Effect prepared at a time; each additional +¼ doubles that number. The prepared effect counts against any applicable Framework allocation until activated or abandoned. Delayed Effect does not delay the effect after activation; use Time Delay for that.
+
+## Difficult To Dispel
+
+**Status:** Retained  
+**Value:** +¼ per doubling
+
+Each level doubles the Power's Active Points solely when it resists Dispel, Suppress, and other effects that compare against Active Points to turn it off. It does not increase effect, campaign limits, Framework allocation, or Real Cost except through the Advantage itself.
 
 ## Penetrating
 
@@ -1426,6 +1574,80 @@ Double the attack's DC before subtracting the 2d6 Knockback roll. This increases
 
 At the GM's option, **One-And-A-Half Knockback** is a +½ Advantage and multiplies DC by 1½ before the Knockback roll. Apply standard Phasmonic rounding after multiplying.
 
+## Continuous
+
+**Status:** Revised  
+**Value:** +1 Advantage
+
+Continuous changes an eligible Instant Power into a Constant Power. Resolve its initial use normally; thereafter it repeats at the beginning of each of the user's regular Phases under the Chapter Two Constant Attacks rules. A non-attack effect remains in operation continuously rather than being activated again each Phase. Continuous does not remove an Attack Roll, targeting requirement, or ending condition.
+
+## Persistent
+
+**Status:** Revised  
+**Value:** +½ Advantage
+
+A Persistent Constant Power remains active while the character is Stunned or unconscious. Because Phasmonic Powers cost no END, Persistent has no END prerequisite. Persistent does not make the Power Inherent, prevent Dispel, or remove requirements such as a Focus, Continuing Charge, or defined environmental condition.
+
+## Inherent
+
+**Status:** Retained  
+**Value:** +¼ Advantage
+
+An Inherent Power is a natural and inseparable condition of the character or object and cannot ordinarily be Dispelled, Drained, Suppressed, or turned off. The Power must be Persistent and normally Always On. The GM may reject Inherent when the special effect could reasonably be removed or disabled.
+
+## Explosion
+
+**Status:** Revised  
+**Value:** +½ Advantage; each additional +¼ slows falloff by one step
+
+Explosion is an Area Of Effect centered on a target hex. It inflicts full effect in the center and loses 1 DC for every inch from the center. Each additional +¼ changes the falloff to 1 DC per 2 inches, then per 4 inches, and so on. For a non-damaging Power, subtract 5 Active Points of effect per falloff interval. **Hole In The Middle** is a -¼ reduction to the Advantage and leaves the center hex unaffected.
+
+## Indirect
+
+**Status:** Retained
+
+| Value | Origin And Direction |
+| ---: | --- |
+| +¼ | Fixed origin; fires only away from the user |
+| +½ | Originates from the user; fires in any direction |
+| +½ | Any origin; fires only away from the user |
+| +¾ | Any origin; fires in any direction |
+
+Choose the origin and permitted direction when the Power is purchased. Range is measured from the user unless the construction expressly changes it. Indirect may bypass intervening barriers only when the chosen origin can legally be placed beyond them; it does not supply perception, Line Of Sight, or Transdimensional effect.
+
+## Invisible Power Effects
+
+**Status:** Retained
+
+| Value | Invisibility |
+| ---: | --- |
+| +¼ | One Nontargeting Sense Group, one Sense, or very limited circumstances |
+| +½ | One Targeting Sense Group or the Mental Sense Group |
+| +¼ | Each additional Sense Group |
+| +1 | All Sense Groups |
+
+Halve the value when only the Power's special effects are hidden but its source remains perceptible. Double the total when the effect on the target is also imperceptible. Define which Senses cannot perceive activation, source, path, and effect. This Advantage does not conceal consequences that ordinary observation could reveal.
+
+## MegaScale
+
+**Status:** Retained
+
+MegaScale substitutes a larger distance for each game inch of Range, area, or movement. The user cannot normally interact at personal scale while using it and must possess a suitable means to perceive and navigate across the chosen scale.
+
+| Value | One Inch Represents |
+| ---: | ---: |
+| +¼ | 1 km |
+| +½ | 10 km |
+| +¾ | 100 km |
+| +1 | 1,000 km |
+| +1¼ | 10,000 km |
+| +1½ | 100,000 km |
+| +1¾ | 1 million km |
+| +2 | 10 million km |
+| Each additional +¼ | x10 distance |
+
+Apply MegaScale separately to Range, Area Of Effect, or Movement as purchased. **No Personal Scale** is a -¼ reduction to the Advantage and prohibits choosing ordinary scale for that use.
+
 ## No Knockback
 
 **Status:** Revised  
@@ -1461,6 +1683,141 @@ The Shield affects a character who successfully hits or Grabs the protected char
 
 Damage Shield provides no Defense. Apply the target's defenses and the Phasmonic Knockback rules normally. A Mental Damage Shield is built from an eligible Mental Attack, uses the protected character's MCV against the contacting target's MCV, and applies Mental Defense. Ignore all source-system references to paying END to maintain the Shield.
 
+## Personal Immunity
+
+**Status:** Retained  
+**Value:** +¼ Advantage
+
+The character is unaffected by their own Power, including an Area Of Effect or reflected use, while other targets are affected normally. Personal Immunity does not protect equipment, allies, the environment, or the character from a different Power with the same special effect.
+
+## Range Advantages
+
+### Increased Maximum Range
+
+**Status:** Retained  
+**Value:** +¼ per x5 maximum Range
+
+Multiply the Power's maximum Range by 5 for each level. The normal Range Modifier still applies.
+
+### Line Of Sight
+
+**Status:** Retained  
+**Value:** +½ Advantage
+
+The Power can reach any target the user can perceive with an appropriate Targeting Sense, without a maximum distance. The Range Modifier still applies unless No Range Modifier is also purchased.
+
+### No Range Modifier
+
+**Status:** Retained  
+**Value:** +½ Advantage
+
+The Power suffers no Range Modifier within its maximum Range. Other modifiers for concealment, perception, target size, or circumstances still apply.
+
+### Ranged
+
+**Status:** Retained  
+**Value:** +½ Advantage
+
+The Power gains a maximum Range of 5 inches times Active Points and uses the normal Range Modifier. It remains subject to Line Of Sight unless another rule says otherwise.
+
+### Limited Range
+
+**Status:** Retained  
+**Value:** -¼ Limitation
+
+The Power's maximum Range is materially shorter than 5 inches times Active Points. Define the exact maximum when purchased. A trivial reduction is worth no Limitation.
+
+### Range Based On Strength
+
+**Status:** Retained  
+**Value:** -¼ Limitation
+
+The Power is thrown. Determine maximum Range from the user's Strength and the object's mass, apply the Range Modifier, and recover or replace the object according to its special effect. This Limitation normally accompanies a suitable Focus or Recoverable Charge.
+
+### Reduced By Range
+
+**Status:** Retained  
+**Value:** -¼ Limitation
+
+The Power loses 1 DC, or 5 Active Points of a non-damaging effect, for each full Range Modifier increment from the user. Record any different falloff when the Power is purchased.
+
+### Subject To Range Modifier
+
+**Status:** Retained  
+**Value:** -¼ Limitation
+
+A Power that would not normally suffer the Range Modifier must apply it to its Attack Roll. This receives value only when Range Modifiers will meaningfully affect its use.
+
+## Sticky
+
+**Status:** Retained  
+**Value:** +½ Advantage; +¼ if freeing one affected target frees all
+
+After affecting a target, the Power also affects anyone who touches that target until the Sticky effect ends. A target may remove the effect using the underlying Power's normal escape, defense, or ending condition. Sticky does not multiply damage merely because two affected targets remain in contact.
+
+## Time Delay
+
+**Status:** Retained  
+**Value:** +¼ Advantage
+
+After a successful use, the Power takes effect at a fixed time or on a fixed schedule chosen when purchased. The target and other use conditions are established when the Power is used. Time Delay does not make the Power Triggered or let the user choose a new delay with each use unless the GM approves that as part of the construction.
+
+## Transdimensional
+
+**Status:** Retained
+
+| Value | Reach |
+| ---: | --- |
+| +½ | One specified other dimension |
+| +¾ | One dimension at a time from a related group |
+| +1 | Any dimension, one at a time |
+
+The Power may affect a target in the permitted dimension. The user still needs an appropriate means to perceive or identify the target, and all Range and Attack Roll requirements still apply. Buy Transdimensional separately for a Power that senses, attacks, or travels across dimensions.
+
+## Trigger
+
+**Status:** Retained
+
+| Value | Trigger Condition |
+| ---: | --- |
+| +¼ | One defined condition or closely related set of conditions |
+| +½ | User defines the condition whenever the Power is prepared |
+
+The character activates and prepares the Power in advance, satisfying its normal requirements. It activates later when the objective condition occurs, taking no Action at that time. Define whether resetting requires a Zero, Half, Full, or longer Action; easier or automatic reset may add +¼ or more. A Trigger cannot perceive, judge, or choose beyond its defined condition and available Senses.
+
+## Uncontrolled
+
+**Status:** Revised  
+**Value:** +½ Advantage
+
+An Uncontrolled Constant Power continues without the user's attention, Actions, Line Of Sight, or consciousness until a reasonably common ending condition occurs. Define that condition when purchased. With no END economy, the Power must instead have a finite duration, Continuing Charges, destructible source, removable condition, or another approved limit that prevents indefinite free operation.
+
+## Usable On Others
+
+**Status:** Retained
+
+| Value | Form |
+| ---: | --- |
+| +¼ | Usable By Other |
+| +½ | Usable Simultaneously |
+| +1 | Usable As Attack |
+
+**Usable By Other** transfers control of the Power to one willing recipient. **Usable Simultaneously** lets the user and one willing recipient use it at the same time. **Usable As Attack** imposes the Power on an unwilling target with an Attack Roll and any defined defense. Each additional +¼ doubles the number of recipients; each additional +¼ doubles the permitted recipient mass when mass matters. Range, Line Of Sight, duration, Framework allocation, Charges, and ending conditions apply to every granted use as specified when purchased.
+
+## Variable Advantage
+
+**Status:** Retained  
+**Value:** Twice the maximum value of Advantages that may be selected; reduce by ¼ for a limited group, to a minimum of +½
+
+Choose the available Advantage or combination whenever the Power is activated. The chosen total cannot exceed the purchased allowance. The user must satisfy every requirement of the selected Advantages, and cannot select a modifier the GM has prohibited for the Power.
+
+## Variable Special Effects
+
+**Status:** Retained  
+**Value:** +¼ for a limited group; +½ for any special effect
+
+The character chooses the Power's special effect whenever it is activated. This changes reasonable interactions and descriptors but not the Power's purchased mechanics, Damage Classes, defenses, or category.
+
 ## Endurance
 
 END is eliminated. Powers that would ordinarily cost END cost none. Movement and maintaining Constant Powers do not cost END.
@@ -1483,9 +1840,266 @@ Pushing is not abolished; it costs Stamina instead of END. See [[../02 - Chapter
 
 ## Charges
 
-Charges remain available, but the number of Charges provided at each Advantage or Limitation value is doubled. For example, the standard 13-16 Charges at +0 becomes 26-32 Charges at +0.
+Charges limit the number of times a Power can be used before its supply must recover, reload, recharge, or be replaced. Unless specified otherwise, all Charges recover after one day outside immediate danger. Using a Charge requires the Power's normal Action.
+
+Phasmonic doubles the number of Charges at every value:
+
+| Number Of Uses | Standard | Boostable | Recoverable |
+| ---: | ---: | ---: | ---: |
+| 2 | -2 | — | -1¼ |
+| 4 | -1½ | -1¼ | -1 |
+| 6 | -1¼ | -1 | -¾ |
+| 8 | -1 | -¾ | -½ |
+| 10-12 | -¾ | -½ | -¼ |
+| 14-16 | -½ | -¼ | -0 |
+| 18-24 | -¼ | -0 | +¼ |
+| 26-32 | -0 | +¼ | +½ |
+| 34-64 | +¼ | +½ | +¾ |
+| 66-128 | +½ | +¾ | +1 |
+| 130-250 | +¾ | +1 | +1¼ |
+| 252-500 | +1 | +1¼ | +1½ |
+| 502-1,000 | +1 maximum | +1½ | +1¾ |
+
+Standard Charges cannot exceed a +1 Advantage. Boostable and Recoverable Charges may exceed it. A **Boostable Charge** may spend additional Charges to add +1 DC per additional Charge, to a maximum of +4 DC per use; the first boosted use gives the Power a 15- Burnout Roll, reduced by 1 after each later boosted use. A **Recoverable Charge** represents an item such as a thrown knife or arrow that can ordinarily be retrieved after combat; shift two rows down the table.
+
+Charges may be divided into **Clips**. Moving one row down the table doubles the number of Clips; changing Clips takes a Full Phase, or a Half Phase with a successful Fast Draw Roll. Increased reloading time adds -¼ for two Full Phases, -½ for one Turn, -¾ for one minute, -1 for five minutes, and another -¼ per later Time Chart step.
+
+A **Continuing Charge** lasts beyond the Phase in which it is activated. Move one row down the Charges table for an Extra Phase, two for a Turn, three for a minute, four for five minutes, and one additional row per later Time Chart step. A continuing attack applies immediately and then at the beginning of each of the user's regular Phases. It remains active while the user is Stunned or unconscious. It must have a common ending condition.
+
+A **Fuel Charge** is a Continuing Charge whose remaining duration can be conserved by turning the Power off. Move one additional row down the table. Fuel is appropriate for Movement, Life Support, vehicles, and similar continuing equipment, not ordinarily for Attack Powers.
+
+For every Time Chart step beyond one day before Charges recover, add -½, to a maximum total Charges value of -1¾. **Restricted Recovery** adds -¼ or more when replenishment requires a dangerous, costly, or rare act. **Never Recovers** adds -2 and cannot combine with Increased Recovery Time. Requiring several Charges per use gives -¼ for 2, -½ for 3-7, -¾ for 8-12, and -1 for 13-17; add another -¼ per comparable increase.
 
 Fuel Charges remain Charges and use this doubled scale. Any rule that converts Fuel Charges to END, or otherwise couples them to END, is ignored.
+
+# Power Limitations
+
+## Activation Roll
+
+**Status:** Retained
+
+Roll whenever the Power is activated. Failure wastes the Action but does not activate the Power. A **Burnout** Power works on a failed roll and then becomes unusable until repaired or recovered. A **Jammed** Power fails and remains unusable until the character succeeds with the same roll as a Full Phase Action.
+
+| Roll | Activation | Burnout | Jammed |
+| ---: | ---: | ---: | ---: |
+| 8- | -2 | -1½ | -2½ |
+| 9- | -1½ | -1¼ | -2 |
+| 10- | -1¼ | -1 | -1¾ |
+| 11- | -1 | -¾ | -1½ |
+| 12- or 13- | -¾ | -½ | -1¼ |
+| 14- | -½ | -¼ | -1 |
+| 15- | -¼ | -0 | -¾ |
+
+An Activation Roll may apply once when turned on, once per use, once per Phase for a Constant Power, or only under defined circumstances. A less restrictive application reduces the Limitation value by at least ¼.
+
+## Always On
+
+**Status:** Revised  
+**Value:** -½ Limitation
+
+The Power cannot be turned off and must be Persistent. It must cause a genuine recurring problem; an always-beneficial effect receives no Limitation. The character cannot voluntarily reduce its strength or omit its Advantages.
+
+## Concentration
+
+**Status:** Retained  
+**Value:** -¼ for half DCV; -½ for DCV 0; additional -¼ for complete unawareness; double the value when concentration is required throughout a Constant Power
+
+While concentrating, the character cannot take another Action, use another Concentration Power, or move more than 1 inch. A Targeting PER Roll at -3 may notice other events unless complete unawareness was purchased. Damage, Stunning, unconsciousness, an Abort, or another substantial interruption ends concentration.
+
+## Instant
+
+**Status:** Retained  
+**Value:** -½ Limitation
+
+Instant applies to a Constant or Persistent Power that functions only for the moment it is activated. It receives value only when losing the continuing duration materially restricts the Power.
+
+## Nonpersistent
+
+**Status:** Revised  
+**Value:** -¼ Limitation
+
+A Persistent Power with Nonpersistent turns off at the end of the Segment in which the character becomes Stunned or unconscious. It must be reactivated normally after the character can act.
+
+## Extra Time
+
+**Status:** Revised
+
+| Value | Required Time |
+| ---: | --- |
+| -¼ | Delayed Phase |
+| -½ | Extra Segment or Full Phase |
+| -¾ | Extra Phase |
+| -1¼ | One Turn |
+| -1½ | One minute |
+| -2 | Five minutes |
+| -2½ | Twenty minutes |
+| -3 | One hour |
+| -3½ | Six hours |
+| -4 | One day |
+| Each later Time Chart step | Additional -½ |
+
+Choose targets and other use conditions when activation begins. Movement, an Attack Action, Stunning, unconsciousness, losing a required Focus, or another substantial interruption spoils the attempt. Halve the value if Extra Time applies only when the Power is first activated or if the character may take unrelated Actions during the delay.
+
+## Focus
+
+**Status:** Revised
+
+| Value | Focus Type |
+| ---: | --- |
+| -¼ | Inobvious Inaccessible Focus (IIF) |
+| -½ | Inobvious Accessible Focus (IAF) |
+| -½ | Obvious Inaccessible Focus (OIF) |
+| -1 | Obvious Accessible Focus (OAF) |
+
+An **Obvious** Focus is recognizable as the Power's source when used. An **Inobvious** Focus appears ordinary or its connection to the Power is difficult to recognize. An **Accessible** Focus can be taken with a Grab or Disarm; an **Inaccessible** Focus ordinarily requires time, helplessness, or specialized effort to remove.
+
+A Focus is a physical object with Defense and Durability under Chapter Four. Define whether it is personal, universal, mobile, immobile, expendable, or difficult to replace. Expendability or unusual immobility may add -¼ to -1 or more according to how often the restriction matters. A replacement that is cheap, automatic, or immediately available reduces the value. Powers bought through a lost, broken, or unavailable Focus cannot be used.
+
+## Gestures
+
+**Status:** Retained  
+**Value:** -¼; additional -¼ when both hands are required; double when required throughout a Constant Power
+
+The character must make obvious, deliberate movements throughout activation. Restraint, Entangle, loss of the required limbs, or inability to move prevents use. Gestures must be perceptible to an observer familiar with the ability.
+
+## Gradual Effect
+
+**Status:** Revised
+
+Gradual Effect divides the Power's total dice or effect into approximately equal portions delivered across the chosen interval. Make the Attack Roll once when the effect begins. Apply defenses separately to each damaging portion; the portions remain one use for maximum-effect rules.
+
+| Value | Total Delivery Time |
+| ---: | --- |
+| -¼ | One Turn |
+| -½ | One minute |
+| -¾ | Five minutes |
+| -1 | Twenty minutes |
+| -1¼ | One hour |
+| -1½ | Six hours |
+| -1¾ | One day |
+| -2 | One week |
+| -2¼ | One month |
+| Each later Time Chart step | Additional -¼ |
+
+## Incantations
+
+**Status:** Retained  
+**Value:** -¼; double when required throughout a Constant Power
+
+The character must speak, sing, chant, or otherwise produce an audible and recognizable sound. Silence, inability to vocalize, or effective restraint prevents use. Ordinary background noise does not prevent an Incantation unless no required participant can produce or hear it.
+
+## Independent
+
+**Status:** Retained  
+**Value:** -2 Limitation
+
+The Character Points invested in the Power are attached to an object, place, creature, or other external thing and can be permanently lost if it is destroyed, transferred, or taken. The GM must approve Independent and should use it only when permanent loss is a genuine campaign possibility.
+
+## Limited Power
+
+**Status:** Retained
+
+Limited Power covers a restriction not represented more accurately elsewhere. Define exactly when or how the Power is restricted.
+
+| Value | Approximate Loss Of Usefulness |
+| ---: | --- |
+| -0 | Less than one-quarter |
+| -¼ | About one-quarter |
+| -½ | About one-third |
+| -1 | About one-half |
+| -1½ | About two-thirds |
+| -2 | Almost all |
+
+Frequency alone is not enough: consider severity, available workarounds, preparation, and whether the condition is under the character's control.
+
+## Linked
+
+**Status:** Retained  
+**Value:** -½ when a lesser Power requires a greater Power; -¼ when a greater Power requires a lesser Power
+
+The Linked Power can be used only when the designated Power is used or remains active. Both must operate on compatible targets, ranges, and timing. A Linked Power is normally used in proportion to the designated Power; removing proportionality reduces the Limitation by ¼. A Greater Power that can be used independently receives no value merely because another effect often accompanies it.
+
+## Lockout
+
+**Status:** Retained  
+**Value:** -½ Limitation
+
+Using the Power makes one or more other comparably useful Powers unavailable, and using any of them makes this Power unavailable. Define the locked group and when access returns. Framework allocation alone does not qualify for Lockout.
+
+## No Conscious Control
+
+**Status:** Retained  
+**Value:** -2 when the GM controls activation and effect; -1 when the character activates it but cannot control the result
+
+The GM determines when an uncontrolled Power activates, what it targets, or how it behaves, according to the form purchased. A Power that reliably helps the character despite nominal lack of control receives a smaller value or none.
+
+## Only In Heroic Identity
+
+**Status:** Retained  
+**Value:** -¼ Limitation
+
+The Power works only in one identity or form, and changing into that identity requires at least a Full Phase plus an observable or meaningfully inconvenient process. If the character can change instantly and without risk, the restriction is worth no Limitation.
+
+## Physical Manifestation
+
+**Status:** Revised  
+**Value:** -¼ Limitation
+
+The Power creates or depends on a physical manifestation that opponents can perceive and attack. Define its location, Defense, and Durability when purchased. Damaging or restraining the manifestation can weaken or end the Power as specified. The manifestation cannot be a second way to attack the character unless that additional vulnerability is included in the construction.
+
+## Requires A Skill Roll
+
+**Status:** Revised  
+**Value:** -½ for one Skill Roll; -¾ for two independent required rolls
+
+Choose an appropriate 3/2 Characteristic-based Skill when the Power is purchased. Using the Power requires that roll at -1 per 10 Active Points. Failure wastes the Action and any expendable Charge but does not activate the Power. The Skill cannot be a free Characteristic Roll unless the Limitation is reduced by at least ¼. Additional restrictions on retries, failure, or time may alter the value with GM approval.
+
+## Requires Multiple Users
+
+**Status:** Retained
+
+| Value | Required Users | Penalty For Fewer Users |
+| ---: | ---: | ---: |
+| -¼ | 2 | -3 |
+| -½ | 3-4 | -6 |
+| -¾ | 5-8 | -9 |
+| -1 | 9-16 | Cannot operate alone |
+| Each doubling | Additional -¼ | As determined by the GM |
+
+Every required participant must spend the Power's activation Action, remain able to cooperate, and satisfy any Gestures, Incantations, Focus, or Skill requirements assigned to them.
+
+## Restrainable
+
+**Status:** Retained  
+**Value:** -½ when Grabs and Entangles restrain it; -¼ when only a narrower defined restraint applies
+
+The Power depends on freely moving particular limbs, wings, appendages, or mechanisms. A restraint that actually prevents the required movement prevents the Power. Restrainable is not appropriate when ordinary injury, Stunning, or loss of a Focus already accounts for the restriction.
+
+## Side Effects
+
+**Status:** Revised
+
+| Value | Side Effect Strength |
+| ---: | --- |
+| -¼ | 15 Active Points or one-quarter of the Power's Active Points, whichever is greater |
+| -½ | 30 Active Points or half of the Power's Active Points, whichever is greater |
+| -1 | 60 Active Points or the Power's full Active Points, whichever is greater |
+
+Define the Side Effect when the Power is purchased. It ordinarily occurs when activation fails; reduce the value by ¼ if it occurs only on an 18. If it always occurs when the Power is used, double the value. A Side Effect may inflict Normal or Killing Damage, Drain a Phasmonic Characteristic, cause a Transform, activate another Power, or create a comparably serious consequence. Apply normal defenses unless **No Defense Applies** adds another -¼.
+
+## Variable Limitations
+
+**Status:** Retained  
+**Value:** Twice the maximum total of Limitations selected for each use
+
+Choose a permitted Limitation or combination whenever the Power is activated. The chosen total must equal the required amount and must genuinely restrict that use. Reduce the value by ¼ if the choices come from a narrowly limited group, but never below -½.
+
+## Visible
+
+**Status:** Retained  
+**Value:** -¼ Limitation
+
+A Power that would normally be imperceptible has an obvious sensory effect while active. Define the Sense Group. Visible receives no value when the Power or its ordinary consequences were already perceptible.
 
 ## Power Frameworks
 

@@ -1,13 +1,13 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-09-02
+modified: 2026-09-03
 ---
 
 # Introduction
 
 THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for the fifth edition of the world's greatest superhero roleplaying game.
 
-It reduces bookkeeping while preserving point construction, tactical choice, and compatibility with standard source material. This is a conversion rather than a complete standalone game: use the active Phasmonic chapters first, then use Appendix 1 wherever the conversion does not replace a rule.
+It reduces bookkeeping while preserving point construction, tactical choice, and compatibility with standard source material. The active Phasmonic chapters reproduce the rules needed for ordinary play. Appendix 1 preserves the unchanged source-system text for reference, comparison, and the optional advice that has not been made into separate Phasmonic chapters.
 
 ## How To Use This Conversion
 
@@ -15,10 +15,10 @@ It reduces bookkeeping while preserving point construction, tactical choice, and
 2. Use Chapter Two for action order, movement, combat, damage, recovery, and death.
 3. Use Chapter Three for every Power and Power Modifier. Its catalog identifies retained, revised, folded, removed, and new Powers.
 4. Use Chapter Four for equipment, hazards, objects, computers, vehicles, bases, automatons, animals, and ordinary NPCs.
-5. Use Chapter Seven when creating new rules or importing material that the active chapters do not address.
-6. Consult Appendix 1 only after applying the conversion rules below. Appendix 1 is preserved unchanged as the source-system reference.
+5. Use Chapter Five when creating new rules or importing additional source material.
+6. Consult Appendix 1 when checking the original source text or using its optional genre and gamemastering advice. It is not required for routine character creation or play.
 
-Chapters Five and Six of Appendix 1 contain genre and gamemastering advice rather than separate Phasmonic mechanical chapters. Their advice remains usable, but any rules, examples, or character writeups in them must be translated through Chapters One through Four. Chapter Seven supplies the design procedure for resolving uncertain cases.
+Chapters Five and Six of Appendix 1 contain genre and gamemastering advice rather than separate Phasmonic mechanical chapters. Their advice remains usable, but any rules, examples, or character writeups in them must be translated through Chapters One through Four. Chapter Five supplies the design procedure for adding or changing rules.
 
 ## Core Conversion Map
 
@@ -47,6 +47,6 @@ Whenever Appendix 1 uses an eliminated element, apply the matching active rule r
 - One Damage Class equals 5 Active Points and ordinarily adds 1d6 to either Normal or Killing Damage.
 - Durability is the structural damage capacity used by objects, walls, vehicles, bases, and Structural Automatons.
 - Capitalized game terms refer to defined rules. Ordinary-language uses are not necessarily game terms.
-- If two active chapters appear to conflict, use the more specific rule. Chapter Seven explains how to document and test any campaign ruling that remains necessary.
+- If two active chapters appear to conflict, use the more specific rule. Chapter Five explains how to document and test any campaign ruling that remains necessary.
 
 The [[../000 - Table Of Contents/000 - Table Of Contents|Table Of Contents]] links to every active rule catalog and description.

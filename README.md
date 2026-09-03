@@ -2,9 +2,9 @@
 
 THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for the fifth edition of the world's greatest superhero roleplaying game.
 
-The conversion reduces bookkeeping while retaining the standard system's point construction, Skills, combat maneuvers, Powers, Advantages, Limitations, and source material wherever a Phasmonic rule does not replace them.
+The conversion reduces bookkeeping while retaining the standard system's point construction, Skills, combat maneuvers, Powers, Advantages, Limitations, and source material. The active chapters reproduce the rules needed for ordinary play; Appendix 1 preserves the unchanged source text for reference.
 
-Active conversion chapters cover character creation, combat and adventuring, Powers, equipment and the environment, and changing the system. The source system's genre and gamemastering chapters remain available in the unchanged Appendix; translate any mechanics or examples in them through the active rules.
+Active conversion chapters cover character creation, combat and adventuring, Powers, equipment and the environment, and changing the system. The source system's genre and gamemastering chapters remain available in the unchanged Appendix as optional advice, not as separate Phasmonic chapters; translate any mechanics or examples in them through the active rules.
 
 # Characteristics
 
@@ -79,3 +79,4 @@ Unliving structures use Defense and Durability. Subtract Defense from an attack'
 - `Phasmonic Conversion/` contains the current conversion rules.
 - `Phasmonic Conversion/000 - Table Of Contents/` contains the complete table of contents, including individual Skills, Talents, combat maneuvers, and Powers.
 - `Phasmonic Conversion/Appendix 1 - Hero System 5e/` contains the unchanged standard reference text. Its original terminology remains intact.
+- `Phasmonic Conversion/Appendix 2 - Phasmonic Character Sheet/` contains a printable, system-specific character record.
