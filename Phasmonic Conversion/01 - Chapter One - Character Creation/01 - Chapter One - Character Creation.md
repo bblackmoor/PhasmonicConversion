@@ -13,7 +13,7 @@ Character Points buy Characteristics, Skills, Perks, Talents, Powers, and equipm
 
 ## Character Types And Point Totals
 
-These values are starting guidelines. The GM may choose any total appropriate to the campaign.
+These values are starting guidelines. The GM may choose any total appropriate to the campaign. Unless the GM establishes a different campaign value, a standard Phasmonic character begins with **175 Base Points** and may receive up to **75 additional Character Points from Disadvantages**, for a maximum starting total of **250 Character Points**.
 
 | Character Type | Base Points | Maximum Disadvantage Points | Maximum From One Disadvantage Type | Total |
 | --- | ---: | ---: | ---: | ---: |
@@ -24,6 +24,7 @@ These values are starting guidelines. The GM may choose any total appropriate to
 | Standard Heroic | 75 | 75 | 25 | 150 |
 | Powerful Heroic | 100 | 100 | 25 | 200 |
 | Very Powerful Heroic | 125 | 125 | 40 | 250 |
+| Standard Phasmonic | 175 | 75 | 25 | 250 |
 | Low-Powered Superheroic | 150 | 100 | 50 | 250 |
 | Standard Superheroic | 200 | 150 | 50 | 350 |
 | High-Powered Superheroic | 300 | 150 | 60 | 450 |
