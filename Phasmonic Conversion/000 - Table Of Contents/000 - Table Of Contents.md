@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-09-03
+modified: 2026-09-04
 ---
 
 # Table Of Contents
@@ -22,13 +22,17 @@ modified: 2026-09-03
     - [[01 - Chapter One - Character Creation#Characteristic Rolls|Characteristic Rolls]]
     - [[01 - Chapter One - Character Creation#Combat Values|Combat Values]]
     - [[01 - Chapter One - Character Creation#Perception Rolls|Perception Rolls]]
+    - [[01 - Chapter One - Character Creation#Ordinary Senses|Ordinary Senses]]
     - [[01 - Chapter One - Character Creation#Defense And Stamina|Defense And Stamina]]
     - [[01 - Chapter One - Character Creation#Mental Defense|Mental Defense]]
     - [[01 - Chapter One - Character Creation#Normal Characteristic Maxima|Normal Characteristic Maxima]]
+    - [[01 - Chapter One - Character Creation#Selling Back Characteristics And Movement|Selling Back Characteristics And Movement]]
+    - [[01 - Chapter One - Character Creation#Strength, Lifting, And Throwing|Strength, Lifting, And Throwing]]
     - [[01 - Chapter One - Character Creation#Permanent And Temporary Changes|Permanent And Temporary Changes]]
       - [[01 - Chapter One - Character Creation#Adjusting Stamina Directly|Adjusting Stamina Directly]]
     - [[01 - Chapter One - Character Creation#Changes|Changes]]
   - [[01 - Chapter One - Character Creation#Skills|Skills]]
+    - [[01 - Chapter One - Character Creation#Baseline Competence And Untrained Use|Baseline Competence And Untrained Use]]
     - [[01 - Chapter One - Character Creation#Skill Rolls And Costs|Skill Rolls And Costs]]
     - [[01 - Chapter One - Character Creation#Opposed And Complementary Skills|Opposed And Complementary Skills]]
     - [[01 - Chapter One - Character Creation#Time And Skill Modifiers|Time And Skill Modifiers]]
@@ -154,6 +158,19 @@ modified: 2026-09-03
     - [[01 - Chapter One - Character Creation#Unluck|Unluck]]
     - [[01 - Chapter One - Character Creation#Vulnerability|Vulnerability]]
   - [[01 - Chapter One - Character Creation#Experience Points|Experience Points]]
+- **[[01a - Sample Characters|Sample Characters]]**
+  - [[01a - Sample Characters#Avalon|Avalon]]
+  - [[01a - Sample Characters#Banshe|Banshe]]
+  - [[01a - Sample Characters#Blueshift|Blueshift]]
+  - [[01a - Sample Characters#Doctor Neutron|Doctor Neutron]]
+  - [[01a - Sample Characters#Doctor Redgrave|Doctor Redgrave]]
+  - [[01a - Sample Characters#Fiera|Fiera]]
+  - [[01a - Sample Characters#Frank Jameson|Frank Jameson]]
+  - [[01a - Sample Characters#Heretic|Heretic]]
+  - [[01a - Sample Characters#The Master|The Master]]
+  - [[01a - Sample Characters#Nightfall|Nightfall]]
+  - [[01a - Sample Characters#Talon|Talon]]
+  - [[01a - Sample Characters#Xerxes Chuan|Xerxes Chuan]]
 - **Chapter Two: Combat And Adventuring**
   - [[02 - Chapter Two - Combat And Adventuring#Combat|Combat]]
     - [[02 - Chapter Two - Combat And Adventuring#Order Of Play|Order Of Play]]
@@ -238,6 +255,7 @@ modified: 2026-09-03
     - [[02 - Chapter Two - Combat And Adventuring#Death And Dying|Death And Dying]]
 - **Chapter Three: Powers**
   - [[03 - Chapter Three - Powers#General Power Rules|General Power Rules]]
+    - [[03 - Chapter Three - Powers#Sensing Powers And Special Effects|Sensing Powers And Special Effects]]
     - [[03 - Chapter Three - Powers#Adjustment Powers And Characteristics|Adjustment Powers And Characteristics]]
     - [[03 - Chapter Three - Powers#Buying Damaging Attacks|Buying Damaging Attacks]]
     - [[03 - Chapter Three - Powers#Mental Power Effect And Breakout Rolls|Mental Power Effect And Breakout Rolls]]
@@ -289,7 +307,7 @@ modified: 2026-09-03
     - [[03 - Chapter Three - Powers#Life Support|Life Support]]
     - [[03 - Chapter Three - Powers#Luck|Luck]]
     - [[03 - Chapter Three - Powers#Mental Defense|Mental Defense]]
-    - [[03 - Chapter Three - Powers#Mental Attack (formerly Ego Attack)|Mental Attack (formerly Ego Attack)]]
+    - [[03 - Chapter Three - Powers#Mental Attack|Mental Attack]]
     - [[03 - Chapter Three - Powers#Mental Illusions|Mental Illusions]]
     - [[03 - Chapter Three - Powers#Mind Control|Mind Control]]
     - [[03 - Chapter Three - Powers#Mind Link|Mind Link]]
@@ -438,6 +456,8 @@ modified: 2026-09-03
     - [[04 - Chapter Four - Equipment And Environment#Programs, Skills, And Actions|Programs, Skills, And Actions]]
     - [[04 - Chapter Four - Equipment And Environment#Artificial Intelligence|Artificial Intelligence]]
     - [[04 - Chapter Four - Equipment And Environment#ECSP-7000 Shipboard Computer|ECSP-7000 Shipboard Computer]]
+  - [[04 - Chapter Four - Equipment And Environment#Mounted Movement And Combat|Mounted Movement And Combat]]
+    - [[04 - Chapter Four - Equipment And Environment#Movement Skill Levels|Movement Skill Levels]]
   - [[04 - Chapter Four - Equipment And Environment#Vehicles And Bases|Vehicles And Bases]]
     - [[04 - Chapter Four - Equipment And Environment#Vehicle Characteristics|Vehicle Characteristics]]
     - [[04 - Chapter Four - Equipment And Environment#Vehicle Combat|Vehicle Combat]]

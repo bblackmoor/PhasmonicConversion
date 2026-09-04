@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-09-03
+modified: 2026-09-04
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -296,7 +296,7 @@ If the campaign uses the optional Multiple Attackers rule, a successfully Coordi
 
 ## Encumbrance
 
-Compare carried mass with the character's maximum lifting capacity. Apply the listed penalty to DCV and Dexterity Rolls and subtract the movement shown from each applicable movement rate, to a minimum of 0". Encumbrance has no END or automatic Stamina cost.
+Compare carried mass with the character's maximum lifting capacity. Apply the listed penalty to DCV and Dexterity Rolls and subtract the movement shown from each applicable movement rate, to a minimum of 0". Encumbrance has no automatic Stamina cost.
 
 | Load As Percentage Of Maximum Lift | DCV And Dexterity Roll | Movement |
 | ---: | ---: | ---: |
@@ -403,7 +403,10 @@ The Phase column gives the Action required. The dagger (†) means the maneuver 
 | Suppression Fire | Half | -2 | +0 | Autofire attacks a defined line when crossed |
 | Sweep | Full | -2 per attack after first | Half | Repeat a hand-to-hand attack |
 
-Hipshot and Hurry are discarded because action order is side-based rather than Dexterity-count initiative. Pulling A Punch is discarded because it depends on separate injury and stunning damage tracks. A character may voluntarily use less Strength or fewer damage dice when the attack's special effect permits; Club Weapon converts a suitable Killing weapon to Normal Damage.
+A character may voluntarily use less Strength or fewer damage dice when the attack's special effect permits; Club Weapon converts a suitable Killing weapon to Normal Damage.
+
+> [!conversion]- Source-System Note
+> Hipshot and Hurry are discarded because action order is side-based rather than Dexterity-count initiative. Pulling A Punch is discarded because it depends on separate injury and stunning damage tracks.
 
 ## Standard Maneuver Descriptions
 
@@ -497,7 +500,10 @@ An Action with **Delayed Phase** takes effect after all ordinary Actions in the 
 
 An Action requiring an **Extra Segment** begins on the character's Phase and takes effect after all ordinary Actions in the following Segment. An Action requiring an **Extra Phase** uses the character's current Phase and their Phase in the following Segment, and takes effect when that second Phase occurs. Longer periods of Extra Time use their stated durations normally.
 
-For Extra Time and other timing rules, one Turn means six complete Segments. A standard system reference to Post-Segment 12 as a timing point means the end of the Turn.
+For Extra Time and other timing rules, one Turn means six complete Segments.
+
+> [!conversion]- Source-System Note
+> A standard system reference to Post-Segment 12 as a timing point means the end of the Turn.
 
 A character must choose the target and other use conditions when beginning a delayed or Extra-Time Action. If the target moves so the Action is no longer valid, or the character is Stunned, unconscious, or otherwise interrupted before it takes effect, the Action fails. Aborting before it takes effect also cancels it.
 
@@ -581,7 +587,10 @@ Normal and Killing Damage are rolled in exactly the same way and are reduced by 
 
 For an ordinary damaging attack, 5 Active Points equals one **Damage Class (DC)** and buys 1d6. Normal and Killing Damage use the same progression.
 
-Damage Class is also Phasmonic's replacement for BODY when a standard rule uses BODY rolled as a measure of an attack's force, penetration, or structural effect. Use the attack or effect's DC instead; do not roll or count BODY. A DC used this way is a fixed magnitude, not Stamina damage, and is not reduced merely because the damage roll is low. BODY listed as an object's capacity becomes Durability instead.
+A DC used for force, penetration, or structural effect is a fixed magnitude, not Stamina damage, and is not reduced merely because the damage roll is low.
+
+> [!conversion]- Source-System Note
+> Damage Class replaces BODY when a standard rule uses BODY rolled as a measure of an attack's force, penetration, or structural effect. Use the attack or effect's DC instead; do not roll or count BODY. BODY listed as an object's capacity becomes Durability.
 
 - Each full 5 Strength provides 1 DC of unarmed damage and adds 1d6 to a Hand-to-Hand Attack or other hand-to-hand attack that permits Strength to add damage. Leftover Strength does not add damage.
 - A Martial Maneuver adds its listed DCs, including applicable Extra Damage Classes, directly: +1 DC adds +1d6, regardless of whether the attack does Normal or Killing Damage.
@@ -660,11 +669,15 @@ A character may spend a Half Phase, or Abort, to resist force from one declared 
 
 An attacker directly above a target may declare downward Knockback before attacking. Any positive result Knocks the target Down in their current hex and inflicts ground-impact damage for the rolled distance instead of moving them horizontally.
 
-The separate optional Knockdown rules based on Hit Locations, wounds, or BODY are discarded.
+> [!conversion]- Source-System Note
+> The separate optional Knockdown rules based on Hit Locations, wounds, or BODY are discarded.
 
 ## Grabs, Disarms, And Breaking Free
 
-Whenever the standard system rules call for characters to roll Strength damage and compare BODY, make an opposed Strength Roll instead. Each character rolls 3d6 against their standard Strength Roll. If both succeed, the character who succeeds by the greater amount wins. If only one succeeds, that character wins. If both fail, the situation does not change.
+Use an opposed Strength Roll whenever two characters contest direct physical force. Each character rolls 3d6 against their Strength Roll. If both succeed, the character who succeeds by the greater amount wins. If only one succeeds, that character wins. If both fail, the situation does not change.
+
+> [!conversion]- Source-System Note
+> This opposed Strength Roll replaces rules that roll Strength damage and compare BODY.
 
 Ties favor the attacker when attempting a Disarm. Ties favor the Grabber when a character attempts to escape a Grab.
 
@@ -705,7 +718,10 @@ An Entangle is not an opposed Strength contest. A character breaks an Entangle b
 
 ## Breaking Objects
 
-Objects use **Durability** instead of BODY. Durability is an object's current and maximum structural capacity; it is not Stamina, is not rolled, and does not make Recovery or Characteristic Rolls. When using a standard system object, wall, vehicle, or equipment table, read its listed BODY as maximum Durability without changing the number.
+**Durability** is an object's current and maximum structural capacity; it is not Stamina, is not rolled, and does not make Recovery or Characteristic Rolls.
+
+> [!conversion]- Source-System Note
+> Durability replaces an object's BODY. When using a standard system object, wall, vehicle, or equipment table, read its listed BODY as maximum Durability without changing the number.
 
 To damage an object, subtract its Defense from the attack's DC. Subtract any remainder from the object's Durability. Normal and Killing Damage affect objects in the same way unless the special effect clearly makes an attack more or less effective.
 

@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-09-03
+modified: 2026-09-04
 ---
 
 # CHAPTER THREE: POWERS
@@ -9,12 +9,9 @@ This chapter defines the Powers available in Phasmonic. Each catalog entry gives
 
 # General Power Rules
 
-- Powers do not cost END to activate or maintain.
+- Powers activate and remain active without spending a resource unless their own rules say otherwise.
 - Point costs are base costs before Advantages and Limitations.
 - Powers may affect only the seven Phasmonic Characteristics: Strength, Dexterity, Toughness, Mind, Presence, Defense, and Stamina.
-- References to PD, ED, resistant PD, or resistant ED become **Defense**.
-- References to INT or EGO become **Mind** when they describe intellect, will, Mental Combat Value, or resistance to Mental Powers.
-- References to BODY rolled as a measure of an attack or effect use its **Damage Class** as defined in Chapter Two. The dice are not rolled or interpreted a second time.
 - Constant attacks use the timing and maintenance rules in [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Constant Attacks|Constant Attacks]].
 - Activating an Attack Power is an Attack Action and ends the character's Phase after any permitted Half Phase Action. Unless an entry says otherwise, the character makes an Attack Roll against the listed target value.
 - A Power with a range of **5 inches × Active Points** uses the normal Range Modifier. Self and No Range Powers do not.
@@ -22,11 +19,29 @@ This chapter defines the Powers available in Phasmonic. Each catalog entry gives
 - A Power may be used at any strength up to its purchased level unless it has a rule or Limitation requiring full strength. Advantages and Adders purchased for a Power apply whenever it is used.
 - A Power's special effect describes what it is in the fiction. Special effects determine reasonable interactions, but do not add abilities, defenses, or exemptions that were not purchased.
 
+> [!conversion]- Source-System Note
+> - References to PD, ED, resistant PD, or resistant ED become **Defense**.
+> - References to INT or EGO become **Mind** when they describe intellect, will, Mental Combat Value, or resistance to Mental Powers.
+> - References to BODY rolled as a measure of an attack or effect use its **Damage Class** as defined in Chapter Two. The dice are not rolled or interpreted a second time.
+> - END costs to activate or maintain Powers are removed.
+
+## Sensing Powers And Special Effects
+
+Unless a rule or Power Modifier says otherwise, an observer can perceive a Power's source and immediate effect through any ordinary Sense Groups that its special effect would reasonably stimulate. Most visible physical Powers can be perceived by Sight plus two other appropriate Groups, commonly Hearing and Touch. A ranged attack normally reveals its source, its path when the special effect has one, and its effect on the target. Bullets and similarly fast projectiles need not be individually visible for the weapon's discharge and impact to be perceivable.
+
+Mental Powers are normally perceivable only through Mental Awareness, though the target recognizes that a Mental Power was attempted unless its rules say otherwise. Sensory Powers are perceived through the Sense they create or alter. Movement Powers reveal whatever sights, sounds, traces, or disturbances their special effect produces. Persistent defensive and Physical Alteration Powers may be imperceptible when their special effect gives an observer nothing to sense; their consequences remain observable.
+
+Define a Power's normal sensory signature when it is purchased. **Invisible Power Effects** conceals part or all of that signature. **Visible** gives a normally imperceptible Power a signature perceivable by three Sense Groups. Neither Modifier conceals ordinary Actions, equipment, environmental consequences, or the target's reaction unless its purchased scope reasonably includes them.
+
 ## Adjustment Powers And Characteristics
 
 Permanent and temporary changes to Toughness, Mind, and Stamina use the rules in [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Permanent And Temporary Changes|Permanent And Temporary Changes]]. In particular, temporary changes to Toughness do not alter Defense or maximum Stamina, and temporary changes to Mind do not alter Mental Defense.
 
 Adjustment Powers have half effect on Defense Powers and related defensive abilities, including Defense, Damage Reduction, Flash Defense, Mental Defense, Power Defense, Force Wall, and defensive Knockback Resistance. After applying Power Defense, halve the Character Points added, removed, or suppressed, round in the target's favor, and then convert them through the ability's normal cost. A Power's maximum Adjustment effect is measured before this halving; its return or fade rate is not halved.
+
+**Variable Effect** allows an Adjustment Power to change or broaden what it affects within one related special effect. Affecting any one eligible ability at a time is a +¼ Advantage; any two simultaneously is +½; any four simultaneously is +1; all eligible abilities simultaneously is +2. Choose the affected ability or abilities with each use. Each receives the Power's full rolled effect and maximum unless the GM requires the total to be divided for balance.
+
+**Expanded Effect** uses the same +¼, +½, +1, and +2 progression for Dispel: respectively any one, two, four, or all Powers of one defined special effect. Without Expanded Effect, Dispel affects only the single Power named when purchased.
 
 ## Buying Damaging Attacks
 
@@ -41,7 +56,8 @@ Damaging Powers use one of two basic forms:
 - **Energy Blast** has Range and does not add the character's Strength damage.
 - **Hand-to-Hand Attack** has No Range and adds the character's Strength damage. The lack of Range and the addition of Strength damage balance each other, so neither applies a Power Modifier.
 
-Any standard system reference to **HKA** becomes Hand-to-Hand Attack bought as Killing Damage. Any reference to **RKA** becomes Energy Blast bought as Killing Damage.
+> [!conversion]- Source-System Note
+> A standard HKA becomes Hand-to-Hand Attack bought as Killing Damage. A standard RKA becomes Energy Blast bought as Killing Damage.
 
 ## Mental Power Effect And Breakout Rolls
 
@@ -49,93 +65,92 @@ Mental Attacks use an MCV Attack Roll and require Line Of Sight unless the Power
 
 Mental Illusions, Mind Control, Mind Scan, and Telepathy may continue after the Instant attack establishes them. On the target's first Phase after the effect is established, the target makes a **Breakout Roll** as a Zero Phase Action before suffering the effect. The Breakout Roll is the target's Mind Roll, with -1 for every full 5 points by which the attack exceeded the minimum required effect. Success ends the Mental Power. After the first attempt, the target rolls again after each step on the Time Chart, with a cumulative +1: after 1 Turn, 1 Minute, 5 Minutes, and so on. A changed circumstance that contradicts an illusion or makes a command harder may grant an immediate additional roll or a bonus at the GM's discretion.
 
-Because Phasmonic has no END, an attacker cannot spend END to prevent the progressive Breakout bonus. A specific Advantage or Constant construction may prevent deterioration if the GM approves it. Stunned or unconscious attackers do not automatically end an already established Instant Mental Power.
+A specific Advantage or Constant construction may prevent deterioration if the GM approves it. Stunned or unconscious attackers do not automatically end an already established Instant Mental Power.
+
+> [!conversion]- Source-System Note
+> Because Phasmonic has no END, an attacker cannot spend END to prevent the progressive Breakout bonus.
 
 ## Conversion Status
 
-- **Retained:** Keeps its source-system cost and core function; its Phasmonic rules appear in the entry.
-- **Revised:** Has a defined Phasmonic change.
-- **Folded:** Replaced by another Power or Characteristic.
-- **Folded into Defense:** No longer exists as a separate Power.
-- **Removed:** Not available in Phasmonic.
-- **New:** Added by Phasmonic.
+> [!conversion]- Source-System Note
+> - **Retained:** Keeps its source-system cost and core function; its Phasmonic rules appear in the entry.
+> - **Revised:** Has a defined Phasmonic change.
+> - **Folded:** Replaced by another Power or Characteristic.
+> - **Folded into Defense:** No longer exists as a separate Power.
+> - **Removed:** Not available in Phasmonic.
+> - **New:** Added by Phasmonic.
 
 # Power Summary
 
-| Power | Status | Type | Base cost |
-| --- | --- | --- | --- |
-| Absorption | Revised | Adjustment | 5 Character Points per 1d6 |
-| Aid | Revised | Adjustment | 10 Character Points per 1d6 |
-| Armor | Folded into Defense | Defense | Buy Defense at 2 Character Points per +1 |
-| Change Environment | Retained | Standard | 5 Character Points for 1-inch radius; double area for +5 Points |
-| Characteristics | Revised | Standard | Phasmonic Characteristic cost |
-| Clairsentience | Retained | Sensory | 20 Character Points for one Sense Group; +10 per additional Group |
-| Clinging | Retained | Standard | 10 Character Points at normal Strength; +3 Clinging Strength per +1 Point |
-| Damage Reduction | Revised | Defense | 15/30/60 Character Points for 25%/50%/75% |
-| Damage Resistance | Removed | — | — |
-| Defense | New | Defense | 2 Character Points per +1 Defense |
-| Darkness | Retained | Attack/Sense-Affecting | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-inch radius |
-| Density Increase | Revised | Physical Alteration | 5 Character Points per level |
-| Desolidification | Retained | Physical Alteration | 40 Character Points |
-| Dispel | Retained | Attack | 3 Character Points per 1d6 |
-| Drain | Revised | Adjustment/Attack | 10 Character Points per 1d6 |
-| Duplication | Retained | Physical Alteration | 1 Point per 5 Points in Duplicate; double number for +5 Points |
-| Endurance Reserve | Removed | — | — |
-| Energy Blast | Revised | Attack | 5 Character Points per 1d6 |
-| Enhanced Senses | Retained | Sensory | See Enhanced Senses tables |
-| Entangle | Revised | Attack | 10 Points per 1d6; each die gives 1 Durability and 1 Defense |
-| Extra-Dimensional Movement | Retained | Movement | 20 Character Points for one fixed location in one dimension |
-| Extra Limbs | Retained | Physical Alteration | 5 Character Points for any number |
-| Faster-Than-Light (FTL) Travel | Retained | Movement | 10 Character Points at light speed; +2 per velocity doubling |
-| Find Weakness | Revised | Sensory | 10 Points for 11- with one attack; +10 per broader attack group; +5 per +1 roll |
-| Flash | Revised | Attack/Sense-Affecting | 5 Points per 1d6 Targeting Group; 3 Points per 1d6 Nontargeting Group |
-| Flash Defense | Retained | Defense | 1 Character Point per +1 for one Sense Group |
-| Flight | Retained | Movement | 2 Character Points per 1 inch |
-| Force Field | Folded into Defense | Defense | Buy Defense at 2 Character Points per +1 |
-| Force Wall | Revised | Defense | 5 Points per +1 Defense or +2 unusual Defense; +2 per extra inch |
-| Gliding | Retained | Movement | 1 Character Point per 1 inch |
-| Growth | Revised | Size/Physical Alteration | 5 Character Points per level; see Growth table |
-| Hand-to-Hand Attack (HA) | Revised | Attack | 5 Character Points per 1d6 |
-| Healing | Revised | Adjustment | 10 Character Points per 1d6 |
-| Images | Retained | Attack/Sense-Affecting | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-inch radius |
-| Invisibility | Retained | Sense-Affecting | 20 Points per Targeting Group or 10 per Nontargeting Group |
-| Killing Attack | Folded into Energy Blast or Hand-to-Hand Attack | Attack | Buy Energy Blast or Hand-to-Hand Attack as Killing Damage |
-| Knockback Resistance | Retained | Defense | 2 Character Points per -1 inch of Knockback |
-| Lack Of Weakness | Retained | Defense | 1 Character Point per +1 |
-| Leaping | Retained | Movement | 1 Character Point per +1 inch |
-| Life Support | Retained | Standard | See Life Support tables |
-| Luck | Retained | Special | 5 Character Points per 1d6 |
-| Mental Defense | Revised | Defense | 1 Character Point per +1 |
-| Mental Attack (formerly Ego Attack) | Revised | Mental/Attack | 10 Character Points per 1d6 |
-| Mental Illusions | Revised | Mental/Attack | 5 Character Points per 1d6 |
-| Mind Control | Revised | Mental/Attack | 5 Character Points per 1d6 |
-| Mind Link | Revised | Mental | 5 Character Points for one specified mind |
-| Mind Scan | Revised | Mental/Sensory | 5 Character Points per 1d6 |
-| Missile Deflection & Reflection | Retained | Defense | 5-20 Points for Deflection; +20 or +30 for Reflection |
-| Multiform | Revised | Physical Alteration | 1 Point per 5 Points in largest form; double forms for +5 Points |
-| Power Defense | Retained | Defense | 1 Character Point per +1 |
-| Running | Retained | Movement | 2 Character Points per +1 inch |
-| Shape Shift | Retained | Physical Alteration | 10 Points per Targeting Group or 5 per Nontargeting Group and one shape |
-| Shrinking | Retained | Size/Physical Alteration | 10 Character Points per level |
-| Skills | Retained | Special | Skill's normal Character Point cost |
-| Stretching | Retained | Physical Alteration | 5 Character Points per 1 inch |
-| Summon | Revised | Standard | 1 Point per 5 Points in being; double number for +5 Points |
-| Succor | Removed | — | — |
-| Suppress | Revised | Adjustment/Attack | 5 Character Points per 1d6 |
-| Swimming | Retained | Movement | 1 Character Point per 1 inch |
-| Swinging | Retained | Movement | 1 Character Point per 1 inch |
-| Telekinesis | Retained | Attack | 3 Character Points per 2 Telekinetic Strength |
-| Telepathy | Revised | Mental | 5 Character Points per 1d6 |
-| Teleportation | Retained | Movement | 2 Character Points per 1 inch |
-| Transfer | Revised | Adjustment/Attack | 15 Character Points per 1d6 |
-| Transform | Revised | Attack | 5/10/15 Points per 1d6 Cosmetic/Minor/Major |
-| Tunneling | Retained | Movement | 5 Points per 1 inch through Defense 1; +1 Defense per +3 Points |
+| Power | Type | Base cost |
+| --- | --- | --- |
+| Absorption | Adjustment | 5 Character Points per 1d6 |
+| Aid | Adjustment | 10 Character Points per 1d6 |
+| Change Environment | Standard | 5 Character Points for 1-inch radius; double area for +5 Points |
+| Characteristics | Standard | Phasmonic Characteristic cost |
+| Clairsentience | Sensory | 20 Character Points for one Sense Group; +10 per additional Group |
+| Clinging | Standard | 10 Character Points at normal Strength; +3 Clinging Strength per +1 Point |
+| Damage Reduction | Defense | 15/30/60 Character Points for 25%/50%/75% |
+| Defense | Defense | 2 Character Points per +1 Defense |
+| Darkness | Attack/Sense-Affecting | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-inch radius |
+| Density Increase | Physical Alteration | 5 Character Points per level |
+| Desolidification | Physical Alteration | 40 Character Points |
+| Dispel | Attack | 3 Character Points per 1d6 |
+| Drain | Adjustment/Attack | 10 Character Points per 1d6 |
+| Duplication | Physical Alteration | 1 Point per 5 Points in Duplicate; double number for +5 Points |
+| Energy Blast | Attack | 5 Character Points per 1d6 |
+| Enhanced Senses | Sensory | See Enhanced Senses tables |
+| Entangle | Attack | 10 Points per 1d6; each die gives 1 Durability and 1 Defense |
+| Extra-Dimensional Movement | Movement | 20 Character Points for one fixed location in one dimension |
+| Extra Limbs | Physical Alteration | 5 Character Points for any number |
+| Faster-Than-Light (FTL) Travel | Movement | 10 Character Points at light speed; +2 per velocity doubling |
+| Find Weakness | Sensory | 10 Points for 11- with one attack; +10 per broader attack group; +5 per +1 roll |
+| Flash | Attack/Sense-Affecting | 5 Points per 1d6 Targeting Group; 3 Points per 1d6 Nontargeting Group |
+| Flash Defense | Defense | 1 Character Point per +1 for one Sense Group |
+| Flight | Movement | 2 Character Points per 1 inch |
+| Force Wall | Defense | 5 Points per +1 Defense or +2 unusual Defense; +2 per extra inch |
+| Gliding | Movement | 1 Character Point per 1 inch |
+| Growth | Size/Physical Alteration | 5 Character Points per level; see Growth table |
+| Hand-to-Hand Attack (HA) | Attack | 5 Character Points per 1d6 |
+| Healing | Adjustment | 10 Character Points per 1d6 |
+| Images | Attack/Sense-Affecting | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-inch radius |
+| Invisibility | Sense-Affecting | 20 Points per Targeting Group or 10 per Nontargeting Group |
+| Knockback Resistance | Defense | 2 Character Points per -1 inch of Knockback |
+| Lack Of Weakness | Defense | 1 Character Point per +1 |
+| Leaping | Movement | 1 Character Point per +1 inch |
+| Life Support | Standard | See Life Support tables |
+| Luck | Special | 5 Character Points per 1d6 |
+| Mental Defense | Defense | 1 Character Point per +1 |
+| Mental Attack | Mental/Attack | 10 Character Points per 1d6 |
+| Mental Illusions | Mental/Attack | 5 Character Points per 1d6 |
+| Mind Control | Mental/Attack | 5 Character Points per 1d6 |
+| Mind Link | Mental | 5 Character Points for one specified mind |
+| Mind Scan | Mental/Sensory | 5 Character Points per 1d6 |
+| Missile Deflection & Reflection | Defense | 5-20 Points for Deflection; +20 or +30 for Reflection |
+| Multiform | Physical Alteration | 1 Point per 5 Points in largest form; double forms for +5 Points |
+| Power Defense | Defense | 1 Character Point per +1 |
+| Running | Movement | 2 Character Points per +1 inch |
+| Shape Shift | Physical Alteration | 10 Points per Targeting Group or 5 per Nontargeting Group and one shape |
+| Shrinking | Size/Physical Alteration | 10 Character Points per level |
+| Skills | Special | Skill's normal Character Point cost |
+| Stretching | Physical Alteration | 5 Character Points per 1 inch |
+| Summon | Standard | 1 Point per 5 Points in being; double number for +5 Points |
+| Suppress | Adjustment/Attack | 5 Character Points per 1d6 |
+| Swimming | Movement | 1 Character Point per 1 inch |
+| Swinging | Movement | 1 Character Point per 1 inch |
+| Telekinesis | Attack | 3 Character Points per 2 Telekinetic Strength |
+| Telepathy | Mental | 5 Character Points per 1d6 |
+| Teleportation | Movement | 2 Character Points per 1 inch |
+| Transfer | Adjustment/Attack | 15 Character Points per 1d6 |
+| Transform | Attack | 5/10/15 Points per 1d6 Cosmetic/Minor/Major |
+| Tunneling | Movement | 5 Points per 1 inch through Defense 1; +1 Defense per +3 Points |
 
 # Power Catalog
 
 ## Absorption
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Adjustment  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -148,31 +163,35 @@ Absorption does not reduce the attack's Stamina damage. Its maximum is 6 Charact
 
 ## Aid
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Adjustment  
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** No Range  
 **Cost:** 10 Character Points for every 1d6 of Aid
 
-Roll the Aid dice and add the face values. The total is Character Points temporarily added to one existing Phasmonic Characteristic or Power defined when Aid is purchased. Convert points to the affected ability at its normal base cost. Aid cannot grant an ability the target does not possess unless bought with the appropriate Advantage.
+Roll the Aid dice and add the face values. The total is Character Points temporarily added to one existing Phasmonic Characteristic or Power defined when Aid is purchased. Convert points to the affected ability at its normal base cost. Aid cannot grant an ability the target does not possess. Use Transform to alter a target so it possesses a new ability, or buy the ability with Usable On Others when the user grants their own Power to another character.
 
 The maximum amount added at one time is 6 Character Points per die of Aid. Added points fade at 5 Character Points per Turn, beginning one Turn after the last Aid. Repeated uses add together only until the maximum is reached. Power Defense does not resist willing Aid. Aid to Stamina uses [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Adjusting Stamina Directly|Adjusting Stamina Directly]].
 
 ## Armor
 
-**Status:** Folded into Defense  
+> [!conversion] Source-System Status: **Folded into Defense**
+
 **Type:** Standard/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
 **Cost:** Buy Defense at 2 Character Points per +1, before Power Modifiers
 
-Armor is not a separate Power. Buy Defense and apply Focus and other appropriate Limitations; it is Persistent unless a Limitation says otherwise.
+> [!conversion]- Source-System Note
+> Armor is folded into Defense. Buy Defense and apply Focus and other appropriate Limitations; it is Persistent unless a Limitation says otherwise.
 
 ## Change Environment
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard  
 **Duration:** Constant  
 **Target:** Hex  
@@ -199,7 +218,8 @@ The first purchased combat effect is included in the base cost. An affected char
 
 ## Characteristics
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Standard  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -210,7 +230,8 @@ Buys Strength, Dexterity, Toughness, Mind, Presence, Defense, or Stamina at thei
 
 ## Clairsentience
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard/Sensory  
 **Duration:** Constant  
 **Target:** Hex  
@@ -219,11 +240,14 @@ Buys Strength, Dexterity, Toughness, Mind, Presence, Defense, or Stamina at thei
 
 Clairsentience places a remote perception point. Activating it is a Half Phase Action and requires an Attack Roll against DCV 3 to establish the chosen point. The character then makes normal PER Rolls through the purchased Sense Group as though present there, subject to Range Modifiers measured from the character to the perception point.
 
-Clairsentience does not move the character, provide physical interaction, or automatically reveal the route between the character and the viewpoint. The character's ordinary Senses continue to function, but attention divided between locations may impose penalties. Barriers and Sense-Affecting Powers at the perception point affect the remote Sense normally. Precognition and Retrocognition require GM approval and appropriate Adders.
+Clairsentience does not move the character, provide physical interaction, or automatically reveal the route between the character and the viewpoint. The character's ordinary Senses continue to function, but attention divided between locations may impose penalties. Barriers and Sense-Affecting Powers at the perception point affect the remote Sense normally.
+
+**Precognition** costs +20 Character Points and permits perception of possible future events. **Retrocognition** costs +20 Character Points and permits perception of past events. Either requires GM approval. The GM determines how clear, complete, and changeable the perceived events are; these Adders provide information, not control over history. A -1 Limitation restricts the Power to Precognition only or Retrocognition only, removing ordinary perception at a distance.
 
 ## Clinging
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -234,7 +258,8 @@ Clinging lets the character remain attached to a surface and move across walls o
 
 ## Damage Reduction
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Standard/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -245,13 +270,15 @@ Damage Reduction applies after Defense and other fixed reductions. Reduce the re
 
 ## Damage Resistance
 
-**Status:** Removed
+> [!conversion] Source-System Status: **Removed**
 
-Phasmonic has no resistant-defense distinction. Defense protects against both Normal and Killing Damage without Damage Resistance.
+> [!conversion]- Source-System Note
+> Damage Resistance is removed. Defense protects against both Normal and Killing Damage without a resistant-defense distinction.
 
 ## Defense
 
-**Status:** New  
+> [!conversion] Source-System Status: **New**
+
 **Type:** Standard/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -262,7 +289,8 @@ Provides the unified Defense Characteristic. It protects against both Normal and
 
 ## Darkness
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard/Attack/Sense-Affecting  
 **Duration:** Constant  
 **Target:** Hex  
@@ -286,7 +314,8 @@ Place the field with an Attack Roll against the target hex. It remains while mai
 
 ## Density Increase
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Standard/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -315,7 +344,8 @@ Density Increase is for characters who can alter their density. A character who 
 
 ## Desolidification
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -324,11 +354,14 @@ Density Increase is for characters who can alter their density. A character who 
 
 Desolidification makes the character intangible. Ordinary physical attacks and barriers cannot affect or impede them, and they cannot physically affect the solid world. When purchased, define one reasonably common attack or special effect that can affect the character normally. A barrier with that special effect may also block passage.
 
-The character may carry clothing, personal equipment, and a small amount of mass approved by the GM. Carrying more requires Usable On Others or an appropriate mass Adder. Powers used against solid targets require Affects Physical World; powers meant to affect Desolidified targets require Affects Desolidified. Ending Desolidification while occupying solid matter moves the character to the nearest safe space and may cause an appropriate Side Effect.
+The character may carry clothing, personal equipment, and up to 100 kilograms total. Each +5 Character Point Increased Mass Adder doubles this limit. This does not let the character carry more than their Strength permits. A living passenger requires Usable On Others in addition to sufficient mass. Powers used against solid targets require Affects Physical World; powers meant to affect Desolidified targets require Affects Desolidified. Ending Desolidification while occupying solid matter moves the character to the nearest safe space and may cause an appropriate Side Effect.
+
+**Affects Physical World** is a +2 Advantage applied to each Characteristic or Power the character can use on solid targets while Desolidified. Applying it to Strength permits ordinary hand-to-hand combat, physical Skills, lifting, and manipulation. It does not make the Desolidification itself affect solid targets.
 
 ## Dispel
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
@@ -337,11 +370,12 @@ The character may carry clothing, personal equipment, and a small amount of mass
 
 Roll the Dispel dice and add the face values. If the result equals or exceeds the target Power's current Active Points, that Power turns off. A Persistent Power remains off until its user can reactivate it; an Instant Power that has already resolved cannot be Dispelled. A Power with continuing physical results may end without undoing consequences already produced.
 
-Power Defense does not directly subtract from Dispel, but a Power may be made Difficult To Dispel. The affected Power must be specified when Dispel is purchased; Expanded Effect or Variable Effect is required to affect broader groups.
+Power Defense does not directly subtract from Dispel, but a Power may be made Difficult To Dispel. The affected Power must be specified when Dispel is purchased. Expanded Effect, defined under Adjustment Powers And Characteristics, is required to affect broader groups; Variable Effect does not apply to Dispel.
 
 ## Drain
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Adjustment/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
@@ -354,7 +388,8 @@ The maximum removed is 6 Character Points per die. Drained points return at 5 Ch
 
 ## Duplication
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Special/Physical Alteration  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -365,17 +400,19 @@ Duplication creates independently acting copies built on no more Character Point
 
 Recombining is a Full Phase Action for the base character and all participating Duplicates. They must be touching, willing, and at half DCV. Average the Stamina loss, used Charges, and other depleted resources of the combining forms and apply the averaged loss to the recombined character, using standard Phasmonic rounding. If any form is Stunned or unconscious, the recombined character has that condition. Injury present before Duplication cannot be reduced merely by dividing and immediately recombining; if no healing occurred, restore the original loss. A Duplicate that dies cannot be restored by recombination.
 
-The base purchase creates one Duplicate. Each additional 5 Character Points doubles the maximum number. Duplicates normally resemble the original and are built when the Power is purchased; Altered Duplicates or different forms require the applicable Adders. If a Duplicate dies, replacing it requires the recovery method defined for the Power and GM approval.
+The base purchase creates one Duplicate. Each additional 5 Character Points doubles the maximum number. Duplicates normally resemble the original and are built when the Power is purchased. **Altered Duplicates** permits 1-25% of each Duplicate's points or Disadvantages to differ for a +¼ Advantage, 26-50% for +½, or 51-100% for +1. A Duplicate built on more total points than the base character always requires the +1 form, and the base character also pays 1 Character Point for each point by which the Duplicate exceeds the base character. If a Duplicate dies, replacing it requires the recovery method defined for the Power and GM approval.
 
 ## Endurance Reserve
 
-**Status:** Removed
+> [!conversion] Source-System Status: **Removed**
 
-Phasmonic has no END to store, spend, or recover. Refund the Reserve and every Advantage, Limitation, or separate ability whose only function is to supply or manage it. A finite power supply may instead use Charges, fuel as an equipment requirement, Extra Time to recharge, Activation Roll, Burnout, or another concrete restriction appropriate to the special effect. Do not require a character to buy a replacement unless the finite supply actually limits the ability in play.
+> [!conversion]- Source-System Note
+> Endurance Reserve is removed because Phasmonic has no END to store, spend, or recover. Refund the Reserve and every Advantage, Limitation, or separate ability whose only function is to supply or manage it. A finite power supply may instead use Charges, fuel as an equipment requirement, Extra Time to recharge, Activation Roll, Burnout, or another concrete restriction appropriate to the special effect. Do not require a character to buy a replacement unless the finite supply actually limits the ability in play.
 
 ## Energy Blast
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
@@ -386,7 +423,8 @@ Energy Blast is the basic ranged damaging Power. Define its special effect and c
 
 ## Enhanced Senses
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Special/Sensory  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -458,7 +496,8 @@ A Targeting Sense provides location, not capabilities alien to that Sense: Targe
 
 ## Entangle
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
@@ -481,7 +520,8 @@ An Entangle barrier is 1" long per point of its initial Durability, 1" tall, and
 
 ## Extra-Dimensional Movement
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Movement  
 **Duration:** Instant  
 **Target:** Self Only  
@@ -500,7 +540,7 @@ Extra-Dimensional Movement transports the character, clothing, personal equipmen
 | Any physical location in any dimension | +15 |
 | Destination must correspond to the user's present physical location | -3 |
 
-The Power does not ordinarily provide rapid travel within the home dimension. If it reaches any location in the destination dimension, the GM may permit it to return to any location in the home dimension. Moving additional mass requires Usable On Others or an appropriate mass Adder.
+The Power does not ordinarily provide rapid travel within the home dimension. If it reaches any location in the destination dimension, the GM may permit it to return to any location in the home dimension. The Power carries the character plus up to 100 kilograms of equipment. Each +5 Character Point Increased Mass Adder doubles the additional mass. The character need only touch the additional mass, not lift it. A living passenger requires Usable On Others in addition to sufficient mass.
 
 ### Time Travel
 
@@ -525,7 +565,8 @@ Time travel requires GM approval and is not a method for repeating failed combat
 
 ## Extra Limbs
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Special/Physical Alteration  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -536,7 +577,8 @@ Extra Limbs provides any number of additional functional arms, tentacles, tails,
 
 ## Faster-Than-Light (FTL) Travel
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -563,7 +605,8 @@ Continue doubling velocity for each additional 2 Character Points.
 
 ## Find Weakness
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Special/Sensory  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -585,7 +628,8 @@ Each further attempt against the same target in the encounter has a cumulative -
 
 ## Flash
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Standard/Attack/Sense-Affecting  
 **Duration:** Instant  
 **Target:** Target's DCV  
@@ -607,7 +651,8 @@ Multiple Flashes affecting the same disabled Sense do not normally extend the du
 
 ## Flash Defense
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Special/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -618,7 +663,8 @@ Flash Defense protects one selected Sense Group. Subtract it from the number of 
 
 ## Flight
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -629,18 +675,21 @@ Flight provides controlled three-dimensional movement. A character may Hover, ri
 
 ## Force Field
 
-**Status:** Folded into Defense  
+> [!conversion] Source-System Status: **Folded into Defense**
+
 **Type:** Standard/Defense  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
 **Cost:** Buy Defense at 2 Character Points per +1, before Power Modifiers
 
-Force Field is not a separate Power. Buy Defense; apply Nonpersistent (-¼) if it collapses when the character is [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Stunning|Stunned]] or unconscious.
+> [!conversion]- Source-System Note
+> Force Field is folded into Defense. Buy Defense; apply Nonpersistent (-¼) if it collapses when the character is [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Stunning|Stunned]] or unconscious.
 
 ## Force Wall
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Standard/Defense  
 **Duration:** Constant  
 **Target:** Hex  
@@ -663,7 +712,8 @@ The Wall is opaque to the Senses its special effect blocks. **Transparent** (+½
 
 ## Gliding
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -674,7 +724,8 @@ Gliding provides three-dimensional movement sustained by gravity, altitude, wind
 
 ## Growth
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Size/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -698,7 +749,8 @@ Growth increases reach but does not make the character's attacks Area Of Effect.
 
 ## Hand-to-Hand Attack (HA)
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
@@ -709,7 +761,8 @@ The basic hand-to-hand damaging Power. It has No Range and adds the character's 
 
 ## Healing
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Adjustment  
 **Duration:** Instant  
 **Target:** Target's DCV  
@@ -718,11 +771,12 @@ The basic hand-to-hand damaging Power. It has No Range and adds the character's 
 
 Healing restores one defined resource: lost Stamina, or Character Points removed from one Phasmonic Characteristic or Power. Roll the Healing dice and add the face values. Restore up to that many Stamina, or convert that many Character Points through the affected ability's normal cost. Healing cannot raise an ability above its normal maximum, grant an ability the target lacks, restore a dead character, or reverse a condition that requires a different Power.
 
-The maximum restored to one target is 6 points per die of Healing. After receiving the maximum, that target cannot benefit from the same Healing again until enough of the prior Healing has been lost or one day has passed. Healing Stamina can revive an unconscious character if it raises current Stamina above 0; it does not by itself erase the Stunned condition. Healing a damaged object requires **Affects Objects** and restores Durability rather than Stamina.
+The maximum restored to one target is 6 points per die of Healing. After receiving the maximum, that target cannot benefit from the same Healing again until enough of the prior Healing has been lost or one day has passed. Healing Stamina can revive an unconscious character if it raises current Stamina above 0; it does not by itself erase the Stunned condition. Healing a damaged object requires **Affects Objects**, a +½ Advantage, and restores Durability rather than Stamina. It cannot restore an object above its normal Durability or repair a completely destroyed object unless the GM rules that enough of it remains to be repaired.
 
 ## Images
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard/Attack/Sense-Affecting  
 **Duration:** Constant  
 **Target:** Hex  
@@ -755,7 +809,8 @@ The Image follows the behavior defined on activation without further Actions. A 
 
 ## Invisibility
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard/Sense-Affecting  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -780,13 +835,15 @@ Invisibility does not make an Attack Power's perceivable special effects invisib
 
 ## Killing Attack
 
-**Status:** Folded into Energy Blast or Hand-to-Hand Attack
+> [!conversion] Source-System Status: **Folded into Energy Blast or Hand-to-Hand Attack**
 
-Killing Attack is not a separate Phasmonic Power. Buy Energy Blast for a ranged Killing Damage attack or Hand-to-Hand Attack for a Killing Damage attack that has No Range and adds the character's Strength damage.
+> [!conversion]- Source-System Note
+> Killing Attack is folded into the ordinary damaging Powers. Buy Energy Blast for a ranged Killing Damage attack or Hand-to-Hand Attack for a Killing Damage attack that has No Range and adds the character's Strength damage.
 
 ## Knockback Resistance
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Special/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -797,7 +854,8 @@ Subtract Knockback Resistance from the number of inches a character would be mov
 
 ## Lack Of Weakness
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Special/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -808,7 +866,8 @@ Lack Of Weakness conceals structural vulnerabilities. Subtract it from every Fin
 
 ## Leaping
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -819,7 +878,8 @@ Leaping increases the distance of a controlled jump. A Full Move covers the char
 
 ## Life Support
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -857,7 +917,8 @@ See [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equip
 
 ## Luck
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Special  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -876,7 +937,8 @@ The GM calls for a Luck Roll when coincidence could plausibly rescue, reveal, or
 
 ## Mental Defense
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Special/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -885,11 +947,18 @@ The GM calls for a Luck Roll when coincidence could plausibly rescue, reveal, or
 
 Protects against Mental Powers. Base Mental Defense equals Mind/5, using standard Phasmonic rounding. Purchased Mental Defense costs 1 Character Point per +1.
 
-Unlike the standard system rule, every character receives this base Mental Defense without purchasing the Power. Temporary changes to Mind do not change Mental Defense. This entry is therefore **Revised**, not Retained.
+Temporary changes to Mind do not change Mental Defense.
 
-## Mental Attack (formerly Ego Attack)
+> [!conversion]- Source-System Note
+> Unlike the standard rule, every character receives base Mental Defense without purchasing the Power.
 
-**Status:** Revised  
+## Mental Attack
+
+> [!conversion]- Source-System Note
+> Mental Attack replaces Ego Attack.
+
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Mental/Attack  
 **Duration:** Instant  
 **Target:** Target's MCV  
@@ -900,7 +969,8 @@ Mental Attack directly inflicts Stamina damage through mental force. Make an MCV
 
 ## Mental Illusions
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Mental/Attack  
 **Duration:** Instant  
 **Target:** Target's MCV  
@@ -928,7 +998,8 @@ An injurious illusion attacks only during the creator's Phases and only after th
 
 ## Mind Control
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Mental/Attack  
 **Duration:** Instant  
 **Target:** Target's MCV  
@@ -957,7 +1028,8 @@ If circumstances raise the required level after control begins, the target immed
 
 ## Mind Link
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Mental  
 **Duration:** Persistent  
 **Target:** Target's MCV  
@@ -991,7 +1063,8 @@ Participants receive communicated mental impressions, not direct access to one a
 
 ## Mind Scan
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Mental/Sensory  
 **Duration:** Constant  
 **Target:** Target's MCV  
@@ -1032,7 +1105,8 @@ At Mind +10 or better, either party may use eligible Mental Powers against the o
 
 ## Missile Deflection & Reflection
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard/Defense  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -1059,7 +1133,8 @@ Reflection requires a second ordinary Attack Roll using the reflector's OCV, wit
 
 ## Multiform
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Standard/Physical Alteration  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -1074,7 +1149,8 @@ Stamina loss, used Charges, continuing conditions, and similar depletion carry b
 
 ## Power Defense
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Special/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
@@ -1085,7 +1161,8 @@ Power Defense protects against Adjustment Powers, Transform, and other effects t
 
 ## Running
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -1096,7 +1173,8 @@ Running increases controlled ground movement. A Half Move covers half the charac
 
 ## Shape Shift
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -1125,7 +1203,8 @@ Without Imitation, Shape Shift may copy broad features but requires Disguise or 
 
 ## Shrinking
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Size/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -1150,7 +1229,8 @@ If a Grabbed character Shrinks to half their unshrunk height or less, they may s
 
 ## Skills
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Special  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -1161,7 +1241,8 @@ Purchases a Skill through a Power construction, allowing appropriate Power Modif
 
 ## Stretching
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -1174,7 +1255,8 @@ The character may Stretch and retract in the same Phase. At 0 OCV and half DCV, 
 
 ## Summon
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Standard  
 **Duration:** Instant  
 **Target:** n/a  
@@ -1187,15 +1269,25 @@ Using Summon is a Full Phase Action. The being appears in the nearest open space
 
 Unless made Amicable, the being initially regards the summoner neutrally. To command it, make an opposed Mind Roll, with the summoner at -1 per 10 Active Points in Summon. If the summoner wins, the being performs a number of tasks equal to Mind/5, using standard Phasmonic rounding. Each later contest gives the being a cumulative +1. If the being ever wins, the summoner loses control permanently. In combat, one Phase of fighting is usually one task; for routine labor, a day may be one task. Summon cannot substitute for another Power, create free lasting wealth, or call a particular unwilling person without GM permission and the required Advantage.
 
+**Expanded Class** broadens the beings available: a Very Limited Group is +¼, a Limited Group is +½, and any type of being is +1. Every selected being must still fit the purchased point limit.
+
+**Specific Being** is a +1 Advantage and permits the Power to call one particular individual or uniquely identified being. It always requires GM permission and does not override the being's ability to resist or refuse.
+
+**Amicable** removes the opposed Mind Roll. For +¼ the being is Friendly; for +½ it is Loyal; for +¾ it is Devoted; for +1 it is Slavishly Devoted and follows even unreasonable commands. An Amicable being normally performs the base number of tasks before leaving; each additional +¼ doubles that number.
+
+**Antagonistic** replaces the neutral attitude with automatic resistance. For -¼ the being is Annoyed and unwilling; for -½ it is Hostile and may attack; for -¾ it is Violent and will almost certainly attack. The summoner must secure cooperation through persuasion, bargaining, force, or another means.
+
 ## Succor
 
-**Status:** Removed
+> [!conversion] Source-System Status: **Removed**
 
-Succor's discount depends on paying END continuously to maintain its effect, so it cannot retain its source-system cost after END is removed. Use Aid for a boost that fades normally. If the boost should end as soon as its source stops concentrating, touching the target, operating a device, or satisfying another maintenance condition, apply an appropriate GM-approved Limitation to Aid and state the required Action and ending condition explicitly. Refund an existing Succor purchase and rebuild it this way.
+> [!conversion]- Source-System Note
+> Succor is removed because its discount depends on paying END continuously. Use Aid for a boost that fades normally. If the boost should end as soon as its source stops concentrating, touching the target, operating a device, or satisfying another maintenance condition, apply an appropriate GM-approved Limitation to Aid and state the required Action and ending condition explicitly. Refund an existing Succor purchase and rebuild it this way.
 
 ## Suppress
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Adjustment/Attack  
 **Duration:** Constant  
 **Target:** Target's DCV  
@@ -1204,13 +1296,14 @@ Succor's discount depends on paying END continuously to maintain its effect, so 
 
 Choose one Power or Phasmonic Characteristic when Suppress is purchased. Make an Attack Roll, then roll the Suppress dice and add the face values. Subtract the target's Power Defense; the remainder is Character Points of the chosen ability that stop functioning. Convert those points through the ability's normal base cost. Repeated uses are cumulative, but cannot suppress more than 6 Character Points per die from one target.
 
-The reduction lasts while the attacker maintains that use of Suppress and ends immediately when maintenance ends. With no END economy, one purchase of Suppress may maintain only one successful use at a time; attacking a new target or applying a new roll ends the previous use unless the Power has an Advantage or separate construction that explicitly maintains several. If reduced to 0 Active Points, a Power turns off and must be reactivated after the Suppress ends. Suppress cannot cause dying or death.
+The reduction lasts while the attacker maintains that use of Suppress and ends immediately when maintenance ends. One purchase of Suppress may maintain only one successful use at a time; attacking a new target or applying a new roll ends the previous use unless the Power has an Advantage or separate construction that explicitly maintains several. If reduced to 0 Active Points, a Power turns off and must be reactivated after the Suppress ends. Suppress cannot cause dying or death.
 
 Area Of Effect Suppress may create a suppression field. Place the field against DCV 3. The purchased effect applies once to each eligible ability generated within the area; with GM approval, it may also affect an eligible effect that passes into or through the field. A target inside the field applies Power Defense; a creator firing an effect through the field from outside does not.
 
 ## Swimming
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -1221,7 +1314,8 @@ Swimming increases controlled movement through water or another defined liquid. 
 
 ## Swinging
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -1232,7 +1326,8 @@ Swinging moves the character along an arc from a secure attachment point. The ch
 
 ## Telekinesis
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Standard/Attack  
 **Duration:** Constant  
 **Target:** Target's DCV  
@@ -1247,7 +1342,8 @@ A Telekinetic Grab uses the normal Grab modifiers and is resisted by Strength, b
 
 ## Telepathy
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Mental  
 **Duration:** Instant  
 **Target:** Target's MCV  
@@ -1267,7 +1363,8 @@ Each Phase after contact is established, the telepath may seek one fact or ask o
 
 ## Teleportation
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Movement  
 **Duration:** Instant  
 **Target:** Self Only  
@@ -1301,7 +1398,8 @@ Safe Blind Teleport avoids this damage and places the character in the nearest o
 
 ## Transfer
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Adjustment/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
@@ -1314,7 +1412,8 @@ Transfer can remove and grant no more than 6 Character Points per die at one tim
 
 ## Transform
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
@@ -1341,7 +1440,8 @@ The reversal may be normal recovery, a specified treatment or event, or another 
 
 ## Tunneling
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
@@ -1380,7 +1480,6 @@ A Modifier may apply to only part of a Power if the affected portion and cost ar
 | Damage Shield | +½; additional +¼ to trigger on the user's other hand-to-hand hits |
 | Delayed Effect | +¼ |
 | Difficult To Dispel | +¼ per doubling |
-| Does BODY | Removed |
 | Does Knockback | +¼ |
 | Double Knockback | +¾ |
 | Continuous | +1 |
@@ -1415,7 +1514,6 @@ A Modifier may apply to only part of a Power if the affected portion and cost ar
 | Always On | -½ |
 | Charges | Varies |
 | Concentration | -¼ or more |
-| Costs Endurance and Increased Endurance | Removed |
 | Extra Time | -¼ to -7½ or more |
 | Focus | -¼ to -1 before additional options |
 | Gestures | -¼ or more |
@@ -1445,14 +1543,16 @@ A Modifier may apply to only part of a Power if the affected portion and cost ar
 
 ## Affects Desolidified
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +¼ for one defined special effect of Desolidification; +½ for all Desolidification
 
 The Power affects Desolidified characters as well as ordinary targets. The limited form must define the affected special effect when purchased. A defensive barrier with this Advantage also blocks the corresponding Desolidified movement.
 
 ## Area Of Effect
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +½ for One Hex; +1 for Radius, Cone, Line, or Any Area
 
 Choose the area's shape and maximum size when the Power is purchased. Area attacks target a hex and use the Chapter Two rules for placement, misses, and attacks against occupants. A target is affected only once by one use, regardless of how many affected hexes it occupies.
@@ -1469,7 +1569,8 @@ Choose the area's shape and maximum size when the Power is purchased. Area attac
 
 ## Armor Piercing
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +½ Advantage
 
 An Armor Piercing attack applies only half of the Defense that would ordinarily protect against it. Round the halved Defense in the attacker's favor.
@@ -1478,7 +1579,8 @@ Armor Piercing may be bought more than once, but never reduces Defense below hal
 
 ## Hardened
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +¼ Advantage
 
 Hardened protects a defense against Armor Piercing and Penetrating. One level of Hardened negates one applicable level of either Advantage. Additional levels may be purchased to counter additional levels or both Advantages on the same attack.
@@ -1487,42 +1589,51 @@ Hardened applies only to the defense for which it was purchased. Against Armor P
 
 ## Autofire
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +¼ for 2-3 shots; +½ for 5 shots; each additional +½ doubles the maximum
 
 Autofire uses the Chapter Two rules for repeated attacks and sprayfire. The user declares the number of shots before rolling and cannot exceed the purchased maximum or available Charges. Apply defenses separately to each hit. Autofire costs an additional +1 when applied to an attack that uses an unusual defense, does not require an ordinary Attack Roll, or would otherwise gain disproportionate benefit from repeated effect.
 
 ## Based On Mental Combat Value
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +1; reduce by ¼ if the normal Range Modifier applies or if the target chooses between the ordinary defense and Mental Defense; add +½ if the attacker chooses between them
 
-The Power uses the attacker's MCV against the target's MCV, requires Line Of Sight, and applies against Mental Defense instead of its ordinary defense. Physical Combat Modifiers do not apply unless they interfere with Line Of Sight or the Power's special effect. This replaces every source reference to Based On Ego Combat Value.
+The Power uses the attacker's MCV against the target's MCV, requires Line Of Sight, and applies against Mental Defense instead of its ordinary defense. Physical Combat Modifiers do not apply unless they interfere with Line Of Sight or the Power's special effect.
+
+> [!conversion]- Source-System Note
+> Based On Mental Combat Value replaces Based On Ego Combat Value.
 
 ## Cumulative
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +½; each additional +¼ doubles the maximum accumulated effect
 
 Repeated successful uses may add their effect totals against the same target. The base maximum equals the highest effect one ordinary maximum roll could produce. Accumulated points fade, break out, or end according to the underlying Power. Cumulative does not let separate damaging attacks combine for Stunning or bypass a Power's normal maximum.
 
 ## Delayed Effect
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +¼
 
 The character prepares a Power in advance and later activates it as a Zero Phase Action. Preparing it takes the Power's normal activation time and requires all normal rolls and conditions. A character may have one Delayed Effect prepared at a time; each additional +¼ doubles that number. The prepared effect counts against any applicable Framework allocation until activated or abandoned. Delayed Effect does not delay the effect after activation; use Time Delay for that.
 
 ## Difficult To Dispel
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +¼ per doubling
 
 Each level doubles the Power's Active Points solely when it resists Dispel, Suppress, and other effects that compare against Active Points to turn it off. It does not increase effect, campaign limits, Framework allocation, or Real Cost except through the Advantage itself.
 
 ## Penetrating
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +½ Advantage
 
 After applying Defense normally, a Penetrating attack inflicts Stamina damage equal to the greater of:
@@ -1536,38 +1647,49 @@ Against a structure, replace Stamina damage with Durability loss in the procedur
 
 ## No Normal Defense (NND)
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +1 Advantage, or +½ when the defined defense is extraordinarily common or is an equally common substitute for the attack's usual defense
 
 A No Normal Defense attack ignores Defense and any other conventional defense that would ordinarily apply. When the Power is purchased, define a reasonably common Power, defense, circumstance, or appropriate group of uncommon defenses that prevents the effect entirely. A target with any defined defense is unaffected; a target without one receives the full effect.
 
-The GM must approve the defined defenses. A damaging NND ordinarily does Normal Damage. It may do Killing Damage only with the GM's permission. The Does BODY Advantage is not required or available.
+The GM must approve the defined defenses. A damaging NND ordinarily does Normal Damage. It may do Killing Damage only with the GM's permission.
+
+> [!conversion]- Source-System Note
+> The Does BODY Advantage is not required or available.
 
 ## Attack Versus Limited Defense (AVLD)
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +1½ Advantage when replacing Defense; +¾ when replacing an unusual defense with another unusual defense, or when the new defense is extraordinarily common
 
 An AVLD Power applies against one unusual defense chosen when the Power is purchased instead of the defense that would ordinarily apply. Appropriate choices include Mental Defense, Flash Defense, Power Defense, or another defense approved by the GM. If the target lacks the selected defense, the Power's full effect applies.
 
-A damaging AVLD ordinarily does Normal Damage. It may do Killing Damage only with the GM's permission. The Does BODY Advantage is not required or available. The GM must approve the selected defense and may reject an implausible or excessively rare choice. Autofire applied to AVLD costs an additional +1 Advantage; this surcharge is paid only once even if another feature of the attack would also require it.
+A damaging AVLD ordinarily does Normal Damage. It may do Killing Damage only with the GM's permission. The GM must approve the selected defense and may reject an implausible or excessively rare choice. Autofire applied to AVLD costs an additional +1 Advantage; this surcharge is paid only once even if another feature of the attack would also require it.
+
+> [!conversion]- Source-System Note
+> The Does BODY Advantage is not required or available.
 
 ## Does BODY
 
-**Status:** Removed
+> [!conversion] Source-System Status: **Removed**
 
-Every damaging Phasmonic Power already inflicts Stamina damage and is bought as either Normal or Killing Damage. Does BODY therefore grants no additional effect. Remove it and recalculate the Power's Active and Real Costs. A damaging NND or AVLD may inflict Killing Damage only with the GM's permission; it does not purchase Does BODY.
+> [!conversion]- Source-System Note
+> Every damaging Phasmonic Power already inflicts Stamina damage and is bought as either Normal or Killing Damage. Does BODY therefore grants no additional effect. Remove it and recalculate the Power's Active and Real Costs. A damaging NND or AVLD may inflict Killing Damage only with the GM's permission; it does not purchase Does BODY.
 
 ## Does Knockback
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +¼ Advantage
 
 An attack or other offensive Power that does not ordinarily cause Knockback may use the Phasmonic Knockback rules. Use the Power's DC when determining Knockback, even if the Power does not inflict Stamina damage.
 
 ## Double Knockback
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +¾ Advantage
 
 Double the attack's DC before subtracting the 2d6 Knockback roll. This increases both the likelihood and distance of Knockback. Double Knockback may be purchased only once for a Power.
@@ -1576,35 +1698,42 @@ At the GM's option, **One-And-A-Half Knockback** is a +½ Advantage and multipli
 
 ## Continuous
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +1 Advantage
 
 Continuous changes an eligible Instant Power into a Constant Power. Resolve its initial use normally; thereafter it repeats at the beginning of each of the user's regular Phases under the Chapter Two Constant Attacks rules. A non-attack effect remains in operation continuously rather than being activated again each Phase. Continuous does not remove an Attack Roll, targeting requirement, or ending condition.
 
 ## Persistent
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +½ Advantage
 
-A Persistent Constant Power remains active while the character is Stunned or unconscious. Because Phasmonic Powers cost no END, Persistent has no END prerequisite. Persistent does not make the Power Inherent, prevent Dispel, or remove requirements such as a Focus, Continuing Charge, or defined environmental condition.
+A Persistent Constant Power remains active while the character is Stunned or unconscious. Persistent does not make the Power Inherent, prevent Dispel, or remove requirements such as a Focus, Continuing Charge, or defined environmental condition.
+
+> [!conversion]- Source-System Note
+> Persistent has no END prerequisite.
 
 ## Inherent
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +¼ Advantage
 
 An Inherent Power is a natural and inseparable condition of the character or object and cannot ordinarily be Dispelled, Drained, Suppressed, or turned off. The Power must be Persistent and normally Always On. The GM may reject Inherent when the special effect could reasonably be removed or disabled.
 
 ## Explosion
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +½ Advantage; each additional +¼ slows falloff by one step
 
 Explosion is an Area Of Effect centered on a target hex. It inflicts full effect in the center and loses 1 DC for every inch from the center. Each additional +¼ changes the falloff to 1 DC per 2 inches, then per 4 inches, and so on. For a non-damaging Power, subtract 5 Active Points of effect per falloff interval. **Hole In The Middle** is a -¼ reduction to the Advantage and leaves the center hex unaffected.
 
 ## Indirect
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 | Value | Origin And Direction |
 | ---: | --- |
@@ -1617,7 +1746,7 @@ Choose the origin and permitted direction when the Power is purchased. Range is 
 
 ## Invisible Power Effects
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 | Value | Invisibility |
 | ---: | --- |
@@ -1630,7 +1759,7 @@ Halve the value when only the Power's special effects are hidden but its source 
 
 ## MegaScale
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 MegaScale substitutes a larger distance for each game inch of Range, area, or movement. The user cannot normally interact at personal scale while using it and must possess a suitable means to perceive and navigate across the chosen scale.
 
@@ -1650,20 +1779,23 @@ Apply MegaScale separately to Range, Area Of Effect, or Movement as purchased. *
 
 ## No Knockback
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** -¼ Limitation
 
 The Power never causes Knockback or Knockdown. This Limitation may be applied only to a Power whose special effect would ordinarily cause Knockback under the Phasmonic rule. A Power that already lacks direct physical force receives no Limitation for No Knockback.
 
 ## Increased STUN Multiplier
 
-**Status:** Removed
+> [!conversion] Source-System Status: **Removed**
 
-Phasmonic does not roll a STUN Multiplier or maintain a separate STUN damage total. Remove this Advantage and recalculate the Power's Active and Real Costs. If the original concept is simply more effective at incapacitating without becoming lethal, buy additional Normal Damage dice or another approved effect that directly produces that result.
+> [!conversion]- Source-System Note
+> Phasmonic does not roll a STUN Multiplier or maintain a separate STUN damage total. Remove this Advantage and recalculate the Power's Active and Real Costs. If the original concept is simply more effective at incapacitating without becoming lethal, buy additional Normal Damage dice or another approved effect that directly produces that result.
 
 ## Reduced Penetration
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** -¼ Limitation
 
 After adding any Strength damage or other damage bonuses, divide the attack's dice, partial dice, and added points into two pools as evenly as possible. If they cannot be divided exactly, assign the larger portion to either pool. Make one Attack Roll. On a hit, roll both damage pools separately and apply the target's Defense separately to each result. Add the Stamina damage remaining from both pools; it is one attack and one instance of Stamina loss for Stunning and other effects.
@@ -1674,18 +1806,23 @@ Against a structure, divide the attack's total DC into two pools as evenly as po
 
 ## Damage Shield
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +½ Advantage; an additional +¼ allows the Shield to affect targets the protected character hits with hand-to-hand attacks other than Grab
 
 Damage Shield turns a Constant Attack Power into a field that affects characters who make physical contact with the protected character. A damaging Damage Shield is built from Hand-to-Hand Attack or Energy Blast bought as Normal or Killing Damage, as appropriate. If its underlying Power ordinarily has Range, Damage Shield removes that Range without granting the No Range Limitation.
 
 The Shield affects a character who successfully hits or Grabs the protected character, or whom the protected character Grabs. It applies once per Attack Roll. A Grabbed character is also affected during each of the protected character's Phases while the Grab continues. The additional +¼ allows the protected character to apply the Shield when hitting with other hand-to-hand attacks.
 
-Damage Shield provides no Defense. Apply the target's defenses and the Phasmonic Knockback rules normally. A Mental Damage Shield is built from an eligible Mental Attack, uses the protected character's MCV against the contacting target's MCV, and applies Mental Defense. Ignore all source-system references to paying END to maintain the Shield.
+Damage Shield provides no Defense. Apply the target's defenses and the Phasmonic Knockback rules normally. A Mental Damage Shield is built from an eligible Mental Attack, uses the protected character's MCV against the contacting target's MCV, and applies Mental Defense.
+
+> [!conversion]- Source-System Note
+> Ignore source-system references to paying END to maintain a Damage Shield.
 
 ## Personal Immunity
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +¼ Advantage
 
 The character is unaffected by their own Power, including an Area Of Effect or reflected use, while other targets are affected normally. Personal Immunity does not protect equipment, allies, the environment, or the character from a different Power with the same special effect.
@@ -1694,77 +1831,87 @@ The character is unaffected by their own Power, including an Area Of Effect or r
 
 ### Increased Maximum Range
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +¼ per x5 maximum Range
 
 Multiply the Power's maximum Range by 5 for each level. The normal Range Modifier still applies.
 
 ### Line Of Sight
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +½ Advantage
 
 The Power can reach any target the user can perceive with an appropriate Targeting Sense, without a maximum distance. The Range Modifier still applies unless No Range Modifier is also purchased.
 
 ### No Range Modifier
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +½ Advantage
 
 The Power suffers no Range Modifier within its maximum Range. Other modifiers for concealment, perception, target size, or circumstances still apply.
 
 ### Ranged
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +½ Advantage
 
 The Power gains a maximum Range of 5 inches times Active Points and uses the normal Range Modifier. It remains subject to Line Of Sight unless another rule says otherwise.
 
 ### Limited Range
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -¼ Limitation
 
 The Power's maximum Range is materially shorter than 5 inches times Active Points. Define the exact maximum when purchased. A trivial reduction is worth no Limitation.
 
 ### Range Based On Strength
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -¼ Limitation
 
 The Power is thrown. Determine maximum Range from the user's Strength and the object's mass, apply the Range Modifier, and recover or replace the object according to its special effect. This Limitation normally accompanies a suitable Focus or Recoverable Charge.
 
 ### Reduced By Range
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -¼ Limitation
 
 The Power loses 1 DC, or 5 Active Points of a non-damaging effect, for each full Range Modifier increment from the user. Record any different falloff when the Power is purchased.
 
 ### Subject To Range Modifier
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -¼ Limitation
 
 A Power that would not normally suffer the Range Modifier must apply it to its Attack Roll. This receives value only when Range Modifiers will meaningfully affect its use.
 
 ## Sticky
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +½ Advantage; +¼ if freeing one affected target frees all
 
 After affecting a target, the Power also affects anyone who touches that target until the Sticky effect ends. A target may remove the effect using the underlying Power's normal escape, defense, or ending condition. Sticky does not multiply damage merely because two affected targets remain in contact.
 
 ## Time Delay
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +¼ Advantage
 
 After a successful use, the Power takes effect at a fixed time or on a fixed schedule chosen when purchased. The target and other use conditions are established when the Power is used. Time Delay does not make the Power Triggered or let the user choose a new delay with each use unless the GM approves that as part of the construction.
 
 ## Transdimensional
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 | Value | Reach |
 | ---: | --- |
@@ -1776,7 +1923,7 @@ The Power may affect a target in the permitted dimension. The user still needs a
 
 ## Trigger
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 | Value | Trigger Condition |
 | ---: | --- |
@@ -1787,14 +1934,15 @@ The character activates and prepares the Power in advance, satisfying its normal
 
 ## Uncontrolled
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** +½ Advantage
 
-An Uncontrolled Constant Power continues without the user's attention, Actions, Line Of Sight, or consciousness until a reasonably common ending condition occurs. Define that condition when purchased. With no END economy, the Power must instead have a finite duration, Continuing Charges, destructible source, removable condition, or another approved limit that prevents indefinite free operation.
+An Uncontrolled Constant Power continues without the user's attention, Actions, Line Of Sight, or consciousness until a reasonably common ending condition occurs. Define that condition when purchased. The Power must have a finite duration, Continuing Charges, destructible source, removable condition, or another approved limit that prevents indefinite free operation.
 
 ## Usable On Others
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 | Value | Form |
 | ---: | --- |
@@ -1806,37 +1954,38 @@ An Uncontrolled Constant Power continues without the user's attention, Actions, 
 
 ## Variable Advantage
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** Twice the maximum value of Advantages that may be selected; reduce by ¼ for a limited group, to a minimum of +½
 
 Choose the available Advantage or combination whenever the Power is activated. The chosen total cannot exceed the purchased allowance. The user must satisfy every requirement of the selected Advantages, and cannot select a modifier the GM has prohibited for the Power.
 
 ## Variable Special Effects
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** +¼ for a limited group; +½ for any special effect
 
 The character chooses the Power's special effect whenever it is activated. This changes reasonable interactions and descriptors but not the Power's purchased mechanics, Damage Classes, defenses, or category.
 
 ## Endurance
 
-END is eliminated. Powers that would ordinarily cost END cost none. Movement and maintaining Constant Powers do not cost END.
+> [!conversion]- Source-System Note
+> END is eliminated. Powers that would ordinarily cost END cost none. Movement and maintaining Constant Powers do not cost END. A Power does not require Charges merely because it formerly cost END.
+>
+> The following rules and Power Modifiers are abolished:
+>
+> 1. Reduced Endurance
+> 2. Increased Endurance Cost
+> 3. Costs Endurance
+> 4. Endurance Reserve
+> 5. Succor
+> 6. END costs for movement
+> 7. END costs for maintaining Constant Powers
+> 8. Fuel constructions based on END
+> 9. Any other rule or construction whose sole function is to increase, reduce, supply, recover, or manage END
 
-A Power does not require Charges merely because it formerly cost END.
-
-The following rules and Power Modifiers are abolished:
-
-1. Reduced Endurance
-2. Increased Endurance Cost
-3. Costs Endurance
-4. Endurance Reserve
-5. Succor
-6. END costs for movement
-7. END costs for maintaining Constant Powers
-8. Fuel constructions based on END
-9. Any other rule or construction whose sole function is to increase, reduce, supply, recover, or manage END
-
-Pushing is not abolished; it costs Stamina instead of END. See [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Pushing|Pushing]].
+Pushing costs Stamina. See [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Pushing|Pushing]].
 
 ## Charges
 
@@ -1870,13 +2019,16 @@ A **Fuel Charge** is a Continuing Charge whose remaining duration can be conserv
 
 For every Time Chart step beyond one day before Charges recover, add -½, to a maximum total Charges value of -1¾. **Restricted Recovery** adds -¼ or more when replenishment requires a dangerous, costly, or rare act. **Never Recovers** adds -2 and cannot combine with Increased Recovery Time. Requiring several Charges per use gives -¼ for 2, -½ for 3-7, -¾ for 8-12, and -1 for 13-17; add another -¼ per comparable increase.
 
-Fuel Charges remain Charges and use this doubled scale. Any rule that converts Fuel Charges to END, or otherwise couples them to END, is ignored.
+Fuel Charges remain Charges and use this doubled scale.
+
+> [!conversion]- Source-System Note
+> Ignore any source rule that converts Fuel Charges to END or otherwise couples them to END.
 
 # Power Limitations
 
 ## Activation Roll
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 Roll whenever the Power is activated. Failure wastes the Action but does not activate the Power. A **Burnout** Power works on a failed roll and then becomes unusable until repaired or recovered. A **Jammed** Power fails and remains unusable until the character succeeds with the same roll as a Full Phase Action.
 
@@ -1894,35 +2046,39 @@ An Activation Roll may apply once when turned on, once per use, once per Phase f
 
 ## Always On
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** -½ Limitation
 
 The Power cannot be turned off and must be Persistent. It must cause a genuine recurring problem; an always-beneficial effect receives no Limitation. The character cannot voluntarily reduce its strength or omit its Advantages.
 
 ## Concentration
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -¼ for half DCV; -½ for DCV 0; additional -¼ for complete unawareness; double the value when concentration is required throughout a Constant Power
 
 While concentrating, the character cannot take another Action, use another Concentration Power, or move more than 1 inch. A Targeting PER Roll at -3 may notice other events unless complete unawareness was purchased. Damage, Stunning, unconsciousness, an Abort, or another substantial interruption ends concentration.
 
 ## Instant
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -½ Limitation
 
 Instant applies to a Constant or Persistent Power that functions only for the moment it is activated. It receives value only when losing the continuing duration materially restricts the Power.
 
 ## Nonpersistent
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** -¼ Limitation
 
 A Persistent Power with Nonpersistent turns off at the end of the Segment in which the character becomes Stunned or unconscious. It must be reactivated normally after the character can act.
 
 ## Extra Time
 
-**Status:** Revised
+> [!conversion] Source-System Status: **Revised**
 
 | Value | Required Time |
 | ---: | --- |
@@ -1942,7 +2098,7 @@ Choose targets and other use conditions when activation begins. Movement, an Att
 
 ## Focus
 
-**Status:** Revised
+> [!conversion] Source-System Status: **Revised**
 
 | Value | Focus Type |
 | ---: | --- |
@@ -1957,14 +2113,15 @@ A Focus is a physical object with Defense and Durability under Chapter Four. Def
 
 ## Gestures
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -¼; additional -¼ when both hands are required; double when required throughout a Constant Power
 
 The character must make obvious, deliberate movements throughout activation. Restraint, Entangle, loss of the required limbs, or inability to move prevents use. Gestures must be perceptible to an observer familiar with the ability.
 
 ## Gradual Effect
 
-**Status:** Revised
+> [!conversion] Source-System Status: **Revised**
 
 Gradual Effect divides the Power's total dice or effect into approximately equal portions delivered across the chosen interval. Make the Attack Roll once when the effect begins. Apply defenses separately to each damaging portion; the portions remain one use for maximum-effect rules.
 
@@ -1983,21 +2140,23 @@ Gradual Effect divides the Power's total dice or effect into approximately equal
 
 ## Incantations
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -¼; double when required throughout a Constant Power
 
 The character must speak, sing, chant, or otherwise produce an audible and recognizable sound. Silence, inability to vocalize, or effective restraint prevents use. Ordinary background noise does not prevent an Incantation unless no required participant can produce or hear it.
 
 ## Independent
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -2 Limitation
 
 The Character Points invested in the Power are attached to an object, place, creature, or other external thing and can be permanently lost if it is destroyed, transferred, or taken. The GM must approve Independent and should use it only when permanent loss is a genuine campaign possibility.
 
 ## Limited Power
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 Limited Power covers a restriction not represented more accurately elsewhere. Define exactly when or how the Power is restricted.
 
@@ -2014,49 +2173,55 @@ Frequency alone is not enough: consider severity, available workarounds, prepara
 
 ## Linked
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -½ when a lesser Power requires a greater Power; -¼ when a greater Power requires a lesser Power
 
 The Linked Power can be used only when the designated Power is used or remains active. Both must operate on compatible targets, ranges, and timing. A Linked Power is normally used in proportion to the designated Power; removing proportionality reduces the Limitation by ¼. A Greater Power that can be used independently receives no value merely because another effect often accompanies it.
 
 ## Lockout
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -½ Limitation
 
 Using the Power makes one or more other comparably useful Powers unavailable, and using any of them makes this Power unavailable. Define the locked group and when access returns. Framework allocation alone does not qualify for Lockout.
 
 ## No Conscious Control
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -2 when the GM controls activation and effect; -1 when the character activates it but cannot control the result
 
 The GM determines when an uncontrolled Power activates, what it targets, or how it behaves, according to the form purchased. A Power that reliably helps the character despite nominal lack of control receives a smaller value or none.
 
 ## Only In Heroic Identity
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -¼ Limitation
 
 The Power works only in one identity or form, and changing into that identity requires at least a Full Phase plus an observable or meaningfully inconvenient process. If the character can change instantly and without risk, the restriction is worth no Limitation.
 
 ## Physical Manifestation
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** -¼ Limitation
 
 The Power creates or depends on a physical manifestation that opponents can perceive and attack. Define its location, Defense, and Durability when purchased. Damaging or restraining the manifestation can weaken or end the Power as specified. The manifestation cannot be a second way to attack the character unless that additional vulnerability is included in the construction.
 
 ## Requires A Skill Roll
 
-**Status:** Revised  
+> [!conversion] Source-System Status: **Revised**
+
 **Value:** -½ for one Skill Roll; -¾ for two independent required rolls
 
 Choose an appropriate 3/2 Characteristic-based Skill when the Power is purchased. Using the Power requires that roll at -1 per 10 Active Points. Failure wastes the Action and any expendable Charge but does not activate the Power. The Skill cannot be a free Characteristic Roll unless the Limitation is reduced by at least ¼. Additional restrictions on retries, failure, or time may alter the value with GM approval.
 
 ## Requires Multiple Users
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 | Value | Required Users | Penalty For Fewer Users |
 | ---: | ---: | ---: |
@@ -2070,14 +2235,15 @@ Every required participant must spend the Power's activation Action, remain able
 
 ## Restrainable
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -½ when Grabs and Entangles restrain it; -¼ when only a narrower defined restraint applies
 
 The Power depends on freely moving particular limbs, wings, appendages, or mechanisms. A restraint that actually prevents the required movement prevents the Power. Restrainable is not appropriate when ordinary injury, Stunning, or loss of a Focus already accounts for the restriction.
 
 ## Side Effects
 
-**Status:** Revised
+> [!conversion] Source-System Status: **Revised**
 
 | Value | Side Effect Strength |
 | ---: | --- |
@@ -2089,21 +2255,26 @@ Define the Side Effect when the Power is purchased. It ordinarily occurs when ac
 
 ## Variable Limitations
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** Twice the maximum total of Limitations selected for each use
 
 Choose a permitted Limitation or combination whenever the Power is activated. The chosen total must equal the required amount and must genuinely restrict that use. Reduce the value by ¼ if the choices come from a narrowly limited group, but never below -½.
 
 ## Visible
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** -¼ Limitation
 
 A Power that would normally be imperceptible has an obvious sensory effect while active. Define the Sense Group. Visible receives no value when the Power or its ordinary consequences were already perceptible.
 
 ## Power Frameworks
 
-Power Frameworks group related Powers at a discount or allow a reserve to be allocated among several effects. Any requirement that a Framework Power cost END is discarded. The GM must approve every Framework and may prohibit combinations that evade a Power's intended cost or restrictions.
+Power Frameworks group related Powers at a discount or allow a reserve to be allocated among several effects. The GM must approve every Framework and may prohibit combinations that evade a Power's intended cost or restrictions.
+
+> [!conversion]- Source-System Note
+> Discard any source-system requirement that a Framework Power cost END.
 
 ### Framework Summary
 

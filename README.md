@@ -2,9 +2,12 @@
 
 THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for the fifth edition of the world's greatest superhero roleplaying game.
 
-The conversion reduces bookkeeping while retaining the standard system's point construction, Skills, combat maneuvers, Powers, Advantages, Limitations, and source material. The active chapters reproduce the rules needed for ordinary play; Appendix 1 preserves the unchanged source text for reference.
+The conversion reduces bookkeeping while retaining point construction, Skills, combat maneuvers, Powers, Advantages, Limitations, and compatibility with existing material. The active chapters reproduce the rules needed for ordinary play.
 
-Active conversion chapters cover character creation, combat and adventuring, Powers, equipment and the environment, and changing the system. The source system's genre and gamemastering chapters remain available in the unchanged Appendix as optional advice, not as separate Phasmonic chapters; translate any mechanics or examples in them through the active rules.
+Active chapters cover character creation, combat and adventuring, Powers, equipment and the environment, and changing the system.
+
+> [!conversion]- Source-System Note
+> Appendix 1 preserves the unchanged source text for reference. Its genre and gamemastering chapters remain available as optional advice, not as separate Phasmonic chapters; translate any mechanics or examples in them through the active rules.
 
 # Characteristics
 
@@ -20,17 +23,18 @@ Characters have five primary characteristics and two figured characteristics.
 | Defense | DEF | TGH/5 | 2 points per +1 | 8 |
 | Stamina | STA | TGH x2 | 1 point per +1 | 50 |
 
-The fourteen standard characteristics are converted as follows:
-
-- Constitution and the living-durability role of Body become Toughness.
-- Intelligence and Ego become Mind.
-- Presence and Comeliness become Presence.
-- Injury formerly tracked through Body and Stun is tracked through Stamina.
-- BODY rolled on attacks becomes the attack's fixed Damage Class.
-- An object's BODY score becomes Durability.
-- Physical Defense, Energy Defense, and resistant defenses become unified Defense.
-- Strength and Dexterity are unchanged.
-- Speed, Recovery, and Endurance are removed.
+> [!conversion]- Source-System Note
+> The fourteen standard characteristics are converted as follows:
+>
+> - Constitution and the living-durability role of Body become Toughness.
+> - Intelligence and Ego become Mind.
+> - Presence and Comeliness become Presence.
+> - Injury formerly tracked through Body and Stun is tracked through Stamina.
+> - BODY rolled on attacks becomes the attack's fixed Damage Class.
+> - An object's BODY score becomes Durability.
+> - Physical Defense, Energy Defense, and resistant defenses become unified Defense.
+> - Strength and Dexterity are unchanged.
+> - Speed, Recovery, and Endurance are removed.
 
 # Combat
 
@@ -46,7 +50,10 @@ Every damaging attack inflicts either Normal Damage or Killing Damage. Both use 
 
 Roll the damage dice and add the face values. Subtract the target's Defense, to a minimum of 0, and subtract the remaining damage from Stamina.
 
-One Damage Class equals 5 Active Points and ordinarily buys 1d6. Damage Class also replaces BODY rolled when a standard rule uses BODY as a fixed measure of force, penetration, or structural effect.
+One Damage Class equals 5 Active Points and ordinarily buys 1d6.
+
+> [!conversion]- Source-System Note
+> Damage Class replaces BODY rolled when a standard rule uses BODY as a fixed measure of force, penetration, or structural effect.
 
 Normal Damage causes unconsciousness at 0 Stamina but does not cause dying. Killing Damage may cause a character reduced to 0 Stamina or less to begin dying.
 
@@ -64,13 +71,16 @@ A character dies when their Stamina reaches negative maximum Stamina or lower, u
 
 # Powers
 
-Powers do not cost END to activate or maintain. Armor and Force Field are folded into Defense, which costs 2 Character Points per +1. Damage Resistance is removed because Defense protects against both Normal and Killing Damage. Mental Attack replaces Ego Attack. Ranged and hand-to-hand attacks may each be bought as either Normal or Killing Damage.
+Powers do not cost END to activate or maintain. Defense costs 2 Character Points per +1. Ranged and hand-to-hand attacks may each be bought as either Normal or Killing Damage.
 
-The Power catalog supplies a Phasmonic entry for each retained, revised, folded, removed, or new Power and explains the converted Power Modifiers.
+The Power catalog supplies complete entries and explains the Power Modifiers.
+
+> [!conversion]- Source-System Note
+> Armor and Force Field are folded into Defense. Damage Resistance is removed because Defense protects against both Normal and Killing Damage. Mental Attack replaces Ego Attack. The catalog identifies retained, revised, folded, removed, and new Powers.
 
 # Equipment, Objects, And The Environment
 
-Chapter Four converts weapons, armor, falling, collisions, drowning, exposure, environmental hazards, objects, walls, vehicles, bases, automatons, animals, and standard NPCs.
+Chapter Four covers weapons, armor, falling, collisions, drowning, exposure, environmental hazards, objects, walls, vehicles, bases, automatons, animals, and standard NPCs.
 
 Unliving structures use Defense and Durability. Subtract Defense from an attack's fixed Damage Class and subtract any remainder from Durability. At 0 Durability, the object is broken or nonfunctional. At negative maximum Durability, it is destroyed beyond ordinary repair.
 

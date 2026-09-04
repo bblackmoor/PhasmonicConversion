@@ -1,21 +1,25 @@
 ---
 created: 2026-08-31
-modified: 2026-09-03
+modified: 2026-09-04
 ---
 
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
 
-This chapter supplies the Phasmonic equipment, environmental, object, vehicle, base, automaton, animal, and ordinary NPC rules needed for play. Appendix 1 remains available to compare the original source constructions.
+This chapter supplies the Phasmonic equipment, environmental, object, vehicle, base, automaton, animal, and ordinary NPC rules needed for play.
+
+> [!conversion]- Source-System Note
+> Appendix 1 remains available for comparison with the original constructions.
 
 # General Conversion Rules
 
-Apply these conversions whenever outside source material uses an element that Phasmonic replaces.
-
-- Replace **BODY rolled** for an attack or hazard with the effect's fixed **Damage Class (DC)**. Do not roll the dice or count BODY.
-- Replace an object's, wall's, vehicle's, base's, or structural automaton's **BODY score** with **Durability** at the same numerical value.
-- Replace damage to a living target's BODY or STUN with **Stamina damage**. Use Normal Damage for nonlethal effects and Killing Damage for effects that can make the target begin dying.
-- Replace an HKA with a Hand-to-Hand Attack bought as Killing Damage. Replace an RKA with an Energy Blast bought as Killing Damage.
-- Ignore END costs and all REC, END, SPD, resistant-defense, Physical-versus-Energy Defense, and STUN Multiplier rules unless a Phasmonic rule specifically restores one.
+> [!conversion]- Source-System Note
+> Apply these conversions whenever outside source material uses an element that Phasmonic replaces.
+>
+> - Replace **BODY rolled** for an attack or hazard with the effect's fixed **Damage Class (DC)**. Do not roll the dice or count BODY.
+> - Replace an object's, wall's, vehicle's, base's, or structural automaton's **BODY score** with **Durability** at the same numerical value.
+> - Replace damage to a living target's BODY or STUN with **Stamina damage**. Use Normal Damage for nonlethal effects and Killing Damage for effects that can make the target begin dying.
+> - Replace an HKA with a Hand-to-Hand Attack bought as Killing Damage. Replace an RKA with an Energy Blast bought as Killing Damage.
+> - Ignore END costs and all REC, END, SPD, resistant-defense, Physical-versus-Energy Defense, and STUN Multiplier rules unless a Phasmonic rule specifically restores one.
 
 ## Building And Buying Equipment
 
@@ -27,37 +31,39 @@ At the GM's option, each additional 5 Character Points doubles the number of an 
 
 ## Converting Standard Killing Damage Dice
 
-The standard system bought 1d6 of Killing Damage for 15 Active Points. Phasmonic buys 1d6 of either damage type for 5 Active Points. To preserve Active Points and Damage Classes, convert standard Killing Damage as follows:
-
-| Standard Killing Damage | Phasmonic Killing Damage | DC |
-| ---: | ---: | ---: |
-| 1 point | 1d6 | 1 |
-| 1d6-1 or ½d6 | 2d6 | 2 |
-| 1d6 | 3d6 | 3 |
-| 1d6+1 | 4d6 | 4 |
-| 1½d6 | 5d6 | 5 |
-| 2d6 | 6d6 | 6 |
-| 2d6+1 | 7d6 | 7 |
-| 2½d6 | 8d6 | 8 |
-| 3d6 | 9d6 | 9 |
-
-For larger attacks, calculate the standard attack's DCs: each full d6 supplies 3 DCs, a trailing +1 supplies 1 DC, a half die supplies 2 DCs, and a trailing -1 subtracts 1 DC. The Phasmonic attack rolls that many d6 of Killing Damage. Standard Normal Damage dice do not change.
+> [!conversion]- Source-System Note
+> The standard system bought 1d6 of Killing Damage for 15 Active Points. Phasmonic buys 1d6 of either damage type for 5 Active Points. To preserve Active Points and Damage Classes, convert standard Killing Damage as follows:
+>
+> | Standard Killing Damage | Phasmonic Killing Damage | DC |
+> | ---: | ---: | ---: |
+> | 1 point | 1d6 | 1 |
+> | 1d6-1 or ½d6 | 2d6 | 2 |
+> | 1d6 | 3d6 | 3 |
+> | 1d6+1 | 4d6 | 4 |
+> | 1½d6 | 5d6 | 5 |
+> | 2d6 | 6d6 | 6 |
+> | 2d6+1 | 7d6 | 7 |
+> | 2½d6 | 8d6 | 8 |
+> | 3d6 | 9d6 | 9 |
+>
+> For larger attacks, calculate the standard attack's DCs: each full d6 supplies 3 DCs, a trailing +1 supplies 1 DC, a half die supplies 2 DCs, and a trailing -1 subtracts 1 DC. The Phasmonic attack rolls that many d6 of Killing Damage. Standard Normal Damage dice do not change.
 
 # Weapons And Armor
 
 ## Reading The Weapon Tables
 
-The tables below reproduce the hand-to-hand weapon, muscle-powered ranged weapon, firearm, explosive, and vehicle weapon rules with these changes already applied:
-
-- Keep OCV, Range Modifier, Shots, STR Minimum, Length, mass, Areas Of Effect, Charges, and weapon notes.
-- Delete the STUNx column and any Increased or Reduced STUN Multiplier notation.
-- An entry marked **N** keeps its listed number of dice and inflicts Normal Damage.
-- Every other ordinary weapon-damage entry is Killing Damage and is converted with the table above. An explicit **K** confirms Killing Damage.
-- An entry marked **E** describes an energy special effect only. Unified Defense applies unless the attack has AVLD, NND, or another specific defense rule.
-- Hand-to-hand weapons are built from Hand-to-Hand Attack; ranged weapons are built from Energy Blast. Either Power may be bought as Normal or Killing Damage.
-- An old reference to an attack's BODY, such as for penetrating a barrier, uses the weapon's DC.
-
-Converting Killing Damage by DC preserves the base attack's Active Points. It does not necessarily preserve the complete item's cost. In particular, the Appendix builds most weapons with Reduced Endurance (0 END), which does not exist in Phasmonic. Remove that Advantage, Does BODY, STUN Multiplier modifiers, and every other retired modifier before calculating a final point cost. The weapon tables retain their **Appendix A/R** values only to identify and compare the source constructions; they are not converted Phasmonic totals.
+> [!conversion]- Source-System Note
+> The weapon tables reproduce the standard hand-to-hand, muscle-powered ranged, firearm, explosive, and vehicle weapon rules with these changes already applied:
+>
+> - Keep OCV, Range Modifier, Shots, STR Minimum, Length, mass, Areas Of Effect, Charges, and weapon notes.
+> - Delete the STUNx column and any Increased or Reduced STUN Multiplier notation.
+> - An entry marked **N** keeps its listed number of dice and inflicts Normal Damage.
+> - Every other ordinary weapon-damage entry is Killing Damage and is converted with the table above. An explicit **K** confirms Killing Damage.
+> - An entry marked **E** describes an energy special effect only. Unified Defense applies unless the attack has AVLD, NND, or another specific defense rule.
+> - Hand-to-hand weapons are built from Hand-to-Hand Attack; ranged weapons are built from Energy Blast. Either Power may be bought as Normal or Killing Damage.
+> - An old reference to an attack's BODY, such as for penetrating a barrier, uses the weapon's DC.
+>
+> Converting Killing Damage by DC preserves the base attack's Active Points. It does not necessarily preserve the complete item's cost. The standard weapon builds commonly use Reduced Endurance (0 END), Does BODY, STUN Multiplier modifiers, and other retired modifiers; remove them before calculating a final point cost. The weapon tables retain their **Appendix A/R** values only to identify and compare the source constructions; they are not converted Phasmonic totals.
 
 ## Weapon Table Key
 
@@ -67,8 +73,8 @@ Converting Killing Damage by DC preserves the base attack's Active Points. It do
 | AE1 | One-inch-radius Area Of Effect |
 | AF5, AF10 | Autofire, up to 5 or 10 shots |
 | AP | Armor Piercing |
-| Conc | Concentration |
-| Crew | Minimum crew |
+| Conc | Concentration: half DCV while using the weapon |
+| Crew | Minimum crew; uses Requires Multiple Users |
 | E | Energy special effect; not a separate defense category |
 | ET | Extra Time |
 | EX | Explosion |
@@ -85,6 +91,21 @@ Converting Killing Damage by DC preserves the base attack's Active Points. It do
 | SFW | Shoulder-fired weapon; requires the corresponding Weapon Familiarity |
 
 Weapon Length is **S** for short, **M** for medium, **L** for long, and **L2** for very long. The optional firearm malfunction rules use the table below; use the parenthetical ranges for unreliable weapons.
+
+A Long weapon has 1 inch of reach; an L2 weapon has 2 inches. It may make hand-to-hand attacks through that reach without a Range Modifier. At the GM's option, an opponent who begins adjacent to the wielder and inside the effective head or point of an L or L2 weapon gives the wielder -2 OCV until the wielder steps back, changes grip, or uses another weapon. S and M are descriptive and have no automatic reach modifier.
+
+A 1½H weapon normally uses two hands. Used one-handed, increase its STR Minimum by 2; if its STR Minimum cannot modify damage, apply -1 OCV instead. A 2H weapon requires two hands unless the GM judges one-handed use physically possible; if allowed, increase its STR Minimum by 3 or apply -2 OCV when Strength cannot modify damage. A one-handed weapon used with two hands reduces its STR Minimum by 3 when its shape permits.
+
+**Bulky** equipment is awkward even when its mass is manageable. A character carrying or operating it has half DCV. Bulky is an additional -½ Focus Limitation. Mounted Bulky equipment does not halve the vehicle's DCV, but it does halve the DCV of a character who detaches and carries it.
+
+For **Crew N**, at least N cooperating users must devote the Actions required by Requires Multiple Users. At least half the crew must possess the required Weapon Familiarity or all attacks suffer the -3 unfamiliar-weapon penalty.
+
+Unless a weapon entry states a Limited Range, its maximum Range is 25 inches per die of listed Phasmonic damage. Apply IMR, RBS, and other listed range rules afterward.
+
+> [!conversion]- Source-System Note
+> This operational range replaces any range inferred from the obsolete Appendix Active Points.
+
+The neutron pistol and neutron auto rifle are NND attacks. Their defense is full Life Support against radiation or a sealed barrier specifically rated against neutron radiation; ordinary Defense does not apply.
 
 | Attack Roll | Malfunction |
 | ---: | --- |
@@ -241,7 +262,7 @@ Reloading an empty firearm normally takes one Phase unless its description says 
 
 ## Strength Minimum And Added Damage
 
-STR Minimum remains a weapon-handling requirement. Unless the weapon has **STR Minimum Cannot Add Or Subtract Damage**, every full 5 points by which a wielder's Strength is below the minimum imposes -1 OCV and -1 DC. With that modifier, insufficient Strength imposes only the OCV penalty. Do not charge extra Stamina or END.
+STR Minimum remains a weapon-handling requirement. Unless the weapon has **STR Minimum Cannot Add Or Subtract Damage**, every full 5 points by which a wielder's Strength is below the minimum imposes -1 OCV and -1 DC. With that modifier, insufficient Strength imposes only the OCV penalty. Do not charge extra Stamina.
 
 | STR Minimum | Limitation |
 | ---: | ---: |
@@ -252,9 +273,12 @@ STR Minimum remains a weapon-handling requirement. Unless the weapon has **STR M
 
 **STR Minimum Cannot Add Or Subtract Damage** is an additional -½ Limitation. Required Hands is -½ for two-handed, -¼ for one-and-a-half-handed, and -0 for one-handed.
 
-Each full 5 Strength adds 1 DC to an appropriate hand-to-hand attack. For a weapon taken directly from the reproduced table with STR Minimum, only Strength above that minimum adds damage, at the rate specified below. Apply the normal doubling limit: Strength, Martial Maneuvers, Combat Skill Levels, movement, and similar bonuses combined cannot add more DCs than the weapon's base DCs unless a rule specifically says otherwise. Muscle-powered ranged weapons use the separate rule below.
+Each full 5 Strength adds 1 DC to an appropriate hand-to-hand attack. For a weapon with STR Minimum, only Strength above that minimum adds damage, at the rate specified below. Apply the normal doubling limit: Strength, Martial Maneuvers, Combat Skill Levels, movement, and similar bonuses combined cannot add more DCs than the weapon's base DCs unless a rule specifically says otherwise. Muscle-powered ranged weapons use the separate rule below.
 
-For the reproduced hand-to-hand table, use these rates instead of looking for the Appendix's symbol marks:
+Use these rates for the hand-to-hand weapon table:
+
+> [!conversion]- Source-System Note
+> These rates replace the Appendix's symbol marks.
 
 | Strength Above Minimum Per +1 DC | Weapons |
 | ---: | --- |
@@ -267,7 +291,10 @@ For every muscle-powered ranged weapon except the throwing knife, STR Minimum on
 
 ## Explosives And Poisons
 
-Standard Normal Damage explosives keep their listed dice. Convert Killing Damage explosives by DC. Their explosion, falloff, Charges, Range, and Activation rules remain unchanged.
+The table below gives each explosive's Phasmonic damage. Its explosion, falloff, Charges, Range, and Activation rules apply normally.
+
+> [!conversion]- Source-System Note
+> Standard Normal Damage explosives keep their listed dice. Standard Killing Damage explosives are converted by DC.
 
 | Explosive | Phasmonic Damage | Notes |
 | --- | --- | --- |
@@ -283,7 +310,10 @@ Standard Normal Damage explosives keep their listed dice. Convert Killing Damage
 | Howitzer round | 15d6 K, Explosion | Loses 1 DC per 2 hexes |
 | Heavy bomb | 18d6 K, Explosion | Loses 1 DC per 3 hexes |
 
-A damaging poison normally inflicts Killing Damage with NND or AVLD. Define the defense when the poison is built, usually an appropriate immunity, Life Support, antidote, or sealed protection. A poison intended to incapacitate without killing inflicts Normal Damage or uses Drain. Delete Does BODY. Convert the listed dice of a standard Killing poison by DC.
+A damaging poison normally inflicts Killing Damage with NND or AVLD. Define the defense when the poison is built, usually an appropriate immunity, Life Support, antidote, or sealed protection. A poison intended to incapacitate without killing inflicts Normal Damage or uses Drain.
+
+> [!conversion]- Source-System Note
+> Delete Does BODY from a standard poison and convert its Killing Damage dice by DC.
 
 ## Armor
 
@@ -398,7 +428,8 @@ Use only the vehicle's Strength from its base and Size, not extra lifting Streng
 
 The struck target takes the full collision DC. The striking vehicle suffers structural damage from one-third of that DC for a sideswipe or one-half for a full collision, rounded in its favor. Resolve that reduced DC against the vehicle's Defense and Durability. Occupants roll the same reduced number of damage dice against Stamina; effective seatbelts, airbags, crash couches, or similar restraints halve those dice again.
 
-Phasmonic does not use the Appendix's optional Velocity Factor or optional Velocity Damage tables. The Chapter Two Move By, Move Through, and Throw rules and the collision formula above replace that subsystem; do not combine them.
+> [!conversion]- Source-System Note
+> Phasmonic does not use the Appendix's optional Velocity Factor or optional Velocity Damage tables. The Chapter Two Move By, Move Through, and Throw rules and the collision formula above replace that subsystem; do not combine them.
 
 # Breathing, Drowning, And Exposure
 
@@ -512,11 +543,14 @@ Direct contact with a caustic chemical inflicts Killing Damage each Segment unti
 | Diluted, strong | 2d6 |
 | Concentrated, strong | 4d6 |
 
-Add 1-2d6 for a much larger quantity and at least 2d6 for immersion. Fumes normally inflict 2d6 Normal Damage with NND; appropriate Life Support is the defense. Chemical scarring or disfigurement is a Transform affecting appearance or Presence, not lost COM.
+Add 1-2d6 for a much larger quantity and at least 2d6 for immersion. Fumes normally inflict 2d6 Normal Damage with NND; appropriate Life Support is the defense. Chemical scarring or disfigurement is a Transform affecting appearance or Presence.
 
 ## Electricity
 
-In this table, all unmarked entries inflict Normal Damage. Entries marked K inflict Killing Damage. The old STUN-only entries become Normal Damage. Well-grounded standard Killing dice have already been converted to Phasmonic dice.
+In this table, all unmarked entries inflict Normal Damage. Entries marked K inflict Killing Damage.
+
+> [!conversion]- Source-System Note
+> The old STUN-only entries become Normal Damage. Well-grounded standard Killing dice have already been converted to Phasmonic dice.
 
 | Source | Insulated | Poorly Grounded | Well Grounded |
 | --- | ---: | ---: | ---: |
@@ -532,7 +566,10 @@ Alternating current tends to throw a victim away. To deliberately retain a grip,
 
 ## Fire And Heat
 
-The following table preserves the standard Active Points by converting old Killing dice to Phasmonic DCs. Heat damage is Killing Damage. Smoke damage is Normal Damage with NND; Self-Contained Breathing is the defense, and a useful improvised filter subtracts 1d6.
+Heat damage is Killing Damage. Smoke damage is Normal Damage with NND; Self-Contained Breathing is the defense, and a useful improvised filter subtracts 1d6.
+
+> [!conversion]- Source-System Note
+> The following table preserves the standard Active Points by converting old Killing dice to Phasmonic DCs.
 
 | Source | Heat Damage | Other Damage |
 | --- | ---: | --- |
@@ -555,9 +592,12 @@ A character takes the heat and smoke of each occupied hex at the interval the GM
 
 ## Poison
 
-Ingested, inhaled, injected, and contact poisons define their own delivery condition and defense. Damaging poison is usually Killing Damage with NND or AVLD; nonlethal poison is Normal Damage or Drain. Roll once per listed interval until the duration ends or treatment succeeds. Appropriate immunity, Life Support, antidote, or medical treatment may be the defense. Convert old RKA poison dice with the Killing Damage conversion table and delete Does BODY.
+Ingested, inhaled, injected, and contact poisons define their own delivery condition and defense. Damaging poison is usually Killing Damage with NND or AVLD; nonlethal poison is Normal Damage or Drain. Roll once per listed interval until the duration ends or treatment succeeds. Appropriate immunity, Life Support, antidote, or medical treatment may be the defense.
 
-| Example Poison | Converted Effect |
+> [!conversion]- Source-System Note
+> Convert old RKA poison dice with the Killing Damage conversion table and delete Does BODY.
+
+| Example Poison | Effect |
 | --- | --- |
 | Curare blade poison | 12d6 Killing Damage, NND; appropriate Immunity is the defense; the blade attack must first inflict at least 1 Stamina after Defense |
 | Cyanide gas | 15d6 Killing Damage, NND, 7\"-radius Area Of Effect; appropriate Immunity is the defense; ineffective in strong wind or rain |
@@ -567,7 +607,10 @@ These examples are intentionally extreme genre benchmarks. A realistic campaign 
 
 ## Radiation
 
-Radiation exposure is usually best handled as a delayed plot effect. When immediate rules are needed, radiation burns inflict Killing Damage with NND; appropriate Life Support or shielding is the defense. A standard ½d6 NND Killing radiation burn becomes 2d6 Killing Damage. Radiation sickness may Drain Toughness, Strength, or maximum Stamina with a long recovery interval. Scarring is Transform. Do not Drain CON, BODY, STUN, or COM.
+Radiation exposure is usually best handled as a delayed plot effect. When immediate rules are needed, radiation burns inflict Killing Damage with NND; appropriate Life Support or shielding is the defense. Radiation sickness may Drain Toughness, Strength, or maximum Stamina with a long recovery interval. Scarring is Transform.
+
+> [!conversion]- Source-System Note
+> A standard ½d6 NND Killing radiation burn becomes 2d6 Killing Damage. Do not carry over Drain to CON, BODY, STUN, or COM.
 
 # Objects And Walls
 
@@ -577,11 +620,12 @@ Radiation exposure is usually best handled as a delayed plot effect. When immedi
 
 A human-sized or one-hex stationary object normally has DCV 3. Apply the Chapter Two target-size modifiers for larger or smaller objects. An attended, moving, or actively controlled object may use the controller's or vehicle's DCV instead.
 
-When using a standard object, wall, equipment, vehicle, or base table, relabel BODY as maximum Durability without changing the number. This is a capacity score, not BODY damage left over from the old rules.
+> [!conversion]- Source-System Note
+> When using a standard object, wall, equipment, vehicle, or base table, relabel BODY as maximum Durability without changing the number. This is a capacity score, not BODY damage left over from the old rules.
 
 To damage a structure:
 
-1. Determine the attack's fixed DC. Do not roll damage or count BODY.
+1. Use the attack's fixed DC; do not roll its damage dice.
 2. Subtract the object's Defense from the DC, to a minimum of 0.
 3. Subtract the remainder from current Durability.
 
@@ -602,7 +646,7 @@ A functional object with maximum Durability 0 begins intact as a special excepti
 
 ## Object And Wall Tables
 
-The following tables reproduce the standard values in Phasmonic terms. Listed Defense is unified Defense. Listed Durability is maximum Durability, not remaining damage. The GM may adjust either number for construction quality, age, maintenance, or unusual materials.
+The following tables list Defense and maximum Durability, not remaining damage. The GM may adjust either number for construction quality, age, maintenance, or unusual materials.
 
 ### Common Objects
 
@@ -703,7 +747,7 @@ The following tables reproduce the standard values in Phasmonic terms. Listed De
 | 55-gallon steel drum | 4 | 6 |
 | Wooden crate, 1\" square | 4 | 7 |
 
-The Appendix leaves the tank's front-armor Durability blank because the front and side entries are parts of the same vehicle. This conversion supplies the tank's listed vehicle Durability, 19, for both facings; only Defense changes by facing.
+The tank's front and side facings both have Durability 19; only Defense changes by facing.
 
 ### Durability By Mass
 
@@ -878,7 +922,7 @@ Computers may serve as equipment, Followers, or components of a vehicle or base.
 | Mind | 10 | 2 points per +1 |
 | Dexterity | 10 | 3 points per +1 |
 
-A computer has one Phase in every Segment, like every Phasmonic character. It calculates OCV and DCV from Dexterity and MCV from Mind. It has no Strength, Toughness, Presence, Defense, Stamina, movement, or free senses unless a particular construction supplies them. It does not make Recovery Rolls and pays no END.
+A computer has one Phase in every Segment, like every Phasmonic character. It calculates OCV and DCV from Dexterity and MCV from Mind. It has no Strength, Toughness, Presence, Defense, Stamina, movement, or free senses unless a particular construction supplies them. It does not make Recovery Rolls or spend a resource to use its abilities.
 
 Computers must be connected to vehicle or base sensors, or buy their own Senses, to perceive anything. Almost all have Eidetic Memory. One purchase represents reliable storage; a second purchase allows exact recording and playback of perceived information. Computers cannot buy Skill Enhancers. Each Program costs 1 Character Point.
 
@@ -911,7 +955,10 @@ If a computer and an operator have the same Skill, one may make a Complementary 
 
 ## Artificial Intelligence
 
-An AI can be affected by Mental Powers that affect the Machine class of minds and, if sufficiently humanlike, by effects that affect Human minds. Use Mind for every roll formerly based on INT or EGO. A command that conflicts with an AI's personality may require a Persuasion or Computer Programming contest against the AI's Mind Roll.
+An AI can be affected by Mental Powers that affect the Machine class of minds and, if sufficiently humanlike, by effects that affect Human minds. Use Mind for its intellectual and willpower rolls. A command that conflicts with an AI's personality may require a Persuasion or Computer Programming contest against the AI's Mind Roll.
+
+> [!conversion]- Source-System Note
+> Use Mind for an AI roll formerly based on INT or EGO.
 
 Common AI Psychological Limitations include a self-preservation instinct, a prohibition against killing people, placing mission goals above crew safety, secret programmed goals, and a compulsion to obey authorized operators.
 
@@ -939,11 +986,31 @@ The ECSP-7000 is a minimal normal starship computer. It can fly routine routes, 
 | 1 | Program: Drive Ship From A To B; both locations must be on its navigation maps |
 | 1 | Program: Show Entertainment |
 
+# Mounted Movement And Combat
+
+A mount and rider remain separate characters. Each has its own Phase, Stamina, defenses, and Actions. A trained mount normally delays or Holds its movement until its rider's Phase, allowing the pair to move together; doing so does not give either an extra Action. An untrained or frightened mount acts according to its own instincts unless controlled with Riding.
+
+Mounting or dismounting is normally a Half Phase Action while adjacent to a willing, stationary mount. Doing so while the mount is moving, after a fall, or under difficult conditions requires a Riding Roll and may take a Full Phase. The rider uses the mount's movement and pays no personal movement Action beyond directing it. Ordinary changes of direction require no roll; charging, jumping, sudden stops, hazardous footing, or controlling a panicked or injured mount requires Riding.
+
+The mount makes attacks with its own OCV in its own Phase. The rider attacks in the rider's Phase with the rider's OCV and normally suffers -2 OCV while the mount is moving. A successful Riding Roll made as part of the attack removes this penalty; failure wastes the attack only if the roll fails by 4 or more. A rider cannot use a weapon expressly forbidden from horseback. A lance may be used only from a moving mount and adds Damage Classes from the mount's velocity under the Move Through rules instead of adding the rider's Strength twice.
+
+An attack that causes Knockback to the rider, a Stunned result to the mount, a collision, or a violent maneuver may require a Riding Roll to remain mounted. Failure throws the rider into an adjacent space and inflicts falling damage based on the mount's height, plus collision damage when appropriate. A rider normally has the mount's cover against attacks from below or through its body, but the mount may be hit instead according to the attack line and cover rules.
+
+## Movement Skill Levels
+
+Movement Skill Levels cost 2 Character Points each for one defined mode of movement or 3 Character Points each for all of a related vehicle's movement modes. Before a movement or vehicle-control roll, assign each applicable level to one of these uses until the character's next Phase:
+
+- +1 to a Riding, Combat Driving, Combat Piloting, Acrobatics, or Breakfall Roll involving that movement.
+- Ignore one -1 penalty caused by a difficult turn, landing, surface, or maneuver.
+- Reduce a movement mode's Turn Mode by 1 inch, to a minimum of 0.
+
+Movement Skill Levels never increase OCV, DCV, velocity, or inches moved. Levels installed in a vehicle apply only while operating that vehicle and use the lower of the operator's and vehicle's applicable limits.
+
 # Vehicles And Bases
 
 ## Vehicle Characteristics
 
-A vehicle has Size, Strength, Dexterity, Durability, Defense, and one or more Movement Powers. It has no SPD, REC, END, STUN, or BODY.
+A vehicle has Size, Strength, Dexterity, Durability, Defense, and one or more Movement Powers.
 
 | Characteristic | Starting Value | Cost |
 | --- | ---: | ---: |
@@ -1003,7 +1070,7 @@ A controlled vehicle may move once per Segment when its driver uses the required
 
 All vehicle movement receives a ×2 Noncombat Movement multiplier; each additional doubling costs 5 points. A vehicle may sell back Running or Swimming it cannot use. **Limited Maneuverability** restricts the number of facing changes or turns a vehicle can make while moving; **Stall Velocity** requires it to maintain a stated minimum velocity. Use the Chapter Two movement and vehicle-maneuver rules for both Limitations.
 
-Vehicle Powers do not cost END. Fuel, ammunition, Charges, maintenance, and power-plant failures remain valid story and equipment limits.
+Vehicle Powers require no resource by default. Fuel, ammunition, Charges, maintenance, and power-plant failures remain valid story and equipment limits.
 
 ## Vehicle Combat
 
@@ -1020,7 +1087,8 @@ Use the lower of the driver's Dexterity and the vehicle's Dexterity to calculate
 
 Use Move By for sideswipes and Move Through for rams. Chapter Two supplies the attack modifiers; the collision rules above supply damage to the target, vehicle, and occupants.
 
-Phasmonic does not use the Appendix's optional non-mapped Dogfight and Intercept subsystems because their relative-position results depend on SPD and on gaining multiple attacks in one Turn. Use mapped vehicle combat and the rules above instead; do not combine the systems.
+> [!conversion]- Source-System Note
+> Phasmonic does not use the Appendix's optional non-mapped Dogfight and Intercept subsystems because their relative-position results depend on SPD and on gaining multiple attacks in one Turn. Use mapped vehicle combat and the rules above instead; do not combine the systems.
 
 ## Vehicle Damage
 
@@ -1039,7 +1107,10 @@ Lost Characteristics and systems remain impaired until repaired. At 0 Durability
 
 ## Standard Vehicles
 
-**Move** lists Combat Movement × Noncombat multiplier. The old SPD-derived maximum-per-Turn and costs are omitted because Phasmonic gives every vehicle one possible movement each Segment and removes SPD; recalculate exact vehicle costs from the converted characteristics and equipment when they matter.
+**Move** lists Combat Movement × Noncombat multiplier.
+
+> [!conversion]- Source-System Note
+> The old SPD-derived maximum-per-Turn and costs are omitted because Phasmonic gives every vehicle one possible movement each Segment and removes SPD. Recalculate exact vehicle costs from the converted characteristics and equipment when they matter.
 
 | Vehicle | Size | Size DCV Modifier | Mass (KB) | STR | DEF | DUR | DEX | Move | Notes |
 | --- | --- | ---: | --- | ---: | ---: | ---: | ---: | --- | --- |
@@ -1073,11 +1144,11 @@ Lost Characteristics and systems remain impaired until repaired. At 0 Durability
 | Medium speedboat | 3.2\"×1.6\" | -3 | 3.2t (-5) | 35 | 3 | 15 | 17 | 27\"×2 | — |
 | Medium yacht | 6.4\"×3.2\" | -5 | 25t (-8) | 50 | 3 | 18 | 10 | 24\"×2 | — |
 
-Common converted armaments are: M1A1 main gun 24d6 Killing, two 7.62mm machine guns 7d6 Killing Autofire 10, and one 12.7mm machine gun 9d6 Killing Autofire 10; M113A2 machine gun 9d6 Killing Autofire 5; F-15E cannon 12d6 Killing Autofire 10 and bombs 12d6 Killing Explosion; SuperCobra cannon 12d6 Killing Autofire 10 and anti-tank missiles 12d6 Killing Armor Piercing Explosion; Apache chain gun 14d6 Killing Autofire 10 Armor Piercing. Charges and Limited Arcs remain as listed for the installed weapon.
+Common armaments are: M1A1 main gun 24d6 Killing, two 7.62mm machine guns 7d6 Killing Autofire 10, and one 12.7mm machine gun 9d6 Killing Autofire 10; M113A2 machine gun 9d6 Killing Autofire 5; F-15E cannon 12d6 Killing Autofire 10 and bombs 12d6 Killing Explosion; SuperCobra cannon 12d6 Killing Autofire 10 and anti-tank missiles 12d6 Killing Armor Piercing Explosion; Apache chain gun 14d6 Killing Autofire 10 Armor Piercing. Charges and Limited Arcs apply as listed for the installed weapon.
 
 ## Bases
 
-A base has Size, Durability, and Defense. It has no SPD, REC, END, STUN, or BODY.
+A base has Size, Durability, and Defense.
 
 | Characteristic | Starting Value | Cost |
 | --- | ---: | ---: |
@@ -1127,7 +1198,7 @@ The dimensions may be divided among floors or separated installations so long as
 
 Durability applies separately to each wall, roof, ceiling, floor, door, or other structural section; it is not one pool depleted by damage anywhere in the base. Defense protects each covered section. Partial Coverage applies normally to improved Defense or Durability in a smaller area.
 
-Base Powers and equipment do not cost END. A base may connect to ordinary local utilities for free; isolated bases are assumed to have enough internal power for mundane functions. Charges, fuel, maintenance, and a Limited Power limitation may still represent finite or vulnerable power supplies.
+Base Powers and equipment require no resource by default. A base may connect to ordinary local utilities for free; isolated bases are assumed to have enough internal power for mundane functions. Charges, fuel, maintenance, and a Limited Power limitation may still represent finite or vulnerable power supplies.
 
 ## Outfitting A Vehicle Or Base
 
@@ -1160,12 +1231,13 @@ Vehicles and bases may take suitable Disadvantages, including Dependent NPC, Dis
 
 An automaton may be built in either of two ways.
 
-| Standard Automaton Power | Phasmonic Treatment |
-| --- | --- |
-| Cannot Be Stunned | 15 points. The automaton ignores the Stunned condition but may still be Knocked Down, restrained, disabled, or rendered unconscious if it has Stamina. |
-| Does Not Bleed | Removed; 0 points, because Phasmonic has no general bleeding rule. |
-| No Hit Locations | Retain only in a campaign using optional Hit Locations. It prevents location-based modifiers and effects. |
-| Takes No STUN | Replaced by Structural Automaton below; choose the 45- or 60-point form. |
+> [!conversion]- Source-System Note
+> | Standard Automaton Power | Phasmonic Treatment |
+> | --- | --- |
+> | Cannot Be Stunned | 15 points. The automaton ignores the Stunned condition but may still be Knocked Down, restrained, disabled, or rendered unconscious if it has Stamina. |
+> | Does Not Bleed | Removed; 0 points, because Phasmonic has no general bleeding rule. |
+> | No Hit Locations | Retain only in a campaign using optional Hit Locations. It prevents location-based modifiers and effects. |
+> | Takes No STUN | Replaced by Structural Automaton below; choose the 45- or 60-point form. |
 
 An automaton has one Phase in every Segment and uses its own Dexterity for OCV and DCV. An unintelligent automaton acts only within its orders and Programs. A sentient automaton may choose its own Actions. In either case, a controlling character spends only the time required to issue or change an order; the automaton then acts on its own Phase.
 
@@ -1173,13 +1245,17 @@ An automaton has one Phase in every Segment and uses its own Dexterity for OCV a
 
 A character automaton has the seven Phasmonic Characteristics and uses Defense and Stamina normally. This is appropriate for robots, undead, artificial people, and other beings that can be worn down, knocked unconscious, or repaired like living characters. Buy appropriate Life Support and limitations for the form.
 
-Cannot Be Stunned remains a 15-point Automaton Power. Does Not Bleed has no effect because Phasmonic has no general bleeding rule and costs 0. No Hit Locations is used only if the campaign retains optional Hit Locations.
+> [!conversion]- Source-System Note
+> Cannot Be Stunned remains a 15-point Automaton Power. Does Not Bleed has no effect because Phasmonic has no general bleeding rule and costs 0. No Hit Locations is used only if the campaign retains optional Hit Locations.
 
 An unintelligent automaton normally has Mind 0, cannot make Mind-based rolls, and follows its programs. Whether Mental Powers can affect it depends on whether the effect can target machine, undead, or other appropriate minds. Sentient automatons buy Mind normally and do not receive blanket immunity merely for being artificial.
 
 ## Structural Automaton
 
-A Structural Automaton has Defense and Durability instead of Stamina and uses the object damage rules. This replaces Takes No STUN. It otherwise retains the seven-characteristic chassis, but its starting maximum Durability equals the maximum Stamina it would derive from Toughness. Additional Durability costs 1 Character Point per +1, like additional Stamina; it never receives both tracks.
+A Structural Automaton has Defense and Durability instead of Stamina and uses the object damage rules. It otherwise uses the seven-characteristic chassis, but its starting maximum Durability equals the maximum Stamina it would derive from Toughness. Additional Durability costs 1 Character Point per +1, like additional Stamina; it never receives both tracks.
+
+> [!conversion]- Source-System Note
+> Structural Automaton replaces Takes No STUN.
 
 - **45 points:** each time the automaton loses at least 1 Durability, it also loses one system chosen by the GM: its largest Power, a sense, a movement mode, 10 Strength, or 5 Dexterity.
 - **60 points:** the automaton loses no systems from structural damage until it reaches 0 Durability.
@@ -1190,19 +1266,20 @@ At 0 Durability it is disabled. At negative maximum Durability it is destroyed. 
 
 ## Converting Existing Stat Blocks
 
-For a quick conversion of a standard stock character or animal, use the following values. Round fractions in the subject's favor.
-
-| Phasmonic Value | Standard Source |
-| --- | --- |
-| STR | STR |
-| DEX | DEX |
-| TGH | Average of CON and BODY |
-| MND | Average of INT and EGO |
-| PRE | PRE |
-| Defense | Average of PD and ED |
-| Stamina | STUN |
-
-Remove COM, SPD, REC, and END. Recalculate OCV, DCV, MCV, rolls, and Character Point costs from the Phasmonic values. Convert Powers, Skills, Talents, and Disadvantages using Chapters One through Three. This quick method preserves an old supporting cast member's approximate role; important characters should be rebuilt.
+> [!conversion]- Source-System Note
+> For a quick conversion of a standard stock character or animal, use the following values. Round fractions in the subject's favor.
+>
+> | Phasmonic Value | Standard Source |
+> | --- | --- |
+> | STR | STR |
+> | DEX | DEX |
+> | TGH | Average of CON and BODY |
+> | MND | Average of INT and EGO |
+> | PRE | PRE |
+> | Defense | Average of PD and ED |
+> | Stamina | STUN |
+>
+> Remove COM, SPD, REC, and END. Recalculate OCV, DCV, MCV, rolls, and Character Point costs from the Phasmonic values. Convert Powers, Skills, Talents, and Disadvantages using Chapters One through Three. This quick method preserves an old supporting cast member's approximate role; important characters should be rebuilt.
 
 ## Standard Normal NPCs
 
@@ -1222,8 +1299,6 @@ All have one Phase each Segment. Their Perception and knowledge rolls are Mind-b
 | Lion | 23 | 18 | 17 | 7 | 20 | 8 | 36 | Running 7, Leaping 5 |
 | Light warhorse | 25 | 18 | 18 | 7 | 16 | 6 | 39 | Running 12, Leaping 5 |
 
-The following profiles supply the attacks, senses, Skills, Talents, and limitations omitted from the summary table.
-
 ### American Black Bear
 
 | Ability | Description |
@@ -1232,7 +1307,7 @@ The following profiles supply the attacks, senses, Skills, Talents, and limitati
 | Claws | 4d6 base Killing Hand-to-Hand Attack; 8d6 with Strength; Reduced Penetration |
 | Growl | +10 Presence, only for fear-based Presence Attacks and only while audibly growling or roaring |
 | Tough skin and fat | Included in Defense 7 |
-| Burst of speed | Running 9 for one Phase; may be used once per Turn. This replaces the removed Increased END Limitation. |
+| Burst of speed | Running 9 for one Phase; may be used once per Turn |
 | Bear's nose | +2 to Smell/Taste Perception Rolls |
 | Lightsleep | The standard Talent |
 | Combat | +1 with Hand-to-Hand Combat |
@@ -1280,4 +1355,4 @@ The following profiles supply the attacks, senses, Skills, Talents, and limitati
 
 **Limitations:** Animal Intelligence; Large, 4m, with -2 DCV and +2 to Perception Rolls to notice it; very limited manipulation; Domesticated.
 
-The profiles use the converted attacks, senses, Skills, Talents, and limitations above rather than requiring the reader to reconstruct them from Appendix 1. Recalculate point totals if a campaign treats an animal as a paid Follower or other exact-cost resource.
+Recalculate point totals if a campaign treats an animal as a paid Follower or other exact-cost resource.

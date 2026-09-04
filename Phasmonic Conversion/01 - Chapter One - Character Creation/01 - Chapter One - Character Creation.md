@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-09-03
+modified: 2026-09-04
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
@@ -124,6 +124,16 @@ Perception Rolls are based on Mind:
 
 Apply the standard rounding rule. Sense-specific modifiers, Enhanced Perception, and situational modifiers apply normally.
 
+## Ordinary Senses
+
+Unless a character has a Physical Limitation or other rule saying otherwise, they possess Normal Sight, Normal Hearing, Normal Smell, Normal Taste, and Normal Touch. Sight is a Targeting Sense and perceives through a 120-degree forward arc. Hearing and Smell are Nontargeting Senses with 360-degree perception. Taste and Touch are Nontargeting Senses with No Range; Touch has 360-degree perception over the character's body, while Taste applies only to substances in contact with the mouth. Opaque obstructions block Sight, and other barriers may block a Sense according to their nature.
+
+Ordinary perception requires no Action when something is obvious. Actively searching a location, trying to identify a faint stimulus, or making a requested PER Roll is normally a Half Phase Action. Taking a Full Phase to examine the same subject grants +1. Ranged PER Rolls use the Range Modifier from Chapter Two, measured from the observer to the thing perceived. Darkness, cover, intervening noise, distraction, and the properties of the Sense may impose further modifiers.
+
+Enhanced Senses in Chapter Three defines Targeting, Discriminatory, Analyze, Tracking, Sense, and the standard Sense Groups. Ordinary Senses have only the capabilities stated above. A character does not receive Mental Awareness merely for possessing Mental Powers; it must be purchased as an Enhanced Sense.
+
+Mental Powers normally affect one class of minds chosen when the Power is purchased: Human, Animal, Machine, or Alien. The class describes how a mind works, not merely the body's species. Affecting one additional class costs +10 Character Points; affecting all classes costs +20 Character Points. The GM assigns unusual minds to the closest class or requires an additional class when none is close enough.
+
 ## Defense And Stamina
 
 A character's base Defense equals Toughness/5. Add any Defense purchased directly to this value.
@@ -141,6 +151,33 @@ Permanent changes to Mind recalculate base Mental Defense. Temporary changes to 
 When a campaign uses Normal Characteristic Maxima, the limits are Strength 20, Dexterity 20, Toughness 20, Mind 20, Presence 20, Defense 8, and Stamina 50. A character may exceed a Normal Characteristic Maximum, but each point above the maximum costs twice its normal price.
 
 Normal Characteristic Maxima generally do not apply in Superheroic campaigns unless the GM decides otherwise.
+
+## Selling Back Characteristics And Movement
+
+With GM approval, a character may reduce a starting Characteristic below 10 and receive its normal Character Point cost for each point removed. Defense and Stamina may likewise be reduced below their calculated starting values. No Characteristic may be reduced below 0. A value below ordinary human capability should be reflected in the character's description and may also justify a Physical Limitation, but the same loss cannot award points twice.
+
+Every character begins with 6 inches of Running, 2 inches of Swimming, and 2 inches of Leaping. Starting movement may be sold back at its purchase cost: 2 Character Points per inch of Running and 1 Character Point per inch of Swimming or Leaping. Movement cannot be sold below 1 inch without specific GM approval. A character cannot sell back movement granted by a Power, package, form, or piece of equipment unless that construction expressly permits it.
+
+## Strength, Lifting, And Throwing
+
+The Strength Table gives the greatest mass a character can lift clear of the ground with both hands. Each +5 Strength doubles the mass. Each -5 Strength halves it.
+
+| STR | Maximum lift | STR | Maximum lift |
+| ---: | ---: | ---: | ---: |
+| 0 | 25 kg | 30 | 1,600 kg |
+| 5 | 50 kg | 35 | 3,200 kg |
+| 10 | 100 kg | 40 | 6,400 kg |
+| 15 | 200 kg | 45 | 12,500 kg |
+| 20 | 400 kg | 50 | 25,000 kg |
+| 25 | 800 kg | 55 | 50,000 kg |
+
+Continue doubling for every +5 Strength. A character can normally carry half their maximum lift without a roll. Lifting the maximum is a Full Phase Action and may require a Strength Roll under pressure. Lifting with one hand treats Strength as 5 lower. Dragging a suitable object treats Strength as 5 higher, subject to the surface and the object's shape.
+
+**Casual Strength** is half the character's Strength, rounded in the character's favor. It represents force applied without devoting an Action, such as resisting incidental movement or handling an object comfortably. Using full Strength requires an appropriate Action.
+
+To throw an object, find the Strength required to lift it and subtract that value from the thrower's Strength. A standing throw travels 1 inch for every full 5 points remaining, minimum 1 inch if the object can be lifted. A running throw travels twice as far; a prone throw travels half as far, rounded in the thrower's favor. An unbalanced or unaerodynamic object halves the final distance. A throw at a target is an Attack Action and uses the normal Range Modifier.
+
+An improvised thrown or hand-held object normally inflicts the user's Strength damage. Its Damage Classes cannot exceed the object's Defense plus current Durability; excess force breaks the object without increasing the attack. The GM may reduce damage for soft, flexible, or poorly shaped objects or change it to Normal Damage when appropriate.
 
 ## Permanent And Temporary Changes
 
@@ -160,24 +197,33 @@ A character reduced to 0 Stamina or less by an Adjustment Power becomes unconsci
 
 ## Changes
 
-The fourteen standard characteristics have been reduced to seven.
-
-- **Speed**, **Recovery**, and **Endurance** have been removed.<br><br>
-
-- **Constitution**, together with the living-durability role of **Body**, becomes **Toughness** (TGH).
-- **Intelligence** and **Ego** are combined into **Mind** (MND).
-- **Presence** and **Comeliness** are combined into **Presence** (PRE).
-- Injury formerly tracked through **Body** and **Stun** is tracked through **Stamina** (STA).
-- **Body** rolled on attacks becomes **Damage Class** (DC), while an object's listed **Body** becomes **Durability**.
-- **Physical Defense** and **Energy Defense** are combined into **Defense** (DEF).<br><br>
-
-- **Strength** (STR) and **Dexterity** (DEX) are unchanged.
-
-For changes to Powers, see [[03 - Chapter Three - Powers|Chapter Three: Powers]].
+> [!conversion]- Source-System Note
+> The fourteen standard characteristics have been reduced to seven.
+>
+> - **Speed**, **Recovery**, and **Endurance** have been removed.
+> - **Constitution**, together with the living-durability role of **Body**, becomes **Toughness** (TGH).
+> - **Intelligence** and **Ego** are combined into **Mind** (MND).
+> - **Presence** and **Comeliness** are combined into **Presence** (PRE).
+> - Injury formerly tracked through **Body** and **Stun** is tracked through **Stamina** (STA).
+> - **Body** rolled on attacks becomes **Damage Class** (DC), while an object's listed **Body** becomes **Durability**.
+> - **Physical Defense** and **Energy Defense** are combined into **Defense** (DEF).
+> - **Strength** (STR) and **Dexterity** (DEX) are unchanged.
+>
+> For changes to Powers, see [[03 - Chapter Three - Powers|Chapter Three: Powers]].
 
 # Skills
 
 Skills use the rules in this section. A Skill Roll succeeds on 3d6 if the total is equal to or less than the modified target number. Routine tasks performed without pressure do not normally require a roll. A roll is appropriate when the task is difficult, dangerous, opposed, time-sensitive, or dramatically important. Unless a description says otherwise, using a Skill is a Half Phase Action.
+
+## Baseline Competence And Untrained Use
+
+Every character speaks their native language fluently for no Character Points. Literacy in that language is also free unless the campaign treats literacy as unusual. Additional Languages use the Language Skill rules.
+
+The default Everyman Skills are Acting, Climbing, Concealment, Conversation, Deduction, one Area Knowledge covering the character's home region, one Professional Skill covering the character's ordinary occupation, Shadowing, Stealth, and Transport Familiarity with commonly used local conveyances. Each is an 8- Familiarity and costs no Character Points. The GM may replace this list to fit the campaign; free Everyman Skills cannot be sold back.
+
+A character may attempt an unfamiliar Characteristic-based Skill at 8- when common sense and basic ability could plausibly suffice. Background Skills require relevant knowledge and cannot ordinarily be attempted untrained. Combat Skills, Skill Enhancers, Languages, Martial Arts, Power, Rapid Attack, Skill Levels, Transport Familiarities, Two-Weapon Fighting, Weapon Familiarities, and any Skill whose description requires training provide no untrained use. Professional Skills involving licensed or technical practice also require training. The GM has final authority when a task is too specialized to attempt without training.
+
+**Success by N points** means the target number minus the 3d6 roll equals at least N. **Success by half** means the dice total is no more than half the final target number, rounded in the character's favor. These are different tests; use the one the rule specifies.
 
 ## Skill Rolls And Costs
 
@@ -193,7 +239,10 @@ Apply the standard Phasmonic rounding rule. A Background Skill normally costs 2 
 
 A Familiarity costs 1 Character Point and provides an 8- roll with a Characteristic-based, Knowledge, Professional, or Science Skill. Familiarity cannot benefit from Skill Levels, though situational modifiers still apply. If the character later buys the full Skill, the Familiarity's point counts toward the cost.
 
-A Mind-based Skill Roll, Mind Roll, PER Roll, and Mental Power roll may have the same starting number, but they are separate rolls. A bonus to one does not improve the others unless it expressly says so. All standard INT-based Skills are Mind-based. A Background Skill based on a Characteristic is ordinarily Mind-based unless another surviving Characteristic is clearly more appropriate. A COM-based complementary roll becomes a Presence Roll, and every CON Roll becomes a Toughness Roll.
+A Mind-based Skill Roll, Mind Roll, PER Roll, and Mental Power roll may have the same starting number, but they are separate rolls. A bonus to one does not improve the others unless it expressly says so. Intellect Skills are Mind-based. A Background Skill based on a Characteristic is ordinarily Mind-based unless another Characteristic is clearly more appropriate.
+
+> [!conversion]- Source-System Note
+> An INT-based Skill becomes Mind-based, a COM-based complementary roll becomes a Presence Roll, and a CON Roll becomes a Toughness Roll.
 
 | Characteristic value | Base roll | General proficiency |
 | --- | ---: | --- |
@@ -390,7 +439,7 @@ Combat Skill Levels apply to the attacks or combat group chosen when purchased. 
 | 8 | All combat; OCV or DCV |
 | 10 | Overall Level; may also be used as a noncombat Skill Level |
 
-Two applicable levels may add +1 DC instead of +1 OCV or DCV. Under Phasmonic, +1 DC adds +1d6 to either Normal or Killing Damage. A level cannot add half a DC, and there is no separate BODY or STUN option.
+Two applicable levels may add +1 DC instead of +1 OCV or DCV. One DC adds +1d6 to either Normal or Killing Damage. A level cannot add half a DC.
 
 ### Computer Programming
 
@@ -503,7 +552,7 @@ Opens mechanical locks and similar devices without the proper key. Electronic sy
 
 ### Martial Arts
 
-Martial Arts is a group of purchased maneuvers, not a Skill Roll. A character must spend at least 10 Character Points on maneuvers. Maneuvers do not cost END.
+Martial Arts is a group of purchased maneuvers, not a Skill Roll. A character must spend at least 10 Character Points on maneuvers. Maneuvers require no additional resource.
 
 | Maneuver | Cost | Phase | OCV | DCV | Effect |
 | --- | ---: | :---: | :---: | :---: | --- |
@@ -546,7 +595,10 @@ Influences a group through a prepared or public address. Oratory changes mood an
 
 ### Paramedics
 
-Provides emergency diagnosis, first aid, and stabilization. It is Mind-based. A successful roll provides the benefit described under [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Assistance And Medical Care|Assistance And Medical Care]]; it does not directly restore Stamina. Treat a standard reference to repairing BODY on an object, vehicle, or device as repairing the same amount of Durability.
+Provides emergency diagnosis, first aid, and stabilization. It is Mind-based. A successful roll provides the benefit described under [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Assistance And Medical Care|Assistance And Medical Care]]; it does not directly restore Stamina.
+
+> [!conversion]- Source-System Note
+> Treat a standard reference to repairing BODY on an object, vehicle, or device as repairing the same amount of Durability.
 
 ### Penalty Skill Levels
 
@@ -831,26 +883,25 @@ A Vehicle or Base costs 1 Character Point per 5 Character Points in its construc
 
 ## Talent Summary
 
-| Talent | Status | Cost | Effect |
-| --- | --- | ---: | --- |
-| Absolute Range Sense | Retained | 3 | Accurately gauges distance |
-| Absolute Time Sense | Retained | 3 | Accurately gauges elapsed time |
-| Ambidexterity | Retained | 3/6/9 | Reduces the off-hand penalty to -2/-1/0 |
-| Bump Of Direction | Retained | 3 | Always knows direction and vertical orientation |
-| Combat Luck | Revised | 6+ | +3 Hardened Defense per purchase |
-| Combat Sense | Revised | 15/1 | Locates adjacent hand-to-hand opponents without a Targeting Sense |
-| Danger Sense | Revised | 15+ | Warns of danger using a Mind-based PER Roll |
-| Double Jointed | Retained | 4 | +1 to +3 to suitable Contortionist or Breakfall rolls |
-| Eidetic Memory | Revised | 5 | Exact recall of deliberately memorized sensory information |
-| Environmental Movement | Retained | 1-4 | Cancels specified environmental penalties |
-| Lightning Calculator | Retained | 3 | Performs mathematical calculations rapidly |
-| Lightning Reflexes | Removed | — | Ordinary action order does not use effective Dexterity |
-| Lightsleep | Revised | 3 | Makes an unpenalized Hearing PER Roll to awaken |
-| Perfect Pitch | Retained | 3 | Identifies exact pitch and grants +1 to music-related rolls |
-| Resistance | Revised | 1+ | +1 per point to resist interrogation or questioning |
-| Simulate Death | Revised | 3/1 | Enters a deathlike trance |
-| Speed Reading | Retained | 4+ | Reads ten times as fast; each +2 points multiplies speed by another ten |
-| Universal Translator | Revised | 20/1 | Interprets unfamiliar communication with a Mind Roll |
+| Talent | Cost | Effect |
+| --- | ---: | --- |
+| Absolute Range Sense | 3 | Accurately gauges distance |
+| Absolute Time Sense | 3 | Accurately gauges elapsed time |
+| Ambidexterity | 3/6/9 | Reduces the off-hand penalty to -2/-1/0 |
+| Bump Of Direction | 3 | Always knows direction and vertical orientation |
+| Combat Luck | 6+ | +3 Hardened Defense per purchase |
+| Combat Sense | 15/1 | Locates adjacent hand-to-hand opponents without a Targeting Sense |
+| Danger Sense | 15+ | Warns of danger using a Mind-based PER Roll |
+| Double Jointed | 4 | +1 to +3 to suitable Contortionist or Breakfall rolls |
+| Eidetic Memory | 5 | Exact recall of deliberately memorized sensory information |
+| Environmental Movement | 1-4 | Cancels specified environmental penalties |
+| Lightning Calculator | 3 | Performs mathematical calculations rapidly |
+| Lightsleep | 3 | Makes an unpenalized Hearing PER Roll to awaken |
+| Perfect Pitch | 3 | Identifies exact pitch and grants +1 to music-related rolls |
+| Resistance | 1+ | +1 per point to resist interrogation or questioning |
+| Simulate Death | 3/1 | Enters a deathlike trance |
+| Speed Reading | 4+ | Reads ten times as fast; each +2 points multiplies speed by another ten |
+| Universal Translator | 20/1 | Interprets unfamiliar communication with a Mind Roll |
 
 ## Talent Descriptions
 
@@ -922,13 +973,17 @@ The character performs correct mathematical operations at extraordinary speed, p
 
 ### Lightning Reflexes
 
-**Status:** Removed
+> [!conversion] Source-System Status: **Removed**
 
-Phasmonic does not use effective Dexterity to determine ordinary action order. Existing Lightning Reflexes should be refunded. A narrow benefit such as faster Fast Draw should instead be bought as a Skill bonus or another GM-approved ability that does not grant an extra or earlier Phase.
+> [!conversion]- Source-System Note
+> Phasmonic does not use effective Dexterity to determine ordinary action order. Existing Lightning Reflexes should be refunded. A narrow benefit such as faster Fast Draw should instead be bought as a Skill bonus or another GM-approved ability that does not grant an extra or earlier Phase.
 
 ### Lightsleep
 
-The character makes an ordinary Mind-based Hearing PER Roll to awaken instead of taking the usual -6 sleeping penalty. Stealth opposes this roll normally. A successful Mind Roll conceals that the character has awakened.
+The character makes an ordinary Mind-based Hearing PER Roll to awaken. Stealth opposes this roll normally. A successful Mind Roll conceals that the character has awakened.
+
+> [!conversion]- Source-System Note
+> The Mind-based Hearing PER Roll replaces the source system's -6 sleeping penalty.
 
 ### Perfect Pitch
 
@@ -936,7 +991,7 @@ The character identifies the exact pitch of a musical tone without a roll and re
 
 ### Resistance
 
-Each Character Point adds +1 to Mind Rolls to resist interrogation or questioning, or imposes -1 on a polygraph operator trying to detect deception. Resistance does not protect against Mental Powers, does not modify Pushing, and does not use the removed BODY-wound rules.
+Each Character Point adds +1 to Mind Rolls to resist interrogation or questioning, or imposes -1 on a polygraph operator trying to detect deception. Resistance does not protect against Mental Powers or modify Pushing.
 
 ### Simulate Death
 
@@ -988,21 +1043,22 @@ A character may normally buy off, reduce, or replace a Disadvantage with earned 
 
 ## General Disadvantage Conversions
 
-| Standard distinction | Phasmonic conversion |
-| --- | --- |
-| STUN damage | Normal Damage to Stamina unless the revised entry says otherwise |
-| BODY damage intended to cause serious injury or death | Killing Damage to Stamina |
-| BODY rolled as attack force or magnitude | Damage Class |
-| BODY belonging to an object, barrier, vehicle, or device | Durability |
-| Separate BODY and STUN choices or purchases | One Stamina effect; do not buy the distinction twice |
-| INT or EGO Roll | Mind Roll |
-| CON Roll | Toughness Roll |
-
-Normal and Killing Damage use the same dice and Defense. Their difference is what happens at 0 Stamina: Normal Damage causes unconsciousness but not dying, while Killing Damage can cause dying or death. Damage Class measures an attack or effect; it is not a second damage track.
+> [!conversion]- Source-System Note
+> | Standard distinction | Phasmonic conversion |
+> | --- | --- |
+> | STUN damage | Normal Damage to Stamina unless the revised entry says otherwise |
+> | BODY damage intended to cause serious injury or death | Killing Damage to Stamina |
+> | BODY rolled as attack force or magnitude | Damage Class |
+> | BODY belonging to an object, barrier, vehicle, or device | Durability |
+> | Separate BODY and STUN choices or purchases | One Stamina effect; do not buy the distinction twice |
+> | INT or EGO Roll | Mind Roll |
+> | CON Roll | Toughness Roll |
+>
+> Normal and Killing Damage use the same dice and Defense. Their difference is what happens at 0 Stamina: Normal Damage causes unconsciousness but not dying, while Killing Damage can cause dying or death. Damage Class measures an attack or effect; it is not a second damage track.
 
 ## Accidental Change
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 The character involuntarily changes into another purchased form or identity when a defined circumstance occurs. Test once per Phase while the triggering circumstance applies. On a successful activation roll, the change occurs immediately. The character ordinarily cannot change back until the triggering circumstance ends or another defined condition permits it.
 
@@ -1023,9 +1079,9 @@ Accidental Change does not purchase the alternate form. Buy the form with Multif
 
 ## Age
 
-**Status:** Revised
+> [!conversion] Source-System Status: **Revised**
 
-Age remains available only when Normal Characteristic Maxima apply. Its values remain 5 Character Points for Age 40+, 10 for Age 60+, and 15 for Age 10 or younger. Replace the standard maxima table with this one:
+Age is available only when Normal Characteristic Maxima apply. Its values are 5 Character Points for Age 40+, 10 for Age 60+, and 15 for Age 10 or younger. Use this maxima table:
 
 | Characteristic | Normal | Age 40+ | Age 60+ | Age 10- |
 | --- | ---: | ---: | ---: | ---: |
@@ -1044,7 +1100,7 @@ The optional **Normal Characteristic Maxima** Disadvantage is worth 20 points an
 
 ## Dependence
 
-**Status:** Revised
+> [!conversion] Source-System Status: **Revised**
 
 At each deprivation interval, a Dependence that inflicts damage rolls its listed dice as Normal Damage directly against Stamina; Defense does not apply. Once the character is at 0 Stamina or less, later deprivation intervals inflict Killing Damage instead, so continued deprivation can cause dying or death. The character cannot Recover Stamina lost to the Dependence until obtaining the required substance. When the substance is obtained, that Stamina ordinarily returns immediately, though the GM may require normal Recovery or medical care when appropriate to the special effect.
 
@@ -1081,7 +1137,7 @@ Loss Of Power and Incompetence use the values below. Weakness applies -3 per int
 
 ## Dependent NPC
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 A Dependent NPC is a recurring character whom the PC must protect, support, rescue, or otherwise consider. The GM controls the DNPC. The DNPC must meaningfully complicate adventures when present; an NPC who reliably solves problems is a Follower or Contact instead.
 
@@ -1104,7 +1160,7 @@ Several DNPCs may be bought separately or as a group. A group should receive a s
 
 ## Distinctive Features
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 Distinctive Features are unusual physical traits, behavior, clothing, aura, voice, registration, or other qualities that identify the character and produce a reaction. The feature must be recognizable by the defined observers or Senses.
 
@@ -1129,7 +1185,7 @@ Distinctive Features are unusual physical traits, behavior, clothing, aura, voic
 
 ## Enraged And Berserk
 
-**Status:** Revised
+> [!conversion] Source-System Status: **Revised**
 
 Test the listed chance in each Phase in which the triggering circumstance applies. An Enraged character cannot use defensive maneuvers or assign Combat Skill Levels to DCV and ordinarily uses their familiar attack at full strength. A Berserk character cannot distinguish friend from foe and must assign all applicable Combat Skill Levels to OCV or damage.
 
@@ -1156,7 +1212,7 @@ The character may attempt the listed recovery roll after the provoking target is
 
 ## Hunted
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 A Hunted is an individual or organization that pursues, monitors, obstructs, captures, or harms the character. The GM checks the frequency when deciding whether the Hunted appears or acts during an adventure. An appearance may be direct, indirect, or represented by agents, investigations, legal pressure, or interference.
 
@@ -1183,7 +1239,7 @@ A Hunted is an individual or organization that pursues, monitors, obstructs, cap
 
 ## Physical Limitation
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 A Physical Limitation restricts what the character can physically do, perceive, endure, or access. Define the concrete effect and how often it matters. A condition already represented completely by reduced Characteristics or another purchased rule does not receive points again.
 
@@ -1197,7 +1253,7 @@ Increase or reduce the value by 5 points when the impairment is substantially mo
 
 ## Psychological Limitation
 
-**Status:** Revised
+> [!conversion] Source-System Status: **Revised**
 
 Use a Mind Roll to resist or temporarily overcome a Psychological Limitation when the intensity permits one.
 
@@ -1215,7 +1271,7 @@ Use a Mind Roll to resist or temporarily overcome a Psychological Limitation whe
 
 ## Reputation Disadvantage
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 An adverse Reputation causes distrust, fear, contempt, legal difficulty, or another negative reaction when recognized. Define what is believed, who might know it, and the usual consequence. A Reputation that is primarily helpful is a Perk.
 
@@ -1229,7 +1285,7 @@ An adverse Reputation causes distrust, fear, contempt, legal difficulty, or anot
 
 ## Rivalry
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 A Rivalry is an ongoing competition that materially affects the character's decisions. The rival is normally a recurring NPC, organization, or another PC. Define the object of competition, the rival's knowledge, relative position, and how far the character will go.
 
@@ -1246,7 +1302,7 @@ A Rivalry is an ongoing competition that materially affects the character's deci
 
 ## Social Limitation
 
-**Status:** Retained
+> [!conversion] Source-System Status: **Retained**
 
 A Social Limitation is a recurring restriction imposed by laws, customs, identity, status, prejudice, obligations, or public circumstances. It does not represent the character's own beliefs; use Psychological Limitation for those.
 
@@ -1265,11 +1321,14 @@ A Social Limitation is a recurring restriction imposed by laws, customs, identit
 
 ## Susceptibility
 
-**Status:** Revised
+> [!conversion] Source-System Status: **Revised**
 
 On exposure and at each listed interval, roll the Susceptibility dice as Normal Damage directly against Stamina; Defense does not apply. The character cannot Recover Stamina lost to the Susceptibility while exposure continues. Once the character is at 0 Stamina or less, later occurrences inflict Killing Damage instead and can cause dying or death.
 
-A Susceptibility bought twice may inflict Killing Damage from the first exposure. This replaces the option to inflict both BODY and STUN. For a non-damaging effect, each listed 1d6 may still be replaced with 10 Active Points of an appropriate attack with the GM's permission.
+A Susceptibility bought twice may inflict Killing Damage from the first exposure. For a non-damaging effect, each listed 1d6 may be replaced with 10 Active Points of an appropriate attack with the GM's permission.
+
+> [!conversion]- Source-System Note
+> The Killing Damage option replaces the option to inflict both BODY and STUN.
 
 | Base Value | Condition |
 | ---: | --- |
@@ -1294,7 +1353,8 @@ A Susceptibility bought twice may inflict Killing Damage from the first exposure
 
 ## Unluck
 
-**Status:** Retained  
+> [!conversion] Source-System Status: **Retained**
+
 **Value:** 5 Character Points per 1d6, to a usual maximum of 5d6
 
 The GM rolls Unluck when the character relies on favorable circumstances, takes success for granted, or when an unfortunate coincidence would create a meaningful complication. Each die showing 1 produces one level of Unluck. Ordinarily make no more than one Unluck Roll during an encounter.
@@ -1310,9 +1370,12 @@ Unluck creates complications; it does not simply subtract from every roll or nul
 
 ## Vulnerability
 
-**Status:** Revised
+> [!conversion] Source-System Status: **Revised**
 
-Vulnerability multiplies the attack's rolled Stamina damage by 1½ or 2 before applying Defense. There are no separate BODY and STUN Vulnerabilities, and a character cannot buy both against the same attack form. When converting a character that has both, retain one multiplier and recalculate the Disadvantage points. The attack remains Normal or Killing Damage as originally defined.
+Vulnerability multiplies the attack's rolled Stamina damage by 1½ or 2 before applying Defense. A character cannot buy more than one Vulnerability against the same attack form. The attack remains Normal or Killing Damage as defined.
+
+> [!conversion]- Source-System Note
+> Separate BODY and STUN Vulnerabilities become one Vulnerability. When converting a character that has both, retain one multiplier and recalculate the Disadvantage points.
 
 Vulnerability does not alter the attack's DC, Knockback, or Active Points. Against a non-damaging attack, multiply the rolled effect total instead.
 
