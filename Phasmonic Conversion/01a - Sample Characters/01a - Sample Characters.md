@@ -66,7 +66,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 67 | **Sonic Cone:** Energy Blast 10d6 Killing Damage, Area Of Effect Cone (+1), No Range (-1/2); 100 Active Points |
 | 2 | +2 Hearing PER |
 | 3 | Perfect Pitch |
-| 15 | +3 with all sonic attacks |
+| 15 | +3 with all sonic attacks (broad group) |
 | 9 | Mental Defense +9 |
 | 3 | Streetwise 12- |
 | 3 | Conversation 12- |
@@ -167,14 +167,14 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 3 | Power: Starjade Ring 13- |
 | 3 | Fringe Benefit: National police powers |
 | 5 | Money: Well off |
-| 10 | +2 with Starjade Ring attacks |
+| 10 | +2 with Starjade Ring attacks (broad group) |
 | 5 | Eidetic Memory |
 | 3 | Electronics 13- |
 | 3 | Inventor 13- |
 | 3 | Systems Operation 13- |
 | 3 | Teamwork 13- |
-| 3 | SS: Physics 13- |
-| 3 | Contact: Federal scientific community 12- |
+| 3 | SS: Physics 14- |
+| 3 | Contact: A federal scientific liaison 12- |
 | 3 | Reputation: Founding superhero, national, 14- |
 
 Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Armor and the radio are outside the Multipower and remain available while a slot is in use.
@@ -383,7 +383,6 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 15 | Psychological Limitation: Feels responsible for his powers, Common, Strong |
 | 10 | Psychological Limitation: Aversion to centralized authority, Common, Moderate |
 | 15 | Social Limitation: Public identity, Frequently, Major |
-
 | 5 | Vulnerability: x1 1/2 damage from biological attacks, Uncommon |
 
 **Point summary:** Characteristics 85 + Powers 133 + Skills 30 + Perks 2 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
@@ -401,9 +400,9 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | Cost | Ability |
 | ---: | --- |
 | 17 | **Exploration Armor:** Armor +13 Defense, OIF (-1/2) |
-| 42 | **Conversion Cannon:** Energy Blast 10d6 Killing Damage, Indirect (+1/4), OIF (-1/2); 63 Active Points |
-| 11 | **Suit Mapper:** Spatial Awareness, OIF (-1/2), Limited Range (-1/2) |
-| 17 | Mental Defense +20, Hardened (+1/4), OIF (-1/2) |
+| 42 | **Conversion Cannon:** Energy Blast 10d6 Killing Damage, Indirect (fixed origin, fires only away from the user; +1/4), OIF (-1/2); 63 Active Points |
+| 13 | **Suit Mapper:** Spatial Awareness, OIF (-1/2), Limited Range 20" (-1/4) |
+| 15 | Mental Defense +18, Hardened (+1/4), OIF (-1/2) |
 | 12 | Self-Contained Breathing; Safe Environments: vacuum, high radiation, intense cold, and intense heat; OIF (-1/2) |
 | 5 | Radio Perception, OIF (-1/2) |
 | 3 | Sight Group Flash Defense 5, OIF (-1/2) |
@@ -478,7 +477,6 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 15 | Hunted by a demon, more powerful, 8- |
 | 10 | Watched by Heaven, more powerful with extensive influence, 8- |
 | 15 | Psychological Limitation: Must use her return to do good, Common, Strong |
-
 | 10 | Vulnerability: x2 damage from holy and unholy attacks, Uncommon |
 
 **Point summary:** Characteristics 60 + Powers 168 + Skills 22 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
@@ -513,7 +511,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | Mimicry 13- |
 | 3 | Security Systems 13- |
 | 3 | Stealth 14- |
-| 10 | +2 with all Fighting Talons attacks |
+| 10 | +2 with all Fighting Talons attacks (broad group) |
 | 6 | Combat Luck: +3 Hardened Defense |
 | 3 | Streetwise 12- |
 | 3 | Persuasion 12- |
@@ -560,7 +558,9 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 1 | Fixed slot: **Historical Archive**, Clairsentience with Sight, OAF (-1) |
 | 2 | Fixed slot: **Pocket Computer**, Mind +20, OAF (-1) |
 | 2 | Fixed slot: **Neural Disruptor**, Energy Blast 5d6 Normal Damage, No Normal Defense: Force Field or shielded nervous system (+1), No Range (-1/2), OAF (-1); 50 Active Points |
-| 10 | **Scanner Goggles:** Sight Group Flash Defense 5, Hearing Group Flash Defense 5, and Ultraviolet Perception, OIF (-1/2) |
+| 3 | **Scanner Goggles:** Sight Group Flash Defense 5, OIF (-1/2) |
+| 3 | **Scanner Goggles:** Hearing Group Flash Defense 5, OIF (-1/2) |
+| 3 | **Scanner Goggles:** Ultraviolet Perception, OIF (-1/2) |
 | 15 | Damage Reduction 25% |
 | 3 | Absolute Range Sense |
 | 3 | Absolute Time Sense |
@@ -581,7 +581,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 2 | SS: Chemistry 14- |
 | 2 | SS: Physics 14- |
 | 2 | SS: Robotics 14- |
-| 2 | SS: Temporal Physics 14- |
+| 3 | SS: Temporal Physics 15- |
 | 5 | Money: Well off |
 
 Only one fixed Future Gadgets slot can receive the reserve at a time. The Excursion Suit, scanner goggles, and Damage Reduction are outside the Multipower.
@@ -595,4 +595,4 @@ Only one fixed Future Gadgets slot can receive the reserve at a time. The Excurs
 | 10 | Psychological Limitation: Code Against Killing, Common, Moderate |
 | 5 | Vulnerability: x1 1/2 damage from chemical attacks, Uncommon |
 
-**Point summary:** Characteristics 93 + Powers 87 + Skills 44 + Perks 5 + Talents 21 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 93 + Powers 86 + Skills 45 + Perks 5 + Talents 21 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
