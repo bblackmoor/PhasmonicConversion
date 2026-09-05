@@ -1,6 +1,6 @@
 ---
 current view: live
-modified: 2026-09-04
+modified: 2026-09-05
 created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
@@ -17,7 +17,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 
 | STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 13 (3) | 20 (30) | 15 (15) | 15 (10) | 18 (8) | 8 (8) | 38 (2) | **76** |
+| 13 (3) | 20 (30) | 15 (15) | 15 (10) | 18 (8) | 8 (10) | 38 (8) | **84** |
 
 **Combat:** OCV 7, DCV 7, MCV 5, PER 12-. Defense 8 normally, 24 with the Containment Field. Conversion Beam is 10 DC.
 
@@ -25,7 +25,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | ---: | --- |
 | 32 | **Containment Field:** Force Field +16 Defense, Hardened (+1/4), Only In Heroic Identity (-1/4); 40 Active Points |
 | 50 | **Conversion Beam:** Energy Blast 10d6 Normal Damage |
-| 24 | **Neutrino Flight:** Flight 15", Only In Heroic Identity (-1/4) |
+| 16 | **Neutrino Flight:** Flight 10", Only In Heroic Identity (-1/4) |
 | 32 | **Neutrino State:** Desolidification, Only In Heroic Identity (-1/4) |
 | 14 | **Environmental Envelope:** Self-Contained Breathing; Safe Environments: vacuum, high radiation, intense cold, and intense heat; Only In Heroic Identity (-1/4) |
 | 3 | Sight Group Flash Defense 5, OIF (-1/2) |
@@ -45,9 +45,9 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 10 | Psychological Limitation: Overconfident, Common, Moderate |
 | 10 | Reputation: Former supervillain, 11- |
 | 15 | Social Limitation: Secret identity, Frequently, Major |
-| 5 | Distinctive Features: Neutrino energy signature, detectable with specialized senses |
+| 5 | Distinctive Features: Neutrino energy signature, not concealable, detectable only with specialized senses |
 
-**Point summary:** Characteristics 76 + Powers 155 + Skills 19 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 84 + Powers 147 + Skills 19 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Banshe
 
@@ -66,7 +66,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 67 | **Sonic Cone:** Energy Blast 10d6 Killing Damage, Area Of Effect Cone (+1), No Range (-1/2); 100 Active Points |
 | 2 | +2 Hearing PER |
 | 3 | Perfect Pitch |
-| 15 | +3 with Sonic Cone |
+| 15 | +3 with all sonic attacks |
 | 9 | Mental Defense +9 |
 | 3 | Streetwise 12- |
 | 3 | Conversation 12- |
@@ -141,7 +141,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 15 (5) | 18 (24) | 15 (15) | 20 (20) | 18 (8) | 7 (8) | 40 (10) | **90** |
 
-**Combat:** OCV 6, DCV 6, MCV 7, PER 13-. Defense 7 normally, 19 with Starjade Armor, or 39 while the ring's Force Field slot is active. Energy Projection is 10 DC.
+**Combat:** OCV 6, DCV 6, MCV 7, PER 13-. Defense 7 normally or 19 with Starjade Armor. Barrier Shape projects a separate Defense 8 Force Wall. Energy Projection is 10 DC.
 
 | Cost | Ability |
 | ---: | --- |
@@ -227,7 +227,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | Systems Operation 14- |
 | 3 | Tactics 14- |
 | 3 | Bureaucratics 12- |
-| 10 | +2 with Bladed Claws |
+| 10 | +2 with all hand-to-hand combat |
 | 5 | Eidetic Memory |
 | 3 | Paramedics 14- |
 | 2 | SS: Materials Science 14- |
@@ -260,7 +260,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 24 | **Flame Flight:** Flight 12" |
 | 26 | **Flame Shield:** Force Field +13 Defense |
 | 15 | **Feed On Fire:** Absorption 3d6 to Firebolt |
-| 30 | **Burning Aura:** Hand-to-Hand Attack +4d6 Killing Damage, Damage Shield (+1/2) |
+| 30 | **Burning Aura:** Hand-to-Hand Attack +3d6 Killing Damage, Continuous (+1), Damage Shield (+1/2), Linked to Flame Shield (-1/4); 38 Active Points |
 | 3 | **Blazing Presence:** Presence +5, Linked to Burning Aura (-1/2) |
 | 3 | Scientist |
 | 2 | SS: Political Science 12- |
@@ -305,6 +305,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 15 | **Heavy Pistol:** Energy Blast 6d6 Killing Damage, OAF (-1) |
 | 25 | **Shotgun:** Energy Blast 10d6 Normal Damage, OAF (-1) |
 | 6 | Combat Luck: +3 Hardened Defense |
+| 1 | Resistance +1 |
 | 4 | Martial Strike |
 | 4 | Nerve Strike |
 | 4 | Martial Dodge |
@@ -324,7 +325,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 2 | Weapon Familiarity: Small Arms |
 | 2 | Spanish, fluent conversation |
 | 3 | Forensic Medicine 13- |
-| 3 | Survival 13- |
+| 2 | Survival 13- |
 | 3 | Tracking 13- |
 | 3 | Fringe Benefit: National police powers |
 
@@ -332,13 +333,13 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | --- |
 | 10 | Hunted by the Mafia, as powerful, 8- |
 | 15 | Hunted by Killian, more powerful, 8- |
-| 10 | Watched by Genocide, more powerful, 8- |
+| 10 | Watched by Genocide, more powerful with extensive noncombat influence, 8- |
 | 10 | Psychological Limitation: Overconfident, Common, Moderate |
 | 10 | Psychological Limitation: Sarcastic and confrontational, Common, Moderate |
 | 10 | Psychological Limitation: Hates dogs, Uncommon, Strong |
 | 10 | Reputation: Makes people uneasy, 11- |
 
-**Point summary:** Characteristics 92 + Powers 78 + Skills 71 + Perks 3 + Talents 6 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 92 + Powers 78 + Skills 70 + Perks 3 + Talents 7 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Heretic
 
@@ -357,7 +358,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 60 | **Ascension Nanonetwork:** Multipower, 60-point reserve |
 | 6 | Fixed slot: **Arc Discharge**, Energy Blast 12d6 Normal Damage |
 | 6 | Fixed slot: **Ferrous Control**, Telekinesis 40 STR, ferrous materials only (-0) |
-| 6 | Fixed slot: **Power Sink**, Dispel 20d6 against electrical Powers |
+| 6 | Fixed slot: **Power Sink**, Dispel 16d6, Expanded Effect (any one electrical Power; +1/4); 60 Active Points |
 | 7 | **Flux Rapier:** Hand-to-Hand Attack +3d6 Killing Damage, OAF (-1) |
 | 6 | Gliding 6" |
 | 8 | High Range Radio Perception, OIF mask (-1/2) |
@@ -459,7 +460,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | Fixed slot: **Invisible Hands**, Telekinesis 20 STR |
 | 5 | Fixed slot: **Ghost Bullets**, Energy Blast 10d6 Normal Damage |
 | 7 | **Ghostly Recovery:** Healing 1d6 Stamina, Self Only (-1/2) |
-| 12 | **Sense Life:** Detect Life, Range, and Sense |
+| 12 | **Sense Life:** Detect Living Humans, Range, and Sense |
 | 5 | Mental Awareness |
 | 3 | Concealment 13- |
 | 3 | Lockpicking 12- |
@@ -512,7 +513,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | Mimicry 13- |
 | 3 | Security Systems 13- |
 | 3 | Stealth 14- |
-| 10 | +2 with Fighting Talons |
+| 10 | +2 with all Fighting Talons attacks |
 | 6 | Combat Luck: +3 Hardened Defense |
 | 3 | Streetwise 12- |
 | 3 | Persuasion 12- |
