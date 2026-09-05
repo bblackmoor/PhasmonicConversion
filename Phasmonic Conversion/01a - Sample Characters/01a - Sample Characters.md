@@ -31,7 +31,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 3 | Sight Group Flash Defense 5, OIF (-1/2) |
 | 3 | Bureaucratics 13- |
 | 3 | Conversation 13- |
-| 3 | Teamwork 14- |
+| 3 | Teamwork 13- |
 | 3 | Linguist |
 | 3 | English, idiomatic |
 | 1 | Russian, fluent conversation |
@@ -104,7 +104,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 35 | **Hyperkinetic Impact:** Hand-to-Hand Attack +7d6 Normal Damage |
 | 8 | Armored costume: Armor +6 Defense, OIF (-1/2) |
 | 3 | Infrared Perception, OIF (-1/2) |
-| 10 | Detect Resistant Defense, Range and Discriminatory, OIF (-1/2) |
+| 10 | Detect Defense, Range and Discriminatory, OIF (-1/2) |
 | 5 | Radio Perception, OIF (-1/2) |
 | 5 | Longevity: Does Not Age |
 | 4 | Martial Strike |
@@ -131,7 +131,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 15 | Extreme Reputation: Former terrorist, 11- |
 | 10 | Vulnerability: x1 1/2 damage from poisons and disease attacks, Common |
 
-**Point summary:** Characteristics 113 + Powers 82 + Skills 47 + Perks 3 + Talents 5 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 113 + Powers 87 + Skills 47 + Perks 3 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Doctor Neutron
 
@@ -175,7 +175,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 3 | Teamwork 13- |
 | 3 | SS: Physics 13- |
 | 3 | Contact: Federal scientific community 12- |
-| 3 | Reputation: Founding superhero 13- |
+| 3 | Reputation: Founding superhero, national, 14- |
 
 Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Armor and the radio are outside the Multipower and remain available while a slot is in use.
 
@@ -188,7 +188,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 15 | Social Limitation: Public identity, Frequently, Major |
 | 10 | Vulnerability: x1 1/2 damage from cold attacks, Common |
 
-**Point summary:** Characteristics 90 + Powers 83 + Skills 52 + Perks 11 + Talents 14 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 90 + Powers 83 + Skills 52 + Perks 14 + Talents 11 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Doctor Redgrave
 
@@ -300,7 +300,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | Cost | Ability |
 | ---: | --- |
-| 30 | Mental Damage Reduction 50% |
+| 30 | Damage Reduction 50% |
 | 8 | **Kevlar:** Armor +6 Defense, OIF (-1/2) |
 | 15 | **Heavy Pistol:** Energy Blast 6d6 Killing Damage, OAF (-1) |
 | 25 | **Shotgun:** Energy Blast 10d6 Normal Damage, OAF (-1) |
@@ -358,8 +358,8 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 6 | Fixed slot: **Arc Discharge**, Energy Blast 12d6 Normal Damage |
 | 6 | Fixed slot: **Ferrous Control**, Telekinesis 40 STR, ferrous materials only (-0) |
 | 6 | Fixed slot: **Power Sink**, Dispel 20d6 against electrical Powers |
-| 8 | **Flux Rapier:** Hand-to-Hand Attack +3d6 Killing Damage, OAF (-1) |
-| 5 | Gliding 5" |
+| 7 | **Flux Rapier:** Hand-to-Hand Attack +3d6 Killing Damage, OAF (-1) |
+| 6 | Gliding 6" |
 | 8 | High Range Radio Perception, OIF mask (-1/2) |
 | 3 | Infrared Perception, OIF mask (-1/2) |
 | 3 | Sight Group Flash Defense 5, OIF mask (-1/2) |
@@ -395,37 +395,37 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 13 (3) | 18 (24) | 18 (24) | 25 (30) | 15 (5) | 6 (4) | 36 (0) | **90** |
 
-**Combat:** OCV 6, DCV 6, MCV 8, PER 14-. Defense 20 in the Exploration Armor. Conversion Cannon is 10 DC.
+**Combat:** OCV 6, DCV 6, MCV 8, PER 14-. Defense 19 in the Exploration Armor. Conversion Cannon is 10 DC.
 
 | Cost | Ability |
 | ---: | --- |
-| 19 | **Exploration Armor:** Armor +14 Defense, OIF (-1/2) |
+| 17 | **Exploration Armor:** Armor +13 Defense, OIF (-1/2) |
 | 42 | **Conversion Cannon:** Energy Blast 10d6 Killing Damage, Indirect (+1/4), OIF (-1/2); 63 Active Points |
-| 10 | **Suit Mapper:** Spatial Awareness, OIF (-1/2), Limited Range (-1/2) |
+| 11 | **Suit Mapper:** Spatial Awareness, OIF (-1/2), Limited Range (-1/2) |
 | 17 | Mental Defense +20, Hardened (+1/4), OIF (-1/2) |
 | 12 | Self-Contained Breathing; Safe Environments: vacuum, high radiation, intense cold, and intense heat; OIF (-1/2) |
-| 4 | Radio Perception, OIF (-1/2) |
+| 5 | Radio Perception, OIF (-1/2) |
 | 3 | Sight Group Flash Defense 5, OIF (-1/2) |
 | 3 | Absolute Time Sense |
 | 3 | Lightning Calculator |
 | 4 | Speed Reading x10 |
-| 3 | Computer Programming 15- |
-| 3 | Cryptography 15- |
-| 3 | Electronics 15- |
-| 3 | Inventor 15- |
-| 3 | Mechanics 15- |
-| 2 | Navigation 15- |
-| 3 | Paramedics 15- |
-| 3 | Security Systems 15- |
-| 3 | Systems Operation 15- |
-| 2 | Weaponsmith 15- |
+| 3 | Computer Programming 14- |
+| 3 | Cryptography 14- |
+| 3 | Electronics 14- |
+| 3 | Inventor 14- |
+| 3 | Mechanics 14- |
+| 2 | Navigation 14- |
+| 3 | Paramedics 14- |
+| 3 | Security Systems 14- |
+| 3 | Systems Operation 14- |
+| 2 | Weaponsmith 14- |
 | 3 | Scientist |
-| 2 | SS: Astronomy 15- |
-| 2 | SS: Biology 15- |
-| 2 | SS: Chemistry 15- |
-| 2 | SS: Mathematics 15- |
-| 2 | SS: Physics 15- |
-| 2 | SS: Robotics 15- |
+| 2 | SS: Astronomy 14- |
+| 2 | SS: Biology 14- |
+| 2 | SS: Chemistry 14- |
+| 2 | SS: Mathematics 14- |
+| 2 | SS: Physics 14- |
+| 2 | SS: Robotics 14- |
 
 | Value | Disadvantage |
 | ---: | --- |
@@ -445,21 +445,21 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 10 (0) | 15 (15) | 15 (15) | 18 (16) | 15 (5) | 5 (4) | 35 (5) | **60** |
 
-**Combat:** OCV 5, DCV 5, MCV 6, PER 13-. Defense 12 with Ghostly Armor. Ghost Bullets are 10 DC.
+**Combat:** OCV 5, DCV 5, MCV 6, PER 13-. Defense 8 with Ghostly Armor. Ghost Bullets are 10 DC.
 
 | Cost | Ability |
 | ---: | --- |
-| 14 | **Ghostly Armor:** Armor +7 Defense |
+| 6 | **Ghostly Armor:** Armor +3 Defense |
 | 40 | Desolidification |
-| 10 | **Spectral Flight:** Flight 8", only while Desolidified (-1/2) |
-| 17 | **Dead Physiology:** Self-Contained Breathing; Diminished Eating and Sleep: not at all; Longevity: Does Not Age |
+| 11 | **Spectral Flight:** Flight 8", Only While Desolidified (-1/2) |
+| 21 | **Dead Physiology:** Self-Contained Breathing; Diminished Eating and Sleep: not at all; Longevity: Does Not Age |
 | 50 | **Ghostly Tricks:** Multipower, 50-point reserve |
 | 4 | Fixed slot: **Ghost Step**, Teleportation 20" |
 | 4 | Fixed slot: **Spectral Chains**, Entangle 4d6 |
 | 3 | Fixed slot: **Invisible Hands**, Telekinesis 20 STR |
 | 5 | Fixed slot: **Ghost Bullets**, Energy Blast 10d6 Normal Damage |
 | 7 | **Ghostly Recovery:** Healing 1d6 Stamina, Self Only (-1/2) |
-| 9 | **Sense Life:** Detect Life, Range, and Sense |
+| 12 | **Sense Life:** Detect Life, Range, and Sense |
 | 5 | Mental Awareness |
 | 3 | Concealment 13- |
 | 3 | Lockpicking 12- |
@@ -467,7 +467,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | Stealth 12- |
 | 3 | Shadowing 13- |
 | 3 | Streetwise 12- |
-| 2 | KS: Underworld 13- |
+| 2 | KS: Underworld 11- |
 | 2 | PS: Thief 11- |
 
 | Value | Disadvantage |
@@ -499,7 +499,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | Fixed slot: **Bludgeons**, Hand-to-Hand Attack +8d6 Normal Damage, OIF (-1/2) |
 | 1 | Fixed slot: **Deflecting Talons**, Missile Deflection against all ranged attacks, OIF (-1/2) |
 | 30 | **Blink:** Teleportation 15" |
-| 5 | Lack Of Weakness 5 |
+| 4 | Lack Of Weakness 4 |
 | 10 | +2 with all hand-to-hand combat |
 | 3 | Acrobatics 14- |
 | 3 | Breakfall 14- |
@@ -513,8 +513,8 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | Security Systems 13- |
 | 3 | Stealth 14- |
 | 10 | +2 with Fighting Talons |
-| 5 | Combat Luck: +3 Hardened Defense |
-| 3 | Streetwise 13- |
+| 6 | Combat Luck: +3 Hardened Defense |
+| 3 | Streetwise 12- |
 | 3 | Persuasion 12- |
 | 3 | Sleight Of Hand 14- |
 | 3 | Teamwork 14- |
@@ -533,7 +533,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Fear of dying, Uncommon, Strong |
 
 
-**Point summary:** Characteristics 103 + Powers 69 + Skills 73 + Talents 5 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 103 + Powers 68 + Skills 73 + Talents 6 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Xerxes Chuan
 
