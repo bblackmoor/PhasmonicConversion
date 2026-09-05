@@ -23,7 +23,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 
 | Cost | Ability |
 | ---: | --- |
-| 32 | **Containment Field:** Force Field +16 Defense, Hardened (+1/4), Only In Heroic Identity (-1/4); 40 Active Points |
+| 32 | **Containment Field:** Defense +16, Hardened (+1/4), Only In Heroic Identity (-1/4); 40 Active Points |
 | 50 | **Conversion Beam:** Energy Blast 10d6 Normal Damage |
 | 16 | **Neutrino Flight:** Flight 10", Only In Heroic Identity (-1/4) |
 | 32 | **Neutrino State:** Desolidification, Only In Heroic Identity (-1/4) |
@@ -61,10 +61,10 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 
 | Cost | Ability |
 | ---: | --- |
-| 36 | **Sonic Field:** Force Field +18 Defense |
+| 36 | **Sonic Field:** Defense +18 |
 | 32 | **Sound-Riding:** Flight 16" |
 | 67 | **Sonic Cone:** Energy Blast 10d6 Killing Damage, Area Of Effect Cone (+1), No Range (-1/2); 100 Active Points |
-| 2 | +2 Hearing PER |
+| 2 | +2 with Normal Hearing PER Rolls |
 | 3 | Perfect Pitch |
 | 15 | +3 with all sonic attacks (broad group) |
 | 9 | Mental Defense +9 |
@@ -102,7 +102,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | ---: | --- |
 | 21 | **Maglev Skates:** Running +16", OIF (-1/2) |
 | 35 | **Hyperkinetic Impact:** Hand-to-Hand Attack +7d6 Normal Damage |
-| 8 | Armored costume: Armor +6 Defense, OIF (-1/2) |
+| 8 | Armored costume: Defense +6, OIF (-1/2) |
 | 3 | Infrared Perception, OIF (-1/2) |
 | 10 | Detect Defense, Range and Discriminatory, OIF (-1/2) |
 | 5 | Radio Perception, OIF (-1/2) |
@@ -145,7 +145,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 
 | Cost | Ability |
 | ---: | --- |
-| 16 | **Starjade Armor:** Armor +12 Defense, OIF ring (-1/2) |
+| 16 | **Starjade Armor:** Defense +12, OIF ring (-1/2) |
 | 40 | **Starjade Ring:** Multipower, 60-point reserve, OIF ring (-1/2) |
 | 3 | Fixed slot: **Energy Projection**, Energy Blast 10d6 Normal Damage, OIF (-1/2) |
 | 3 | Fixed slot: **Binding Shapes**, Entangle 5d6, OIF (-1/2) |
@@ -203,7 +203,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | Cost | Ability |
 | ---: | --- |
 | 20 | **Augmented Musculature:** Strength +25, Only In Heroic Identity (-1/4) |
-| 19 | **Integrated Armor:** Armor +12 Defense, Only In Heroic Identity (-1/4) |
+| 19 | **Integrated Armor:** Defense +12, Only In Heroic Identity (-1/4) |
 | 16 | **Tentacles:** Stretching 4", Only In Heroic Identity (-1/4) |
 | 4 | Extra Limbs, Only In Heroic Identity (-1/4) |
 | 16 | **Bladed Claws:** Hand-to-Hand Attack +4d6 Killing Damage, Only In Heroic Identity (-1/4) |
@@ -258,7 +258,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | --- |
 | 50 | **Firebolt:** Energy Blast 10d6 Killing Damage |
 | 24 | **Flame Flight:** Flight 12" |
-| 26 | **Flame Shield:** Force Field +13 Defense |
+| 26 | **Flame Shield:** Defense +13 |
 | 15 | **Feed On Fire:** Absorption 3d6 to Firebolt |
 | 30 | **Burning Aura:** Hand-to-Hand Attack +3d6 Killing Damage, Continuous (+1), Damage Shield (+1/2), Linked to Flame Shield (-1/4); 38 Active Points |
 | 3 | **Blazing Presence:** Presence +5, Linked to Burning Aura (-1/2) |
@@ -301,7 +301,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | Cost | Ability |
 | ---: | --- |
 | 30 | Damage Reduction 50% |
-| 8 | **Kevlar:** Armor +6 Defense, OIF (-1/2) |
+| 8 | **Kevlar:** Defense +6, OIF (-1/2) |
 | 15 | **Heavy Pistol:** Energy Blast 6d6 Killing Damage, OAF (-1) |
 | 25 | **Shotgun:** Energy Blast 10d6 Normal Damage, OAF (-1) |
 | 6 | Combat Luck: +3 Hardened Defense |
@@ -353,8 +353,8 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | Cost | Ability |
 | ---: | --- |
-| 16 | **Renovator Armor:** Armor +12 Defense, OIF (-1/2) |
-| 12 | **Ascension Field:** Force Field +6 Defense |
+| 16 | **Renovator Armor:** Defense +12, OIF (-1/2) |
+| 12 | **Ascension Field:** Defense +6 |
 | 60 | **Ascension Nanonetwork:** Multipower, 60-point reserve |
 | 6 | Fixed slot: **Arc Discharge**, Energy Blast 12d6 Normal Damage |
 | 6 | Fixed slot: **Ferrous Control**, Telekinesis 40 STR, ferrous materials only (-0) |
@@ -399,7 +399,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | Cost | Ability |
 | ---: | --- |
-| 17 | **Exploration Armor:** Armor +13 Defense, OIF (-1/2) |
+| 17 | **Exploration Armor:** Defense +13, OIF (-1/2) |
 | 42 | **Conversion Cannon:** Energy Blast 10d6 Killing Damage, Indirect (fixed origin, fires only away from the user; +1/4), OIF (-1/2); 63 Active Points |
 | 13 | **Suit Mapper:** Spatial Awareness, OIF (-1/2), Limited Range 20" (-1/4) |
 | 15 | Mental Defense +18, Hardened (+1/4), OIF (-1/2) |
@@ -449,7 +449,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | Cost | Ability |
 | ---: | --- |
-| 6 | **Ghostly Armor:** Armor +3 Defense |
+| 6 | **Ghostly Armor:** Defense +3 |
 | 40 | Desolidification |
 | 11 | **Spectral Flight:** Flight 8", Only While Desolidified (-1/2) |
 | 21 | **Dead Physiology:** Self-Contained Breathing; Diminished Eating and Sleep: not at all; Longevity: Does Not Age |
@@ -546,18 +546,18 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | Cost | Ability |
 | ---: | --- |
-| 16 | **Excursion Suit:** Armor +12 Defense, OIF (-1/2) |
+| 16 | **Excursion Suit:** Defense +12, OIF (-1/2) |
 | 7 | **Direct Nanobiotic Repair:** Healing 1d6 Stamina, Self Only (-1/2) |
-| 25 | **Future Gadgets:** Multipower, 50-point reserve, all slots OAF (-1) |
+| 25 | **Future Gadgets:** Multipower, 50-point reserve, OAF (-1) throughout |
 | 1 | Fixed slot: **Antigravity Harness**, Flight 10", OAF (-1) |
 | 1 | Fixed slot: **Comfort Zone**, Self-Contained Breathing and Safe Environments: vacuum, high radiation, intense cold, and intense heat, OAF (-1) |
-| 1 | Fixed slot: **Energy Dampener**, Force Field +12 Defense, OAF (-1) |
+| 1 | Fixed slot: **Energy Dampener**, Defense +12, OAF (-1) |
 | 2 | Fixed slot: **Collapsible Staff**, Hand-to-Hand Attack +8d6 Normal Damage, OAF (-1) |
 | 2 | Fixed slot: **Emergency Stretcher**, Entangle 4d6, OAF (-1) |
 | 2 | Fixed slot: **Graviton Winch**, Telekinesis 30 STR, OAF (-1) |
 | 1 | Fixed slot: **Historical Archive**, Clairsentience with Sight, OAF (-1) |
 | 2 | Fixed slot: **Pocket Computer**, Mind +20, OAF (-1) |
-| 2 | Fixed slot: **Neural Disruptor**, Energy Blast 5d6 Normal Damage, No Normal Defense: Force Field or shielded nervous system (+1), No Range (-1/2), OAF (-1); 50 Active Points |
+| 2 | Fixed slot: **Neural Disruptor**, Energy Blast 5d6 Normal Damage, No Normal Defense: active defensive field or shielded nervous system (+1), No Range (-1/2), OAF (-1); 50 Active Points |
 | 3 | **Scanner Goggles:** Sight Group Flash Defense 5, OIF (-1/2) |
 | 3 | **Scanner Goggles:** Hearing Group Flash Defense 5, OIF (-1/2) |
 | 3 | **Scanner Goggles:** Ultraviolet Perception, OIF (-1/2) |
