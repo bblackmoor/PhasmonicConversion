@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-09-04
+modified: 2026-09-13T14:37:28-04:00
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -24,23 +24,23 @@ If more than two independent sides are involved, the GM establishes their order 
 
 Rules that move an interval up or down the Time Chart use the previous or next row. A Phase and a Segment are the same length in Phasmonic because every character receives one Phase in every Segment.
 
-| Step | Time Period Or Duration |
-| ---: | --- |
-| 1 | 1 Segment or Phase, about 2 seconds |
-| 2 | 1 Turn, 6 Segments or about 12 seconds |
-| 3 | 1 minute, 5 Turns |
-| 4 | 5 minutes |
-| 5 | 20 minutes |
-| 6 | 1 hour |
-| 7 | 6 hours |
-| 8 | 1 day |
-| 9 | 1 week |
-| 10 | 1 month |
-| 11 | 1 season, about 3 months |
-| 12 | 1 year |
-| 13 | 5 years |
-| 14 | 25 years |
-| 15 | 1 century |
+| Step | Time Period Or Duration                |
+| ---: | -------------------------------------- |
+|    1 | 1 Segment or Phase, about 2 seconds    |
+|    2 | 1 Turn, 6 Segments or about 12 seconds |
+|    3 | 1 minute, 5 Turns                      |
+|    4 | 5 minutes                              |
+|    5 | 20 minutes                             |
+|    6 | 1 hour                                 |
+|    7 | 6 hours                                |
+|    8 | 1 day                                  |
+|    9 | 1 week                                 |
+|   10 | 1 month                                |
+|   11 | 1 season, about 3 months               |
+|   12 | 1 year                                 |
+|   13 | 5 years                                |
+|   14 | 25 years                               |
+|   15 | 1 century                              |
 
 ## Action Order Details
 
@@ -65,35 +65,35 @@ The GM assigns an unlisted Action the closest time shown below.
 
 ### Actions Table
 
-| Action | Time Required | Notes |
-| --- | --- | --- |
-| Brace | Zero Phase | May be combined with Set |
-| Find Weakness | Half Phase | Attack Action |
-| Grab | Half Phase | Attack Action; a successful Grab may be followed immediately by a Squeeze or Throw |
-| Haymaker | Half Phase | Attack Action; takes effect after ordinary Actions in the following Segment |
-| Missile Deflection | Half Phase | Attack Action; may Abort |
-| Move By or Move Through | Half or Full Phase | Attack Action; requires at least 1" of movement and uses a Full Phase when movement exceeds a Half Move |
-| Set | Full Phase | Aim at one visible target |
-| Other Combat Maneuver | As listed | Usually an Attack Action |
-| Accelerate, decelerate, or change allowed facing | Zero Phase | Once per Phase for that movement mode |
-| Change clothes | Full Phase | More time may be required for armor or complex gear |
-| Draw or ready a weapon | Half Phase | Fast Draw may reduce this |
-| Get to one's feet or reorient | Half Phase | Breakfall may reduce this when allowed |
-| Locate an enemy with a Nontargeting Sense | Half Phase | Requires an appropriate PER Roll |
-| Make a Presence Attack | No Time | Any accompanying display takes its normal time |
-| Make a roll at the GM's request | No Time | Does not include a voluntary use of a Skill |
-| Make a Skill Roll | Variable | Usually Half Phase in combat unless its description says otherwise |
-| Open an ordinary door | Half Phase | Casual Strength may open a trivial obstruction without stopping |
-| Recover from being Stunned | Full Phase | Uses the next regular Phase |
-| Shift a Power Framework or reassign Skill Levels | Zero Phase | Once per Segment for each allocation |
-| Speak conversationally | Variable | Brief communication usually accompanies another Action |
-| Deliver a short soliloquy | No Time | Subject to dramatic sense |
-| Start a vehicle | Half Phase | Complex machinery may take longer |
-| Take a Recovery | Full Phase | Roll occurs at the end of the Segment |
-| Turn a Power on or off | Zero Phase | Turning on each Power is limited to once per Segment |
-| Use Casual Strength | Zero Phase | Once per Phase |
-| Move up to half of a movement rate | Half Phase | Half Move |
-| Move more than half, up to the full rate | Full Phase | Full Move |
+| Action                                           | Time Required      | Notes                                                                                                   |
+| ------------------------------------------------ | ------------------ | ------------------------------------------------------------------------------------------------------- |
+| Brace                                            | Zero Phase         | May be combined with Set                                                                                |
+| Find Weakness                                    | Half Phase         | Attack Action                                                                                           |
+| Grab                                             | Half Phase         | Attack Action; a successful Grab may be followed immediately by a Squeeze or Throw                      |
+| Haymaker                                         | Half Phase         | Attack Action; takes effect after ordinary Actions in the following Segment                             |
+| Missile Deflection                               | Half Phase         | Attack Action; may Abort                                                                                |
+| Move By or Move Through                          | Half or Full Phase | Attack Action; requires at least 1" of movement and uses a Full Phase when movement exceeds a Half Move |
+| Set                                              | Full Phase         | Aim at one visible target                                                                               |
+| Other Combat Maneuver                            | As listed          | Usually an Attack Action                                                                                |
+| Accelerate, decelerate, or change allowed facing | Zero Phase         | Once per Phase for that movement mode                                                                   |
+| Change clothes                                   | Full Phase         | More time may be required for armor or complex gear                                                     |
+| Draw or ready a weapon                           | Half Phase         | Fast Draw may reduce this                                                                               |
+| Get to one's feet or reorient                    | Half Phase         | Breakfall may reduce this when allowed                                                                  |
+| Locate an enemy with a Nontargeting Sense        | Half Phase         | Requires an appropriate PER Roll                                                                        |
+| Make a Presence Attack                           | No Time            | Any accompanying display takes its normal time                                                          |
+| Make a roll at the GM's request                  | No Time            | Does not include a voluntary use of a Skill                                                             |
+| Make a Skill Roll                                | Variable           | Usually Half Phase in combat unless its description says otherwise                                      |
+| Open an ordinary door                            | Half Phase         | Casual Strength may open a trivial obstruction without stopping                                         |
+| Recover from being Stunned                       | Full Phase         | Uses the next regular Phase                                                                             |
+| Shift a Power Framework or reassign Skill Levels | Zero Phase         | Once per Segment for each allocation                                                                    |
+| Speak conversationally                           | Variable           | Brief communication usually accompanies another Action                                                  |
+| Deliver a short soliloquy                        | No Time            | Subject to dramatic sense                                                                               |
+| Start a vehicle                                  | Half Phase         | Complex machinery may take longer                                                                       |
+| Take a Recovery                                  | Full Phase         | Roll occurs at the end of the Segment                                                                   |
+| Turn a Power on or off                           | Zero Phase         | Turning on each Power is limited to once per Segment                                                    |
+| Use Casual Strength                              | Zero Phase         | Once per Phase                                                                                          |
+| Move up to half of a movement rate               | Half Phase         | Half Move                                                                                               |
+| Move more than half, up to the full rate         | Full Phase         | Full Move                                                                                               |
 
 ## Holding An Action
 
@@ -136,12 +136,12 @@ Movement does not cost Stamina. Difficult terrain, insufficient traction, or a P
 
 Combat Movement uses the listed movement rate and leaves OCV and DCV unchanged. Noncombat Movement normally doubles that rate, or uses a larger purchased multiple. A character moving above their Combat Movement rate has OCV 0 and half DCV until their next regular Phase. An attack during the same Phase restricts the character to a Half Move, even when using a Noncombat rate, unless a maneuver such as Move By or Move Through expressly incorporates a Full Move.
 
-| Movement Use | Maximum Distance | Time | OCV | DCV |
-| --- | ---: | --- | ---: | ---: |
-| Combat Half Move | Half Combat rate | Half Phase | Normal | Normal |
-| Combat Full Move | Full Combat rate | Full Phase | Normal | Normal |
-| Noncombat Half Move | Half Noncombat rate | Half Phase | 0 | Half |
-| Noncombat Full Move | Full Noncombat rate | Full Phase | 0 | Half |
+| Movement Use        |    Maximum Distance | Time       |    OCV |    DCV |
+| ------------------- | ------------------: | ---------- | -----: | -----: |
+| Combat Half Move    |    Half Combat rate | Half Phase | Normal | Normal |
+| Combat Full Move    |    Full Combat rate | Full Phase | Normal | Normal |
+| Noncombat Half Move | Half Noncombat rate | Half Phase |      0 |   Half |
+| Noncombat Full Move | Full Noncombat rate | Full Phase |      0 |   Half |
 
 ## Acceleration, Deceleration, And Turning
 
@@ -158,15 +158,15 @@ If a character reaches an obstacle, they may stop if sufficient deceleration rem
 For fast chases, the GM may replace half DCV from Noncombat Movement with velocity-based DCV. Because every Phasmonic character has six Phases per Turn, multiply the current velocity per Phase by 6, then use the table. Use relative velocity: subtract velocities moving in the same direction and add velocities moving directly toward one another.
 
 | Relative Velocity Per Turn | Base DCV |
-| ---: | ---: |
-| 1-32" | 1 |
-| 33-64" | 3 |
-| 65-125" | 5 |
-| 126-250" | 7 |
-| 251-500" | 9 |
-| 501-1,000" | 11 |
-| 1,001-2,000" | 13 |
-| Each further doubling | +2 |
+| -------------------------: | -------: |
+|                      1-32" |        1 |
+|                     33-64" |        3 |
+|                    65-125" |        5 |
+|                   126-250" |        7 |
+|                   251-500" |        9 |
+|                 501-1,000" |       11 |
+|               1,001-2,000" |       13 |
+|      Each further doubling |       +2 |
 
 # Attack Rolls And Combat Values
 
@@ -184,37 +184,37 @@ A modifier that lasts through a character's next Phase ends when that next regul
 
 The body of the table is the number the attacker must roll or less on 3d6. Values that would fall below 3 or exceed 17 are shown as 3 and 17 because 3 always hits and 18 always misses.
 
-| OCV \\ DCV | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
-| 1 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
-| 2 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 3 | 3 | 3 | 3 | 3 |
-| 3 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 3 | 3 | 3 | 3 |
-| 4 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 3 | 3 | 3 |
-| 5 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 3 | 3 |
-| 6 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 3 |
-| 7 | 17 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 |
-| 8 | 17 | 17 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 |
-| 9 | 17 | 17 | 17 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 |
-| 10 | 17 | 17 | 17 | 17 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 |
-| 11 | 17 | 17 | 17 | 17 | 17 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 |
-| 12 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
-| 13 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 | 9 |
-| 14 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 16 | 15 | 14 | 13 | 12 | 11 | 10 |
-| 15 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 16 | 15 | 14 | 13 | 12 | 11 |
+| OCV \\ DCV |   0 |   1 |   2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 |  10 |  11 |  12 |  13 |  14 |  15 |
+| ---------: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
+|          0 |  11 |  10 |   9 |   8 |   7 |   6 |   5 |   4 |   3 |   3 |   3 |   3 |   3 |   3 |   3 |   3 |
+|          1 |  12 |  11 |  10 |   9 |   8 |   7 |   6 |   5 |   4 |   3 |   3 |   3 |   3 |   3 |   3 |   3 |
+|          2 |  13 |  12 |  11 |  10 |   9 |   8 |   7 |   6 |   5 |   4 |   3 |   3 |   3 |   3 |   3 |   3 |
+|          3 |  14 |  13 |  12 |  11 |  10 |   9 |   8 |   7 |   6 |   5 |   4 |   3 |   3 |   3 |   3 |   3 |
+|          4 |  15 |  14 |  13 |  12 |  11 |  10 |   9 |   8 |   7 |   6 |   5 |   4 |   3 |   3 |   3 |   3 |
+|          5 |  16 |  15 |  14 |  13 |  12 |  11 |  10 |   9 |   8 |   7 |   6 |   5 |   4 |   3 |   3 |   3 |
+|          6 |  17 |  16 |  15 |  14 |  13 |  12 |  11 |  10 |   9 |   8 |   7 |   6 |   5 |   4 |   3 |   3 |
+|          7 |  17 |  17 |  16 |  15 |  14 |  13 |  12 |  11 |  10 |   9 |   8 |   7 |   6 |   5 |   4 |   3 |
+|          8 |  17 |  17 |  17 |  16 |  15 |  14 |  13 |  12 |  11 |  10 |   9 |   8 |   7 |   6 |   5 |   4 |
+|          9 |  17 |  17 |  17 |  17 |  16 |  15 |  14 |  13 |  12 |  11 |  10 |   9 |   8 |   7 |   6 |   5 |
+|         10 |  17 |  17 |  17 |  17 |  17 |  16 |  15 |  14 |  13 |  12 |  11 |  10 |   9 |   8 |   7 |   6 |
+|         11 |  17 |  17 |  17 |  17 |  17 |  17 |  16 |  15 |  14 |  13 |  12 |  11 |  10 |   9 |   8 |   7 |
+|         12 |  17 |  17 |  17 |  17 |  17 |  17 |  17 |  16 |  15 |  14 |  13 |  12 |  11 |  10 |   9 |   8 |
+|         13 |  17 |  17 |  17 |  17 |  17 |  17 |  17 |  17 |  16 |  15 |  14 |  13 |  12 |  11 |  10 |   9 |
+|         14 |  17 |  17 |  17 |  17 |  17 |  17 |  17 |  17 |  17 |  16 |  15 |  14 |  13 |  12 |  11 |  10 |
+|         15 |  17 |  17 |  17 |  17 |  17 |  17 |  17 |  17 |  17 |  17 |  16 |  15 |  14 |  13 |  12 |  11 |
 
 ## Range Modifier
 
 Ranged physical attacks suffer the following OCV penalty. Count the complete path of a bounced or indirect attack. Range Skill Levels offset this penalty but never add OCV after reducing it to 0.
 
-| Range | OCV Modifier |
-| --- | ---: |
-| Adjacent through 4" | 0 |
-| 5-8" | -2 |
-| 9-16" | -4 |
-| 17-32" | -6 |
-| 33-64" | -8 |
-| 65-128" | -10 |
+| Range                 |  OCV Modifier |
+| --------------------- | ------------: |
+| Adjacent through 4"   |             0 |
+| 5-8"                  |            -2 |
+| 9-16"                 |            -4 |
+| 17-32"                |            -6 |
+| 33-64"                |            -8 |
+| 65-128"               |           -10 |
 | Each further doubling | -2 additional |
 
 ## Mental Combat
@@ -247,30 +247,30 @@ Apply only modifiers that describe distinct circumstances; do not count the same
 
 ## Combat Modifiers Table
 
-| Modifier | OCV | DCV | Rule |
-| --- | ---: | ---: | --- |
-| Area Of Effect or Explosion | — | — | Attack the hex's DCV 3, or 0 if adjacent |
-| Autofire | 0 | 0 | One hit, plus one per 2 full points of success |
-| Bouncing | +1 to +3 | — | Spend one applicable Combat Skill Level per bounce; Surprise bonus is situational |
-| Concealment: half hidden | -2 | — | Applies to attacks that must pass the cover |
-| Concealment: only head and shoulders visible | -4 | — | Applies to attacks that must pass the cover |
-| Coordinated Attacks | — | — | Add post-Defense Stamina loss only to determine Stunning |
-| Encumbrance | — | 0 to -5 | Also penalizes Dexterity Rolls and may reduce movement |
-| Environmental Conditions | Varies | Varies | See Environmental Conditions Table |
-| Multiple Attackers | — | -1 per extra attacker | Optional; cannot reduce the target below half DCV |
-| Off Hand | -3 | — | Ambidexterity removes the penalty |
-| Spreading: accuracy | +1 per -1 DC | — | Ranged attack only |
-| Spreading: area | — | — | -1 DC per additional adjacent hex; roll against each target |
-| Surprised | — | Half | No separate damage multiplier in Phasmonic |
-| Surprise Move | +1 to +3 | — | GM awards for a genuinely unexpected tactic |
-| Target A Hex | — | — | Hex DCV 3, or 0 if adjacent |
-| Target Prone | — | Half | Concealment may also apply |
-| Target Size | ±2 per doubling or halving | — | Larger is easier; smaller is harder |
-| Throw: unbalanced and unaerodynamic | -4 | — | In addition to Range Modifier |
-| Throw: balanced or aerodynamic | -2 | — | In addition to Range Modifier |
-| Throw: balanced and aerodynamic | 0 | — | No additional modifier |
-| Unfamiliar Weapon | -3 | — | Used when Weapon Familiarity is required |
-| Weapon Size Or Shape | Varies | Varies | GM assigns or treats a large object as Area Of Effect |
+| Modifier                                     |                        OCV |                   DCV | Rule                                                                              |
+| -------------------------------------------- | -------------------------: | --------------------: | --------------------------------------------------------------------------------- |
+| Area Of Effect or Explosion                  |                          — |                     — | Attack the hex's DCV 3, or 0 if adjacent                                          |
+| Autofire                                     |                          0 |                     0 | One hit, plus one per 2 full points of success                                    |
+| Bouncing                                     |                   +1 to +3 |                     — | Spend one applicable Combat Skill Level per bounce; Surprise bonus is situational |
+| Concealment: half hidden                     |                         -2 |                     — | Applies to attacks that must pass the cover                                       |
+| Concealment: only head and shoulders visible |                         -4 |                     — | Applies to attacks that must pass the cover                                       |
+| Coordinated Attacks                          |                          — |                     — | Add post-Defense Stamina loss only to determine Stunning                          |
+| Encumbrance                                  |                          — |               0 to -5 | Also penalizes Dexterity Rolls and may reduce movement                            |
+| Environmental Conditions                     |                     Varies |                Varies | See Environmental Conditions Table                                                |
+| Multiple Attackers                           |                          — | -1 per extra attacker | Optional; cannot reduce the target below half DCV                                 |
+| Off Hand                                     |                         -3 |                     — | Ambidexterity removes the penalty                                                 |
+| Spreading: accuracy                          |               +1 per -1 DC |                     — | Ranged attack only                                                                |
+| Spreading: area                              |                          — |                     — | -1 DC per additional adjacent hex; roll against each target                       |
+| Surprised                                    |                          — |                  Half | No separate damage multiplier in Phasmonic                                        |
+| Surprise Move                                |                   +1 to +3 |                     — | GM awards for a genuinely unexpected tactic                                       |
+| Target A Hex                                 |                          — |                     — | Hex DCV 3, or 0 if adjacent                                                       |
+| Target Prone                                 |                          — |                  Half | Concealment may also apply                                                        |
+| Target Size                                  | ±2 per doubling or halving |                     — | Larger is easier; smaller is harder                                               |
+| Throw: unbalanced and unaerodynamic          |                         -4 |                     — | In addition to Range Modifier                                                     |
+| Throw: balanced or aerodynamic               |                         -2 |                     — | In addition to Range Modifier                                                     |
+| Throw: balanced and aerodynamic              |                          0 |                     — | No additional modifier                                                            |
+| Unfamiliar Weapon                            |                         -3 |                     — | Used when Weapon Familiarity is required                                          |
+| Weapon Size Or Shape                         |                     Varies |                Varies | GM assigns or treats a large object as Area Of Effect                             |
 
 ## Area Attacks, Explosions, And Autofire
 
@@ -299,62 +299,62 @@ If the campaign uses the optional Multiple Attackers rule, a successfully Coordi
 Compare carried mass with the character's maximum lifting capacity. Apply the listed penalty to DCV and Dexterity Rolls and subtract the movement shown from each applicable movement rate, to a minimum of 0". Encumbrance has no automatic Stamina cost.
 
 | Load As Percentage Of Maximum Lift | DCV And Dexterity Roll | Movement |
-| ---: | ---: | ---: |
-| Up to 10% | 0 | 0 |
-| 10-24% | -1 | 0 |
-| 25-49% | -2 | -1" |
-| 50-74% | -3 | -2" |
-| 75-89% | -4 | -4" |
-| 90-100% | -5 | -8" |
+| ---------------------------------: | ---------------------: | -------: |
+|                          Up to 10% |                      0 |        0 |
+|                             10-24% |                     -1 |        0 |
+|                             25-49% |                     -2 |      -1" |
+|                             50-74% |                     -3 |      -2" |
+|                             75-89% |                     -4 |      -4" |
+|                            90-100% |                     -5 |      -8" |
 
 ## Environmental Conditions Table
 
 An appropriate Skill Roll or the matching Environmental Movement Talent cancels the listed penalties when the rule says it can.
 
-| Condition | Typical Effect |
-| --- | --- |
-| Climbing | -1 DCV on an easy climb; difficult climbs may reduce DCV to half and attacks by -2 DC |
-| Cluttered or cramped | -1 OCV and -2 DCV; Acrobatics may cancel |
-| Intoxicated | -2 OCV and -2 DCV |
-| Narrow surface | -2 DCV and -2 DC to attacks; Acrobatics may cancel |
-| Poor footing | -1 DCV and -1 DC to attacks; Breakfall may cancel |
-| Water or underwater | -2 DCV and -2 DC to attacks; an appropriate Skill or Environmental Movement may cancel |
-| Zero gravity | Usually half DCV; attacks requiring footing or gravity suffer -3 OCV or -3 DC as appropriate |
+| Condition            | Typical Effect                                                                               |
+| -------------------- | -------------------------------------------------------------------------------------------- |
+| Climbing             | -1 DCV on an easy climb; difficult climbs may reduce DCV to half and attacks by -2 DC        |
+| Cluttered or cramped | -1 OCV and -2 DCV; Acrobatics may cancel                                                     |
+| Intoxicated          | -2 OCV and -2 DCV                                                                            |
+| Narrow surface       | -2 DCV and -2 DC to attacks; Acrobatics may cancel                                           |
+| Poor footing         | -1 DCV and -1 DC to attacks; Breakfall may cancel                                            |
+| Water or underwater  | -2 DCV and -2 DC to attacks; an appropriate Skill or Environmental Movement may cancel       |
+| Zero gravity         | Usually half DCV; attacks requiring footing or gravity suffer -3 OCV or -3 DC as appropriate |
 
 ## Common DCV Conditions Table
 
 Only one halving modifier applies to DCV, though flat penalties apply before the halving. DCV cannot fall below 0.
 
-| Character's Condition | DCV |
-| --- | ---: |
-| Mental Illusion effect of Mind +30 | Half |
-| Presence Attack effect of PRE or MND +20 | Half |
-| Presence Attack effect of PRE or MND +30 | 0 |
-| Cannot perceive attacker; successful Nontargeting PER at Range | Normal |
-| Cannot perceive attacker; successful Nontargeting PER in hand-to-hand | -1 |
-| Cannot perceive attacker; failed Nontargeting PER | Half |
-| Attacked from behind or Surprised | Half |
-| Braced | Half |
-| Climbing | -1 to 0, depending on difficulty |
-| Encumbered | 0 to -5 |
-| Entangled | 0 |
-| Fighting in cluttered or cramped area | -2 |
-| Grabbed or maintaining a Grab | Half |
-| In water or underwater | -2 |
-| Intoxicated | -2 |
-| In zero gravity | Half |
-| Unconscious or sleeping | 0 |
-| On a narrow surface | -2 |
-| On poor footing | -1 |
-| Prone | Half |
-| Recovering from being Stunned | Normal; the Phase is spent |
-| Resisting Knockback | Half |
-| Stunned | Half |
-| Subject to Multiple Attackers | -1 per extra attacker, to half |
-| Taking a Recovery | Half |
-| Using Noncombat Movement | Half |
-| Using a Power with Concentration | As specified, usually half |
-| Using Rapid Fire or Sweep | Half |
+| Character's Condition                                                 |                              DCV |
+| --------------------------------------------------------------------- | -------------------------------: |
+| Mental Illusion effect of Mind +30                                    |                             Half |
+| Presence Attack effect of PRE or MND +20                              |                             Half |
+| Presence Attack effect of PRE or MND +30                              |                                0 |
+| Cannot perceive attacker; successful Nontargeting PER at Range        |                           Normal |
+| Cannot perceive attacker; successful Nontargeting PER in hand-to-hand |                               -1 |
+| Cannot perceive attacker; failed Nontargeting PER                     |                             Half |
+| Attacked from behind or Surprised                                     |                             Half |
+| Braced                                                                |                             Half |
+| Climbing                                                              | -1 to 0, depending on difficulty |
+| Encumbered                                                            |                          0 to -5 |
+| Entangled                                                             |                                0 |
+| Fighting in cluttered or cramped area                                 |                               -2 |
+| Grabbed or maintaining a Grab                                         |                             Half |
+| In water or underwater                                                |                               -2 |
+| Intoxicated                                                           |                               -2 |
+| In zero gravity                                                       |                             Half |
+| Unconscious or sleeping                                               |                                0 |
+| On a narrow surface                                                   |                               -2 |
+| On poor footing                                                       |                               -1 |
+| Prone                                                                 |                             Half |
+| Recovering from being Stunned                                         |       Normal; the Phase is spent |
+| Resisting Knockback                                                   |                             Half |
+| Stunned                                                               |                             Half |
+| Subject to Multiple Attackers                                         |   -1 per extra attacker, to half |
+| Taking a Recovery                                                     |                             Half |
+| Using Noncombat Movement                                              |                             Half |
+| Using a Power with Concentration                                      |       As specified, usually half |
+| Using Rapid Fire or Sweep                                             |                             Half |
 
 ## Spreading, Target Size, And Thrown Objects
 
@@ -374,34 +374,34 @@ The Phase column gives the Action required. The dagger (†) means the maneuver 
 
 ## Standard Combat Maneuvers Table
 
-| Maneuver | Phase | OCV | DCV | Effect |
-| --- | :---: | ---: | ---: | --- |
-| Block | Half | +0 | +0 | Negate one hand-to-hand attack; may Abort |
-| Brace | Zero | +2 | Half | OCV bonus only offsets Range Modifier |
-| Disarm | Half | -2 | +0 | Attack held object, then opposed Strength Roll |
-| Dodge | Half | — | +3 | Applies against all attacks; may Abort |
-| Grab | Half | -1 | -2 | Immobilize two limbs; successful Grab changes both characters' CV |
-| Grab By | Half† | -3 | -4 | Move past and seize a person or object; add velocity/5 to Strength |
-| Haymaker | Half | +0 | -5 | Delayed attack, +4 DC |
-| Move By | Half or Full† | -2 | -2 | Half Strength damage + velocity/5 dice; attacker takes one-third |
-| Move Through | Half or Full† | -(velocity/5) | -3 | Strength damage + velocity/3 dice; attacker takes half or full |
-| Set | Full | +1 | +0 | Aim at one target with a Ranged attack |
-| Strike | Half | +0 | +0 | Strength damage, weapon damage, or other ordinary attack |
-| Other Attack | Half | +0 | +0 | Default for an attack without another maneuver |
+| Maneuver     |     Phase     |           OCV |  DCV | Effect                                                             |
+| ------------ | :-----------: | ------------: | ---: | ------------------------------------------------------------------ |
+| Block        |     Half      |            +0 |   +0 | Negate one hand-to-hand attack; may Abort                          |
+| Brace        |     Zero      |            +2 | Half | OCV bonus only offsets Range Modifier                              |
+| Disarm       |     Half      |            -2 |   +0 | Attack held object, then opposed Strength Roll                     |
+| Dodge        |     Half      |             — |   +3 | Applies against all attacks; may Abort                             |
+| Grab         |     Half      |            -1 |   -2 | Immobilize two limbs; successful Grab changes both characters' CV  |
+| Grab By      |     Half†     |            -3 |   -4 | Move past and seize a person or object; add velocity/5 to Strength |
+| Haymaker     |     Half      |            +0 |   -5 | Delayed attack, +4 DC                                              |
+| Move By      | Half or Full† |            -2 |   -2 | Half Strength damage + velocity/5 dice; attacker takes one-third   |
+| Move Through | Half or Full† | -(velocity/5) |   -3 | Strength damage + velocity/3 dice; attacker takes half or full     |
+| Set          |     Full      |            +1 |   +0 | Aim at one target with a Ranged attack                             |
+| Strike       |     Half      |            +0 |   +0 | Strength damage, weapon damage, or other ordinary attack           |
+| Other Attack |     Half      |            +0 |   +0 | Default for an attack without another maneuver                     |
 
 ## Optional Combat Maneuvers Table
 
-| Maneuver | Phase | OCV | DCV | Effect |
-| --- | :---: | ---: | ---: | --- |
-| Blazing Away | Half | +0 | +0 | Up to five attacks; each hits only on a 3 |
-| Club Weapon | Half | +0 | +0 | Killing weapon inflicts equal DCs of Normal Damage |
-| Cover | Half | -2 | +0 | Hold a successful attack at the ready |
-| Dive For Cover | Half | +0 | +0 | Move to avoid an attack; may Abort |
-| Rapid Fire | Full | -2 per attack after first | Half | Repeat a Ranged attack |
-| Roll With A Punch | Half | -2 | -2 | After being hit, take half damage; may Abort |
-| Snap Shot | Full | -1 | +0 | Attack briefly from complete concealment |
-| Suppression Fire | Half | -2 | +0 | Autofire attacks a defined line when crossed |
-| Sweep | Full | -2 per attack after first | Half | Repeat a hand-to-hand attack |
+| Maneuver          | Phase |                       OCV |  DCV | Effect                                             |
+| ----------------- | :---: | ------------------------: | ---: | -------------------------------------------------- |
+| Blazing Away      | Half  |                        +0 |   +0 | Up to five attacks; each hits only on a 3          |
+| Club Weapon       | Half  |                        +0 |   +0 | Killing weapon inflicts equal DCs of Normal Damage |
+| Cover             | Half  |                        -2 |   +0 | Hold a successful attack at the ready              |
+| Dive For Cover    | Half  |                        +0 |   +0 | Move to avoid an attack; may Abort                 |
+| Rapid Fire        | Full  | -2 per attack after first | Half | Repeat a Ranged attack                             |
+| Roll With A Punch | Half  |                        -2 |   -2 | After being hit, take half damage; may Abort       |
+| Snap Shot         | Full  |                        -1 |   +0 | Attack briefly from complete concealment           |
+| Suppression Fire  | Half  |                        -2 |   +0 | Autofire attacks a defined line when crossed       |
+| Sweep             | Full  | -2 per attack after first | Half | Repeat a hand-to-hand attack                       |
 
 A character may voluntarily use less Strength or fewer damage dice when the attack's special effect permits; Club Weapon converts a suitable Killing weapon to Normal Damage.
 
@@ -537,37 +537,37 @@ A Presence Attack takes no time, but an Action used to demonstrate violence, pow
 
 ## Presence Attack Effects Table
 
-| Result Compared With Higher Of Target's PRE Or MND | Effect |
-| --- | --- |
-| Equal or greater | **Impressed.** The target hesitates and cannot interrupt the attacker during the current Phase. The target gains +5 PRE solely to resist a contrary Presence Attack during that Phase. |
-| +10 or greater | **Very impressed.** As above, and the target may take only one Half Phase Action during their next Phase. The target seriously considers a reasonable request and gains +5 PRE against contrary Presence Attacks for the Turn. |
-| +20 or greater | **Awed.** The target loses their next full Phase and has half DCV until the following regular Phase begins. They may obey a plausible command; a friendly target is strongly inspired. The target gains +10 PRE against contrary Presence Attacks for the Turn. |
-| +30 or greater | **Cowed or inflamed.** The target has DCV 0 and may surrender, flee, faint, or obey nearly any command consistent with the scene. A friendly target may follow the speaker into extreme danger. |
+| Result Compared With Higher Of Target's PRE Or MND | Effect                                                                                                                                                                                                                                                          |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Equal or greater                                   | **Impressed.** The target hesitates and cannot interrupt the attacker during the current Phase. The target gains +5 PRE solely to resist a contrary Presence Attack during that Phase.                                                                          |
+| +10 or greater                                     | **Very impressed.** As above, and the target may take only one Half Phase Action during their next Phase. The target seriously considers a reasonable request and gains +5 PRE against contrary Presence Attacks for the Turn.                                  |
+| +20 or greater                                     | **Awed.** The target loses their next full Phase and has half DCV until the following regular Phase begins. They may obey a plausible command; a friendly target is strongly inspired. The target gains +10 PRE against contrary Presence Attacks for the Turn. |
+| +30 or greater                                     | **Cowed or inflamed.** The target has DCV 0 and may surrender, flee, faint, or obey nearly any command consistent with the scene. A friendly target may follow the speaker into extreme danger.                                                                 |
 
 ## Presence Attack Modifiers Table
 
-| Dice | Circumstance |
-| ---: | --- |
-| -1d6 | Inappropriate setting |
-| -2d6 | Very inappropriate setting |
-| -1d6 | In combat |
-| -1d6 | Speaker is at a significant disadvantage |
-| -3d6 | Speaker is Covered or comparably helpless |
-| -1d6 / -2d6 / -3d6 | Conflicts with a Moderate / Strong / Total Psychological Limitation |
-| -1d6 / -2d6 / -3d6 / -4d6 | Relevant poor Reputation at 8- / 11- / 14- / Extreme level |
-| -1d6 to -3d6 | Runs against the target group's established mood |
-| Varies | Relevant Reputation Perk |
-| +1d6 / +2d6 / +3d6 | Agrees with a Moderate / Strong / Total Psychological Limitation |
-| +1d6 | Appropriate Interaction Skill Roll succeeds |
-| +2d6 | Appropriate Interaction Skill Roll succeeds by half the target number or more |
-| +1d6 | Target is Surprised |
-| +1d6 | Exhibiting a Power or clearly superior technology |
-| +1d6 / +2d6 / +3d6 | Violent / extremely violent / incredible action |
-| +1d6 / +2d6 / +3d6 | Good / excellent / extraordinary speech or soliloquy |
-| +1d6 / +2d6 | Appropriate / very appropriate setting |
-| +2d6 / +4d6 | Target is in partial retreat / full retreat or captured |
-| +1d6 | Genuine and apparent need |
-| +1d6 | Exceptionally clear and persuasive logic |
+|                      Dice | Circumstance                                                                  |
+| ------------------------: | ----------------------------------------------------------------------------- |
+|                      -1d6 | Inappropriate setting                                                         |
+|                      -2d6 | Very inappropriate setting                                                    |
+|                      -1d6 | In combat                                                                     |
+|                      -1d6 | Speaker is at a significant disadvantage                                      |
+|                      -3d6 | Speaker is Covered or comparably helpless                                     |
+|        -1d6 / -2d6 / -3d6 | Conflicts with a Moderate / Strong / Total Psychological Limitation           |
+| -1d6 / -2d6 / -3d6 / -4d6 | Relevant poor Reputation at 8- / 11- / 14- / Extreme level                    |
+|              -1d6 to -3d6 | Runs against the target group's established mood                              |
+|                    Varies | Relevant Reputation Perk                                                      |
+|        +1d6 / +2d6 / +3d6 | Agrees with a Moderate / Strong / Total Psychological Limitation              |
+|                      +1d6 | Appropriate Interaction Skill Roll succeeds                                   |
+|                      +2d6 | Appropriate Interaction Skill Roll succeeds by half the target number or more |
+|                      +1d6 | Target is Surprised                                                           |
+|                      +1d6 | Exhibiting a Power or clearly superior technology                             |
+|        +1d6 / +2d6 / +3d6 | Violent / extremely violent / incredible action                               |
+|        +1d6 / +2d6 / +3d6 | Good / excellent / extraordinary speech or soliloquy                          |
+|               +1d6 / +2d6 | Appropriate / very appropriate setting                                        |
+|               +2d6 / +4d6 | Target is in partial retreat / full retreat or captured                       |
+|                      +1d6 | Genuine and apparent need                                                     |
+|                      +1d6 | Exceptionally clear and persuasive logic                                      |
 
 # Damage
 
@@ -649,15 +649,15 @@ A character Knocked Back into a solid object takes 1d6 Normal Damage per inch of
 
 The following rules change the number of dice subtracted from the attack's DC. Killing Damage does not receive a separate modifier; it uses the same Knockback procedure as Normal Damage.
 
-| Circumstance | Dice Subtracted From DC |
-| --- | :---: |
-| Ordinary attack | 2d6 |
-| Target is freely airborne | 1d6 |
-| Target used Roll With A Punch | 1d6 |
-| Target is underwater | 3d6 |
-| Attack uses a Martial Maneuver | 3d6 |
-| Target is using Clinging against the direction of force | 3d6 |
-| Target is in zero gravity | 1d6 |
+| Circumstance                                            | Dice Subtracted From DC |
+| ------------------------------------------------------- | :---------------------: |
+| Ordinary attack                                         |           2d6           |
+| Target is freely airborne                               |           1d6           |
+| Target used Roll With A Punch                           |           1d6           |
+| Target is underwater                                    |           3d6           |
+| Attack uses a Martial Maneuver                          |           3d6           |
+| Target is using Clinging against the direction of force |           3d6           |
+| Target is in zero gravity                               |           1d6           |
 
 Every doubling of mass reduces Knockback distance by 1"; every halving of mass increases it by 1". Apply the exact mass and Knockback modifiers listed by Growth, Shrinking, Density Increase, Knockback Resistance, and similar Powers rather than recalculating their size ranges.
 

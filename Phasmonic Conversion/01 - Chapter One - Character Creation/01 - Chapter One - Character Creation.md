@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-09-04
+modified: 2026-09-13T14:26:17-04:00
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
@@ -13,23 +13,18 @@ Character Points buy Characteristics, Skills, Perks, Talents, Powers, and equipm
 
 ## Character Types And Point Totals
 
-These values are starting guidelines. The GM may choose any total appropriate to the campaign. Unless the GM establishes a different campaign value, a standard Phasmonic character begins with **175 Base Points** and may receive up to **75 additional Character Points from Disadvantages**, for a maximum starting total of **250 Character Points**.
+These values are starting guidelines. The GM may choose any total appropriate to the campaign. Unless the GM establishes a different campaign value, a standard Phasmonic Conversion character begins with **175 Base Points** and may receive up to **75 additional Character Points from Disadvantages**, for a maximum starting total of **250 Character Points**.
 
-| Character Type | Base Points | Maximum Disadvantage Points | Maximum From One Disadvantage Type | Total |
-| --- | ---: | ---: | ---: | ---: |
-| Incompetent Normal | -25 | 25 | 25 or less | 0 or less |
-| Standard Normal | 0 | 25 | 25 | 25 |
-| Skilled Normal | 25 | 25 | 25 | 50 |
-| Competent Normal | 50 | 50 | 25 | 100 |
-| Standard Heroic | 75 | 75 | 25 | 150 |
-| Powerful Heroic | 100 | 100 | 25 | 200 |
-| Very Powerful Heroic | 125 | 125 | 40 | 250 |
-| Standard Phasmonic | 175 | 75 | 25 | 250 |
-| Low-Powered Superheroic | 150 | 100 | 50 | 250 |
-| Standard Superheroic | 200 | 150 | 50 | 350 |
-| High-Powered Superheroic | 300 | 150 | 60 | 450 |
-| Very High-Powered Superheroic | 400 | 200 | 75 | 600 |
-| Cosmically Powerful | 500 or more | 200 or more | 75 or more | 700 or more |
+| Character Type           | Base Points | Maximum Disadvantage Points | Maximum From One Disadvantage Type | Total |
+| ------------------------ | ----------: | --------------------------: | ---------------------------------: | ----: |
+| Incompetent Normal       |         -25 |                          25 |                                 25 |     0 |
+| Skilled Normal           |          25 |                          25 |                                 25 |    50 |
+| Competent Normal         |          75 |                          25 |                                 25 |   100 |
+| Standard Heroic          |         100 |                          50 |                                 25 |   150 |
+| Powerful Heroic          |         150 |                          50 |                                 25 |   200 |
+| Standard Superheroic     |         175 |                          75 |                                 25 |   250 |
+| High-Powered Superheroic |         300 |                         150 |                                 50 |   450 |
+| Cosmically Powerful      |         500 |                         200 |                                 75 |   700 |
 
 The point total alone does not determine whether a campaign is Heroic or Superheroic. The distinction concerns how characters obtain equipment and how freely they may buy extraordinary abilities.
 
@@ -43,7 +38,7 @@ The GM may mix these assumptions. Any exception should apply consistently to cha
 
 ## Restrictions And Campaign Approval
 
-Phasmonic imposes no universal percentage limits on Characteristics, Skills, Powers, or other purchases. The GM should instead announce the campaign's point total, maximum Active Points, expected Damage Classes and defenses, Normal Characteristic Maxima, equipment rules, available Powers, and any genre restrictions before characters are built.
+The Phasmonic Conversion imposes no universal limits on Characteristics, Skills, Powers, or other purchases. The GM should instead announce the campaign's point total, maximum Active Points, expected Damage Classes and defenses, Normal Characteristic Maxima, equipment rules, available Powers, and any genre restrictions before characters are built.
 
 The GM may reject a technically legal construction that exceeds campaign standards, makes another character's specialty irrelevant, depends on a negligible Limitation, or conflicts with the setting. A character should be effective in the intended campaign without depending on a rules interaction the group finds unclear or disruptive.
 
@@ -72,23 +67,23 @@ Most ordinary Packages should cost about 3-10 Character Points before Disadvanta
 
 # Characteristics
 
-Characters have five primary characteristics and two figured characteristics. These characteristics may each be increased at a fixed cost.
+Characters have five primary characteristics and two figured characteristics. These characteristics may each be increased at a fixed cost. In the Point Cost column, "3/+1" means 3 Character Points for each +1. 
 
-| Characteristic | Abbreviation | Starting Value | Cost | Normal Maximum |
-| --- | --- | ---: | ---: | ---: |
-| Strength | STR | 10 | 1 point per +1 | 20 |
-| Dexterity | DEX | 10 | 3 points per +1 | 20 |
-| Toughness | TGH | 10 | 3 points per +1 | 20 |
-| Mind | MND | 10 | 2 points per +1 | 20 |
-| Presence | PRE | 10 | 1 point per +1 | 20 |
-| Defense | DEF | TGH/5 | 2 points per +1 | 8 |
-| Stamina | STA | TGH x2 | 1 point per +1 | 50 |
+| Characteristic | Abbreviation | Starting Value | Point Cost | Normal Maximum |
+| -------------- | ------------ | -------------: | ---------: | -------------: |
+| Strength       | STR          |             10 |     1/+1 |             20 |
+| Dexterity      | DEX          |             10 |     3/+1 |             20 |
+| Toughness      | TGH          |             10 |     3/+1 |             20 |
+| Mind           | MND          |             10 |     2/+1 |             20 |
+| Presence       | PRE          |             10 |     1/+1 |             20 |
+| Defense        | DEF          |          TGH/5 |     2/+1 |              8 |
+| Stamina        | STA          |         TGH x2 |     1/+1 |             50 |
 
 ## Rounding
 
 Round calculated values to the nearest whole number. An exact half rounds in the character's favor. Round only after completing the calculation.
 
-For example, Dexterity 10 gives OCV and DCV 3, while Dexterity 11 gives OCV and DCV 4. Toughness 12 gives Defense 2, while Toughness 13 gives Defense 3. Stamina normally requires no rounding because it equals twice Toughness.
+For example, Dexterity 10 gives OCV and DCV 3, while Dexterity 11 gives OCV and DCV 4. Toughness 12 gives Defense 2, while Toughness 13 gives Defense 3.
 
 ## Characteristic Rolls
 
@@ -96,13 +91,15 @@ A Characteristic Roll succeeds when the character rolls the target number or les
 
 > **Characteristic Roll = 9 + (Characteristic/5)**
 
-Apply the standard rounding rule. Toughness Rolls use Toughness, Mind Rolls use Mind, and Presence Rolls use Presence. Strength Rolls and Dexterity Rolls continue to use the same formula with Strength and Dexterity.
+Apply the standard rounding rule.
 
-| Characteristic | Roll |
-| --- | --- |
+| Characteristic | Roll      |
+| -------------- | --------- |
+| Strength       | 9 + STR/5 |
+| Dexterity      | 9 + DEX/5 |
 | Toughness Roll | 9 + TGH/5 |
-| Mind Roll | 9 + MND/5 |
-| Presence Roll | 9 + PRE/5 |
+| Mind Roll      | 9 + MND/5 |
+| Presence Roll  | 9 + PRE/5 |
 
 ## Combat Values
 
@@ -164,13 +161,13 @@ Every character begins with 6 inches of Running, 2 inches of Swimming, and 2 inc
 The Strength Table gives the greatest mass a character can lift clear of the ground with both hands. Each +5 Strength doubles the mass. Each -5 Strength halves it.
 
 | STR | Maximum lift | STR | Maximum lift |
-| ---: | ---: | ---: | ---: |
-| 0 | 25 kg | 30 | 1,600 kg |
-| 5 | 50 kg | 35 | 3,200 kg |
-| 10 | 100 kg | 40 | 6,400 kg |
-| 15 | 200 kg | 45 | 12,500 kg |
-| 20 | 400 kg | 50 | 25,000 kg |
-| 25 | 800 kg | 55 | 50,000 kg |
+| --: | -----------: | --: | -----------: |
+|   0 |        25 kg |  30 |     1,600 kg |
+|   5 |        50 kg |  35 |     3,200 kg |
+|  10 |       100 kg |  40 |     6,400 kg |
+|  15 |       200 kg |  45 |    12,500 kg |
+|  20 |       400 kg |  50 |    25,000 kg |
+|  25 |       800 kg |  55 |    50,000 kg |
 
 Continue doubling for every +5 Strength. A character can normally carry half their maximum lift without a roll. Lifting the maximum is a Full Phase Action and may require a Strength Roll under pressure. Lifting with one hand treats Strength as 5 lower. Dragging a suitable object treats Strength as 5 higher, subject to the surface and the object's shape.
 
@@ -230,35 +227,35 @@ A character may attempt an unfamiliar Characteristic-based Skill at 8- when comm
 
 Characteristic-based Skills use one of three rolls:
 
-| Skill type | Base roll | Base cost | +1 to roll |
-| --- | ---: | ---: | ---: |
-| Agility | 9 + DEX/5 | 3 | 2 |
-| Intellect | 9 + MND/5 | 3 | 2 |
-| Interaction | 9 + PRE/5 | 3 | 2 |
+| Skill Type | Base Roll | Base Cost | +1 To Roll |
+| ---------- | --------: | --------: | ---------: |
+| Physical   | 9 + DEX/5 |         3 |          2 |
+| Mental     | 9 + MND/5 |         3 |          2 |
+| Social     | 9 + PRE/5 |         3 |          2 |
 
-Apply the standard Phasmonic rounding rule. A Background Skill normally costs 2 Character Points for an 11- roll, +1 Character Point to base it on Mind, and +1 Character Point for each +1 to the roll. The individual Skill description overrides these defaults.
+Apply the standard Phasmonic Conversion rounding rule. A Background Skill normally costs 2 Character Points for an 11- roll, +1 Character Point to base it on Mind, and +1 Character Point for each +1 to the roll. The individual Skill description overrides these defaults.
 
 A Familiarity costs 1 Character Point and provides an 8- roll with a Characteristic-based, Knowledge, Professional, or Science Skill. Familiarity cannot benefit from Skill Levels, though situational modifiers still apply. If the character later buys the full Skill, the Familiarity's point counts toward the cost.
 
-A Mind-based Skill Roll, Mind Roll, PER Roll, and Mental Power roll may have the same starting number, but they are separate rolls. A bonus to one does not improve the others unless it expressly says so. Intellect Skills are Mind-based. A Background Skill based on a Characteristic is ordinarily Mind-based unless another Characteristic is clearly more appropriate.
+A Mind-based Skill Roll, Mind Roll, PER Roll, and Mental Power roll may have the same starting number, but they are separate rolls. A bonus to one does not improve the others unless it expressly says so. Mental Skills are Mind-based. A Background Skill based on a Characteristic is ordinarily Mind-based unless another Characteristic is clearly more appropriate.
 
 > [!conversion]- Source-System Note
 > An INT-based Skill becomes Mind-based, a COM-based complementary roll becomes a Presence Roll, and a CON Roll becomes a Toughness Roll.
 
-| Characteristic value | Base roll | General proficiency |
-| --- | ---: | --- |
-| 2 or less | 9- | Poor |
-| 3-7 | 10- | Novice |
-| 8-12 | 11- | Competent professional |
-| 13-17 | 12- | Skilled |
-| 18-22 | 13- | Expert |
-| 23-27 | 14- | Master |
-| 28-32 | 15- | Exceptional master |
-| 33-37 | 16- | Among the world's best |
-| 38-42 | 17- | Historic ability |
-| 43-47 | 18- | Legendary ability |
-| 48-52 | 19- | Superhuman mastery |
-| 53-57 | 20- | Incomparable mastery |
+| Characteristic Value | Base Roll | General Proficiency    |
+| -------------------- | --------: | ---------------------- |
+| 2 or less            |        9- | Poor                   |
+| 3-7                  |       10- | Novice                 |
+| 8-12                 |       11- | Competent professional |
+| 13-17                |       12- | Skilled                |
+| 18-22                |       13- | Expert                 |
+| 23-27                |       14- | Master                 |
+| 28-32                |       15- | Exceptional master     |
+| 33-37                |       16- | Among the world's best |
+| 38-42                |       17- | Historic ability       |
+| 43-47                |       18- | Legendary ability      |
+| 48-52                |       19- | Superhuman mastery     |
+| 53-57                |       20- | Incomparable mastery   |
 
 Continue the progression by one point of roll for every additional five Characteristic points.
 
@@ -274,106 +271,106 @@ After a failed Skill Roll, the character ordinarily cannot repeat exactly the sa
 
 Taking one step more time than the minimum grants +1 to the roll per step. Performing the task one step faster imposes -3 per step. The GM may limit the bonus when extra time cannot materially improve the task.
 
-| Time Chart step | Duration |
-| ---: | --- |
-| 1 | 1 Segment or Phase (about 2 seconds) |
-| 2 | 1 Turn (6 Segments; about 12 seconds) |
-| 3 | 1 minute |
-| 4 | 5 minutes |
-| 5 | 20 minutes |
-| 6 | 1 hour |
-| 7 | 6 hours |
-| 8 | 1 day |
-| 9 | 1 week |
-| 10 | 1 month |
-| 11 | 1 season (3 months) |
-| 12 | 1 year |
-| 13 | 5 years |
-| 14 | 25 years |
-| 15 | 1 century |
+| Time Chart Step | Duration                              |
+| --------------: | ------------------------------------- |
+|               1 | 1 Segment or Phase (about 2 seconds)  |
+|               2 | 1 Turn (6 Segments; about 12 seconds) |
+|               3 | 1 minute                              |
+|               4 | 5 minutes                             |
+|               5 | 20 minutes                            |
+|               6 | 1 hour                                |
+|               7 | 6 hours                               |
+|               8 | 1 day                                 |
+|               9 | 1 week                                |
+|              10 | 1 month                               |
+|              11 | 1 season (3 months)                   |
+|              12 | 1 year                                |
+|              13 | 5 years                               |
+|              14 | 25 years                              |
+|              15 | 1 century                             |
 
-| Modifier | Circumstance |
-| ---: | --- |
-| +3 to +5 | Routine |
-| +1 to +3 | Easy; excellent conditions; good equipment; extensive relevant knowledge; especially effective roleplaying |
-| -1 to -3 | Difficult; combat conditions for a noncombat Skill |
-| -3 to -5 | Extremely difficult |
-| -5 or more | Sheer folly |
-| -1 to -5 | Poor conditions; poor or missing equipment; extremely unfamiliar subject |
+|   Modifier | Circumstance                                                                                               |
+| ---------: | ---------------------------------------------------------------------------------------------------------- |
+|   +3 to +5 | Routine                                                                                                    |
+|   +1 to +3 | Easy; excellent conditions; good equipment; extensive relevant knowledge; especially effective roleplaying |
+|   -1 to -3 | Difficult; combat conditions for a noncombat Skill                                                         |
+|   -3 to -5 | Extremely difficult                                                                                        |
+| -5 or more | Sheer folly                                                                                                |
+|   -1 to -5 | Poor conditions; poor or missing equipment; extremely unfamiliar subject                                   |
 
 ## Skill Summary
 
-In the Cost column, `3/2` means 3 Character Points for the base roll and 2 Character Points for each +1. An asterisk marks a Background Skill that may be based on Mind for +1 Character Point.
+In the Point Cost column, "3/2" means 3 Character Points for the base roll and 2 Character Points for each +1. An asterisk marks a Background Skill that may be based on Mind for +1 Character Point.
 
-| Skill | Type | Base roll | Cost |
-| --- | --- | ---: | ---: |
-| Acrobatics | Agility | 9 + DEX/5 | 3/2 |
-| Acting | Interaction | 9 + PRE/5 | 3/2 |
-| Analyze | Intellect | 9 + MND/5 | 3/2 |
-| Animal Handler | Interaction | 9 + PRE/5 | 2/2 |
-| Autofire Skills | Combat | — | 5 each |
-| Breakfall | Agility | 9 + DEX/5 | 3/2 |
-| Bribery | Interaction | 9 + PRE/5 | 3/2 |
-| Bugging | Intellect | 9 + MND/5 | 3/2 |
-| Bureaucratics | Interaction | 9 + PRE/5 | 3/2 |
-| Climbing | Agility | 9 + DEX/5 | 3/2 |
-| Combat Driving | Agility | 9 + DEX/5 | 3/2 |
-| Combat Piloting | Agility | 9 + DEX/5 | 3/2 |
-| Combat Skill Levels | Combat | — | 2-10 per level |
-| Computer Programming | Intellect | 9 + MND/5 | 3/2 |
-| Concealment | Intellect | 9 + MND/5 | 3/2 |
-| Contortionist | Agility | 9 + DEX/5 | 3/2 |
-| Conversation | Interaction | 9 + PRE/5 | 3/2 |
-| Cramming | Intellect | — | 5 |
-| Criminology | Intellect | 9 + MND/5 | 3/2 |
-| Cryptography | Intellect | 9 + MND/5 | 3/2 |
-| Deduction | Intellect | 9 + MND/5 | 3/2 |
-| Defense Maneuver | Combat | — | 3-10 |
-| Demolitions | Intellect | 9 + MND/5 | 3/2 |
-| Disguise | Intellect | 9 + MND/5 | 3/2 |
-| Electronics | Intellect | 9 + MND/5 | 3/2 |
-| Fast Draw | Agility | 9 + DEX/5 | 3/2 |
-| Forensic Medicine | Intellect | 9 + MND/5 | 3/2 |
-| Forgery | Intellect | 9 + MND/5 | 2/2 |
-| Gambling | Intellect | 9 + MND/5 | 2/2 |
-| High Society | Interaction | 9 + PRE/5 | 3/2 |
-| Interrogation | Interaction | 9 + PRE/5 | 3/2 |
-| Inventor | Intellect | 9 + MND/5 | 3/2 |
-| Knowledge Skill | Background | 11- or 9 + MND/5 | 2/1* |
-| Language | Background | — | 1-5 |
-| Lipreading | Intellect | 9 + MND/5 | 3/2 |
-| Lockpicking | Agility | 9 + DEX/5 | 3/2 |
-| Martial Arts | Combat | — | 3-5 per maneuver |
-| Mechanics | Intellect | 9 + MND/5 | 3/2 |
-| Mimicry | Intellect | 9 + MND/5 | 3/2 |
-| Navigation | Intellect | 9 + MND/5 | 2/2 |
-| Oratory | Interaction | 9 + PRE/5 | 3/2 |
-| Paramedics | Intellect | 9 + MND/5 | 3/2 |
-| Penalty Skill Levels | Combat | — | 1½-3 per level |
-| Persuasion | Interaction | 9 + PRE/5 | 3/2 |
-| Power | Varies | 9 + chosen Characteristic/5 | 3/2 |
-| Professional Skill | Background | 11- or 9 + MND/5 | 2/1* |
-| Rapid Attack | Combat | — | 5 per form |
-| Riding | Agility | 9 + DEX/5 | 3/2 |
-| Science Skill | Background | 11- or 9 + MND/5 | 2/1* |
-| Security Systems | Intellect | 9 + MND/5 | 3/2 |
-| Seduction | Interaction | 9 + PRE/5 | 3/2 |
-| Shadowing | Intellect | 9 + MND/5 | 3/2 |
-| Skill Levels | Special | — | 2-10 per level |
-| Sleight Of Hand | Agility | 9 + DEX/5 | 3/2 |
-| Stealth | Agility | 9 + DEX/5 | 3/2 |
-| Streetwise | Interaction | 9 + PRE/5 | 3/2 |
-| Survival | Intellect | 9 + MND/5 | 2/2 |
-| Systems Operation | Intellect | 9 + MND/5 | 3/2 |
-| Tactics | Intellect | 9 + MND/5 | 3/2 |
-| Teamwork | Agility | 9 + DEX/5 | 3/2 |
-| Tracking | Intellect | 9 + MND/5 | 3/2 |
-| Trading | Interaction | 9 + PRE/5 | 3/2 |
-| Transport Familiarity | Background | — | 1 or 2 |
-| Two-Weapon Fighting | Combat | — | 10 per form |
-| Ventriloquism | Intellect | 9 + MND/5 | 3/2 |
-| Weapon Familiarity | Combat | — | 1 or 2 |
-| Weaponsmith | Intellect | 9 + MND/5 | 2/2 |
+| Skill                 | Type       |                   Base Roll |       Point Cost |
+| --------------------- | ---------- | --------------------------: | ---------------: |
+| Acrobatics            | Physical   |                   9 + DEX/5 |              3/2 |
+| Acting                | Social     |                   9 + PRE/5 |              3/2 |
+| Analyze               | Mental     |                   9 + MND/5 |              3/2 |
+| Animal Handler        | Social     |                   9 + PRE/5 |              2/2 |
+| Autofire Skills       | Combat     |                           — |           5 each |
+| Breakfall             | Physical   |                   9 + DEX/5 |              3/2 |
+| Bribery               | Social     |                   9 + PRE/5 |              3/2 |
+| Bugging               | Mental     |                   9 + MND/5 |              3/2 |
+| Bureaucratics         | Social     |                   9 + PRE/5 |              3/2 |
+| Climbing              | Physical   |                   9 + DEX/5 |              3/2 |
+| Combat Driving        | Physical   |                   9 + DEX/5 |              3/2 |
+| Combat Piloting       | Physical   |                   9 + DEX/5 |              3/2 |
+| Combat Skill Levels   | Combat     |                           — |   2-10 per level |
+| Computer Programming  | Mental     |                   9 + MND/5 |              3/2 |
+| Concealment           | Mental     |                   9 + MND/5 |              3/2 |
+| Contortionist         | Physical   |                   9 + DEX/5 |              3/2 |
+| Conversation          | Social     |                   9 + PRE/5 |              3/2 |
+| Cramming              | Mental     |                           — |                5 |
+| Criminology           | Mental     |                   9 + MND/5 |              3/2 |
+| Cryptography          | Mental     |                   9 + MND/5 |              3/2 |
+| Deduction             | Mental     |                   9 + MND/5 |              3/2 |
+| Defense Maneuver      | Combat     |                           — |             3-10 |
+| Demolitions           | Mental     |                   9 + MND/5 |              3/2 |
+| Disguise              | Mental     |                   9 + MND/5 |              3/2 |
+| Electronics           | Mental     |                   9 + MND/5 |              3/2 |
+| Fast Draw             | Physical   |                   9 + DEX/5 |              3/2 |
+| Forensic Medicine     | Mental     |                   9 + MND/5 |              3/2 |
+| Forgery               | Mental     |                   9 + MND/5 |              2/2 |
+| Gambling              | Mental     |                   9 + MND/5 |              2/2 |
+| High Society          | Social     |                   9 + PRE/5 |              3/2 |
+| Interrogation         | Social     |                   9 + PRE/5 |              3/2 |
+| Inventor              | Mental     |                   9 + MND/5 |              3/2 |
+| Knowledge Skill       | Background |            11- or 9 + MND/5 |             2/1* |
+| Language              | Background |                           — |              1-5 |
+| Lipreading            | Mental     |                   9 + MND/5 |              3/2 |
+| Lockpicking           | Physical   |                   9 + DEX/5 |              3/2 |
+| Martial Arts          | Combat     |                           — | 3-5 per maneuver |
+| Mechanics             | Mental     |                   9 + MND/5 |              3/2 |
+| Mimicry               | Mental     |                   9 + MND/5 |              3/2 |
+| Navigation            | Mental     |                   9 + MND/5 |              2/2 |
+| Oratory               | Social     |                   9 + PRE/5 |              3/2 |
+| Paramedics            | Mental     |                   9 + MND/5 |              3/2 |
+| Penalty Skill Levels  | Combat     |                           — |   1½-3 per level |
+| Persuasion            | Social     |                   9 + PRE/5 |              3/2 |
+| Power                 | Varies     | 9 + chosen Characteristic/5 |              3/2 |
+| Professional Skill    | Background |            11- or 9 + MND/5 |             2/1* |
+| Rapid Attack          | Combat     |                           — |       5 per form |
+| Riding                | Physical   |                   9 + DEX/5 |              3/2 |
+| Science Skill         | Background |            11- or 9 + MND/5 |             2/1* |
+| Security Systems      | Mental     |                   9 + MND/5 |              3/2 |
+| Seduction             | Social     |                   9 + PRE/5 |              3/2 |
+| Shadowing             | Mental     |                   9 + MND/5 |              3/2 |
+| Skill Levels          | Special    |                           — |   2-10 per level |
+| Sleight Of Hand       | Physical   |                   9 + DEX/5 |              3/2 |
+| Stealth               | Physical   |                   9 + DEX/5 |              3/2 |
+| Streetwise            | Social     |                   9 + PRE/5 |              3/2 |
+| Survival              | Mental     |                   9 + MND/5 |              2/2 |
+| Systems Operation     | Mental     |                   9 + MND/5 |              3/2 |
+| Tactics               | Mental     |                   9 + MND/5 |              3/2 |
+| Teamwork              | Physical   |                   9 + DEX/5 |              3/2 |
+| Tracking              | Mental     |                   9 + MND/5 |              3/2 |
+| Trading               | Social     |                   9 + PRE/5 |              3/2 |
+| Transport Familiarity | Background |                           — |           1 or 2 |
+| Two-Weapon Fighting   | Combat     |                           — |      10 per form |
+| Ventriloquism         | Mental     |                   9 + MND/5 |             3 /2 |
+| Weapon Familiarity    | Combat     |                           — |           1 or 2 |
+| Weaponsmith           | Mental     |                   9 + MND/5 |              2/2 |
 
 ## Skill Descriptions
 
@@ -432,13 +429,13 @@ Combat Driving governs difficult maneuvers with ground and water vehicles; Comba
 
 Combat Skill Levels apply to the attacks or combat group chosen when purchased. Reassign applicable levels as a Zero Phase Action, normally no more than once per Phase.
 
-| Cost per +1 | Application |
-| ---: | --- |
-| 2 | One specific attack or maneuver; OCV only |
-| 3 | Any three closely related attacks or maneuvers; OCV or DCV |
-| 5 | A broad group of attacks, or all hand-to-hand or all ranged combat; OCV or DCV |
-| 8 | All combat; OCV or DCV |
-| 10 | Overall Level; may also be used as a noncombat Skill Level |
+| Cost Per +1 | Application                                                                    |
+| ----------: | ------------------------------------------------------------------------------ |
+|           2 | One specific attack or maneuver; OCV only                                      |
+|           3 | Any three closely related attacks or maneuvers; OCV or DCV                     |
+|           5 | A broad group of attacks, or all hand-to-hand or all ranged combat; OCV or DCV |
+|           8 | All combat; OCV or DCV                                                         |
+|          10 | Overall Level; may also be used as a noncombat Skill Level                     |
 
 Two applicable levels may add +1 DC instead of +1 OCV or DCV. One DC adds +1d6 to either Normal or Killing Damage. A level cannot add half a DC.
 
@@ -478,12 +475,12 @@ Draws useful conclusions from known facts. Deduction can point out connections o
 
 The levels must be purchased in order. Activating levels I-III is a Half Phase Action; level IV makes activation a Zero Phase Action.
 
-| Total cost | Benefit |
-| ---: | --- |
-| 3 | I: no attacker counts as attacking from behind. |
-| 5 | II: also removes Multiple Attacker bonuses from attackers the character can perceive. |
-| 8 | III: removes Multiple Attacker bonuses from all attackers, perceived or not. |
-| 10 | IV: functions continuously; Combat Skill Levels assigned to DCV are Persistent for this purpose. |
+| Total Cost | Benefit                                                                                          |
+| ---------: | ------------------------------------------------------------------------------------------------ |
+|          3 | I: no attacker counts as attacking from behind.                                                  |
+|          5 | II: also removes Multiple Attacker bonuses from attackers the character can perceive.            |
+|          8 | III: removes Multiple Attacker bonuses from all attackers, perceived or not.                     |
+|         10 | IV: functions continuously; Combat Skill Levels assigned to DCV are Persistent for this purpose. |
 
 ### Demolitions
 
@@ -533,13 +530,13 @@ Represents factual knowledge of a subject. Common forms include Area Knowledge, 
 
 Each Language is purchased separately. Related languages may grant Familiarity or a bonus at the GM's discretion.
 
-| Points | Fluency |
-| ---: | --- |
-| 1 | Basic conversation |
-| 2 | Fluent conversation |
-| 3 | Completely fluent, with an accent |
-| 4 | Idiomatic; may imitate regional or native usage with a successful Mind Roll |
-| 5 | Native fluency; literacy included when normal for the setting |
+| Points | Fluency                                                                     |
+| -----: | --------------------------------------------------------------------------- |
+|      1 | Basic conversation                                                          |
+|      2 | Fluent conversation                                                         |
+|      3 | Completely fluent, with an accent                                           |
+|      4 | Idiomatic; may imitate regional or native usage with a successful Mind Roll |
+|      5 | Native fluency; literacy included when normal for the setting               |
 
 Literacy may be free, universal, restricted, or a separate 1-point purchase according to the campaign. Linguist reduces the cost of each Language by 1, to a minimum of 1 point; a 1-point Language bought with Linguist provides fluent conversation.
 
@@ -555,28 +552,28 @@ Opens mechanical locks and similar devices without the proper key. Electronic sy
 
 Martial Arts is a group of purchased maneuvers, not a Skill Roll. A character must spend at least 10 Character Points on maneuvers. Maneuvers require no additional resource.
 
-| Maneuver | Cost | Phase | OCV | DCV | Effect |
-| --- | ---: | :---: | :---: | :---: | --- |
-| Choke Hold | 4 | ½ | -2 | +0 | Grab one limb; 2d6 Normal NND; target cannot speak |
-| Defensive Strike | 5 | ½ | +1 | +3 | Strength Strike |
-| Killing Strike | 4 | ½ | -2 | +0 | 2d6 base Killing Strike; Strength adds normally |
-| Legsweep | 3 | ½ | +2 | -1 | Strength Strike +1 DC; target falls |
-| Martial Block | 4 | ½ | +2 | +2 | Block; may Abort |
-| Martial Disarm | 4 | ½ | -1 | +1 | Disarm with +10 Strength for the opposed roll |
-| Martial Dodge | 4 | ½ | — | +5 | Dodge against all attacks; may Abort |
-| Martial Escape | 4 | Varies | +0 | +0 | +15 Strength for escaping a Grab |
-| Martial Grab | 3 | ½ | -1 | -1 | Grab two limbs; +10 Strength for holding on |
-| Martial Strike | 4 | ½ | +0 | +2 | Strength Strike +2 DC |
-| Martial Throw | 3 | ½ | +0 | +1 | Strength plus velocity damage; target falls |
-| Nerve Strike | 4 | ½ | -1 | +1 | 2d6 Normal NND |
-| Offensive Strike | 5 | ½ | -2 | +1 | Strength Strike +4 DC |
-| Sacrifice Throw | 3 | ½ | +2 | +1 | Strength Strike; attacker and target fall |
-| +1 Damage Class | 4 | — | — | — | Adds +1 DC to all purchased Martial Maneuvers |
-| Weapon Element | 1 | — | — | — | Permits the style with one Weapon Familiarity category |
+| Maneuver         | Point Cost | Phase  | OCV | DCV | Effect                                                 |
+| ---------------- | ---------: | :----: | :-: | :-: | ------------------------------------------------------ |
+| Choke Hold       |          4 |   ½    | -2  | +0  | Grab one limb; 2d6 Normal NND; target cannot speak     |
+| Defensive Strike |          5 |   ½    | +1  | +3  | Strength Strike                                        |
+| Killing Strike   |          4 |   ½    | -2  | +0  | 2d6 base Killing Strike; Strength adds normally        |
+| Legsweep         |          3 |   ½    | +2  | -1  | Strength Strike +1 DC; target falls                    |
+| Martial Block    |          4 |   ½    | +2  | +2  | Block; may Abort                                       |
+| Martial Disarm   |          4 |   ½    | -1  | +1  | Disarm with +10 Strength for the opposed roll          |
+| Martial Dodge    |          4 |   ½    |  —  | +5  | Dodge against all attacks; may Abort                   |
+| Martial Escape   |          4 | Varies | +0  | +0  | +15 Strength for escaping a Grab                       |
+| Martial Grab     |          3 |   ½    | -1  | -1  | Grab two limbs; +10 Strength for holding on            |
+| Martial Strike   |          4 |   ½    | +0  | +2  | Strength Strike +2 DC                                  |
+| Martial Throw    |          3 |   ½    | +0  | +1  | Strength plus velocity damage; target falls            |
+| Nerve Strike     |          4 |   ½    | -1  | +1  | 2d6 Normal NND                                         |
+| Offensive Strike |          5 |   ½    | -2  | +1  | Strength Strike +4 DC                                  |
+| Sacrifice Throw  |          3 |   ½    | +2  | +1  | Strength Strike; attacker and target fall              |
+| +1 Damage Class  |          4 |   —    |  —  |  —  | Adds +1 DC to all purchased Martial Maneuvers          |
+| Weapon Element   |          1 |   —    |  —  |  —  | Permits the style with one Weapon Familiarity category |
 
 Choke Hold's defined defenses are rigid neck protection, a suitable Force Field, or Self-Contained Breathing. Nerve Strike's defined defenses are rigid protection over vulnerable areas, a suitable Force Field, or Lack Of Weakness. Once a Choke Hold has rendered a target unconscious, continued application inflicts 1 Killing Stamina damage per Phase without Defense. Extra Damage Classes increase the Choke Hold's NND dice rather than its holding Strength.
 
-When used with a weapon, substitute the weapon's damage for Strength and add the maneuver's listed DCs. A Killing Strike inflicts Killing Damage. Each purchased Damage Class adds +1d6 under Phasmonic. The combined bonus from Strength, maneuvers, Combat Skill Levels, velocity, and similar sources remains subject to the normal doubling limit.
+When used with a weapon, substitute the weapon's damage for Strength and add the maneuver's listed DCs. A Killing Strike inflicts Killing Damage. Each purchased Damage Class adds +1d6. The combined bonus from Strength, maneuvers, Combat Skill Levels, velocity, and similar sources remains subject to the normal doubling limit.
 
 ### Mechanics
 
@@ -605,11 +602,11 @@ Provides emergency diagnosis, first aid, and stabilization. It is Mind-based. A 
 
 Penalty Skill Levels offset one specified kind of negative OCV modifier, such as Range or Hit Location penalties. They cannot raise OCV above its unpenalized value, add damage, increase DCV, cancel an unfamiliar-weapon penalty, or cancel a maneuver's inherent OCV penalty.
 
-| Cost per +1 | Application |
-| ---: | --- |
-| 1½ | One specified penalty with one attack |
-| 2 | One specified penalty with three related attacks or a tight group |
-| 3 | One specified penalty with all attacks |
+| Cost Per +1 | Application                                                       |
+| ----------: | ----------------------------------------------------------------- |
+|          1½ | One specified penalty with one attack                             |
+|           2 | One specified penalty with three related attacks or a tight group |
+|           3 | One specified penalty with all attacks                            |
 
 ### Persuasion
 
@@ -651,13 +648,13 @@ Follows or observes a subject without being noticed and detects or loses a tail.
 
 Skill Levels add +1 to one eligible roll at a time and may be reassigned as a Zero Phase Action, normally no more than once per Phase.
 
-| Cost | Application |
-| ---: | --- |
-| 2 | One Skill or Characteristic Roll |
-| 3 | Any three related Skills |
-| 5 | One broad group of similar Skills |
-| 8 | All noncombat Skills |
-| 10 | Overall Level: any Skill, Characteristic, PER, Contact, or other approved roll; may function as a Combat Skill Level |
+| Point Cost | Application                                                                                                          |
+| ---------: | -------------------------------------------------------------------------------------------------------------------- |
+|          2 | One Skill or Characteristic Roll                                                                                     |
+|          3 | Any three related Skills                                                                                             |
+|          5 | One broad group of similar Skills                                                                                    |
+|          8 | All noncombat Skills                                                                                                 |
+|         10 | Overall Level: any Skill, Characteristic, PER, Contact, or other approved roll; may function as a Combat Skill Level |
 
 ### Sleight Of Hand
 
@@ -719,47 +716,47 @@ Makes the character's voice appear to originate elsewhere and conceals lip movem
 
 One point covers a narrow weapon category; 2 points covers a purchasable broad group. Without the required Familiarity, the character suffers -3 OCV. Familiarity removes only that penalty, not a weapon's inherent modifiers. Everyone has Familiarity with Unarmed Combat, Clubs, Fist-Loads, and Thrown Rocks.
 
-| Broad group (2 points where allowed) | Included or separately purchased categories |
-| --- | --- |
-| Common Melee Weapons | Axes/maces/hammers/picks, blades, clubs, fist-loads, polearms/spears, two-handed weapons |
-| Uncommon Melee Weapons | Flails, garrote, lances, nets, staffs, whips, and campaign-specific weapons; buy separately |
-| Common Martial Arts Weapons | Chain/rope weapons, karate weapons, staffs, rings, fans, and style-specific groups |
-| Common Missile Weapons | Bows, crossbows, javelins, thrown knives/axes/darts, thrown rocks |
-| Uncommon Missile Weapons | Atlatls, blowguns, boomerangs, slings, specialty thrown weapons; buy separately |
-| Siege Engines | Ballistae, catapults, onagers, trebuchets, and similar engines |
-| Early Firearms | Muzzleloaders, matchlocks, wheellocks, flintlocks, early percussion arms |
-| Small Arms | Assault rifles/LMGs, handguns, rifles, shotguns, submachine guns, thrown grenades |
-| Uncommon Modern Weapons | Flamethrowers, grenade launchers, heavy machine guns, shoulder-fired weapons; buy separately |
-| Emplaced Weapons | Anti-aircraft and anti-tank guns, artillery, howitzers, mortars, recoilless guns |
-| Vehicle Weapons | Buy separately for each vehicle or sufficiently similar weapon system |
+| Broad group (2 points where allowed) | Included or separately purchased categories                                                  |
+| ------------------------------------ | -------------------------------------------------------------------------------------------- |
+| Common Melee Weapons                 | Axes/maces/hammers/picks, blades, clubs, fist-loads, polearms/spears, two-handed weapons     |
+| Uncommon Melee Weapons               | Flails, garrote, lances, nets, staffs, whips, and campaign-specific weapons; buy separately  |
+| Common Martial Arts Weapons          | Chain/rope weapons, karate weapons, staffs, rings, fans, and style-specific groups           |
+| Common Missile Weapons               | Bows, crossbows, javelins, thrown knives/axes/darts, thrown rocks                            |
+| Uncommon Missile Weapons             | Atlatls, blowguns, boomerangs, slings, specialty thrown weapons; buy separately              |
+| Siege Engines                        | Ballistae, catapults, onagers, trebuchets, and similar engines                               |
+| Early Firearms                       | Muzzleloaders, matchlocks, wheellocks, flintlocks, early percussion arms                     |
+| Small Arms                           | Assault rifles/LMGs, handguns, rifles, shotguns, submachine guns, thrown grenades            |
+| Uncommon Modern Weapons              | Flamethrowers, grenade launchers, heavy machine guns, shoulder-fired weapons; buy separately |
+| Emplaced Weapons                     | Anti-aircraft and anti-tank guns, artillery, howitzers, mortars, recoilless guns             |
+| Vehicle Weapons                      | Buy separately for each vehicle or sufficiently similar weapon system                        |
 
 ### Weaponsmith
 
 Builds, identifies, maintains, modifies, and repairs one weapon category. The first category costs 2 Character Points and each additional category costs 1; +1 with all categories costs 2. Demolitions is required for explosives and Inventor for genuinely new designs.
 
-| Category | Examples |
-| --- | --- |
+| Category                    | Examples                                     |
+| --------------------------- | -------------------------------------------- |
 | Muscle-powered hand-to-hand | Swords, knives, axes, maces, polearms, clubs |
-| Muscle-powered ranged | Bows, crossbows, javelins, throwing blades |
-| Firearms | Pistols, rifles, shotguns, machine guns |
-| Missiles And Rockets | Guided missiles, rockets, launchers |
-| Chemical | Tear gas, nerve agents |
-| Biological | Bacteriological and virological agents |
-| Incendiary | Flamethrowers, napalm, thermite, phosphorus |
-| Energy | Lasers, blasters, magnetic weapons, tasers |
+| Muscle-powered ranged       | Bows, crossbows, javelins, throwing blades   |
+| Firearms                    | Pistols, rifles, shotguns, machine guns      |
+| Missiles And Rockets        | Guided missiles, rockets, launchers          |
+| Chemical                    | Tear gas, nerve agents                       |
+| Biological                  | Bacteriological and virological agents       |
+| Incendiary                  | Flamethrowers, napalm, thermite, phosphorus  |
+| Energy                      | Lasers, blasters, magnetic weapons, tasers   |
 
 ## Skill Enhancers
 
 Each Skill Enhancer costs 3 Character Points, may be purchased once, and reduces the cost of each affected ability by 1 Character Point, to a minimum of 1. A Background Skill reduced to 1 point still receives an 11- roll.
 
-| Skill Enhancer | Affects |
-| --- | --- |
-| Jack Of All Trades | Professional Skills |
-| Linguist | Languages; a 1-point Language provides fluent conversation |
-| Scholar | General Knowledge Skills, excluding Area, City, and Cultural Knowledge |
-| Scientist | Science Skills |
-| Traveler | Area, City, and Cultural Knowledge learned through experience |
-| Well-Connected | Contacts and Favors; two Favors may be bought for 1 point |
+| Skill Enhancer     | Affects                                                                |
+| ------------------ | ---------------------------------------------------------------------- |
+| Jack Of All Trades | Professional Skills                                                    |
+| Linguist           | Languages; a 1-point Language provides fluent conversation             |
+| Scholar            | General Knowledge Skills, excluding Area, City, and Cultural Knowledge |
+| Scientist          | Science Skills                                                         |
+| Traveler           | Area, City, and Cultural Knowledge learned through experience          |
+| Well-Connected     | Contacts and Favors; two Favors may be bought for 1 point              |
 
 # Perks
 
@@ -767,19 +764,19 @@ Perks represent useful access, authority, relationships, resources, and social a
 
 ## Perk Summary
 
-| Perk | Cost | Effect |
-| --- | ---: | --- |
-| Access | 1-5 | Special access to a secured place or restricted information |
-| Anonymity | 3+ | Few or no useful official records of the character exist |
-| Computer Link | 1-10 | Authorized access to a useful computer or information system |
-| Contact | 1+ | A person or organization sometimes provides information or assistance |
-| Deep Cover | 2 | A documented and thoroughly supported alternate identity |
-| Favor | 1 | A person or organization owes one significant favor |
-| Follower | 1 per 5 points | A loyal supporting character |
-| Fringe Benefit | Varies | Membership, license, rank, legal authority, or privilege |
-| Money | 0-15 | Wealth and dependable income above or below the campaign norm |
-| Reputation | Varies | A beneficial reputation among a defined population |
-| Vehicle Or Base | 1 per 5 points | A special vehicle or facility built under Chapter Four |
+| Perk            |     Point Cost | Effect                                                                |
+| --------------- | -------------: | --------------------------------------------------------------------- |
+| Access          |            1-5 | Special access to a secured place or restricted information           |
+| Anonymity       |             3+ | Few or no useful official records of the character exist              |
+| Computer Link   |           1-10 | Authorized access to a useful computer or information system          |
+| Contact         |             1+ | A person or organization sometimes provides information or assistance |
+| Deep Cover      |              2 | A documented and thoroughly supported alternate identity              |
+| Favor           |              1 | A person or organization owes one significant favor                   |
+| Follower        | 1 per 5 points | A loyal supporting character                                          |
+| Fringe Benefit  |         Varies | Membership, license, rank, legal authority, or privilege              |
+| Money           |           0-15 | Wealth and dependable income above or below the campaign norm         |
+| Reputation      |         Varies | A beneficial reputation among a defined population                    |
+| Vehicle Or Base | 1 per 5 points | A special vehicle or facility built under Chapter Four                |
 
 ## Access
 
@@ -797,20 +794,20 @@ A Computer Link provides legitimate remote or direct access to one computer syst
 
 A Contact is a person or organization that may provide information, introductions, resources, or limited assistance. Roll the Contact's frequency when the character attempts to locate or reach the Contact. Once reached, the Contact decides what assistance is reasonable; an additional roll may be required when the request is costly, dangerous, or improper.
 
-| Cost | Contact Feature |
-| ---: | --- |
-| 1 | Basic 8- Contact |
-| 2 | Basic 11- Contact |
-| +1 | +1 to the Contact Roll |
-| -1 | Available only to one identity |
-| +1 to +2 | Very useful Skills or resources |
-| +3 | Extremely useful Skills or resources |
-| +1 | Access to major institutions |
-| +1 | Significant Contacts of their own |
-| +1 to +2 | Good relationship with the character |
-| +3 | Exceptionally loyal |
-| -2 | Unfriendly or resentful |
-| x3 final cost | Organization Contact |
+|    Point Cost | Contact Feature                      |
+| ------------: | ------------------------------------ |
+|             1 | Basic 8- Contact                     |
+|             2 | Basic 11- Contact                    |
+|            +1 | +1 to the Contact Roll               |
+|            -1 | Available only to one identity       |
+|      +1 to +2 | Very useful Skills or resources      |
+|            +3 | Extremely useful Skills or resources |
+|            +1 | Access to major institutions         |
+|            +1 | Significant Contacts of their own    |
+|      +1 to +2 | Good relationship with the character |
+|            +3 | Exceptionally loyal                  |
+|            -2 | Unfriendly or resentful              |
+| x3 final cost | Organization Contact                 |
 
 Well-Connected reduces each Contact's final cost by 1 point, to a minimum of 1. Circumstances modify attempts to obtain help: a beneficial request may grant +1 or +2; a harmful request imposes -1 to -5; gifts, leverage, Persuasion, and the depth of the relationship may modify the roll as the GM considers appropriate.
 
@@ -832,14 +829,14 @@ A Follower more powerful than the purchasing character requires special GM permi
 
 Fringe Benefits grant recognized status, membership, licenses, privileges, or legal authority. The GM sets their value according to their usefulness in the campaign.
 
-| Cost | Representative Fringe Benefit |
-| ---: | --- |
-| 1 | Professional license, passport, press credentials, ordinary membership, or weapon permit |
-| 2 | Concealed-weapon permit, private-investigator license, local police powers, knight, or lower nobility |
-| 3 | National police powers, low justice, or specialized interstellar license |
-| 5 | Diplomatic immunity, international police powers, or high nobility |
-| 10 | Head of state, license to kill, or comparable extraordinary authority |
-| 1-10 | Security clearance or graded organizational membership |
+| Point Cost | Representative Fringe Benefit                                                                         |
+| ---------: | ----------------------------------------------------------------------------------------------------- |
+|          1 | Professional license, passport, press credentials, ordinary membership, or weapon permit              |
+|          2 | Concealed-weapon permit, private-investigator license, local police powers, knight, or lower nobility |
+|          3 | National police powers, low justice, or specialized interstellar license                              |
+|          5 | Diplomatic immunity, international police powers, or high nobility                                    |
+|         10 | Head of state, license to kill, or comparable extraordinary authority                                 |
+|       1-10 | Security clearance or graded organizational membership                                                |
 
 A Fringe Benefit supplies only the authority normally attached to it. Rank does not automatically provide Followers, equipment, wealth, or obedience outside the institution's reach.
 
@@ -847,32 +844,32 @@ A Fringe Benefit supplies only the authority normally attached to it. Rank does 
 
 Money represents dependable income, credit, property, and liquid resources relative to the campaign. The GM defines the campaign's ordinary income and currency. Wealth can purchase things normally sold in the setting, but cannot replace a Skill, Power, Perk, or Character Point expenditure the campaign requires.
 
-| Cost | Financial Position |
-| ---: | --- |
-| -10 | Destitute; survival needs are uncertain |
-| -5 | Poor; major purchases are generally impossible |
-| 0 | Campaign-standard income and possessions |
-| 1-5 | Well off; increasingly frequent major purchases |
-| 6-10 | Wealthy; millionaire or setting equivalent |
-| 15 | Filthy rich; effectively unlimited personal wealth |
+| Point Cost | Financial Position                                 |
+| ---------: | -------------------------------------------------- |
+|        -10 | Destitute; survival needs are uncertain            |
+|         -5 | Poor; major purchases are generally impossible     |
+|          0 | Campaign-standard income and possessions           |
+|        1-5 | Well off; increasingly frequent major purchases    |
+|       6-10 | Wealthy; millionaire or setting equivalent         |
+|         15 | Filthy rich; effectively unlimited personal wealth |
 
 Negative values are Disadvantages and count against the campaign's Disadvantage limit. Major changes in a character's lasting financial position should be reflected by buying, selling, or replacing this trait with the GM's approval.
 
 ## Reputation Perk
 
-A beneficial Reputation grants +1 per level to relevant Interaction Skills, Characteristic Rolls, and +1d6 per level to suitable Presence Attacks when the Reputation is known and helpful. Buy each distinct Reputation separately.
+A beneficial Reputation grants +1 per level to relevant Social Skills, Characteristic Rolls, and +1d6 per level to suitable Presence Attacks when the Reputation is known and helpful. Buy each distinct Reputation separately.
 
-| Cost Per Level | Population Or Area |
-| ---: | --- |
-| 0 | Small group or neighborhood |
-| 1 | Medium group, city, state, or region |
-| 2 | Large group, nation, world, or interstellar region |
+| Cost Per Level | Population Or Area                                 |
+| -------------: | -------------------------------------------------- |
+|              0 | Small group or neighborhood                        |
+|              1 | Medium group, city, state, or region               |
+|              2 | Large group, nation, world, or interstellar region |
 
 | Modifier | Recognition Frequency |
-| ---: | ---: |
-| -1 | 8- |
-| +0 | 11- |
-| +1 | 14- |
+| -------: | --------------------: |
+|       -1 |                    8- |
+|       +0 |                   11- |
+|       +1 |                   14- |
 
 The minimum cost is 1 Character Point per level. A Reputation that causes more difficulty than benefit is a Disadvantage instead. Different populations may justify separate beneficial and adverse Reputations.
 
@@ -884,25 +881,25 @@ A Vehicle or Base costs 1 Character Point per 5 Character Points in its construc
 
 ## Talent Summary
 
-| Talent | Cost | Effect |
-| --- | ---: | --- |
-| Absolute Range Sense | 3 | Accurately gauges distance |
-| Absolute Time Sense | 3 | Accurately gauges elapsed time |
-| Ambidexterity | 3/6/9 | Reduces the off-hand penalty to -2/-1/0 |
-| Bump Of Direction | 3 | Always knows direction and vertical orientation |
-| Combat Luck | 6+ | +3 Hardened Defense per purchase |
-| Combat Sense | 15/1 | Locates adjacent hand-to-hand opponents without a Targeting Sense |
-| Danger Sense | 15+ | Warns of danger using a Mind-based PER Roll |
-| Double Jointed | 4 | +1 to +3 to suitable Contortionist or Breakfall rolls |
-| Eidetic Memory | 5 | Exact recall of deliberately memorized sensory information |
-| Environmental Movement | 1-4 | Cancels specified environmental penalties |
-| Lightning Calculator | 3 | Performs mathematical calculations rapidly |
-| Lightsleep | 3 | Makes an unpenalized Hearing PER Roll to awaken |
-| Perfect Pitch | 3 | Identifies exact pitch and grants +1 to music-related rolls |
-| Resistance | 1+ | +1 per point to resist interrogation or questioning |
-| Simulate Death | 3/1 | Enters a deathlike trance |
-| Speed Reading | 4+ | Reads ten times as fast; each +2 points multiplies speed by another ten |
-| Universal Translator | 20/1 | Interprets unfamiliar communication with a Mind Roll |
+| Talent                 | Point Cost | Effect                                                                  |
+| ---------------------- | ---------: | ----------------------------------------------------------------------- |
+| Absolute Range Sense   |          3 | Accurately gauges distance                                              |
+| Absolute Time Sense    |          3 | Accurately gauges elapsed time                                          |
+| Ambidexterity          |      3/6/9 | Reduces the off-hand penalty to -2/-1/0                                 |
+| Bump Of Direction      |          3 | Always knows direction and vertical orientation                         |
+| Combat Luck            |         6+ | +3 Hardened Defense per purchase                                        |
+| Combat Sense           |       15/1 | Locates adjacent hand-to-hand opponents without a Targeting Sense       |
+| Danger Sense           |        15+ | Warns of danger using a Mind-based PER Roll                             |
+| Double Jointed         |          4 | +1 to +3 to suitable Contortionist or Breakfall rolls                   |
+| Eidetic Memory         |          5 | Exact recall of deliberately memorized sensory information              |
+| Environmental Movement |        1-4 | Cancels specified environmental penalties                               |
+| Lightning Calculator   |          3 | Performs mathematical calculations rapidly                              |
+| Lightsleep             |          3 | Makes an unpenalized Hearing PER Roll to awaken                         |
+| Perfect Pitch          |          3 | Identifies exact pitch and grants +1 to music-related rolls             |
+| Resistance             |         1+ | +1 per point to resist interrogation or questioning                     |
+| Simulate Death         |        3/1 | Enters a deathlike trance                                               |
+| Speed Reading          |         4+ | Reads ten times as fast; each +2 points multiplies speed by another ten |
+| Universal Translator   |       20/1 | Interprets unfamiliar communication with a Mind Roll                    |
 
 ## Talent Descriptions
 
@@ -938,16 +935,16 @@ A successful roll lets the character locate and fight opponents in their own or 
 
 Danger Sense uses the character's Mind-based PER Roll. The basic 15-point form requires a Half Phase Action and warns of danger to the character in combat. A successful roll prevents Surprise and permits full DCV; success by half identifies the danger well enough to attack it at full OCV when otherwise possible. Danger Sense is not part of an ordinary Sense Group.
 
-| Cost | Improvement |
-| ---: | --- |
-| +2 | Functions continuously as a Sense |
-| +1 | +1 to the Danger Sense roll |
-| +5 | Detects dangers out of combat |
-| +10 | Detects any danger, even one imperceptible to ordinary Senses |
-| +5 | Covers anyone in the immediate vicinity |
-| +10 | Covers anyone in the general area, such as a city |
-| +15 | Covers any approved area, ordinarily no larger than a planet |
-| -5 | Intuitional: no precise identification on a half roll; limited to the immediate vicinity and cannot detect any danger |
+| Cost | Improvement                                                                                                           |
+| ---: | --------------------------------------------------------------------------------------------------------------------- |
+|   +2 | Functions continuously as a Sense                                                                                     |
+|   +1 | +1 to the Danger Sense roll                                                                                           |
+|   +5 | Detects dangers out of combat                                                                                         |
+|  +10 | Detects any danger, even one imperceptible to ordinary Senses                                                         |
+|   +5 | Covers anyone in the immediate vicinity                                                                               |
+|  +10 | Covers anyone in the general area, such as a city                                                                     |
+|  +15 | Covers any approved area, ordinarily no larger than a planet                                                          |
+|   -5 | Intuitional: no precise identification on a half roll; limited to the immediate vicinity and cannot detect any danger |
 
 ### Double Jointed
 
@@ -961,12 +958,12 @@ The character precisely recalls sensory information deliberately studied or memo
 
 Buy this separately for each environment. It removes specified OCV, DCV, movement, Damage Class, and Skill penalties caused solely by that environment; it does not prevent direct environmental damage or remove a condition that physically makes an Action impossible.
 
-| Example | Cost |
-| --- | ---: |
-| Icewalking or Supreme Balance | 1-3 |
-| Aquatic Movement | 3 |
-| No penalties from intoxication | 3 |
-| Zero-gravity training | 4 |
+| Example                        | Point Cost |
+| ------------------------------ | ---------: |
+| Icewalking or Supreme Balance  |        1-3 |
+| Aquatic Movement               |          3 |
+| No penalties from intoxication |          3 |
+| Zero-gravity training          |          4 |
 
 ### Lightning Calculator
 
@@ -977,14 +974,11 @@ The character performs correct mathematical operations at extraordinary speed, p
 > [!conversion] Source-System Status: **Removed**
 
 > [!conversion]- Source-System Note
-> Phasmonic does not use effective Dexterity to determine ordinary action order. Existing Lightning Reflexes should be refunded. A narrow benefit such as faster Fast Draw should instead be bought as a Skill bonus or another GM-approved ability that does not grant an extra or earlier Phase.
+> The Phasmonic Conversion does not use effective Dexterity to determine ordinary action order. Existing Lightning Reflexes should be refunded. A narrow benefit such as faster Fast Draw should instead be bought as a Skill bonus or another GM-approved ability that does not grant an extra or earlier Phase.
 
 ### Lightsleep
 
-The character makes an ordinary Mind-based Hearing PER Roll to awaken. Stealth opposes this roll normally. A successful Mind Roll conceals that the character has awakened.
-
-> [!conversion]- Source-System Note
-> The Mind-based Hearing PER Roll replaces the source system's -6 sleeping penalty.
+The character makes an ordinary Mind-based Hearing PER Roll to awaken (a character without Lightsleep incurs a -6 sleeping penalty). Stealth opposes this roll normally. A successful Mind Roll conceals that the character has awakened.
 
 ### Perfect Pitch
 
@@ -1024,28 +1018,28 @@ A character may normally buy off, reduce, or replace a Disadvantage with earned 
 
 ## Disadvantage Summary
 
-| Disadvantage | Effect |
-| --- | --- |
-| Accidental Change | Involuntary change between forms or identities |
-| Age | Characteristic and movement limits from youth or old age |
-| Dependence | Harm from lacking a required substance or condition |
-| Dependent NPC | Responsibility for a vulnerable recurring character |
-| Distinctive Features | A recognizable physical, social, or supernatural feature |
-| Enraged And Berserk | Loss of control under defined circumstances |
-| Hunted | Pursuit or observation by an adversary or authority |
-| Physical Limitation | A recurring physical restriction |
-| Psychological Limitation | A recurring belief, compulsion, fear, or code |
-| Reputation | An adverse reputation among a defined population |
-| Rivalry | A recurring professional or romantic competition |
-| Social Limitation | A recurring restriction imposed by society |
-| Susceptibility | Harm from a normally harmless substance or circumstance |
-| Unluck | Harmful coincidences when events turn against the character |
-| Vulnerability | Increased effect from a defined attack form |
+| Disadvantage             | Effect                                                      |
+| ------------------------ | ----------------------------------------------------------- |
+| Accidental Change        | Involuntary change between forms or identities              |
+| Age                      | Characteristic and movement limits from youth or old age    |
+| Dependence               | Harm from lacking a required substance or condition         |
+| Dependent NPC            | Responsibility for a vulnerable recurring character         |
+| Distinctive Features     | A recognizable physical, social, or supernatural feature    |
+| Enraged And Berserk      | Loss of control under defined circumstances                 |
+| Hunted                   | Pursuit or observation by an adversary or authority         |
+| Physical Limitation      | A recurring physical restriction                            |
+| Psychological Limitation | A recurring belief, compulsion, fear, or code               |
+| Reputation               | An adverse reputation among a defined population            |
+| Rivalry                  | A recurring professional or romantic competition            |
+| Social Limitation        | A recurring restriction imposed by society                  |
+| Susceptibility           | Harm from a normally harmless substance or circumstance     |
+| Unluck                   | Harmful coincidences when events turn against the character |
+| Vulnerability            | Increased effect from a defined attack form                 |
 
 ## General Disadvantage Conversions
 
 > [!conversion]- Source-System Note
-> | Standard distinction | Phasmonic conversion |
+> | Standard system | Phasmonic Conversion |
 > | --- | --- |
 > | STUN damage | Normal Damage to Stamina unless the revised entry says otherwise |
 > | BODY damage intended to cause serious injury or death | Killing Damage to Stamina |
@@ -1059,22 +1053,20 @@ A character may normally buy off, reduce, or replace a Disadvantage with earned 
 
 ## Accidental Change
 
-> [!conversion] Source-System Status: **Retained**
-
 The character involuntarily changes into another purchased form or identity when a defined circumstance occurs. Test once per Phase while the triggering circumstance applies. On a successful activation roll, the change occurs immediately. The character ordinarily cannot change back until the triggering circumstance ends or another defined condition permits it.
 
 | Value | Circumstance |
-| ---: | --- |
-| 5 | Uncommon |
-| 10 | Common |
-| 15 | Very Common |
+| ----: | ------------ |
+|     5 | Uncommon     |
+|    10 | Common       |
+|    15 | Very Common  |
 
 | Additional Value | Chance To Change |
-| ---: | ---: |
-| +0 | 8- |
-| +5 | 11- |
-| +10 | 14- |
-| +15 | Automatic |
+| ---------------: | ---------------: |
+|               +0 |               8- |
+|               +5 |              11- |
+|              +10 |              14- |
+|              +15 |        Automatic |
 
 Accidental Change does not purchase the alternate form. Buy the form with Multiform, Shape Shift, Only In Heroic Identity, or another appropriate construction.
 
@@ -1107,82 +1099,78 @@ At each deprivation interval, a Dependence that inflicts damage rolls its listed
 
 Loss Of Power and Incompetence use the values below. Weakness applies -3 per interval to Strength, Dexterity, Toughness, Mind, Presence, Defense, and both current and maximum Stamina as temporary adjustments; it uses the normal rules for temporary Characteristic changes. Addiction uses Mind Rolls to resist cravings and to buy off the Disadvantage.
 
-| Base Value | Required Substance Or Condition |
-| ---: | --- |
-| 5 | Very common or easy to obtain |
-| 10 | Common or difficult to obtain |
-| 15 | Uncommon or extremely difficult to obtain |
+| Base Value | Required Substance Or Condition           |
+| ---------: | ----------------------------------------- |
+|          5 | Very common or easy to obtain             |
+|         10 | Common or difficult to obtain             |
+|         15 | Uncommon or extremely difficult to obtain |
 
-| Added Value | Effect At Each Interval |
-| ---: | --- |
-| +5 | 1d6 damage |
-| +10 | 2d6 damage |
-| +15 | 3d6 damage |
-| +5 | Powers receive a 14- Activation Roll |
-| +10 | Powers receive an 11- Activation Roll |
-| +5 | Incompetence: cumulative -1 to Skill and related rolls |
-| +5 | Weakness: cumulative -3 to affected Characteristics |
+| Added Value | Effect At Each Interval                                |
+| ----------: | ------------------------------------------------------ |
+|          +5 | 1d6 damage                                             |
+|         +10 | 2d6 damage                                             |
+|         +15 | 3d6 damage                                             |
+|          +5 | Powers receive a 14- Activation Roll                   |
+|         +10 | Powers receive an 11- Activation Roll                  |
+|          +5 | Incompetence: cumulative -1 to Skill and related rolls |
+|          +5 | Weakness: cumulative -3 to affected Characteristics    |
 
-| Added Value | Deprivation Interval |
-| ---: | --- |
-| +25 | Each Segment |
-| +20 | Each Phase |
-| +15 | Each Turn |
-| +10 | Each minute |
-| +5 | Each 5 minutes |
-| +0 | Each 20 minutes |
-| -5 | Each hour |
-| -10 | Each 6 hours |
-| -15 | Each day |
-| +5 | Addiction also applies |
+| Added Value | Deprivation Interval   |
+| ----------: | ---------------------- |
+|         +25 | Each Segment           |
+|         +20 | Each Phase             |
+|         +15 | Each Turn              |
+|         +10 | Each minute            |
+|          +5 | Each 5 minutes         |
+|          +0 | Each 20 minutes        |
+|          -5 | Each hour              |
+|         -10 | Each 6 hours           |
+|         -15 | Each day               |
+|          +5 | Addiction also applies |
 
 ## Dependent NPC
 
-> [!conversion] Source-System Status: **Retained**
-
 A Dependent NPC is a recurring character whom the PC must protect, support, rescue, or otherwise consider. The GM controls the DNPC. The DNPC must meaningfully complicate adventures when present; an NPC who reliably solves problems is a Follower or Contact instead.
 
-| Value | DNPC Competence |
-| ---: | --- |
-| 10 | Incompetent, built on -20 points or less |
-| 5 | Normal |
-| 0 | Slightly less powerful than the PC |
-| -5 | As powerful as the PC |
-| -5 | Has a useful noncombat position or Skills |
-| +5 | Unaware of the PC's adventuring identity or career |
+| Value | DNPC Competence                                    |
+| ----: | -------------------------------------------------- |
+|    10 | Incompetent, built on -20 points or less           |
+|     5 | Normal                                             |
+|     0 | Slightly less powerful than the PC                 |
+|    -5 | As powerful as the PC                              |
+|    -5 | Has a useful noncombat position or Skills          |
+|    +5 | Unaware of the PC's adventuring identity or career |
 
 | Added Value | Appearance Frequency |
-| ---: | ---: |
-| +5 | 8- |
-| +10 | 11- |
-| +15 | 14- |
+| ----------: | -------------------: |
+|          +5 |                   8- |
+|         +10 |                  11- |
+|         +15 |                  14- |
 
 Several DNPCs may be bought separately or as a group. A group should receive a suitable multiplier or increased frequency only when its members can create separate complications.
 
 ## Distinctive Features
 
-> [!conversion] Source-System Status: **Retained**
-
 Distinctive Features are unusual physical traits, behavior, clothing, aura, voice, registration, or other qualities that identify the character and produce a reaction. The feature must be recognizable by the defined observers or Senses.
 
-| Value | Concealability |
-| ---: | --- |
-| 5 | Easily concealed |
-| 10 | Concealable with Disguise or major effort |
-| 15 | Not concealable |
+| Value | Concealability                            |
+| ----: | ----------------------------------------- |
+|     5 | Easily concealed                          |
+|    10 | Concealable with Disguise or major effort |
+|    15 | Not concealable                           |
 
-| Added Value | Reaction |
-| ---: | --- |
-| +0 | Noticed and recognizable |
-| +5 | Always noticed and causes a major reaction or prejudice |
-| +10 | Causes an extreme reaction |
+| Added Value | Reaction                                                |
+| ----------: | ------------------------------------------------------- |
+|          +0 | Noticed and recognizable                                |
+|          +5 | Always noticed and causes a major reaction or prejudice |
+|         +10 | Causes an extreme reaction                              |
 
-| Modifier | Detectability |
-| ---: | --- |
-| +0 | Common Senses or virtually everyone |
-| -5 | Uncommon Senses, a large group, or simple tests |
-| -10 | Unusual Senses, a small group, technology, or major effort |
-| -5 | Not distinctive in some important cultures or societies |
+| Modifier | Detectability                                              |
+| -------: | ---------------------------------------------------------- |
+|       +0 | Common Senses or virtually everyone                        |
+|       -5 | Uncommon Senses, a large group, or simple tests            |
+|      -10 | Unusual Senses, a small group, technology, or major effort |
+|       -5 | Not distinctive in some important cultures or societies    |
 
 ## Enraged And Berserk
 
@@ -1192,63 +1180,59 @@ Test the listed chance in each Phase in which the triggering circumstance applie
 
 The character may attempt the listed recovery roll after the provoking target is defeated or unavailable, when another character tries to calm them, or when another circumstance could reasonably end the frenzy. If the character has made no recovery attempt during the Turn, they receive one free attempt at the end of the Turn.
 
-| Base Value | Triggering Circumstance |
-| ---: | --- |
-| 5 | Uncommon |
-| 10 | Common |
-| 15 | Very Common |
-| +10 | Character becomes Berserk rather than Enraged |
+| Base Value | Triggering Circumstance                       |
+| ---------: | --------------------------------------------- |
+|          5 | Uncommon                                      |
+|         10 | Common                                        |
+|         15 | Very Common                                   |
+|        +10 | Character becomes Berserk rather than Enraged |
 
 | Added Value | Chance To Become Enraged |
-| ---: | ---: |
-| +0 | 8- |
-| +5 | 11- |
-| +10 | 14- |
+| ----------: | -----------------------: |
+|          +0 |                       8- |
+|          +5 |                      11- |
+|         +10 |                      14- |
 
 | Added Value | Chance To Recover |
-| ---: | ---: |
-| +0 | 14- |
-| +5 | 11- |
-| +10 | 8- |
+| ----------: | ----------------: |
+|          +0 |               14- |
+|          +5 |               11- |
+|         +10 |                8- |
 
 ## Hunted
 
-> [!conversion] Source-System Status: **Retained**
-
 A Hunted is an individual or organization that pursues, monitors, obstructs, captures, or harms the character. The GM checks the frequency when deciding whether the Hunted appears or acts during an adventure. An appearance may be direct, indirect, or represented by agents, investigations, legal pressure, or interference.
 
-| Base Value | Hunter's Capabilities |
-| ---: | --- |
-| 5 | Less powerful than the PC |
-| 10 | As powerful as the PC |
-| 15 | More powerful than the PC |
-| +5 | Extensive noncombat influence |
-| -5 | Limited to a defined geographic area |
-| +5 | PC is publicly known or exceptionally easy to find |
+| Base Value | Hunter's Capabilities                              |
+| ---------: | -------------------------------------------------- |
+|          5 | Less powerful than the PC                          |
+|         10 | As powerful as the PC                              |
+|         15 | More powerful than the PC                          |
+|         +5 | Extensive noncombat influence                      |
+|         -5 | Limited to a defined geographic area               |
+|         +5 | PC is publicly known or exceptionally easy to find |
 
 | Added Value | Appearance Frequency |
-| ---: | ---: |
-| +0 | 8- |
-| +5 | 11- |
-| +10 | 14- |
+| ----------: | -------------------: |
+|          +0 |                   8- |
+|          +5 |                  11- |
+|         +10 |                  14- |
 
-| Modifier | Hunter's Intention |
-| ---: | --- |
-| -10 | Watch only |
-| -5 | Mild punishment, questioning, theft, fines, or deportation |
-| +0 | Harsh punishment, imprisonment, enslavement, or death |
+| Modifier | Hunter's Intention                                         |
+| -------: | ---------------------------------------------------------- |
+|      -10 | Watch only                                                 |
+|       -5 | Mild punishment, questioning, theft, fines, or deportation |
+|       +0 | Harsh punishment, imprisonment, enslavement, or death      |
 
 ## Physical Limitation
 
-> [!conversion] Source-System Status: **Retained**
-
 A Physical Limitation restricts what the character can physically do, perceive, endure, or access. Define the concrete effect and how often it matters. A condition already represented completely by reduced Characteristics or another purchased rule does not receive points again.
 
-| Base Value | Frequency |
-| ---: | --- |
-| 5 | Infrequently |
-| 10 | Frequently |
-| 15 | All the time |
+| Base Value | Frequency    |
+| ---------: | ------------ |
+|          5 | Infrequently |
+|         10 | Frequently   |
+|         15 | All the time |
 
 Increase or reduce the value by 5 points when the impairment is substantially more or less limiting than usual at that frequency. The GM may require a more exact Power, Sense, movement, or equipment construction when the limitation has complex mechanical effects.
 
@@ -1258,67 +1242,61 @@ Increase or reduce the value by 5 points when the impairment is substantially mo
 
 Use a Mind Roll to resist or temporarily overcome a Psychological Limitation when the intensity permits one.
 
-| Base Value | Situation |
-| ---: | --- |
-| 5 | Uncommon |
-| 10 | Common |
-| 15 | Very Common |
+| Base Value | Situation   |
+| ---------: | ----------- |
+|          5 | Uncommon    |
+|         10 | Common      |
+|         15 | Very Common |
 
-| Added Value | Intensity |
-| ---: | --- |
-| +0 | Moderate; a Mind Roll at +5 may overcome it temporarily |
-| +5 | Strong; an unmodified Mind Roll may overcome it temporarily |
-| +10 | Total; a Mind Roll at -5 may overcome it only when the GM permits |
+| Added Value | Intensity                                                         |
+| ----------: | ----------------------------------------------------------------- |
+|          +0 | Moderate; a Mind Roll at +5 may overcome it temporarily           |
+|          +5 | Strong; an unmodified Mind Roll may overcome it temporarily       |
+|         +10 | Total; a Mind Roll at -5 may overcome it only when the GM permits |
 
 ## Reputation Disadvantage
 
-> [!conversion] Source-System Status: **Retained**
-
 An adverse Reputation causes distrust, fear, contempt, legal difficulty, or another negative reaction when recognized. Define what is believed, who might know it, and the usual consequence. A Reputation that is primarily helpful is a Perk.
 
-| Value | Recognition Frequency |
-| ---: | ---: |
-| 5 | 8- |
-| 10 | 11- |
-| 15 | 14- |
-| +5 | Extreme Reputation with correspondingly severe reactions |
-| -5 | Known only to a small or limited group |
+| Value |                                    Recognition Frequency |
+| ----: | -------------------------------------------------------: |
+|     5 |                                                       8- |
+|    10 |                                                      11- |
+|    15 |                                                      14- |
+|    +5 | Extreme Reputation with correspondingly severe reactions |
+|    -5 |                   Known only to a small or limited group |
 
 ## Rivalry
 
-> [!conversion] Source-System Status: **Retained**
-
 A Rivalry is an ongoing competition that materially affects the character's decisions. The rival is normally a recurring NPC, organization, or another PC. Define the object of competition, the rival's knowledge, relative position, and how far the character will go.
 
-| Value | Rivalry |
-| ---: | --- |
-| 5 | Professional or romantic |
-| 10 | Professional and romantic |
-| -5 | Rival is less powerful or in an inferior position |
-| +5 | Rival is more powerful or in a superior position |
-| +10 | Rival is significantly more powerful or in a very superior position |
-| +5 | Rival is another player character |
-| +5 | Character seeks to harm or kill the rival |
-| -5 | Rival is unaware of the rivalry |
+| Value | Rivalry                                                             |
+| ----: | ------------------------------------------------------------------- |
+|     5 | Professional or romantic                                            |
+|    10 | Professional and romantic                                           |
+|    -5 | Rival is less powerful or in an inferior position                   |
+|    +5 | Rival is more powerful or in a superior position                    |
+|   +10 | Rival is significantly more powerful or in a very superior position |
+|    +5 | Rival is another player character                                   |
+|    +5 | Character seeks to harm or kill the rival                           |
+|    -5 | Rival is unaware of the rivalry                                     |
 
 ## Social Limitation
 
-> [!conversion] Source-System Status: **Retained**
-
 A Social Limitation is a recurring restriction imposed by laws, customs, identity, status, prejudice, obligations, or public circumstances. It does not represent the character's own beliefs; use Psychological Limitation for those.
 
-| Base Value | Frequency |
-| ---: | ---: |
-| 5 | Occasionally, 8- |
-| 10 | Frequently, 11- |
-| 15 | Very Frequently, 14- |
+| Base Value |            Frequency |
+| ---------: | -------------------: |
+|          5 |     Occasionally, 8- |
+|         10 |      Frequently, 11- |
+|         15 | Very Frequently, 14- |
 
-| Added Value | Restriction |
-| ---: | --- |
-| +0 | Minor inconvenience; losses are readily reversible |
-| +5 | Major danger or inconvenience; losses are difficult to reverse |
-| +10 | Severe risk of death or permanent loss |
-| -5 | Not limiting in some important cultures or societies |
+| Added Value | Restriction                                                    |
+| ----------: | -------------------------------------------------------------- |
+|          +0 | Minor inconvenience; losses are readily reversible             |
+|          +5 | Major danger or inconvenience; losses are difficult to reverse |
+|         +10 | Severe risk of death or permanent loss                         |
+|          -5 | Not limiting in some important cultures or societies           |
 
 ## Susceptibility
 
@@ -1331,41 +1309,39 @@ A Susceptibility bought twice may inflict Killing Damage from the first exposure
 > [!conversion]- Source-System Note
 > The Killing Damage option replaces the option to inflict both BODY and STUN.
 
-| Base Value | Condition |
-| ---: | --- |
-| 5 | Uncommon |
-| 10 | Common |
-| 15 | Very Common |
+| Base Value | Condition   |
+| ---------: | ----------- |
+|          5 | Uncommon    |
+|         10 | Common      |
+|         15 | Very Common |
 
-| Added Value | Occurrence |
-| ---: | --- |
-| +0 | Instant exposure only |
-| +15 | Each Segment |
-| +10 | Each Phase |
-| +5 | Each Turn |
-| +0 | Each minute |
-| -5 | Each 5 minutes |
+| Added Value | Occurrence            |
+| ----------: | --------------------- |
+|          +0 | Instant exposure only |
+|         +15 | Each Segment          |
+|         +10 | Each Phase            |
+|          +5 | Each Turn             |
+|          +0 | Each minute           |
+|          -5 | Each 5 minutes        |
 
 | Added Value | Damage |
-| ---: | ---: |
-| +0 | 1d6 |
-| +5 | 2d6 |
-| +10 | 3d6 |
+| ----------: | -----: |
+|          +0 |    1d6 |
+|          +5 |    2d6 |
+|         +10 |    3d6 |
 
 ## Unluck
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** 5 Character Points per 1d6, to a usual maximum of 5d6
 
 The GM rolls Unluck when the character relies on favorable circumstances, takes success for granted, or when an unfortunate coincidence would create a meaningful complication. Each die showing 1 produces one level of Unluck. Ordinarily make no more than one Unluck Roll during an encounter.
 
-| Levels | Typical Result |
-| ---: | --- |
-| 1 | A minor accident, delay, lost clue, equipment problem, or inconvenient stranger |
-| 2 | A serious obstruction, failed equipment, lost opportunity, or danger to an ally |
-| 3 | A severe reversal, new enemy, major malfunction, or extraordinary coincidence |
-| 4 or more | A severe reversal affecting the character's companions or the entire situation |
+|    Levels | Typical Result                                                                  |
+| --------: | ------------------------------------------------------------------------------- |
+|         1 | A minor accident, delay, lost clue, equipment problem, or inconvenient stranger |
+|         2 | A serious obstruction, failed equipment, lost opportunity, or danger to an ally |
+|         3 | A severe reversal, new enemy, major malfunction, or extraordinary coincidence   |
+| 4 or more | A severe reversal affecting the character's companions or the entire situation  |
 
 Unluck creates complications; it does not simply subtract from every roll or nullify a character's successes.
 
@@ -1383,15 +1359,15 @@ Vulnerability does not alter the attack's DC, Knockback, or Active Points. Again
 Against a structure, multiply the attack's fixed DC before applying structural Defense.
 
 | Base Value | Attack Form |
-| ---: | --- |
-| 5 | Uncommon |
-| 10 | Common |
-| 15 | Very Common |
+| ---------: | ----------- |
+|          5 | Uncommon    |
+|         10 | Common      |
+|         15 | Very Common |
 
 | Added Value | Multiplier |
-| ---: | ---: |
-| +0 | x1½ |
-| +5 | x2 |
+| ----------: | ---------: |
+|          +0 |        x1½ |
+|          +5 |         x2 |
 
 # Experience Points
 
@@ -1399,15 +1375,15 @@ Experience Points represent improvement through play and function exactly like C
 
 Characters normally spend Experience Points between adventures. The GM may permit an immediate expenditure during play when sudden insight, training, revelation, or another event justifies it. The GM may also assign bonus Experience to a particular Skill, Perk, or the removal of a specific Disadvantage, but characters should ordinarily receive some unassigned Experience they may direct themselves.
 
-| Situation | Experience |
-| --- | ---: |
-| Participation in a completed scenario | 1 |
-| Very long or involved adventure | 2 |
-| Each session beyond the first | +1 |
-| Especially difficult adventure | +1 |
-| Characters were heavily outnumbered or disadvantaged | +1 |
-| Clever, inventive, subtle, or excellent roleplaying | Optional +1 |
-| Solved a substantial mystery | Optional +1 |
-| Resounding success | Optional +1 |
+| Situation                                            |  Experience |
+| ---------------------------------------------------- | ----------: |
+| Participation in a completed scenario                |           1 |
+| Very long or involved adventure                      |           2 |
+| Each session beyond the first                        |          +1 |
+| Especially difficult adventure                       |          +1 |
+| Characters were heavily outnumbered or disadvantaged |          +1 |
+| Clever, inventive, subtle, or excellent roleplaying  | Optional +1 |
+| Solved a substantial mystery                         | Optional +1 |
+| Resounding success                                   | Optional +1 |
 
 A one-session adventure is ordinarily worth about 2 Experience Points. Failure does not erase what characters learned, and the GM should not remove previously awarded Experience Points. In a Superheroic campaign, review improvements carefully against Active Point, Damage Class, defense, and niche-protection limits.
