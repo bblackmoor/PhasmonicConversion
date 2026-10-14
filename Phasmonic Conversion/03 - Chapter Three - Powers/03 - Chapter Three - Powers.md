@@ -1,11 +1,11 @@
 ---
 created: 2026-08-29
-modified: 2026-09-04
+modified: 2026-10-14
 ---
 
 # CHAPTER THREE: POWERS
 
-This chapter defines the Powers available in Phasmonic. Each catalog entry gives the Power's complete base cost, use, and essential rules. Power Modifiers may extend or restrict those rules as described later in this chapter.
+This chapter describes Powers and Power Modifiers available in the Phasmonic Conversion. Each Power entry gives its base cost and rules.
 
 # General Power Rules
 
@@ -73,7 +73,6 @@ A specific Advantage or Constant construction may prevent deterioration if the G
 ## Conversion Status
 
 > [!conversion]- Source-System Note
-> - **Retained:** Keeps its source-system cost and core function; its Phasmonic rules appear in the entry.
 > - **Revised:** Has a defined Phasmonic change.
 > - **Folded:** Replaced by another Power or Characteristic.
 > - **Folded into Defense:** No longer exists as a separate Power.
@@ -82,68 +81,68 @@ A specific Advantage or Constant construction may prevent deterioration if the G
 
 # Power Summary
 
-| Power | Type | Base cost |
-| --- | --- | --- |
-| Absorption | Adjustment | 5 Character Points per 1d6 |
-| Aid | Adjustment | 10 Character Points per 1d6 |
-| Change Environment | Standard | 5 Character Points for 1-inch radius; double area for +5 Points |
-| Characteristics | Standard | Phasmonic Characteristic cost |
-| Clairsentience | Sensory | 20 Character Points for one Sense Group; +10 per additional Group |
-| Clinging | Standard | 10 Character Points at normal Strength; +3 Clinging Strength per +1 Point |
-| Damage Reduction | Defense | 15/30/60 Character Points for 25%/50%/75% |
-| Defense | Defense | 2 Character Points per +1 Defense |
-| Darkness | Attack/Sense-Affecting | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-inch radius |
-| Density Increase | Physical Alteration | 5 Character Points per level |
-| Desolidification | Physical Alteration | 40 Character Points |
-| Dispel | Attack | 3 Character Points per 1d6 |
-| Drain | Adjustment/Attack | 10 Character Points per 1d6 |
-| Duplication | Physical Alteration | 1 Point per 5 Points in Duplicate; double number for +5 Points |
-| Energy Blast | Attack | 5 Character Points per 1d6 |
-| Enhanced Senses | Sensory | See Enhanced Senses tables |
-| Entangle | Attack | 10 Points per 1d6; each die gives 1 Durability and 1 Defense |
-| Extra-Dimensional Movement | Movement | 20 Character Points for one fixed location in one dimension |
-| Extra Limbs | Physical Alteration | 5 Character Points for any number |
-| Faster-Than-Light (FTL) Travel | Movement | 10 Character Points at light speed; +2 per velocity doubling |
-| Find Weakness | Sensory | 10 Points for 11- with one attack; +10 per broader attack group; +5 per +1 roll |
-| Flash | Attack/Sense-Affecting | 5 Points per 1d6 Targeting Group; 3 Points per 1d6 Nontargeting Group |
-| Flash Defense | Defense | 1 Character Point per +1 for one Sense Group |
-| Flight | Movement | 2 Character Points per 1 inch |
-| Force Wall | Defense | 5 Points per +1 Defense or +2 unusual Defense; +2 per extra inch |
-| Gliding | Movement | 1 Character Point per 1 inch |
-| Growth | Size/Physical Alteration | 5 Character Points per level; see Growth table |
-| Hand-to-Hand Attack (HA) | Attack | 5 Character Points per 1d6 |
-| Healing | Adjustment | 10 Character Points per 1d6 |
-| Images | Attack/Sense-Affecting | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-inch radius |
-| Invisibility | Sense-Affecting | 20 Points per Targeting Group or 10 per Nontargeting Group |
-| Knockback Resistance | Defense | 2 Character Points per -1 inch of Knockback |
-| Lack Of Weakness | Defense | 1 Character Point per +1 |
-| Leaping | Movement | 1 Character Point per +1 inch |
-| Life Support | Standard | See Life Support tables |
-| Luck | Special | 5 Character Points per 1d6 |
-| Mental Defense | Defense | 1 Character Point per +1 |
-| Mental Attack | Mental/Attack | 10 Character Points per 1d6 |
-| Mental Illusions | Mental/Attack | 5 Character Points per 1d6 |
-| Mind Control | Mental/Attack | 5 Character Points per 1d6 |
-| Mind Link | Mental | 5 Character Points for one specified mind |
-| Mind Scan | Mental/Sensory | 5 Character Points per 1d6 |
-| Missile Deflection & Reflection | Defense | 5-20 Points for Deflection; +20 or +30 for Reflection |
-| Multiform | Physical Alteration | 1 Point per 5 Points in largest form; double forms for +5 Points |
-| Power Defense | Defense | 1 Character Point per +1 |
-| Running | Movement | 2 Character Points per +1 inch |
-| Shape Shift | Physical Alteration | 10 Points per Targeting Group or 5 per Nontargeting Group and one shape |
-| Shrinking | Size/Physical Alteration | 10 Character Points per level |
-| Skills | Special | Skill's normal Character Point cost |
-| Stretching | Physical Alteration | 5 Character Points per 1 inch |
-| Summon | Standard | 1 Point per 5 Points in being; double number for +5 Points |
-| Suppress | Adjustment/Attack | 5 Character Points per 1d6 |
-| Swimming | Movement | 1 Character Point per 1 inch |
-| Swinging | Movement | 1 Character Point per 1 inch |
-| Telekinesis | Attack | 3 Character Points per 2 Telekinetic Strength |
-| Telepathy | Mental | 5 Character Points per 1d6 |
-| Teleportation | Movement | 2 Character Points per 1 inch |
-| Transfer | Adjustment/Attack | 15 Character Points per 1d6 |
-| Transform | Attack | 5/10/15 Points per 1d6 Cosmetic/Minor/Major |
-| Tunneling | Movement | 5 Points per 1 inch through Defense 1; +1 Defense per +3 Points |
+| Power                           | Type                     | Base Point Cost                                                                 |
+| ------------------------------- | ------------------------ | ------------------------------------------------------------------------------- |
+| Absorption                      | Adjustment               | 5 Character Points per 1d6                                                      |
+| Aid                             | Adjustment               | 10 Character Points per 1d6                                                     |
+| Change Environment              | Standard                 | 5 Character Points for 1-inch radius; double area for +5 Points                 |
+| Characteristics                 | Standard                 | Phasmonic Characteristic cost                                                   |
+| Clairsentience                  | Sensory                  | 20 Character Points for one Sense Group; +10 per additional Group               |
+| Clinging                        | Standard                 | 10 Character Points at normal Strength; +3 Clinging Strength per +1 Point       |
+| Damage Reduction                | Defense                  | 15/30/60 Character Points for 25%/50%/75%                                       |
+| Defense                         | Defense                  | 2 Character Points per +1 Defense                                               |
+| Darkness                        | Attack/Sense-Affecting   | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-inch radius      |
+| Density Increase                | Physical Alteration      | 5 Character Points per level                                                    |
+| Desolidification                | Physical Alteration      | 40 Character Points                                                             |
+| Dispel                          | Attack                   | 3 Character Points per 1d6                                                      |
+| Drain                           | Adjustment/Attack        | 10 Character Points per 1d6                                                     |
+| Duplication                     | Physical Alteration      | 1 Point per 5 Points in Duplicate; double number for +5 Points                  |
+| Energy Blast                    | Attack                   | 5 Character Points per 1d6                                                      |
+| Enhanced Senses                 | Sensory                  | See Enhanced Senses tables                                                      |
+| Entangle                        | Attack                   | 10 Points per 1d6; each die gives 1 Durability and 1 Defense                    |
+| Extra-Dimensional Movement      | Movement                 | 20 Character Points for one fixed location in one dimension                     |
+| Extra Limbs                     | Physical Alteration      | 5 Character Points for any number                                               |
+| Faster-Than-Light (FTL) Travel  | Movement                 | 10 Character Points at light speed; +2 per velocity doubling                    |
+| Find Weakness                   | Sensory                  | 10 Points for 11- with one attack; +10 per broader attack group; +5 per +1 roll |
+| Flash                           | Attack/Sense-Affecting   | 5 Points per 1d6 Targeting Group; 3 Points per 1d6 Nontargeting Group           |
+| Flash Defense                   | Defense                  | 1 Character Point per +1 for one Sense Group                                    |
+| Flight                          | Movement                 | 2 Character Points per 1 inch                                                   |
+| Force Wall                      | Defense                  | 5 Points per +1 Defense or +2 unusual Defense; +2 per extra inch                |
+| Gliding                         | Movement                 | 1 Character Point per 1 inch                                                    |
+| Growth                          | Size/Physical Alteration | 5 Character Points per level; see Growth table                                  |
+| Hand-to-Hand Attack (HA)        | Attack                   | 5 Character Points per 1d6                                                      |
+| Healing                         | Adjustment               | 10 Character Points per 1d6                                                     |
+| Images                          | Attack/Sense-Affecting   | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-inch radius      |
+| Invisibility                    | Sense-Affecting          | 20 Points per Targeting Group or 10 per Nontargeting Group                      |
+| Knockback Resistance            | Defense                  | 2 Character Points per -1 inch of Knockback                                     |
+| Lack Of Weakness                | Defense                  | 1 Character Point per +1                                                        |
+| Leaping                         | Movement                 | 1 Character Point per +1 inch                                                   |
+| Life Support                    | Standard                 | See Life Support tables                                                         |
+| Luck                            | Special                  | 5 Character Points per 1d6                                                      |
+| Mental Defense                  | Defense                  | 1 Character Point per +1                                                        |
+| Mental Attack                   | Mental/Attack            | 10 Character Points per 1d6                                                     |
+| Mental Illusions                | Mental/Attack            | 5 Character Points per 1d6                                                      |
+| Mind Control                    | Mental/Attack            | 5 Character Points per 1d6                                                      |
+| Mind Link                       | Mental                   | 5 Character Points for one specified mind                                       |
+| Mind Scan                       | Mental/Sensory           | 5 Character Points per 1d6                                                      |
+| Missile Deflection & Reflection | Defense                  | 5-20 Points for Deflection; +20 or +30 for Reflection                           |
+| Multiform                       | Physical Alteration      | 1 Point per 5 Points in largest form; double forms for +5 Points                |
+| Power Defense                   | Defense                  | 1 Character Point per +1                                                        |
+| Running                         | Movement                 | 2 Character Points per +1 inch                                                  |
+| Shape Shift                     | Physical Alteration      | 10 Points per Targeting Group or 5 per Nontargeting Group and one shape         |
+| Shrinking                       | Size/Physical Alteration | 10 Character Points per level                                                   |
+| Skills                          | Special                  | Skill's normal Character Point cost                                             |
+| Stretching                      | Physical Alteration      | 5 Character Points per 1 inch                                                   |
+| Summon                          | Standard                 | 1 Point per 5 Points in being; double number for +5 Points                      |
+| Suppress                        | Adjustment/Attack        | 5 Character Points per 1d6                                                      |
+| Swimming                        | Movement                 | 1 Character Point per 1 inch                                                    |
+| Swinging                        | Movement                 | 1 Character Point per 1 inch                                                    |
+| Telekinesis                     | Attack                   | 3 Character Points per 2 Telekinetic Strength                                   |
+| Telepathy                       | Mental                   | 5 Character Points per 1d6                                                      |
+| Teleportation                   | Movement                 | 2 Character Points per 1 inch                                                   |
+| Transfer                        | Adjustment/Attack        | 15 Character Points per 1d6                                                     |
+| Transform                       | Attack                   | 5/10/15 Points per 1d6 Cosmetic/Minor/Major                                     |
+| Tunneling                       | Movement                 | 5 Points per 1 inch through Defense 1; +1 Defense per +3 Points                 |
 
 # Power Catalog
 
@@ -155,7 +154,7 @@ A specific Advantage or Constant construction may prevent deterioration if the G
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 5 Character Points per 1d6
+**Point Cost:** 5 Character Points per 1d6
 
 When the character is struck by an eligible attack, the amount available to Absorb equals the attack's DC before Defense. Roll the Absorption dice and add the face values. The character gains Character Points equal to the lower of the attack's DC or the Absorption roll. These points go to the Phasmonic Characteristic or Power chosen when Absorption was purchased.
 
@@ -169,7 +168,7 @@ Absorption does not reduce the attack's Stamina damage. Its maximum is 6 Charact
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** No Range  
-**Cost:** 10 Character Points for every 1d6 of Aid
+**Point Cost:** 10 Character Points per 1d6
 
 Roll the Aid dice and add the face values. The total is Character Points temporarily added to one existing Phasmonic Characteristic or Power defined when Aid is purchased. Convert points to the affected ability at its normal base cost. Aid cannot grant an ability the target does not possess. Use Transform to alter a target so it possesses a new ability, or buy the ability with Usable On Others when the user grants their own Power to another character.
 
@@ -183,36 +182,34 @@ The maximum amount added at one time is 6 Character Points per die of Aid. Added
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** Buy Defense at 2 Character Points per +1, before Power Modifiers
+**Point Cost:** Buy Defense at 2 Character Points per +1, before Power Modifiers
 
 > [!conversion]- Source-System Note
 > Armor is folded into Defense. Buy Defense and apply Focus and other appropriate Limitations; it is Persistent unless a Limitation says otherwise.
 
 ## Change Environment
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Standard  
 **Duration:** Constant  
 **Target:** Hex  
 **Range:** 5" × Active Points  
-**Cost:** 5 Character Points to Change Environment in 1" radius area; double the area for every +5 Points
+**Point Cost:** 5 Character Points to Change Environment in 1" radius area; double the area for every +5 Points
 
 Creates one defined environmental condition in a 1-inch-radius area. Place it with an Attack Roll against the target hex. The radius doubles for each additional 5 Character Points. The condition remains while maintained; physical consequences may linger naturally after the Power ends. Change Environment cannot duplicate another Power, grant positive combat bonuses, or create more damage or control than the same points spent on a direct Power.
 
 The first purchased combat effect is included in the base cost. An affected character tests the relevant Characteristic, Skill, or PER Roll when entering the area and again in each Phase in which the condition materially challenges them. Penalties do not accumulate over time or for crossing several hexes of the same field.
 
-| Combat effect | Cost for each additional step after the first |
-| --- | ---: |
-| -1 PER with one Sense | 2 |
-| -1 PER with one Sense Group | 3 |
-| -1 to one Characteristic Roll or Skill Roll | 3 |
-| -1 inch of one Movement mode | 3 |
-| ±1 Temperature Level | 3 |
-| -1 to a Characteristic Roll and all Skills based on it | 4 |
-| -1 OCV or DCV | 5 |
-| 1 point of approved damage | 5 |
-| 1 point of Telekinetic Strength | 5 |
+| Combat Effect                                          | Point Cost For Each Additional Step After The First |
+| ------------------------------------------------------ | --------------------------------------------------: |
+| -1 PER with one Sense                                  |                                                   2 |
+| -1 PER with one Sense Group                            |                                                   3 |
+| -1 to one Characteristic Roll or Skill Roll            |                                                   3 |
+| -1 inch of one Movement mode                           |                                                   3 |
+| ±1 Temperature Level                                   |                                                   3 |
+| -1 to a Characteristic Roll and all Skills based on it |                                                   4 |
+| -1 OCV or DCV                                          |                                                   5 |
+| 1 point of approved damage                             |                                                   5 |
+| 1 point of Telekinetic Strength                        |                                                   5 |
 
 **Multiple Combat Effects** costs +5 Character Points and permits several purchased effects at once. **Varying Combat Effects** costs +10 and permits one purchased effect to be exchanged for an equal- or lower-cost effect within the special effect. **Long-Lasting** costs +5 per Time Chart step beyond five minutes, or +20 for a GM-approved permanent change. A Very Limited, Limited, or Broad group of environmental conditions is a +¼, +½, or +1 **Varying Effect** Advantage.
 
@@ -224,19 +221,17 @@ The first purchased combat effect is included in the base cost. An affected char
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** Use the Phasmonic Characteristic costs
+**Point Cost:** Use the Phasmonic Characteristic costs
 
 Buys Strength, Dexterity, Toughness, Mind, Presence, Defense, or Stamina at their Phasmonic Characteristic costs. Characteristics bought through a Power may take appropriate Advantages and Limitations. Permanent Toughness and Mind purchased this way recalculate figured values only while the Power is active; temporary Adjustment effects follow the rules under [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Permanent And Temporary Changes|Permanent And Temporary Changes]]. A character cannot sell back or buy a removed Characteristic.
 
 ## Clairsentience
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Standard/Sensory  
 **Duration:** Constant  
 **Target:** Hex  
 **Range:** 5" × Active Points  
-**Cost:** 20 Character Points for a PER Roll with one Sense Group, +10 Points per additional Sense Group
+**Point Cost:** 20 Character Points for a PER Roll with one Sense Group, +10 Points per additional Sense Group
 
 Clairsentience places a remote perception point. Activating it is a Half Phase Action and requires an Attack Roll against DCV 3 to establish the chosen point. The character then makes normal PER Rolls through the purchased Sense Group as though present there, subject to Range Modifiers measured from the character to the perception point.
 
@@ -246,13 +241,11 @@ Clairsentience does not move the character, provide physical interaction, or aut
 
 ## Clinging
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Standard  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 10 Character Points for ability to exert character's normal STR; +3 Clinging STR for +1 Point
+**Point Cost:** 10 Character Points for ability to exert character's normal STR; +3 Clinging STR for +1 Point
 
 Clinging lets the character remain attached to a surface and move across walls or ceilings at normal ground movement. The character may exert normal Strength through the attachment; each additional 1 Character Point provides +3 Clinging Strength solely to resist removal. An opponent removes the character through the normal opposed Strength procedure. A surface unable to withstand that force may break instead. Clinging does not provide Flight, protect against Knockback after removal, or let the character carry more than their Strength permits.
 
@@ -264,7 +257,7 @@ Clinging lets the character remain attached to a surface and move across walls o
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 15/30/60 Character Points for 25%/50%/75%
+**Point Cost:** 15/30/60 Character Points for 25%/50%/75%
 
 Damage Reduction applies after Defense and other fixed reductions. Reduce the remaining Stamina damage by 25%, 50%, or 75%, rounding the damage retained in the target's favor. There is only one form; it applies to both Normal and Killing Damage unless Limited by special effect. Multiple purchases do not add their percentages; apply each sequentially. Damage Reduction does not reduce Adjustment effects, Transform, Flash, Knockback distance, or other effects that are not Stamina damage.
 
@@ -283,34 +276,32 @@ Damage Reduction applies after Defense and other fixed reductions. Reduce the re
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 2 Character Points per +1 Defense
+**Point Cost:** 2 Character Points per +1 Defense
 
-Provides the unified Defense Characteristic. It protects against both Normal and Killing Damage.
+Provides the Defense Characteristic, which protects against both Normal and Killing Damage.
 
 ## Darkness
-
-> [!conversion] Source-System Status: **Retained**
 
 **Type:** Standard/Attack/Sense-Affecting  
 **Duration:** Constant  
 **Target:** Hex  
 **Range:** 5" × Active Points  
-**Cost:** 10 Character Points for one Targeting Sense Group or 5 Character Points for one Nontargeting Sense Group in a 1-inch-radius area
+**Point Cost:** 10 Character Points for one Targeting Sense Group or 5 Character Points for one Nontargeting Sense Group in a 1-inch-radius area
 
 Darkness creates an area through which the selected Senses cannot perceive. It prevents perception into, out of, or through the field; it does not merely impose a PER penalty. Nightvision and Enhanced Perception do not overcome Darkness. The creator cannot perceive through it without Personal Immunity or an unaffected Sense.
 
 Place the field with an Attack Roll against the target hex. It remains while maintained and ends immediately when the Power turns off. Sensory effects created inside the field cannot be perceived with an affected Sense outside it, or vice versa. Flash and Images affecting the same Senses cannot penetrate the field.
 
-| Purchase | Cost |
-| --- | ---: |
-| One Targeting Sense Group in 1-inch radius | 10 |
-| One Nontargeting Sense Group in 1-inch radius | 5 |
-| Each additional inch of radius, Targeting Darkness | +10 |
-| Each additional inch of radius, Nontargeting Darkness | +5 |
-| Additional Targeting Sense Group | +10 |
-| Additional Targeting Sense | +5 |
-| Additional Nontargeting Sense Group | +5 |
-| Additional Nontargeting Sense | +3 |
+| Purchase                                              | Point Cost |
+| ----------------------------------------------------- | ---------: |
+| One Targeting Sense Group in 1-inch radius            |         10 |
+| One Nontargeting Sense Group in 1-inch radius         |          5 |
+| Each additional inch of radius, Targeting Darkness    |        +10 |
+| Each additional inch of radius, Nontargeting Darkness |         +5 |
+| Additional Targeting Sense Group                      |        +10 |
+| Additional Targeting Sense                            |         +5 |
+| Additional Nontargeting Sense Group                   |         +5 |
+| Additional Nontargeting Sense                         |         +3 |
 
 ## Density Increase
 
@@ -320,37 +311,35 @@ Place the field with an Attack Roll against the target hex. It remains while mai
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 5 Character Points per level
+**Point Cost:** 5 Character Points per level
 
 Each level doubles the character's mass and provides +5 Strength, +1 Defense, and 1" of Knockback Resistance. Density Increase does not change Toughness or Stamina. The Strength may be used normally and does not reduce Strength-based movement.
 
-| Points | Mass | STR | Defense | Knockback |
-| ---: | ---: | ---: | ---: | ---: |
-| 0 | 100 kg | +0 | +0 | -0" |
-| 5 | 200 kg | +5 | +1 | -1" |
-| 10 | 400 kg | +10 | +2 | -2" |
-| 15 | 800 kg | +15 | +3 | -3" |
-| 20 | 1,600 kg | +20 | +4 | -4" |
-| 25 | 3,200 kg | +25 | +5 | -5" |
-| 30 | 6,400 kg | +30 | +6 | -6" |
-| 35 | 12,500 kg | +35 | +7 | -7" |
-| 40 | 25,000 kg | +40 | +8 | -8" |
-| 45 | 50,000 kg | +45 | +9 | -9" |
-| 50 | 100,000 kg | +50 | +10 | -10" |
-| 55 | 200,000 kg | +55 | +11 | -11" |
-| 60 | 400,000 kg | +60 | +12 | -12" |
+| Points |       Mass | STR | Defense | Knockback |
+| -----: | ---------: | --: | ------: | --------: |
+|      0 |     100 kg |  +0 |      +0 |       -0" |
+|      5 |     200 kg |  +5 |      +1 |       -1" |
+|     10 |     400 kg | +10 |      +2 |       -2" |
+|     15 |     800 kg | +15 |      +3 |       -3" |
+|     20 |   1,600 kg | +20 |      +4 |       -4" |
+|     25 |   3,200 kg | +25 |      +5 |       -5" |
+|     30 |   6,400 kg | +30 |      +6 |       -6" |
+|     35 |  12,500 kg | +35 |      +7 |       -7" |
+|     40 |  25,000 kg | +40 |      +8 |       -8" |
+|     45 |  50,000 kg | +45 |      +9 |       -9" |
+|     50 | 100,000 kg | +50 |     +10 |      -10" |
+|     55 | 200,000 kg | +55 |     +11 |      -11" |
+|     60 | 400,000 kg | +60 |     +12 |      -12" |
 
 Density Increase is for characters who can alter their density. A character who is permanently heavy should instead buy the relevant Characteristics and Powers and take an appropriate Physical Limitation.
 
 ## Desolidification
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Standard/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 40 Character Points
+**Point Cost:** 40 Character Points
 
 Desolidification makes the character intangible. Ordinary physical attacks and barriers cannot affect or impede them, and they cannot physically affect the solid world. When purchased, define one reasonably common attack or special effect that can affect the character normally. A barrier with that special effect may also block passage.
 
@@ -360,13 +349,11 @@ The character may carry clothing, personal equipment, and up to 100 kilograms to
 
 ## Dispel
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Standard/Attack  
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** 5" × Active Points  
-**Cost:** 3 Character Points for every 1d6 of Dispel
+**Point Cost:** 3 Character Points per 1d6
 
 Roll the Dispel dice and add the face values. If the result equals or exceeds the target Power's current Active Points, that Power turns off. A Persistent Power remains off until its user can reactivate it; an Instant Power that has already resolved cannot be Dispelled. A Power with continuing physical results may end without undoing consequences already produced.
 
@@ -380,7 +367,7 @@ Power Defense does not directly subtract from Dispel, but a Power may be made Di
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** No Range  
-**Cost:** 10 Character Points for every 1d6 of Drain
+**Point Cost:** 10 Character Points per 1d6
 
 Roll the Drain dice and add the face values, then subtract the target's Power Defense. The remainder is Character Points temporarily removed from one defined Phasmonic Characteristic or Power. Convert those points at the ability's normal base cost. An ability cannot fall below 0 unless its own rules allow negative values.
 
@@ -388,13 +375,11 @@ The maximum removed is 6 Character Points per die. Drained points return at 5 Ch
 
 ## Duplication
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Special/Physical Alteration  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 1 Character Point for every 5 Character Points in Duplicate; 2x the number of Duplicates for +5 points
+**Point Cost:** 1 Character Point for every 5 Character Points in Duplicate; double the number of Duplicates for +5 Character Points
 
 Duplication creates independently acting copies built on no more Character Points than purchased. Creating one Duplicate is a Half Phase Action. A newly created Duplicate spends the rest of that Segment orienting and cannot act or Abort until a later Segment. Each Duplicate then has its own Phase, senses, Stamina, equipment, and continuing effects.
 
@@ -417,80 +402,78 @@ The base purchase creates one Duplicate. Each additional 5 Character Points doub
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** 5" × Active Points  
-**Cost:** 5 Character Points per 1d6
+**Point Cost:** 5 Character Points per 1d6
 
 Energy Blast is the basic ranged damaging Power. Define its special effect and choose Normal or Killing Damage when it is purchased. Using it requires a normal ranged Attack Roll. On a hit, roll the purchased dice, add the face values, subtract Defense, and apply the remainder to Stamina. Energy Blast does not add the character's Strength damage. It may be used at any purchased strength, but its damage type cannot change from use to use.
 
 ## Enhanced Senses
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Special/Sensory  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** Variable, as listed below
+**Point Cost:** Variable, as listed below
 
 Enhanced Senses add new ways to perceive or improve existing Senses. They are Persistent and require a Mind-based PER Roll when perception is uncertain. A Sense assigned to a Sense Group gains that Group's listed basic modifiers without additional cost, but is affected by Darkness, Flash, Images, and Invisibility that affect the Group.
 
-| Sense Group | Included Senses | Group modifiers |
-| --- | --- | --- |
-| Hearing | Normal Hearing | Crude Discriminatory, Range, Sense |
-| Mental | Mental Awareness, Mind Scan | Range |
-| Radio | Radio Perception | Range, Sense |
-| Sight | Normal Sight, Nightvision | Crude Discriminatory, Range, Sense, Targeting |
-| Smell/Taste | Normal Smell, Normal Taste | Crude Discriminatory, Sense; Smell also has Range |
-| Touch | Normal Touch | Crude Discriminatory, Sense |
-| Unusual | Detects and Senses not assigned elsewhere | No automatic modifiers |
+| Sense Group | Included Senses                           | Group Modifiers                                   |
+| ----------- | ----------------------------------------- | ------------------------------------------------- |
+| Hearing     | Normal Hearing                            | Crude Discriminatory, Range, Sense                |
+| Mental      | Mental Awareness, Mind Scan               | Range                                             |
+| Radio       | Radio Perception                          | Range, Sense                                      |
+| Sight       | Normal Sight, Nightvision                 | Crude Discriminatory, Range, Sense, Targeting     |
+| Smell/Taste | Normal Smell, Normal Taste                | Crude Discriminatory, Sense; Smell also has Range |
+| Touch       | Normal Touch                              | Crude Discriminatory, Sense                       |
+| Unusual     | Detects and Senses not assigned elsewhere | No automatic modifiers                            |
 
 ### Detect And Purchased Senses
 
 A basic Detect takes a Half Phase, functions in a 120-degree arc, and has No Range. A successful PER Roll reveals whether the defined subject is present and its general intensity. Discriminatory or Analyze provides more exact information. Adding **Sense** makes the Detect continuous and removes the Half Phase requirement.
 
-| Detect subject | Cost |
-| --- | ---: |
-| One uncommon thing or narrow phenomenon | 3 |
-| One common or combat-significant class | 5 |
-| One very broad or abstract class | 10 |
-| Additional approved subject or class | +5 |
-| +1 to the Detect's PER Roll | +1 |
+| Detect Subject                          | Point Cost |
+| --------------------------------------- | ---------: |
+| One uncommon thing or narrow phenomenon |          3 |
+| One common or combat-significant class  |          5 |
+| One very broad or abstract class        |         10 |
+| Additional approved subject or class    |         +5 |
+| +1 to the Detect's PER Roll             |         +1 |
 
-| Purchased Sense | Cost | Essential effect |
-| --- | ---: | --- |
-| Active Sonar | 15 | Targeting perception of nearby objects through emitted sound; lacks fine detail |
-| High Range Radio Perception | 12 | Receives and transmits across the broadcast spectrum and detects radar emissions |
-| Infrared Perception | 5 | Perceives heat patterns; not fully Discriminatory |
-| Mental Awareness | 5 | Perceives use, user, and target of Mental Powers within Line Of Sight |
-| Nightvision | 5 | Sees without ordinary light, but not through Darkness |
-| N-Ray Perception | 10 | Perceives through ordinary barriers; define at least one common blocking substance |
-| Radar | 15 | Targeting perception through emitted radio waves; lacks fine detail |
-| Radio Perception | 8 | Receives local AM, FM, and police-band signals |
-| Radio Perception/Transmission | 10 | Receives and transmits those signals |
-| Spatial Awareness | 22 | Targeting awareness of physical surroundings, including through ordinary barriers; lacks fine detail |
-| Ultrasonic Perception | 3 | Hears frequencies outside the normal range |
-| Ultraviolet Perception | 5 | Sees ultraviolet light when an ultraviolet source is present |
+| Purchased Sense               | Point Cost | Essential Effect                                                                                     |
+| ----------------------------- | ---------: | ---------------------------------------------------------------------------------------------------- |
+| Active Sonar                  |         15 | Targeting perception of nearby objects through emitted sound; lacks fine detail                      |
+| High Range Radio Perception   |         12 | Receives and transmits across the broadcast spectrum and detects radar emissions                     |
+| Infrared Perception           |          5 | Perceives heat patterns; not fully Discriminatory                                                    |
+| Mental Awareness              |          5 | Perceives use, user, and target of Mental Powers within Line Of Sight                                |
+| Nightvision                   |          5 | Sees without ordinary light, but not through Darkness                                                |
+| N-Ray Perception              |         10 | Perceives through ordinary barriers; define at least one common blocking substance                   |
+| Radar                         |         15 | Targeting perception through emitted radio waves; lacks fine detail                                  |
+| Radio Perception              |          8 | Receives local AM, FM, and police-band signals                                                       |
+| Radio Perception/Transmission |         10 | Receives and transmits those signals                                                                 |
+| Spatial Awareness             |         22 | Targeting awareness of physical surroundings, including through ordinary barriers; lacks fine detail |
+| Ultrasonic Perception         |          3 | Hears frequencies outside the normal range                                                           |
+| Ultraviolet Perception        |          5 | Sees ultraviolet light when an ultraviolet source is present                                         |
 
 Active Senses emit detectable pulses; Passive Senses perceive information already present. Define other Detects as Active or Passive when purchased.
 
 ### Sense Modifiers
 
-| Modifier | Single Sense | Sense Group | Effect |
-| --- | ---: | ---: | --- |
-| +1 Enhanced Perception | 1 | 2 | +1 PER; 3 points improves all Sense Groups |
-| Concealed | 1 per -1 | 1 per -1 | Penalty to perceive an Active Sense's emissions |
-| Discriminatory | 5 | 10 | Identifies and distinguishes fine details |
-| Analyze | 5 | 10 | Provides highly precise information; requires Discriminatory |
-| Dimensional: one/related/any | 5/10/15 | 10/20/25 | Perceives into other dimensions at the corresponding physical location |
-| 240-degree arc | 2 | 5 | Broadens the Sense's arc; 10 points affects all Groups |
-| 360-degree arc | 5 | 10 | Perceives all around; 25 points affects all Groups |
-| Microscopic ×10 | 3 | 5 | Each purchase multiplies magnification by ten |
-| Range | 5 | 10 | Gives a nonranged Sense Range and the normal Range Modifier |
-| Rapid ×10 | 3 | 5 | Each purchase multiplies perception speed by ten |
-| Sense | 2 | — | Functions continuously without a Half Phase Action |
-| Targeting | 10 | 20 | May locate targets for combat |
-| Telescopic +2 | 1 | 3 | Offsets up to -2 of PER Range Modifier |
-| Tracking | 5 | 10 | Identifies and follows a perceived trail |
-| Transmit | 2 | 5 | Transmits the kind of information the Sense perceives |
+| Modifier                     | Single Sense | Sense Group | Effect                                                                 |
+| ---------------------------- | -----------: | ----------: | ---------------------------------------------------------------------- |
+| +1 Enhanced Perception       |            1 |           2 | +1 PER; 3 points improves all Sense Groups                             |
+| Concealed                    |     1 per -1 |    1 per -1 | Penalty to perceive an Active Sense's emissions                        |
+| Discriminatory               |            5 |          10 | Identifies and distinguishes fine details                              |
+| Analyze                      |            5 |          10 | Provides highly precise information; requires Discriminatory           |
+| Dimensional: one/related/any |      5/10/15 |    10/20/25 | Perceives into other dimensions at the corresponding physical location |
+| 240-degree arc               |            2 |           5 | Broadens the Sense's arc; 10 points affects all Groups                 |
+| 360-degree arc               |            5 |          10 | Perceives all around; 25 points affects all Groups                     |
+| Microscopic ×10              |            3 |           5 | Each purchase multiplies magnification by ten                          |
+| Range                        |            5 |          10 | Gives a nonranged Sense Range and the normal Range Modifier            |
+| Rapid ×10                    |            3 |           5 | Each purchase multiplies perception speed by ten                       |
+| Sense                        |            2 |           — | Functions continuously without a Half Phase Action                     |
+| Targeting                    |           10 |          20 | May locate targets for combat                                          |
+| Telescopic +2                |            1 |           3 | Offsets up to -2 of PER Range Modifier                                 |
+| Tracking                     |            5 |          10 | Identifies and follows a perceived trail                               |
+| Transmit                     |            2 |           5 | Transmits the kind of information the Sense perceives                  |
 
 A Targeting Sense provides location, not capabilities alien to that Sense: Targeting Hearing still cannot read print or see color. Sense conditions and special effects may impose appropriate penalties.
 
@@ -502,7 +485,7 @@ A Targeting Sense provides location, not capabilities alien to that Sense: Targe
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** 5" × Active Points  
-**Cost:** 10 Character Points per 1d6 of Entangle; each die provides 1 Durability and 1 Defense
+**Point Cost:** 10 Character Points per 1d6 of Entangle; each die provides 1 Durability and 1 Defense
 
 An Entangle begins with Durability and Defense each equal to half its base DC, normally 1 Durability and 1 Defense per 1d6 purchased. Do not roll the dice to determine either value. Additional +1 Durability or +1 Defense costs 5 Character Points.
 
@@ -520,25 +503,23 @@ An Entangle barrier is 1" long per point of its initial Durability, 1" tall, and
 
 ## Extra-Dimensional Movement
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Movement  
 **Duration:** Instant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 20 Character Points for one fixed location in one other dimension; adders below
+**Point Cost:** 20 Character Points for one fixed location in one other dimension; Adders below
 
 Extra-Dimensional Movement transports the character, clothing, personal equipment, and Foci to a purchased destination. Using it is a Full Phase Action. It has no acceleration, Turn Mode, or intervening path. Crossing a dimensional or temporal boundary normally breaks Line Of Sight and therefore ends effects that require it. Returning is included, normally to the location from which the character departed.
 
-| Dimensional travel | Cost |
-| --- | ---: |
-| One fixed location in one dimension | 20 |
-| One fixed location in each of a related group | +5 |
-| One fixed location in any dimension | +10 |
-| Any physical location in one dimension | +5 |
-| Any physical location in a related group | +10 |
-| Any physical location in any dimension | +15 |
-| Destination must correspond to the user's present physical location | -3 |
+| Dimensional Travel                                                  | Point Cost |
+| ------------------------------------------------------------------- | ---------: |
+| One fixed location in one dimension                                 |         20 |
+| One fixed location in each of a related group                       |         +5 |
+| One fixed location in any dimension                                 |        +10 |
+| Any physical location in one dimension                              |         +5 |
+| Any physical location in a related group                            |        +10 |
+| Any physical location in any dimension                              |        +15 |
+| Destination must correspond to the user's present physical location |         -3 |
 
 The Power does not ordinarily provide rapid travel within the home dimension. If it reaches any location in the destination dimension, the GM may permit it to return to any location in the home dimension. The Power carries the character plus up to 100 kilograms of equipment. Each +5 Character Point Increased Mass Adder doubles the additional mass. The character need only touch the additional mass, not lift it. A living passenger requires Usable On Others in addition to sufficient mass.
 
@@ -546,60 +527,56 @@ The Power does not ordinarily provide rapid travel within the home dimension. If
 
 Time is purchased separately from travel to other dimensions. Add +20 Character Points to the 20-point base to reach one fixed moment in the current dimension. Time travel retains the character's physical location unless a location Adder is purchased.
 
-| Temporal destination | Additional cost |
-| --- | ---: |
-| One fixed moment | +20 |
-| Related group of discrete moments | +25 total temporal adders |
-| Any moment within 1 Turn forward or backward | +21 total temporal adders |
-| Each further step down the Time Chart | +1 |
+| Temporal Destination                              |              Additional Point Cost |
+| ------------------------------------------------- | ---------------------------------: |
+| One fixed moment                                  |                                +20 |
+| Related group of discrete moments                 |          +25 total temporal adders |
+| Any moment within 1 Turn forward or backward      |          +21 total temporal adders |
+| Each further step down the Time Chart             |                                 +1 |
 | Travel only into the past or only into the future | Halve the variable time-range cost |
 
-| Physical destination while time traveling | Cost |
-| --- | ---: |
-| Same physical location as activation | +0 |
-| One other fixed physical location | +2 |
-| Related group of physical locations | +5 |
-| Any physical location in the current dimension | +10 |
+| Physical Destination While Time Traveling      | Point Cost |
+| ---------------------------------------------- | ---------: |
+| Same physical location as activation           |         +0 |
+| One other fixed physical location              |         +2 |
+| Related group of physical locations            |         +5 |
+| Any physical location in the current dimension |        +10 |
 
 Time travel requires GM approval and is not a method for repeating failed combat Actions. The campaign must define whether history can change, whether alternate timelines form, and what occurs if a traveler encounters another version of themself.
 
 ## Extra Limbs
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Special/Physical Alteration  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 5 Character Points for any number of limbs
+**Point Cost:** 5 Character Points for any number of limbs
 
 Extra Limbs provides any number of additional functional arms, tentacles, tails, or similar appendages. They may hold, manipulate, Brace, Grab, or perform other actions their form permits, and creative use may justify Surprise or environmental bonuses. Extra Limbs do not grant extra Actions or attacks, increase Strength, or remove multiple-attack penalties. Unless the character has Ambidexterity, all but the primary limb use the off-hand rules. **Limited Manipulation** (-¼) permits gross movement and striking but not fine handling.
 
 ## Faster-Than-Light (FTL) Travel
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 10 Character Points at light speed; +2 Character Points per doubling of velocity
+**Point Cost:** 10 Character Points at light speed; +2 Character Points per doubling of velocity
 
 FTL Travel provides interstellar Noncombat Movement in space. It cannot be used in an atmosphere, even by a Desolidified character. The character cannot make Half Moves, attacks, or ordinary combat maneuvers while traveling at FTL velocity. FTL has no formal Turn Mode, but requires enormous turning distances and at least several Segments to accelerate or decelerate unless the special effect and GM establish another travel procedure.
 
-| Cost | Velocity |
-| ---: | ---: |
-| 10 | 1c |
-| 12 | 2c |
-| 14 | 4c |
-| 16 | 8c |
-| 18 | 16c |
-| 20 | 32c |
-| 22 | 64c |
-| 24 | 128c |
-| 26 | 256c |
-| 28 | 512c |
-| 30 | 1,024c |
+| Point Cost | Velocity |
+| ---------: | -------: |
+|         10 |       1c |
+|         12 |       2c |
+|         14 |       4c |
+|         16 |       8c |
+|         18 |      16c |
+|         20 |      32c |
+|         22 |      64c |
+|         24 |     128c |
+|         26 |     256c |
+|         28 |     512c |
+|         30 |   1,024c |
 
 Continue doubling velocity for each additional 2 Character Points.
 
@@ -611,20 +588,20 @@ Continue doubling velocity for each additional 2 Character Points.
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 10 Character Points for an 11- roll with one attack; +10 Points for a related group of attacks; +10 more for all attacks; +5 Character Points per +1 to the roll
+**Point Cost:** 10 Character Points for an 11- roll with one attack; +10 Points for a related group of attacks; +10 more for all attacks; +5 Character Points per +1 to the roll
 
-Find Weakness is a Half Phase Action. Select one target and roll before making the benefiting attack. Apply the Range Modifier. On success, halve the target's unified Defense against the attacks covered by this purchase, rounding in the attacker's favor. With GM permission, the character may instead select one unusual defense, such as Mental, Flash, or Power Defense; Find Weakness never halves Damage Reduction unless the GM expressly allows it.
+Find Weakness is a Half Phase Action. Select one target and roll before making the benefiting attack. Apply the Range Modifier. On success, halve the target's Defense against the attacks covered by this purchase, rounding in the attacker's favor. With GM permission, the character may instead select one unusual defense, such as Mental, Flash, or Power Defense; Find Weakness never halves Damage Reduction unless the GM expressly allows it.
 
 Each further attempt against the same target in the encounter has a cumulative -2 penalty. Failure prevents any more attempts against that target during the encounter. Successes are cumulative: the second success reduces the selected defense to one-quarter, the third to one-eighth, and so on. Preparing for a Full Phase grants +1. A found weakness benefits only the character who found it and ends when the encounter ends or the target substantially changes form.
 
-| Circumstance | Modifier |
-| --- | ---: |
-| Prepare for a Full Phase | +1 |
-| Unusual or alien structure | -1 to -3 |
-| Second attempt against the target | -2 |
-| Third attempt against the target | -4 |
-| Each later attempt | Additional -2 |
-| Distance | Range Modifier |
+| Circumstance                      |       Modifier |
+| --------------------------------- | -------------: |
+| Prepare for a Full Phase          |             +1 |
+| Unusual or alien structure        |       -1 to -3 |
+| Second attempt against the target |             -2 |
+| Third attempt against the target  |             -4 |
+| Each later attempt                |  Additional -2 |
+| Distance                          | Range Modifier |
 
 ## Flash
 
@@ -634,42 +611,38 @@ Each further attempt against the same target in the encounter has a cumulative -
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** 5" × Active Points  
-**Cost:** 5 Character Points per 1d6 against a Targeting Sense Group; 3 Character Points per 1d6 against a Nontargeting Sense Group
+**Point Cost:** 5 Character Points per 1d6 against a Targeting Sense Group; 3 Character Points per 1d6 against a Nontargeting Sense Group
 
 Temporarily disables one or more senses. The duration equals the number of Flash dice minus the target's applicable Flash Defense, to a minimum of 0 Segments. Do not roll the Flash dice to determine duration.
 
 Count the Segment in which the Flash hits as the first Segment of effect. The affected Sense returns at the end of the final counted Segment. A Flash lasting 1 Segment therefore affects the target for the remainder of the Segment in which it hits.
 
-| Additional affected Sense | Additional cost |
-| --- | ---: |
-| Additional Targeting Sense Group | +10 Character Points |
-| Additional Targeting Sense | +5 Character Points |
-| Additional Nontargeting Sense Group | +5 Character Points |
-| Additional Nontargeting Sense | +3 Character Points |
+| Additional Affected Sense           | Additional Point Cost |
+| ----------------------------------- | --------------------: |
+| Additional Targeting Sense Group    |  +10 Character Points |
+| Additional Targeting Sense          |   +5 Character Points |
+| Additional Nontargeting Sense Group |   +5 Character Points |
+| Additional Nontargeting Sense       |   +3 Character Points |
 
 Multiple Flashes affecting the same disabled Sense do not normally extend the duration; the GM may allow an exception when their special effects justify it.
 
 ## Flash Defense
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Special/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 1 Character Point for every 1 point of Flash Defense to protect a single Sense Group
+**Point Cost:** 1 Character Point for every 1 point of Flash Defense to protect a single Sense Group
 
 Flash Defense protects one selected Sense Group. Subtract it from the number of Flash dice affecting that Group; the remainder is the Flash duration in Segments. If a Flash affects several Groups, apply each Group's Flash Defense separately. Flash Defense does not improve PER Rolls, overcome Darkness, or protect a different Sense Group unless bought for it.
 
 ## Flight
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 2 Character Points for every 1" of Flight
+**Point Cost:** 2 Character Points for every 1" of Flight
 
 Flight provides controlled three-dimensional movement. A character may Hover, rise, descend, or turn without a supporting surface and may make Half or Full Moves under the normal movement rules. Flight has the ordinary combat acceleration and Turn Mode unless an Advantage changes them. A character who is Stunned while aloft stops controlling the Power and ordinarily begins to fall unless the Flight is Persistent or another effect supports them.
 
@@ -681,7 +654,7 @@ Flight provides controlled three-dimensional movement. A character may Hover, ri
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** Buy Defense at 2 Character Points per +1, before Power Modifiers
+**Point Cost:** Buy Defense at 2 Character Points per +1, before Power Modifiers
 
 > [!conversion]- Source-System Note
 > Force Field is folded into Defense. Buy Defense; apply Nonpersistent (-¼) if it collapses when the character is [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Stunning|Stunned]] or unconscious.
@@ -694,7 +667,7 @@ Flight provides controlled three-dimensional movement. A character may Hover, ri
 **Duration:** Constant  
 **Target:** Hex  
 **Range:** 5" × Active Points  
-**Cost:** 5 Character Points per +1 Defense or +2 Flash, Mental, or Power Defense; +2 Character Points per additional 1" of length or height
+**Point Cost:** 5 Character Points per +1 Defense or +2 Flash, Mental, or Power Defense; +2 Character Points per additional 1" of length or height
 
 Creates a 1" long and 1" high defensive barrier at range. A Force Wall has no Durability. Choose the Defense and any Flash, Mental, or Power Defense it provides when the Power is purchased.
 
@@ -712,13 +685,11 @@ The Wall is opaque to the Senses its special effect blocks. **Transparent** (+½
 
 ## Gliding
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 1 Character Point for every 1" of Gliding
+**Point Cost:** 1 Character Point for every 1" of Gliding
 
 Gliding provides three-dimensional movement sustained by gravity, altitude, wind, or another defined source of momentum. It cannot gain altitude under its own power, Hover, or move directly upward. In ordinary air, a glider loses at least 1 inch of altitude for every 5 inches traveled horizontally. The character may turn and accelerate under the normal movement rules, but a stall, loss of usable medium, or becoming Stunned may cause a fall. Updrafts, slopes, and suitable special effects may let the character maintain or gain altitude at the GM's discretion.
 
@@ -730,20 +701,20 @@ Gliding provides three-dimensional movement sustained by gravity, altitude, wind
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 5 Character Points per +5 STR, +1 TGH, +1 STA, -1" Knockback, and ×2 mass; every 15 Character Points also gives -2 DCV, +2 to PER Rolls made to perceive the character, ×2 height and width, and ×2 reach
+**Point Cost:** 5 Character Points per +5 STR, +1 TGH, +1 STA, -1" Knockback, and ×2 mass; every 15 Character Points also gives -2 DCV, +2 to PER Rolls made to perceive the character, ×2 height and width, and ×2 reach
 
 Growth increases the character's size and physical capabilities. Every 5 Character Points provides +5 Strength, +1 Toughness, +1 maximum Stamina, 1" of Knockback Resistance, and twice the mass. Every 15 Character Points also doubles height, width, and reach, imposes -2 DCV, and gives others +2 on PER Rolls to perceive the character.
 
 The Toughness granted by Growth affects Toughness Rolls and the threshold for becoming Stunned. It does not recalculate Defense or Stamina; Growth supplies its listed Stamina directly. Treat that Stamina as a separate pool. Add it to both current and maximum Stamina while Grown, and apply damage to it before the character's ordinary Stamina. When Growth ends, remove any granted Stamina that remains, but continue tracking Stamina missing from that pool. Each successful Recovery Roll restores 1 Stamina as usual; the character may apply it to ordinary Stamina or missing Growth Stamina. When the character Grows again, the Growth Stamina pool returns at its recorded current value.
 
-| Points | Height | Width | Mass | TGH | STA | DCV | PER Rolls Against | Additional Reach | STR | Knockback |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0 | 2 m (1") | up to 1 m (½") | up to 100 kg | +0 | +0 | -0 | +0 | +0 | +0 | -0" |
-| 15 | 4 m (2") | 2 m (1") | 800 kg | +3 | +3 | -2 | +2 | +1" | +15 | -3" |
-| 30 | 8 m (4") | 4 m (2") | 6,400 kg | +6 | +6 | -4 | +4 | +2" | +30 | -6" |
-| 45 | 16 m (8") | 8 m (4") | 50,000 kg | +9 | +9 | -6 | +6 | +4" | +45 | -9" |
-| 60 | 32 m (16") | 16 m (8") | 400,000 kg | +12 | +12 | -8 | +8 | +8" | +60 | -12" |
-| 75 | 64 m (32") | 32 m (16") | 3,200,000 kg | +15 | +15 | -10 | +10 | +16" | +75 | -15" |
+| Points |     Height |          Width |         Mass | TGH | STA | DCV | PER Rolls Against | Additional Reach | STR | Knockback |
+| -----: | ---------: | -------------: | -----------: | --: | --: | --: | ----------------: | ---------------: | --: | --------: |
+|      0 |   2 m (1") | up to 1 m (½") | up to 100 kg |  +0 |  +0 |  -0 |                +0 |               +0 |  +0 |       -0" |
+|     15 |   4 m (2") |       2 m (1") |       800 kg |  +3 |  +3 |  -2 |                +2 |              +1" | +15 |       -3" |
+|     30 |   8 m (4") |       4 m (2") |     6,400 kg |  +6 |  +6 |  -4 |                +4 |              +2" | +30 |       -6" |
+|     45 |  16 m (8") |       8 m (4") |    50,000 kg |  +9 |  +9 |  -6 |                +6 |              +4" | +45 |       -9" |
+|     60 | 32 m (16") |      16 m (8") |   400,000 kg | +12 | +12 |  -8 |                +8 |              +8" | +60 |      -12" |
+|     75 | 64 m (32") |     32 m (16") | 3,200,000 kg | +15 | +15 | -10 |               +10 |             +16" | +75 |      -15" |
 
 Growth increases reach but does not make the character's attacks Area Of Effect. The character occupies the space shown by height and width; movement through smaller openings and use of ordinary equipment may be restricted. The PER bonus applies only to perceiving the enlarged character. If the GM permits growth momentum, rapidly growing into a Strike adds +1d6 damage for every -1 DCV imposed by Growth, in addition to the damage from the extra Strength; after the Strike, the character remains at the new size.
 
@@ -755,7 +726,7 @@ Growth increases reach but does not make the character's attacks Area Of Effect.
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** No Range  
-**Cost:** 5 Character Points per 1d6
+**Point Cost:** 5 Character Points per 1d6
 
 The basic hand-to-hand damaging Power. It has No Range and adds the character's Strength damage. This is part of the Power and applies no Advantage or Limitation. Choose Normal or Killing Damage when the Power is purchased; the added Strength damage uses the same damage type. Roll all the damage dice and add the face values to determine Stamina damage.
 
@@ -767,7 +738,7 @@ The basic hand-to-hand damaging Power. It has No Range and adds the character's 
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** No Range  
-**Cost:** 10 Character Points for every 1d6 of Healing
+**Point Cost:** 10 Character Points per 1d6
 
 Healing restores one defined resource: lost Stamina, or Character Points removed from one Phasmonic Characteristic or Power. Roll the Healing dice and add the face values. Restore up to that many Stamina, or convert that many Character Points through the affected ability's normal cost. Healing cannot raise an ability above its normal maximum, grant an ability the target lacks, restore a dead character, or reverse a condition that requires a different Power.
 
@@ -775,33 +746,31 @@ The maximum restored to one target is 6 points per die of Healing. After receivi
 
 ## Images
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Standard/Attack/Sense-Affecting  
 **Duration:** Constant  
 **Target:** Hex  
 **Range:** 5" × Active Points  
-**Cost:** 10 Character Points for one Targeting Sense Group or 5 Character Points for one Nontargeting Sense Group in a 1-inch-radius area
+**Point Cost:** 10 Character Points for one Targeting Sense Group or 5 Character Points for one Nontargeting Sense Group in a 1-inch-radius area
 
 Images creates sensory phenomena in an area. Place an Image with an Attack Roll against DCV 3, then describe its appearance, behavior, and reactions. Anyone able to perceive it may make a PER Roll to recognize it as false. Success reveals the deception but does not erase the Image. Copying a specific person, object, sound, or other subject credibly requires a Mind Roll; failure normally grants observers at least +2 PER.
 
-| Purchase | Cost |
-| --- | ---: |
-| One Targeting Sense Group | 10 |
-| One Nontargeting Sense Group | 5 |
-| Additional Targeting Sense Group | +10 |
-| Additional Targeting Sense | +5 |
-| Additional Nontargeting Sense Group | +5 |
-| Additional Nontargeting Sense | +3 |
-| -1 to observers' PER Rolls | +3 |
-| Double radius | +¼ Advantage |
+| Purchase                            |   Point Cost |
+| ----------------------------------- | -----------: |
+| One Targeting Sense Group           |           10 |
+| One Nontargeting Sense Group        |            5 |
+| Additional Targeting Sense Group    |          +10 |
+| Additional Targeting Sense          |           +5 |
+| Additional Nontargeting Sense Group |           +5 |
+| Additional Nontargeting Sense       |           +3 |
+| -1 to observers' PER Rolls          |           +3 |
+| Double radius                       | +¼ Advantage |
 
-| Image complexity | Bonus to recognize it |
-| --- | ---: |
-| Stationary object or one simple sensation | +0 |
-| Simple movement, melody, odor, or sensation | +2 |
-| Complex movement, conversation, or combined sensation | +4 |
-| Multiple interacting figures or elaborate sensory performance | +6 |
+| Image Complexity                                              | Bonus To Recognize It |
+| ------------------------------------------------------------- | --------------------: |
+| Stationary object or one simple sensation                     |                    +0 |
+| Simple movement, melody, odor, or sensation                   |                    +2 |
+| Complex movement, conversation, or combined sensation         |                    +4 |
+| Multiple interacting figures or elaborate sensory performance |                    +6 |
 
 An Image may be perceived from outside its purchased area when the created phenomenon normally would be, such as a light or loud sound. It cannot cause damage, support weight, restrain anyone, or physically alter the world, even when it affects Touch. A character who fails the PER Roll may nevertheless behave as though it were solid. Darkness affecting the same Sense prevents an Image from being perceived.
 
@@ -809,25 +778,23 @@ The Image follows the behavior defined on activation without further Actions. A 
 
 ## Invisibility
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Standard/Sense-Affecting  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 20 Character Points for one Targeting Sense Group or 10 Character Points for one Nontargeting Sense Group
+**Point Cost:** 20 Character Points for one Targeting Sense Group or 10 Character Points for one Nontargeting Sense Group
 
 Invisibility makes the character, clothing, carried personal equipment, and inactive Foci imperceptible to the purchased Senses. It does not prevent detection by unaffected Senses or indirect evidence such as footprints, disturbed water, paint, or objects contacting the character.
 
-| Purchase | Cost |
-| --- | ---: |
-| One Targeting Sense Group | 20 |
-| One Nontargeting Sense Group | 10 |
-| Additional Targeting Sense Group | +10 |
-| Additional Targeting Sense | +5 |
-| Additional Nontargeting Sense Group | +5 |
-| Additional Nontargeting Sense | +3 |
-| No Fringe | +10 |
+| Purchase                            | Point Cost |
+| ----------------------------------- | ---------: |
+| One Targeting Sense Group           |         20 |
+| One Nontargeting Sense Group        |         10 |
+| Additional Targeting Sense Group    |        +10 |
+| Additional Targeting Sense          |         +5 |
+| Additional Nontargeting Sense Group |         +5 |
+| Additional Nontargeting Sense       |         +3 |
+| No Fringe                           |        +10 |
 
 An Invisible character normally has a Fringe perceptible with the affected Sense on a successful PER Roll from 1 inch or less. **Bright Fringe** (-¼) is perceptible normally from 8 inches and at +2 PER within 2 inches. **Chameleon** (-½) functions only while the character remains motionless.
 
@@ -842,98 +809,88 @@ Invisibility does not make an Attack Power's perceivable special effects invisib
 
 ## Knockback Resistance
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Special/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 2 Character Points for every -1" of Knockback Resistance
+**Point Cost:** 2 Character Points for every -1" of Knockback Resistance
 
 Subtract Knockback Resistance from the number of inches a character would be moved by Knockback, to a minimum of 0. It does not reduce the attack's Stamina damage, prevent Knockdown caused by some other rule, or help the character resist being pushed, thrown, or Telekinetically moved unless the GM rules that the special effect applies.
 
 ## Lack Of Weakness
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Special/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 1 Character Point for every 1 point of Lack Of Weakness
+**Point Cost:** 1 Character Point for every 1 point of Lack Of Weakness
 
 Lack Of Weakness conceals structural vulnerabilities. Subtract it from every Find Weakness Roll against the character. It may instead protect only one specified Power, object, or defense; apply an appropriate Limitation to that restricted purchase. Lack Of Weakness is not itself subject to Find Weakness, does not add Defense, and provides no protection after a weakness has already been found.
 
 ## Leaping
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 1 Character Point for every +1" Leap
+**Point Cost:** 1 Character Point for every +1" Leap
 
 Leaping increases the distance of a controlled jump. A Full Move covers the character's current horizontal Leap, including the starting distance from Strength; a Half Move covers half. A standing leap normally reaches half that distance, and an upward leap reaches half the horizontal distance. The character chooses a landing point they can perceive and makes any Attack Roll or Skill Roll required by terrain or precision. Leaping does not permit Hovering or a midair change of direction. If the leap ends without a safe landing, resolve a fall from the remaining height or velocity.
 
 ## Life Support
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Standard  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** Variable, as listed below
+**Point Cost:** Variable, as listed below
 
 Life Support protects against selected environmental conditions or reduces the character's biological needs. Buy each required protection separately. Safe Environment prevents ambient exposure and Change Environment effects of that type, but not an attack merely defined with the same special effect. For example, Safe Environment: Intense Heat prevents desert exposure but not a fire blast or immersion in molten metal.
 
-| Life Support | Cost | Effect |
-| --- | ---: | --- |
-| Extended Breathing | 1-4 | Each point moves the character's safe breath-holding duration one step down the Time Chart |
-| Expanded Breathing | 5 | Breathes in one defined unusual medium or atmosphere |
-| Self-Contained Breathing | 10 | Does not need to breathe |
-| Diminished Eating | 1/2/3 | Needs food and water only weekly/annually/not at all |
-| Diminished Sleep | 1/2/3 | Needs eight hours of sleep only weekly/annually/not at all |
-| Safe Environment: Low Pressure/Vacuum | 2 | Immune to the ambient pressure hazard; breathing still requires separate protection |
-| Safe Environment: High Pressure | 1 | Immune to ordinary high-pressure exposure |
-| Safe Environment: High Radiation | 2 | Immune to ambient radiation exposure |
-| Safe Environment: Intense Cold | 2 | Immune to ambient cold exposure |
-| Safe Environment: Intense Heat | 2 | Immune to ambient heat exposure |
-| Longevity | 1-5 | Half aging rate per point through 4 points; 5 points stops aging |
-| Immunity | 1-10 | Immune to one approved poison, disease, drug, or related class; cost reflects breadth and frequency |
+| Life Support                          | Point Cost | Effect                                                                                              |
+| ------------------------------------- | ---------: | --------------------------------------------------------------------------------------------------- |
+| Extended Breathing                    |        1-4 | Each point moves the character's safe breath-holding duration one step down the Time Chart          |
+| Expanded Breathing                    |          5 | Breathes in one defined unusual medium or atmosphere                                                |
+| Self-Contained Breathing              |         10 | Does not need to breathe                                                                            |
+| Diminished Eating                     |      1/2/3 | Needs food and water only weekly/annually/not at all                                                |
+| Diminished Sleep                      |      1/2/3 | Needs eight hours of sleep only weekly/annually/not at all                                          |
+| Safe Environment: Low Pressure/Vacuum |          2 | Immune to the ambient pressure hazard; breathing still requires separate protection                 |
+| Safe Environment: High Pressure       |          1 | Immune to ordinary high-pressure exposure                                                           |
+| Safe Environment: High Radiation      |          2 | Immune to ambient radiation exposure                                                                |
+| Safe Environment: Intense Cold        |          2 | Immune to ambient cold exposure                                                                     |
+| Safe Environment: Intense Heat        |          2 | Immune to ambient heat exposure                                                                     |
+| Longevity                             |        1-5 | Half aging rate per point through 4 points; 5 points stops aging                                    |
+| Immunity                              |       1-10 | Immune to one approved poison, disease, drug, or related class; cost reflects breadth and frequency |
 
-| Example Immunity | Cost |
-| --- | ---: |
-| One rare venom, fungal infection, or similarly narrow hazard | 1 |
-| Common cold/flu, malaria, common venom, or neutralizing agents | 2 |
-| Alcohol, asphyxiants, bacterial infections, blistering agents, cyanides, nerve gases, neurotoxins, or very common venom | 3 |
-| Broad viral infections | 4 |
-| All plant toxins or all animal toxins | 5 |
-| All terrestrial diseases and biological warfare agents | 10 |
-| All terrestrial poisons and chemical warfare agents | 10 |
+| Example Immunity                                                                                                        | Point Cost |
+| ----------------------------------------------------------------------------------------------------------------------- | ---------: |
+| One rare venom, fungal infection, or similarly narrow hazard                                                            |          1 |
+| Common cold/flu, malaria, common venom, or neutralizing agents                                                          |          2 |
+| Alcohol, asphyxiants, bacterial infections, blistering agents, cyanides, nerve gases, neurotoxins, or very common venom |          3 |
+| Broad viral infections                                                                                                  |          4 |
+| All plant toxins or all animal toxins                                                                                   |          5 |
+| All terrestrial diseases and biological warfare agents                                                                  |         10 |
+| All terrestrial poisons and chemical warfare agents                                                                     |         10 |
 
 See [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Breathing, Drowning, And Exposure|Breathing, Drowning, And Exposure]] and [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Fire, Electricity, Chemicals, Poison, And Radiation|environmental hazards]] for the effects these protections prevent.
 
 ## Luck
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Special  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 5 Character Points for every 1d6 of Luck
+**Point Cost:** 5 Character Points per 1d6
 
 The GM calls for a Luck Roll when coincidence could plausibly rescue, reveal, or advantage the character. Roll all Luck dice and count each die showing 6 as one point of Luck. The GM decides the result; Luck is not a Skill, cannot replace a deliberate plan, and should not routinely overturn necessary consequences.
 
-| Points of Luck | Typical result |
-| ---: | --- |
-| 0 | No unusual good fortune |
-| 1 | A clue appears, a foe is briefly distracted, or a small helpful coincidence occurs |
-| 2 | The character encounters the right person or a significant enemy plan or device develops a timely problem |
-| 3 | A remarkable coincidence prevents disaster or delivers a major opportunity |
-| 4+ | Treat as 3 points, and the good fortune may also aid nearby allies |
+| Points Of Luck | Typical Result                                                                                            |
+| -------------: | --------------------------------------------------------------------------------------------------------- |
+|              0 | No unusual good fortune                                                                                   |
+|              1 | A clue appears, a foe is briefly distracted, or a small helpful coincidence occurs                        |
+|              2 | The character encounters the right person or a significant enemy plan or device develops a timely problem |
+|              3 | A remarkable coincidence prevents disaster or delivers a major opportunity                                |
+|             4+ | Treat as 3 points, and the good fortune may also aid nearby allies                                        |
 
 ## Mental Defense
 
@@ -943,7 +900,7 @@ The GM calls for a Luck Roll when coincidence could plausibly rescue, reveal, or
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 1 Character Point per +1 Mental Defense
+**Point Cost:** 1 Character Point per +1 Mental Defense
 
 Protects against Mental Powers. Base Mental Defense equals Mind/5, using standard Phasmonic rounding. Purchased Mental Defense costs 1 Character Point per +1.
 
@@ -963,7 +920,7 @@ Temporary changes to Mind do not change Mental Defense.
 **Duration:** Instant  
 **Target:** Target's MCV  
 **Range:** Line Of Sight  
-**Cost:** 10 Character Points per 1d6
+**Point Cost:** 10 Character Points per 1d6
 
 Mental Attack directly inflicts Stamina damage through mental force. Make an MCV Attack Roll. On a hit, roll the dice and add the face values, subtract Mental Defense, and apply the remainder to Stamina. Ordinary Defense does not apply. Mental Attack has no continuing effect and permits no Breakout Roll. Choose Normal or Killing Damage when the Power is purchased; Killing Damage requires the GM's approval for a purely mental special effect.
 
@@ -975,24 +932,24 @@ Mental Attack directly inflicts Stamina damage through mental force. Make an MCV
 **Duration:** Instant  
 **Target:** Target's MCV  
 **Range:** Line Of Sight  
-**Cost:** 5 Character Points for every 1d6 of Mental Illusions
+**Point Cost:** 5 Character Points per 1d6
 
 Mental Illusions creates a sensory experience directly in one target's mind. Make an MCV Attack Roll, declare the desired level, and make the Mental Power Effect Roll. If the result after Mental Defense reaches the required level, the illusion affects every Sense the target possesses and continues until a successful Breakout Roll. Contradictions, unexpected reactions, or attempts by allies to expose the illusion may grant another Breakout Roll.
 
-| Effect after Mental Defense | Illusion achieved |
-| --- | --- |
-| Greater than Mind | Cosmetic changes to the perceived setting |
-| Mind +10 | Major changes, including important apparent objects or creatures |
-| Mind +20 | Completely replaces the perceived setting |
-| Mind +30 | Target ceases to interact with the real environment and is usually at half DCV |
+| Effect After Mental Defense | Illusion Achieved                                                              |
+| --------------------------- | ------------------------------------------------------------------------------ |
+| Greater than Mind           | Cosmetic changes to the perceived setting                                      |
+| Mind +10                    | Major changes, including important apparent objects or creatures               |
+| Mind +20                    | Completely replaces the perceived setting                                      |
+| Mind +30                    | Target ceases to interact with the real environment and is usually at half DCV |
 
-| Modifier to required effect | Circumstance |
-| ---: | --- |
-| -10 | Illusion closely matches a Psychological Limitation or expectation |
-| +10 | Illusion contradicts a Psychological Limitation or firm expectation |
-| +10 | Target remembers the illusion as real after it ends |
-| +10 | Illusory attacks can inflict Normal Stamina damage |
-| +20 | Illusory attacks can inflict Killing Damage |
+| Modifier To Required Effect | Circumstance                                                        |
+| --------------------------: | ------------------------------------------------------------------- |
+|                         -10 | Illusion closely matches a Psychological Limitation or expectation  |
+|                         +10 | Illusion contradicts a Psychological Limitation or firm expectation |
+|                         +10 | Target remembers the illusion as real after it ends                 |
+|                         +10 | Illusory attacks can inflict Normal Stamina damage                  |
+|                         +20 | Illusory attacks can inflict Killing Damage                         |
 
 An injurious illusion attacks only during the creator's Phases and only after the target fails the first Breakout Roll. Its maximum damage Active Points equal the lower of the Mental Illusions' Active Points or the achieved effect; use an Energy Blast or Hand-to-Hand Attack of an appropriate special effect and apply the corresponding Defense. Illusory attacks cause no Knockback and cannot possess Advantages.
 
@@ -1004,25 +961,25 @@ An injurious illusion attacks only during the creator's Phases and only after th
 **Duration:** Instant  
 **Target:** Target's MCV  
 **Range:** Line Of Sight  
-**Cost:** 5 Character Points for every 1d6 of Mind Control
+**Point Cost:** 5 Character Points per 1d6
 
 Mind Control compels a target to obey a communicated order. Make an MCV Attack Roll, state the order, and make the Mental Power Effect Roll. Unless the Power is Telepathic (+¼), the target must understand the order through speech, gesture, writing, or another ordinary channel. If the result after Mental Defense reaches the required level, the target follows the order until a successful Breakout Roll.
 
-| Effect after Mental Defense | Control achieved |
-| --- | --- |
-| Greater than Mind | Actions the target is already inclined to perform; believable statements consistent with prior knowledge |
-| Mind +10 | Actions the target would not mind; statements not contradicted by direct observation |
-| Mind +20 | Actions the target is normally against; statements not opposed by strongly held beliefs |
-| Mind +30 | Actions the target is violently opposed to; statements contradicting strongly held beliefs or direct observation |
+| Effect After Mental Defense | Control Achieved                                                                                                 |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Greater than Mind           | Actions the target is already inclined to perform; believable statements consistent with prior knowledge         |
+| Mind +10                    | Actions the target would not mind; statements not contradicted by direct observation                             |
+| Mind +20                    | Actions the target is normally against; statements not opposed by strongly held beliefs                          |
+| Mind +30                    | Actions the target is violently opposed to; statements contradicting strongly held beliefs or direct observation |
 
-| Modifier to required effect | Circumstance |
-| ---: | --- |
-| -5 | Exceptionally convincing order |
-| +5 | Poorly worded or contradictory order |
-| -10 | Order agrees with a Psychological Limitation |
-| +10 | Order contradicts a Psychological Limitation |
-| +10 | Target does not remember the controlled actions |
-| +20 | Target remembers the actions as their own choice |
+| Modifier To Required Effect | Circumstance                                     |
+| --------------------------: | ------------------------------------------------ |
+|                          -5 | Exceptionally convincing order                   |
+|                          +5 | Poorly worded or contradictory order             |
+|                         -10 | Order agrees with a Psychological Limitation     |
+|                         +10 | Order contradicts a Psychological Limitation     |
+|                         +10 | Target does not remember the controlled actions  |
+|                         +20 | Target remembers the actions as their own choice |
 
 If circumstances raise the required level after control begins, the target immediately receives another Breakout Roll at +2 for each table level of increase. Forcing conduct directly opposed to a Psychological Limitation likewise grants an immediate roll, normally at +1 to +3. Mind Control cannot make the target perform an action they are physically incapable of performing.
 
@@ -1034,30 +991,30 @@ If circumstances raise the required level after control begins, the target immed
 **Duration:** Persistent  
 **Target:** Target's MCV  
 **Range:** Line Of Sight  
-**Cost:** 5 Character Points for one specified mind; adders below
+**Point Cost:** 5 Character Points for one specified mind; Adders below
 
 Mind Link establishes two-way mental communication with a completely willing target. Establishing it requires Line Of Sight and an MCV Attack Roll against MCV 0; it is an Attack Action. Once established, the Link is Persistent, ignores ordinary language barriers, and no longer requires Line Of Sight. Either participant may end it. A participant who becomes unconscious may remain in the Link, though they cannot communicate until able to perceive and think.
 
-| Eligible minds | Cost |
-| --- | ---: |
-| One specified mind | 5 |
-| Any willing member of one specified group | 10 |
-| Any willing mind | 15 |
+| Eligible Minds                            | Point Cost |
+| ----------------------------------------- | ---------: |
+| One specified mind                        |          5 |
+| Any willing member of one specified group |         10 |
+| Any willing mind                          |         15 |
 
-| Simultaneous linked minds | Additional cost |
-| ---: | ---: |
-| 1 | +0 |
-| 2 | +5 |
-| 4 | +10 |
-| 8 | +15 |
+| Simultaneous Linked Minds | Additional Point Cost |
+| ------------------------: | --------------------: |
+|                         1 |                    +0 |
+|                         2 |                    +5 |
+|                         4 |                   +10 |
+|                         8 |                   +15 |
 
 Continue doubling the number of minds for each additional 5 Character Points.
 
-| Reach after establishment | Additional cost |
-| --- | ---: |
-| Anywhere on one planet | +0 |
-| Any distance in the same dimension | +5 |
-| Any distance, including other dimensions | +10 |
+| Reach After Establishment                | Additional Point Cost |
+| ---------------------------------------- | --------------------: |
+| Anywhere on one planet                   |                    +0 |
+| Any distance in the same dimension       |                    +5 |
+| Any distance, including other dimensions |                   +10 |
 
 Participants receive communicated mental impressions, not direct access to one another's Senses. A linked Mental Power may be used against another participant without a separate to-hit roll, but still requires an Attack Action and resolves its effect normally. A private message within a group Link requires a Half Phase Action and a Mind Roll. **No Line Of Sight Needed** costs +10; a permanent **Psychic Bond** with one person costs +5.
 
@@ -1069,63 +1026,61 @@ Participants receive communicated mental impressions, not direct access to one a
 **Duration:** Constant  
 **Target:** Target's MCV  
 **Range:** Special  
-**Cost:** 5 Character Points for every 1d6 of Mind Scan
+**Point Cost:** 5 Character Points per 1d6
 
 Mind Scan searches a large area for one mind of a declared class, such as Human, Animal, Machine, or Alien. Describe the target or identify the area, then make an MCV Attack Roll against the target's MCV, modified by the population searched and familiarity. Mind Scan has planetary range by default and does not use the ordinary Range Modifier.
 
-| Minds in searched area | MCV modifier |
-| ---: | ---: |
-| 1 | 0 |
-| 10 | -2 |
-| 100 | -4 |
-| 1,000 | -6 |
-| 10,000 | -8 |
-| 100,000 | -10 |
-| 1,000,000 | -12 |
-| 10,000,000 | -14 |
-| 100,000,000 | -16 |
-| 1,000,000,000 | -18 |
-| 10,000,000,000 | -20 |
+| Minds In Searched Area | MCV Modifier |
+| ---------------------: | -----------: |
+|                      1 |            0 |
+|                     10 |           -2 |
+|                    100 |           -4 |
+|                  1,000 |           -6 |
+|                 10,000 |           -8 |
+|                100,000 |          -10 |
+|              1,000,000 |          -12 |
+|             10,000,000 |          -14 |
+|            100,000,000 |          -16 |
+|          1,000,000,000 |          -18 |
+|         10,000,000,000 |          -20 |
 
-| Other circumstance | MCV modifier |
-| --- | ---: |
-| Familiar mind | +1 to +5 |
-| Unfamiliar or alien mind | -1 to -5 |
-| Strange, unique, or exceptionally powerful mind | +1 or more |
+| Other Circumstance                              | MCV Modifier |
+| ----------------------------------------------- | -----------: |
+| Familiar mind                                   |     +1 to +5 |
+| Unfamiliar or alien mind                        |     -1 to -5 |
+| Strange, unique, or exceptionally powerful mind |   +1 or more |
 
 On a successful Attack Roll, make a Mental Power Effect Roll. Failure to reach the declared effect establishes no lock-on, though the target normally detects the scan. Success creates a two-way mental circuit until the target succeeds with a Breakout Roll.
 
-| Effect after Mental Defense | Lock-on effect |
-| --- | --- |
-| Greater than Mind | Direction to target; may establish Mind Link or surface Telepathy |
-| Mind +10 | General distance; may use Mental Powers against target in a later Attack Action |
-| Mind +20 | Exact location; may use any attack that can physically reach that location |
+| Effect After Mental Defense | Lock-On Effect                                                                  |
+| --------------------------- | ------------------------------------------------------------------------------- |
+| Greater than Mind           | Direction to target; may establish Mind Link or surface Telepathy               |
+| Mind +10                    | General distance; may use Mental Powers against target in a later Attack Action |
+| Mind +20                    | Exact location; may use any attack that can physically reach that location      |
 
 At Mind +10 or better, either party may use eligible Mental Powers against the other through the lock-on. Mind Scan reveals no biography, abilities, or thoughts by itself. At Mind +20, it normally supplies an exact location for Teleportation. Counting all sentient minds in an area requires an MCV Attack Roll against MCV 3 and gives a total accurate to within ten percent. Each +1 to Mind Scan's Attack Roll costs 2 Character Points; an undetectable scan requires +20 effect.
 
 ## Missile Deflection & Reflection
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Standard/Defense  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 5-20 Character Points for Deflection; +20 or +30 Character Points for Reflection
+**Point Cost:** 5-20 Character Points for Deflection; +20 or +30 Character Points for Reflection
 
 Missile Deflection blocks eligible ranged attacks. It is a Half Phase Attack Action, may be used by Aborting, and must be declared before the attacker rolls. Roll 11 + defender's OCV - attacker's OCV. A success negates the attack; failure does not make the attack hit automatically, but ends further Deflection attempts until the character activates the Power again.
 
-| Deflectable attacks | Cost |
-| --- | ---: |
-| Thrown objects | 5 |
-| Arrows, sling stones, and similar nongunpowder projectiles | 10 |
-| Any physical projectile, including bullets and shrapnel | 15 |
-| Any eligible ranged attack | 20 |
+| Deflectable Attacks                                        | Point Cost |
+| ---------------------------------------------------------- | ---------: |
+| Thrown objects                                             |          5 |
+| Arrows, sling stones, and similar nongunpowder projectiles |         10 |
+| Any physical projectile, including bullets and shrapnel    |         15 |
+| Any eligible ranged attack                                 |         20 |
 
-| Reflection | Additional cost |
-| --- | ---: |
-| Reflect back at the attacker | +20 |
-| Reflect toward any target | +30 |
+| Reflection                   | Additional Point Cost |
+| ---------------------------- | --------------------: |
+| Reflect back at the attacker |                   +20 |
+| Reflect toward any target    |                   +30 |
 
 After the first successful Deflection, the character may attempt further Deflections until their next regular Phase: the second roll is at -2, the third at -4, and so on. For an Autofire attack, success Deflects one hit plus one additional hit for every two points by which the roll succeeds. Separate Rapid Fire attacks require separate rolls and accumulate the normal penalty.
 
@@ -1139,63 +1094,57 @@ Reflection requires a second ordinary Attack Roll using the reflector's OCV, wit
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 1 Character Point for every 5 Points in most expensive form; 2x the number of forms for +5 points
+**Point Cost:** 1 Character Point for every 5 Points in most expensive form; double the number of forms for +5 Character Points
 
 Multiform lets the character change among separately built forms. Each form is a complete Phasmonic character whose total points cannot exceed the amount purchased; abilities are not shared unless each form buys them. The base purchase provides one alternate form, and every additional 5 Character Points doubles the number of available forms.
 
 Changing form is a Half Phase Action. A character may change directly between any two purchased forms. The form being left ceases to provide its abilities; Persistent abilities of the new form become active when the change completes. **Instant Change** (+5 Character Points) makes changing a Zero Phase Action.
 
-Stamina loss, used Charges, continuing conditions, and similar depletion carry between forms. When maxima differ, preserve the percentage lost and apply that percentage to the new maximum, using standard Phasmonic rounding. Changing form cannot heal damage, clear Stunning, escape an ongoing Transform, or replenish resources. The character retains memories across forms unless a Complication says otherwise. Multiform changes capabilities; use Shape Shift for appearance alone and Transform to force a change on someone else.
+Stamina loss, used Charges, continuing conditions, and similar depletion carry between forms. When maxima differ, preserve the percentage lost and apply that percentage to the new maximum, using standard Phasmonic rounding. Changing form cannot heal damage, clear Stunning, escape an ongoing Transform, or replenish resources. The character retains memories across forms unless a Disadvantage says otherwise. Multiform changes capabilities; use Shape Shift for appearance alone and Transform to force a change on someone else.
 
 ## Power Defense
-
-> [!conversion] Source-System Status: **Retained**
 
 **Type:** Special/Defense  
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 1 Character Point for every 1 point of Power Defense
+**Point Cost:** 1 Character Point for every 1 point of Power Defense
 
 Power Defense protects against Adjustment Powers, Transform, and other effects that directly attack Characteristics or Powers. Subtract Power Defense from the attack's rolled effect before converting or accumulating the remainder. It does not protect against Stamina damage, Flash, Mental Powers, or Dispel unless a rule for that effect expressly says otherwise. A character may voluntarily apply Power Defense against a beneficial Adjustment Power such as Aid.
 
 ## Running
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 2 Character Points for every +1" of Running
+**Point Cost:** 2 Character Points for every +1" of Running
 
 Running increases controlled ground movement. A Half Move covers half the character's current Running; a Full Move covers all of it, and Noncombat Movement normally doubles that distance. Running requires a surface the character can push against and follows the normal acceleration and deceleration rules. It has no Turn Mode under ordinary conditions, though treacherous terrain may restrict turning, reduce movement, or require an appropriate Skill Roll.
 
 ## Shape Shift
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Standard/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 10 Character Points for one Targeting Sense Group or 5 Character Points for one Nontargeting Sense Group and one shape
+**Point Cost:** 10 Character Points for one Targeting Sense Group or 5 Character Points for one Nontargeting Sense Group and one shape
 
 Shape Shift changes how the character is perceived by purchased Sense Groups without changing Characteristics, Powers, Skills, or other abilities. Changing shape is a Half Phase Action. The change covers clothing, Foci, and small regularly carried items unless it has **Affects Body Only** (-½).
 
-| Purchase | Cost |
-| --- | ---: |
-| One Targeting Sense Group | 10 |
-| One Nontargeting Sense Group | 5 |
-| Additional Targeting Sense Group | +5 |
-| Additional Nontargeting Sense Group | +3 |
-| Up to four predefined shapes | +5 |
-| One limited group of shapes | +10 |
-| Any shape | +20 |
-| Imitation of specific people | +10 |
-| Cellular change, including fingerprints, retina, and DNA | +10 |
-| Instant Change as a Zero Phase Action | +5 |
-| Makeover: freely changes appearance within the campaign's normal range | +5 |
+| Purchase                                                               | Point Cost |
+| ---------------------------------------------------------------------- | ---------: |
+| One Targeting Sense Group                                              |         10 |
+| One Nontargeting Sense Group                                           |          5 |
+| Additional Targeting Sense Group                                       |         +5 |
+| Additional Nontargeting Sense Group                                    |         +3 |
+| Up to four predefined shapes                                           |         +5 |
+| One limited group of shapes                                            |        +10 |
+| Any shape                                                              |        +20 |
+| Imitation of specific people                                           |        +10 |
+| Cellular change, including fingerprints, retina, and DNA               |        +10 |
+| Instant Change as a Zero Phase Action                                  |         +5 |
+| Makeover: freely changes appearance within the campaign's normal range |         +5 |
 
 Sight changes appearance and coloration. Touch changes texture, physical outline, and mass distribution, but changes size or mass by no more than about ten percent. Hearing changes voice and acoustic signature. Smell/Taste changes scent and flavor. Radio changes electronic or energy signatures. Mental changes how the mind appears to Mental Senses, not its memories, Psychological Limitations, or class of mind.
 
@@ -1203,25 +1152,23 @@ Without Imitation, Shape Shift may copy broad features but requires Disguise or 
 
 ## Shrinking
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Size/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 10 Character Points per level
+**Point Cost:** 10 Character Points per level
 
 Each level halves the character's height, reduces mass to one-eighth its previous value, provides +2 DCV, imposes -2 on PER Rolls made to perceive the character, and adds 3" to Knockback suffered. The PER penalty applies when the character hides, uses Stealth or Concealment, or otherwise attempts to avoid perception; Shrinking is not limited Invisibility.
 
-| Points | Height | Mass | PER Rolls Against | DCV | Knockback |
-| ---: | ---: | ---: | ---: | ---: | ---: |
-| 0 | 2 m | 100 kg | +0 | +0 | +0" |
-| 10 | 1.9-1 m | 99-12.5 kg | -2 | +2 | +3" |
-| 20 | 0.9-0.5 m | 12.4-1.6 kg | -4 | +4 | +6" |
-| 30 | 0.4-0.25 m | 1.5-0.2 kg | -6 | +6 | +9" |
-| 40 | 0.24-0.125 m | 0.19-0.025 kg | -8 | +8 | +12" |
-| 50 | 0.124-0.064 m | 0.024-0.0032 kg | -10 | +10 | +15" |
-| 60 | 0.063-0.032 m | 0.0031-0.0004 kg | -12 | +12 | +18" |
+| Points |        Height |             Mass | PER Rolls Against | DCV | Knockback |
+| -----: | ------------: | ---------------: | ----------------: | --: | --------: |
+|      0 |           2 m |           100 kg |                +0 |  +0 |       +0" |
+|     10 |       1.9-1 m |       99-12.5 kg |                -2 |  +2 |       +3" |
+|     20 |     0.9-0.5 m |      12.4-1.6 kg |                -4 |  +4 |       +6" |
+|     30 |    0.4-0.25 m |       1.5-0.2 kg |                -6 |  +6 |       +9" |
+|     40 |  0.24-0.125 m |    0.19-0.025 kg |                -8 |  +8 |      +12" |
+|     50 | 0.124-0.064 m |  0.024-0.0032 kg |               -10 | +10 |      +15" |
+|     60 | 0.063-0.032 m | 0.0031-0.0004 kg |               -12 | +12 |      +18" |
 
 Shrinking does not change Strength, movement, reach, or other abilities. The character occupies the reduced space shown by height and mass, may fit through appropriately small openings, and may have difficulty manipulating normal-sized objects. The PER penalty applies only to locating or noticing the character and does not hinder attacks after the character has been perceived. A character who grows from a Shrunk size to normal size may use growth momentum as a Strike, adding +1d6 Normal Damage for each +1 DCV provided by Shrinking. Doing so ends Shrinking and leaves the character at normal size until at least their next Phase.
 
@@ -1229,25 +1176,21 @@ If a Grabbed character Shrinks to half their unshrunk height or less, they may s
 
 ## Skills
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Special  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** The Skill's normal Character Point cost
+**Point Cost:** The Skill's normal Character Point cost
 
-Purchases a Skill through a Power construction, allowing appropriate Power Modifiers such as Focus, Only In Alternate Identity, or Requires A Skill Roll. A device-based Characteristic Skill normally begins at 9- unless the construction expressly uses the operator's Skill Roll. Skill Levels bought as Powers retain their normal restrictions. See [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Skills|Skills]].
+Purchases a Skill through a Power construction, allowing appropriate Power Modifiers such as Focus, Only In Heroic Identity, or Requires A Skill Roll. A device-based Characteristic Skill normally begins at 9- unless the construction expressly uses the operator's Skill Roll. Skill Levels bought as Powers retain their normal restrictions. See [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Skills|Skills]].
 
 ## Stretching
-
-> [!conversion] Source-System Status: **Retained**
 
 **Type:** Standard/Physical Alteration  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 5 Character Points for every 1" of Stretching
+**Point Cost:** 5 Character Points for every 1" of Stretching
 
 Stretching extends the character's body or an equivalent appendage. The purchased inches are the total extension available at once and may be divided among body parts. The character may touch, manipulate, Grab, pull, or make hand-to-hand attacks anywhere within that reach without a Range Modifier. Stretching can bend around obstacles when the special effect permits, but does not increase movement, let the character pass through small openings, or change the origin of an ordinary ranged attack.
 
@@ -1261,7 +1204,7 @@ The character may Stretch and retract in the same Phase. At 0 OCV and half DCV, 
 **Duration:** Instant  
 **Target:** n/a  
 **Range:** No Range  
-**Cost:** 1 Character Point per 5 Character Points in the Summoned being; double the number of beings for +5 Character Points
+**Point Cost:** 1 Character Point per 5 Character Points in the Summoned being; double the number of beings for +5 Character Points
 
 Summon creates or calls one approved class of being. The summoned being is a complete Phasmonic character built on no more Character Points than purchased. The base purchase summons one being; each additional 5 Character Points doubles the maximum number. Expanded Class, Specific Being, and Amicable or Antagonistic Modifiers are required when the concept is broader, narrower, friendlier, or more hostile than a neutral example of one class.
 
@@ -1292,7 +1235,7 @@ Unless made Amicable, the being initially regards the summoner neutrally. To com
 **Duration:** Constant  
 **Target:** Target's DCV  
 **Range:** 5" × Active Points  
-**Cost:** 5 Character Points for every 1d6 of Suppress
+**Point Cost:** 5 Character Points per 1d6
 
 Choose one Power or Phasmonic Characteristic when Suppress is purchased. Make an Attack Roll, then roll the Suppress dice and add the face values. Subtract the target's Power Defense; the remainder is Character Points of the chosen ability that stop functioning. Convert those points through the ability's normal base cost. Repeated uses are cumulative, but cannot suppress more than 6 Character Points per die from one target.
 
@@ -1302,37 +1245,31 @@ Area Of Effect Suppress may create a suppression field. Place the field against 
 
 ## Swimming
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 1 Character Point for every 1" of Swimming
+**Point Cost:** 1 Character Point for every 1" of Swimming
 
 Swimming increases controlled movement through water or another defined liquid. A Half Move covers half the current Swimming and a Full Move covers all of it; Noncombat Movement normally doubles that distance. Rough water, current, encumbrance, or submerged obstacles may require a Swimming Roll. This Power does not provide breathing, pressure protection, or freedom from other underwater penalties; buy Life Support and Environmental Movement separately.
 
 ## Swinging
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 1 Character Point for every 1" of Swinging
+**Point Cost:** 1 Character Point for every 1" of Swinging
 
 Swinging moves the character along an arc from a secure attachment point. The character must have a line, web, rope, branch, or comparable anchor unless the special effect supplies one. Choose and declare the anchor and arc before moving; the path cannot normally change after the swing begins. The character may release at any point and retains the resulting direction and velocity. Swinging cannot Hover or gain height without a higher anchor or other source of momentum. A failed attachment or severed line may cause a fall.
 
 ## Telekinesis
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Standard/Attack  
 **Duration:** Constant  
 **Target:** Target's DCV  
 **Range:** 5" × Active Points  
-**Cost:** 3 Character Points for every 2 points of Telekinetic STR
+**Point Cost:** 3 Character Points for every 2 points of Telekinetic STR
 
 Telekinesis applies Strength at range. Make an Attack Roll, including the Range Modifier, to touch, lift, Strike, Grab, Squeeze, throw, or move a target. Telekinetic Strength uses the ordinary lifting and throwing tables. It can approach an object from any direction and act through a transparent opening, but cannot bypass a target's personal defenses or lift the user or a platform supporting the user.
 
@@ -1348,51 +1285,49 @@ A Telekinetic Grab uses the normal Grab modifiers and is resisted by Strength, b
 **Duration:** Instant  
 **Target:** Target's MCV  
 **Range:** Line Of Sight  
-**Cost:** 5 Character Points for every 1d6 of Telepathy
+**Point Cost:** 5 Character Points per 1d6
 
 Telepathy reads or transmits thoughts. Make an MCV Attack Roll, declare the desired depth, and make the Mental Power Effect Roll. If the result after Mental Defense reaches the declared level, contact continues until the target succeeds with a Breakout Roll. Telepathy does not require a shared language, though a very alien mind may require +10 effect for clear communication.
 
-| Effect after Mental Defense | Contact achieved |
-| --- | --- |
-| Greater than Mind | Read or send surface thoughts and current sensory impressions |
-| Mind +10 | Read deep or deliberately hidden thoughts |
-| Mind +20 | Search memories |
-| Mind +30 | Reach subconscious thoughts and impulses |
+| Effect After Mental Defense | Contact Achieved                                              |
+| --------------------------- | ------------------------------------------------------------- |
+| Greater than Mind           | Read or send surface thoughts and current sensory impressions |
+| Mind +10                    | Read deep or deliberately hidden thoughts                     |
+| Mind +20                    | Search memories                                               |
+| Mind +30                    | Reach subconscious thoughts and impulses                      |
 
 Each Phase after contact is established, the telepath may seek one fact or ask one question appropriate to the achieved depth. Telepathy cannot alter memories, compel conduct, or change Psychological Limitations; use Mind Control or Transform for those effects. The target normally senses the contact. Making Telepathy undetectable requires +20 effect.
 
 ## Teleportation
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Movement  
 **Duration:** Instant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 2 Character Points for every 1" of Teleportation; adders below
+**Point Cost:** 2 Character Points for every 1" of Teleportation; Adders below
 
 Teleportation moves the character instantly without crossing the intervening space. A Half Move covers up to half the purchased inches; a Full Move covers all of them. The character may escape a Grab or Entangle but cannot perform a Move By or Move Through with Teleportation. The Power carries the character, clothing, personal effects, and Foci; additional mass requires the Adder below. Teleporting an unwilling target requires Usable As Attack.
 
 The destination must be within range and perceived with a Targeting Sense. If perception is uncertain, make a PER Roll. On failure, make an Attack Roll against DCV 3 at -1 per point by which the PER Roll failed. A completely unperceived destination imposes -5 instead. Failure places the character 1 inch off target in a random direction per point by which the Attack Roll failed.
 
-| Teleportation option | Cost |
-| --- | ---: |
+| Teleportation Option              |      Point Cost |
+| --------------------------------- | --------------: |
 | Double carried mass beyond 100 kg | +5 per doubling |
-| Fixed Location | +1 each |
-| Floating Fixed Location | +5 each |
-| No Relative Velocity | +10 |
-| Position Shift | +5 |
-| Safe Blind Teleport | +¼ Advantage |
+| Fixed Location                    |         +1 each |
+| Floating Fixed Location           |         +5 each |
+| No Relative Velocity              |             +10 |
+| Position Shift                    |              +5 |
+| Safe Blind Teleport               |    +¼ Advantage |
 
 A Fixed Location may be reached safely without perceiving it, provided it lies within range. A Floating Fixed Location may be reassigned after studying the new location for a full Turn. By default, Teleportation preserves facing, posture, and velocity. Position Shift allows a change of facing or posture; No Relative Velocity allows the character to reduce or redirect existing velocity within its original magnitude.
 
 If the destination is solid, the character appears in the nearest open space large enough to hold them and suffers damage with no Defense. Roll 2d6 on the table; if the nearest safe space is farther than the character's Combat Teleportation, add +2, or +4 if farther than twice that distance.
 
-| 2d6 roll | Misteleport damage |
-| ---: | --- |
-| 2-7 | Roll 3d6; the total is dice of Normal Damage |
-| 8-11 | Roll 2d6; the total is dice of Normal Damage |
-| 12+ | Roll 1d6; the total is dice of Killing Damage |
+| 2d6 Roll | Misteleport Damage                            |
+| -------: | --------------------------------------------- |
+|      2-7 | Roll 3d6; the total is dice of Normal Damage  |
+|     8-11 | Roll 2d6; the total is dice of Normal Damage  |
+|      12+ | Roll 1d6; the total is dice of Killing Damage |
 
 Safe Blind Teleport avoids this damage and places the character in the nearest open space instead. A barrier with **Cannot Be Escaped With Teleportation** (+¼) blocks passage; Armor Piercing on Teleportation counters one level of that Advantage.
 
@@ -1404,7 +1339,7 @@ Safe Blind Teleport avoids this damage and places the character in the nearest o
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** No Range  
-**Cost:** 15 Character Points for every 1d6 of Transfer
+**Point Cost:** 15 Character Points per 1d6
 
 Choose the affected enemy ability and the receiving personal ability when Transfer is purchased. Make an Attack Roll, roll the Transfer dice, add the face values, and subtract the target's Power Defense. The remainder is Character Points removed from the first ability and added to the second, converting each through its normal base cost. The two abilities need not be the same, but changing either choice requires Variable Effect.
 
@@ -1418,15 +1353,15 @@ Transfer can remove and grant no more than 6 Character Points per die at one tim
 **Duration:** Instant  
 **Target:** Target's DCV  
 **Range:** 5" × Active Points  
-**Cost:** 5/10/15 Character Points per 1d6 for Cosmetic/Minor/Major Transform
+**Point Cost:** 5/10/15 Character Points per 1d6 for Cosmetic/Minor/Major Transform
 
 Changes a target into another form or condition. Define the result and reversal method when Transform is purchased. Roll the Transform dice and add the face values, then subtract the target's Power Defense. Record the remaining points as accumulated Transform effect. Power Defense applies separately to each use before its effect is added to any previous accumulation.
 
-| Transform class | Cost per 1d6 | Permitted scope |
-| --- | ---: | --- |
-| Cosmetic | 5 | Appearance, taste, color, finish, or another change with no functional effect |
-| Minor | 10 | Limited functional change or penalties no greater than -2; modest alteration of an object |
-| Major | 15 | Fundamental change of form, function, abilities, or condition |
+| Transform Class | Point Cost Per 1d6 | Permitted Scope                                                                           |
+| --------------- | -----------------: | ----------------------------------------------------------------------------------------- |
+| Cosmetic        |                  5 | Appearance, taste, color, finish, or another change with no functional effect             |
+| Minor           |                 10 | Limited functional change or penalties no greater than -2; modest alteration of an object |
+| Major           |                 15 | Fundamental change of form, function, abilities, or condition                             |
 
 A physical Transform takes effect when the accumulated total equals twice the target's normal, unadjusted Toughness. A Mental Transform uses twice the target's normal Mind; a Spirit Transform uses twice the target's normal Presence. An object uses twice its normal Durability. Transform effect from different Powers does not combine.
 
@@ -1434,21 +1369,19 @@ An incomplete Transform may cause perceptible cosmetic changes but has no mechan
 
 Transform cannot be used on the character who possesses it, cannot kill or directly injure a target, and cannot give life to an inanimate object. One purchase affects only physical form, mind, or spirit. A physical Transform can change substance or bodily function but does not automatically change personality or memories. A Mental Transform can change memories, knowledge, or Psychological Limitations and uses an MCV Attack Roll. A Spirit Transform changes spiritual nature or personality as defined by the campaign. Affecting more than one trait requires separate Linked Transforms.
 
-A Transform may grant or remove only the abilities defined when it is purchased, and the GM must approve the resulting form. For every 5 Character Points of granted abilities not balanced by corresponding Complications, add 1 to the target's Toughness, Mind, Presence, or Durability solely when calculating the completion threshold. A Transform cannot create permanent wealth, equipment, or campaign resources without GM approval.
+A Transform may grant or remove only the abilities defined when it is purchased, and the GM must approve the resulting form. For every 5 Character Points of granted abilities not balanced by corresponding Disadvantages, add 1 to the target's Toughness, Mind, Presence, or Durability solely when calculating the completion threshold. A Transform cannot create permanent wealth, equipment, or campaign resources without GM approval.
 
 The reversal may be normal recovery, a specified treatment or event, or another clear condition. A completed Transform that heals normally ends after the target removes effect equal to the threshold that completed it; excess effect need not be healed. **All Or Nothing** (-½) prevents accumulation between uses. **Partial Transform** (+½) allows a Major Transform to impose Cosmetic effects at one-third of the threshold and Minor effects at two-thirds, or a Minor Transform to impose Cosmetic effects at half.
 
 ## Tunneling
 
-> [!conversion] Source-System Status: **Retained**
-
 **Type:** Movement  
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Cost:** 5 Character Points for every 1" of Tunneling through DEF 1 materials; +1 DEF per +3 Character Points
+**Point Cost:** 5 Character Points for every 1" of Tunneling through DEF 1 materials; +1 DEF per +3 Character Points
 
-Tunneling moves through solid material whose unified Defense does not exceed the purchased limit, creating a passage roughly the character's size. It has no Turn Mode. A Half Move covers half the purchased distance and a Full Move covers all of it. Tunneling cannot affect a living target, air, liquids, Force Walls, or an Entangle currently restraining the character.
+Tunneling moves through solid material whose Defense does not exceed the purchased limit, creating a passage roughly the character's size. It has no Turn Mode. A Half Move covers half the purchased distance and a Full Move covers all of it. Tunneling cannot affect a living target, air, liquids, Force Walls, or an Entangle currently restraining the character.
 
 The tunnel remains open until collapsed, filled, or altered. **Fill In** costs +10 Character Points and lets the character close it immediately behind them; others may follow only if they remain in the same space and the tunneler permits it. Tunneling supplies a temporary air pocket but no perception through the material, so safe navigation normally requires an appropriate Sense. Hardened material counts as 25% more Defense per level of Hardened for this purpose. Find Weakness cannot reduce a material's Defense against Tunneling.
 
@@ -1467,83 +1400,81 @@ A Modifier may apply to only part of a Power if the affected portion and cost ar
 
 ## Power Advantage Summary
 
-| Advantage | Value |
-| --- | ---: |
-| Affects Desolidified | +¼ for one defined special effect; +½ for all Desolidification |
-| Area Of Effect | +½ One Hex; +1 Radius, Cone, Line, or Any Area; options vary |
-| Armor Piercing | +½ |
-| Attack Versus Limited Defense | +¾ or +1½ |
-| Autofire | +¼ for 2-3 shots; +½ for 5; +½ per doubling thereafter |
-| Based On Mental Combat Value | +1, with options |
-| Charges | Varies; see Charges |
-| Cumulative | +½; +¼ per doubling of maximum accumulation |
-| Damage Shield | +½; additional +¼ to trigger on the user's other hand-to-hand hits |
-| Delayed Effect | +¼ |
-| Difficult To Dispel | +¼ per doubling |
-| Does Knockback | +¼ |
-| Double Knockback | +¾ |
-| Continuous | +1 |
-| Persistent | +½ |
-| Inherent | +¼ |
-| Explosion | +½; +¼ per slower step of falloff |
-| Hardened | +¼ |
-| Indirect | +¼ to +¾ |
-| Invisible Power Effects | +¼ to +1 or more |
-| MegaScale | +¼ or more |
-| No Normal Defense | +½ or +1 |
-| Penetrating | +½ |
-| Personal Immunity | +¼ |
-| Increased Maximum Range | +¼ per x5 range |
-| Line Of Sight | +½ |
-| No Range Modifier | +½ |
-| Ranged | +½ |
-| Sticky | +½; +¼ if freeing one target frees all |
-| Time Delay | +¼ |
-| Transdimensional | +½ to +1 |
-| Trigger | +¼ or +½, with options |
-| Uncontrolled | +½ |
-| Usable On Others | +¼, +½, or +1, with options |
-| Variable Advantage | Twice the maximum Advantage value; -¼ for a limited group |
-| Variable Special Effects | +¼ limited group; +½ any special effect |
+| Advantage                     |                                                              Value |
+| ----------------------------- | -----------------------------------------------------------------: |
+| Affects Desolidified          |     +¼ for one defined special effect; +½ for all Desolidification |
+| Area Of Effect                |       +½ One Hex; +1 Radius, Cone, Line, or Any Area; options vary |
+| Armor Piercing                |                                                                 +½ |
+| Attack Versus Limited Defense |                                                          +¾ or +1½ |
+| Autofire                      |             +¼ for 2-3 shots; +½ for 5; +½ per doubling thereafter |
+| Based On Mental Combat Value  |                                                   +1, with options |
+| Charges                       |                                                Varies; see Charges |
+| Cumulative                    |                        +½; +¼ per doubling of maximum accumulation |
+| Damage Shield                 | +½; additional +¼ to trigger on the user's other hand-to-hand hits |
+| Delayed Effect                |                                                                 +¼ |
+| Difficult To Dispel           |                                                    +¼ per doubling |
+| Does Knockback                |                                                                 +¼ |
+| Double Knockback              |                                                                 +¾ |
+| Continuous                    |                                                                 +1 |
+| Persistent                    |                                                                 +½ |
+| Inherent                      |                                                                 +¼ |
+| Explosion                     |                                  +½; +¼ per slower step of falloff |
+| Hardened                      |                                                                 +¼ |
+| Indirect                      |                                                           +¼ to +¾ |
+| Invisible Power Effects       |                                                   +¼ to +1 or more |
+| MegaScale                     |                                                         +¼ or more |
+| No Normal Defense             |                                                           +½ or +1 |
+| Penetrating                   |                                                                 +½ |
+| Personal Immunity             |                                                                 +¼ |
+| Increased Maximum Range       |                                                    +¼ per x5 range |
+| Line Of Sight                 |                                                                 +½ |
+| No Range Modifier             |                                                                 +½ |
+| Ranged                        |                                                                 +½ |
+| Sticky                        |                             +½; +¼ if freeing one target frees all |
+| Time Delay                    |                                                                 +¼ |
+| Transdimensional              |                                                           +½ to +1 |
+| Trigger                       |                                             +¼ or +½, with options |
+| Uncontrolled                  |                                                                 +½ |
+| Usable On Others              |                                        +¼, +½, or +1, with options |
+| Variable Advantage            |          Twice the maximum Advantage value; -¼ for a limited group |
+| Variable Special Effects      |                            +¼ limited group; +½ any special effect |
 
 ## Power Limitation Summary
 
-| Limitation | Value |
-| --- | ---: |
-| Activation Roll | -¼ to -2½ |
-| Always On | -½ |
-| Charges | Varies |
-| Concentration | -¼ or more |
-| Extra Time | -¼ to -7½ or more |
-| Focus | -¼ to -1 before additional options |
-| Gestures | -¼ or more |
-| Gradual Effect | -¼ to -2¼ or more |
-| Incantations | -¼ or more |
-| Independent | -2 |
-| Instant | -½ |
-| Limited Power | Varies |
-| Linked | -¼ or -½ |
-| Lockout | -½ |
-| No Conscious Control | -1 or -2 |
-| Nonpersistent | -¼ |
-| Only In Heroic Identity | -¼ |
-| Physical Manifestation | -¼ |
-| Limited Range | -¼ |
-| No Range | -½ |
-| Range Based On Strength | -¼ |
-| Reduced By Range | -¼ |
-| Subject To Range Modifier | -¼ |
-| Reduced Penetration | -¼ |
-| Requires A Skill Roll | -½ or more |
-| Requires Multiple Users | -¼ or more |
-| Restrainable | -¼ or -½ |
-| Side Effects | -¼ to -1 or more |
-| Variable Limitations | Twice the maximum Limitation value |
-| Visible | -¼ |
+| Limitation                |                              Value |
+| ------------------------- | ---------------------------------: |
+| Activation Roll           |                          -¼ to -2½ |
+| Always On                 |                                 -½ |
+| Charges                   |                             Varies |
+| Concentration             |                         -¼ or more |
+| Extra Time                |                  -¼ to -7½ or more |
+| Focus                     | -¼ to -1 before additional options |
+| Gestures                  |                         -¼ or more |
+| Gradual Effect            |                  -¼ to -2¼ or more |
+| Incantations              |                         -¼ or more |
+| Independent               |                                 -2 |
+| Instant                   |                                 -½ |
+| Limited Power             |                             Varies |
+| Linked                    |                           -¼ or -½ |
+| Lockout                   |                                 -½ |
+| No Conscious Control      |                           -1 or -2 |
+| Nonpersistent             |                                 -¼ |
+| Only In Heroic Identity   |                                 -¼ |
+| Physical Manifestation    |                                 -¼ |
+| Limited Range             |                                 -¼ |
+| No Range                  |                                 -½ |
+| Range Based On Strength   |                                 -¼ |
+| Reduced By Range          |                                 -¼ |
+| Subject To Range Modifier |                                 -¼ |
+| Reduced Penetration       |                                 -¼ |
+| Requires A Skill Roll     |                         -½ or more |
+| Requires Multiple Users   |                         -¼ or more |
+| Restrainable              |                           -¼ or -½ |
+| Side Effects              |                   -¼ to -1 or more |
+| Variable Limitations      | Twice the maximum Limitation value |
+| Visible                   |                                 -¼ |
 
 ## Affects Desolidified
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** +¼ for one defined special effect of Desolidification; +½ for all Desolidification
 
@@ -1551,25 +1482,21 @@ The Power affects Desolidified characters as well as ordinary targets. The limit
 
 ## Area Of Effect
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** +½ for One Hex; +1 for Radius, Cone, Line, or Any Area
 
 Choose the area's shape and maximum size when the Power is purchased. Area attacks target a hex and use the Chapter Two rules for placement, misses, and attacks against occupants. A target is affected only once by one use, regardless of how many affected hexes it occupies.
 
-| Form | Area |
-| --- | --- |
-| One Hex | One two-meter hex |
-| Radius | A circle with radius equal to Active Points/10 inches |
-| Cone | A 60-degree cone Active Points/5 inches long |
-| Line | A line 1 inch wide and Active Points/5 inches long |
+| Form     | Area                                                                 |
+| -------- | -------------------------------------------------------------------- |
+| One Hex  | One two-meter hex                                                    |
+| Radius   | A circle with radius equal to Active Points/10 inches                |
+| Cone     | A 60-degree cone Active Points/5 inches long                         |
+| Line     | A line 1 inch wide and Active Points/5 inches long                   |
 | Any Area | Any connected shape containing no more hexes than a same-cost Radius |
 
 **Nonselective** reduces the Advantage by ¼ and requires a separate Attack Roll against each target. **Selective** adds +¼ and lets the user choose affected targets after placement, with an Attack Roll against each chosen target. **Conforming** adds +½ and lets the area follow surfaces and openings. **Mobile** adds +1 and lets the area move up to 6 inches per Phase under the user's control. A two-dimensional area reduces the Advantage by ¼ when that meaningfully limits it.
 
 ## Armor Piercing
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** +½ Advantage
 
@@ -1589,8 +1516,6 @@ Hardened applies only to the defense for which it was purchased. Against Armor P
 
 ## Autofire
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** +¼ for 2-3 shots; +½ for 5 shots; each additional +½ doubles the maximum
 
 Autofire uses the Chapter Two rules for repeated attacks and sprayfire. The user declares the number of shots before rolling and cannot exceed the purchased maximum or available Charges. Apply defenses separately to each hit. Autofire costs an additional +1 when applied to an attack that uses an unusual defense, does not require an ordinary Attack Roll, or would otherwise gain disproportionate benefit from repeated effect.
@@ -1608,8 +1533,6 @@ The Power uses the attacker's MCV against the target's MCV, requires Line Of Sig
 
 ## Cumulative
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** +½; each additional +¼ doubles the maximum accumulated effect
 
 Repeated successful uses may add their effect totals against the same target. The base maximum equals the highest effect one ordinary maximum roll could produce. Accumulated points fade, break out, or end according to the underlying Power. Cumulative does not let separate damaging attacks combine for Stunning or bypass a Power's normal maximum.
@@ -1623,8 +1546,6 @@ Repeated successful uses may add their effect totals against the same target. Th
 The character prepares a Power in advance and later activates it as a Zero Phase Action. Preparing it takes the Power's normal activation time and requires all normal rolls and conditions. A character may have one Delayed Effect prepared at a time; each additional +¼ doubles that number. The prepared effect counts against any applicable Framework allocation until activated or abandoned. Delayed Effect does not delay the effect after activation; use Time Delay for that.
 
 ## Difficult To Dispel
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** +¼ per doubling
 
@@ -1712,12 +1633,7 @@ Continuous changes an eligible Instant Power into a Constant Power. Resolve its 
 
 A Persistent Constant Power remains active while the character is Stunned or unconscious. Persistent does not make the Power Inherent, prevent Dispel, or remove requirements such as a Focus, Continuing Charge, or defined environmental condition.
 
-> [!conversion]- Source-System Note
-> Persistent has no END prerequisite.
-
 ## Inherent
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** +¼ Advantage
 
@@ -1733,47 +1649,41 @@ Explosion is an Area Of Effect centered on a target hex. It inflicts full effect
 
 ## Indirect
 
-> [!conversion] Source-System Status: **Retained**
-
-| Value | Origin And Direction |
-| ---: | --- |
-| +¼ | Fixed origin; fires only away from the user |
-| +½ | Originates from the user; fires in any direction |
-| +½ | Any origin; fires only away from the user |
-| +¾ | Any origin; fires in any direction |
+| Value | Origin And Direction                             |
+| ----: | ------------------------------------------------ |
+|    +¼ | Fixed origin; fires only away from the user      |
+|    +½ | Originates from the user; fires in any direction |
+|    +½ | Any origin; fires only away from the user        |
+|    +¾ | Any origin; fires in any direction               |
 
 Choose the origin and permitted direction when the Power is purchased. Range is measured from the user unless the construction expressly changes it. Indirect may bypass intervening barriers only when the chosen origin can legally be placed beyond them; it does not supply perception, Line Of Sight, or Transdimensional effect.
 
 ## Invisible Power Effects
 
-> [!conversion] Source-System Status: **Retained**
-
-| Value | Invisibility |
-| ---: | --- |
-| +¼ | One Nontargeting Sense Group, one Sense, or very limited circumstances |
-| +½ | One Targeting Sense Group or the Mental Sense Group |
-| +¼ | Each additional Sense Group |
-| +1 | All Sense Groups |
+| Value | Invisibility                                                           |
+| ----: | ---------------------------------------------------------------------- |
+|    +¼ | One Nontargeting Sense Group, one Sense, or very limited circumstances |
+|    +½ | One Targeting Sense Group or the Mental Sense Group                    |
+|    +¼ | Each additional Sense Group                                            |
+|    +1 | All Sense Groups                                                       |
 
 Halve the value when only the Power's special effects are hidden but its source remains perceptible. Double the total when the effect on the target is also imperceptible. Define which Senses cannot perceive activation, source, path, and effect. This Advantage does not conceal consequences that ordinary observation could reveal.
 
 ## MegaScale
 
-> [!conversion] Source-System Status: **Retained**
-
 MegaScale substitutes a larger distance for each game inch of Range, area, or movement. The user cannot normally interact at personal scale while using it and must possess a suitable means to perceive and navigate across the chosen scale.
 
-| Value | One Inch Represents |
-| ---: | ---: |
-| +¼ | 1 km |
-| +½ | 10 km |
-| +¾ | 100 km |
-| +1 | 1,000 km |
-| +1¼ | 10,000 km |
-| +1½ | 100,000 km |
-| +1¾ | 1 million km |
-| +2 | 10 million km |
-| Each additional +¼ | x10 distance |
+|              Value | One Inch Represents |
+| -----------------: | ------------------: |
+|                 +¼ |                1 km |
+|                 +½ |               10 km |
+|                 +¾ |              100 km |
+|                 +1 |            1,000 km |
+|                +1¼ |           10,000 km |
+|                +1½ |          100,000 km |
+|                +1¾ |        1 million km |
+|                 +2 |       10 million km |
+| Each additional +¼ |        x10 distance |
 
 Apply MegaScale separately to Range, Area Of Effect, or Movement as purchased. **No Personal Scale** is a -¼ reduction to the Advantage and prohibits choosing ordinary scale for that use.
 
@@ -1816,12 +1726,7 @@ The Shield affects a character who successfully hits or Grabs the protected char
 
 Damage Shield provides no Defense. Apply the target's defenses and the Phasmonic Knockback rules normally. A Mental Damage Shield is built from an eligible Mental Attack, uses the protected character's MCV against the contacting target's MCV, and applies Mental Defense.
 
-> [!conversion]- Source-System Note
-> Ignore source-system references to paying END to maintain a Damage Shield.
-
 ## Personal Immunity
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** +¼ Advantage
 
@@ -1831,15 +1736,11 @@ The character is unaffected by their own Power, including an Area Of Effect or r
 
 ### Increased Maximum Range
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** +¼ per x5 maximum Range
 
 Multiply the Power's maximum Range by 5 for each level. The normal Range Modifier still applies.
 
 ### Line Of Sight
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** +½ Advantage
 
@@ -1847,15 +1748,11 @@ The Power can reach any target the user can perceive with an appropriate Targeti
 
 ### No Range Modifier
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** +½ Advantage
 
 The Power suffers no Range Modifier within its maximum Range. Other modifiers for concealment, perception, target size, or circumstances still apply.
 
 ### Ranged
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** +½ Advantage
 
@@ -1863,15 +1760,11 @@ The Power gains a maximum Range of 5 inches times Active Points and uses the nor
 
 ### Limited Range
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** -¼ Limitation
 
 The Power's maximum Range is materially shorter than 5 inches times Active Points. Define the exact maximum when purchased. A trivial reduction is worth no Limitation.
 
 ### Range Based On Strength
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** -¼ Limitation
 
@@ -1879,15 +1772,11 @@ The Power is thrown. Determine maximum Range from the user's Strength and the ob
 
 ### Reduced By Range
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** -¼ Limitation
 
 The Power loses 1 DC, or 5 Active Points of a non-damaging effect, for each full Range Modifier increment from the user. Record any different falloff when the Power is purchased.
 
 ### Subject To Range Modifier
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** -¼ Limitation
 
@@ -1895,15 +1784,11 @@ A Power that would not normally suffer the Range Modifier must apply it to its A
 
 ## Sticky
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** +½ Advantage; +¼ if freeing one affected target frees all
 
 After affecting a target, the Power also affects anyone who touches that target until the Sticky effect ends. A target may remove the effect using the underlying Power's normal escape, defense, or ending condition. Sticky does not multiply damage merely because two affected targets remain in contact.
 
 ## Time Delay
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** +¼ Advantage
 
@@ -1911,24 +1796,20 @@ After a successful use, the Power takes effect at a fixed time or on a fixed sch
 
 ## Transdimensional
 
-> [!conversion] Source-System Status: **Retained**
-
-| Value | Reach |
-| ---: | --- |
-| +½ | One specified other dimension |
-| +¾ | One dimension at a time from a related group |
-| +1 | Any dimension, one at a time |
+| Value | Reach                                        |
+| ----: | -------------------------------------------- |
+|    +½ | One specified other dimension                |
+|    +¾ | One dimension at a time from a related group |
+|    +1 | Any dimension, one at a time                 |
 
 The Power may affect a target in the permitted dimension. The user still needs an appropriate means to perceive or identify the target, and all Range and Attack Roll requirements still apply. Buy Transdimensional separately for a Power that senses, attacks, or travels across dimensions.
 
 ## Trigger
 
-> [!conversion] Source-System Status: **Retained**
-
-| Value | Trigger Condition |
-| ---: | --- |
-| +¼ | One defined condition or closely related set of conditions |
-| +½ | User defines the condition whenever the Power is prepared |
+| Value | Trigger Condition                                          |
+| ----: | ---------------------------------------------------------- |
+|    +¼ | One defined condition or closely related set of conditions |
+|    +½ | User defines the condition whenever the Power is prepared  |
 
 The character activates and prepares the Power in advance, satisfying its normal requirements. It activates later when the objective condition occurs, taking no Action at that time. Define whether resetting requires a Zero, Half, Full, or longer Action; easier or automatic reset may add +¼ or more. A Trigger cannot perceive, judge, or choose beyond its defined condition and available Senses.
 
@@ -1942,27 +1823,21 @@ An Uncontrolled Constant Power continues without the user's attention, Actions, 
 
 ## Usable On Others
 
-> [!conversion] Source-System Status: **Retained**
-
-| Value | Form |
-| ---: | --- |
-| +¼ | Usable By Other |
-| +½ | Usable Simultaneously |
-| +1 | Usable As Attack |
+| Value | Form                  |
+| ----: | --------------------- |
+|    +¼ | Usable By Other       |
+|    +½ | Usable Simultaneously |
+|    +1 | Usable As Attack      |
 
 **Usable By Other** transfers control of the Power to one willing recipient. **Usable Simultaneously** lets the user and one willing recipient use it at the same time. **Usable As Attack** imposes the Power on an unwilling target with an Attack Roll and any defined defense. Each additional +¼ doubles the number of recipients; each additional +¼ doubles the permitted recipient mass when mass matters. Range, Line Of Sight, duration, Framework allocation, Charges, and ending conditions apply to every granted use as specified when purchased.
 
 ## Variable Advantage
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** Twice the maximum value of Advantages that may be selected; reduce by ¼ for a limited group, to a minimum of +½
 
 Choose the available Advantage or combination whenever the Power is activated. The chosen total cannot exceed the purchased allowance. The user must satisfy every requirement of the selected Advantages, and cannot select a modifier the GM has prohibited for the Power.
 
 ## Variable Special Effects
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** +¼ for a limited group; +½ for any special effect
 
@@ -1993,21 +1868,21 @@ Charges limit the number of times a Power can be used before its supply must rec
 
 Phasmonic doubles the number of Charges at every value:
 
-| Number Of Uses | Standard | Boostable | Recoverable |
-| ---: | ---: | ---: | ---: |
-| 2 | -2 | — | -1¼ |
-| 4 | -1½ | -1¼ | -1 |
-| 6 | -1¼ | -1 | -¾ |
-| 8 | -1 | -¾ | -½ |
-| 10-12 | -¾ | -½ | -¼ |
-| 14-16 | -½ | -¼ | -0 |
-| 18-24 | -¼ | -0 | +¼ |
-| 26-32 | -0 | +¼ | +½ |
-| 34-64 | +¼ | +½ | +¾ |
-| 66-128 | +½ | +¾ | +1 |
-| 130-250 | +¾ | +1 | +1¼ |
-| 252-500 | +1 | +1¼ | +1½ |
-| 502-1,000 | +1 maximum | +1½ | +1¾ |
+| Number Of Uses |   Standard | Boostable | Recoverable |
+| -------------: | ---------: | --------: | ----------: |
+|              2 |         -2 |         — |         -1¼ |
+|              4 |        -1½ |       -1¼ |          -1 |
+|              6 |        -1¼ |        -1 |          -¾ |
+|              8 |         -1 |        -¾ |          -½ |
+|          10-12 |         -¾ |        -½ |          -¼ |
+|          14-16 |         -½ |        -¼ |          -0 |
+|          18-24 |         -¼ |        -0 |          +¼ |
+|          26-32 |         -0 |        +¼ |          +½ |
+|          34-64 |         +¼ |        +½ |          +¾ |
+|         66-128 |         +½ |        +¾ |          +1 |
+|        130-250 |         +¾ |        +1 |         +1¼ |
+|        252-500 |         +1 |       +1¼ |         +1½ |
+|      502-1,000 | +1 maximum |       +1½ |         +1¾ |
 
 Standard Charges cannot exceed a +1 Advantage. Boostable and Recoverable Charges may exceed it. A **Boostable Charge** may spend additional Charges to add +1 DC per additional Charge, to a maximum of +4 DC per use; the first boosted use gives the Power a 15- Burnout Roll, reduced by 1 after each later boosted use. A **Recoverable Charge** represents an item such as a thrown knife or arrow that can ordinarily be retrieved after combat; shift two rows down the table.
 
@@ -2019,28 +1894,23 @@ A **Fuel Charge** is a Continuing Charge whose remaining duration can be conserv
 
 For every Time Chart step beyond one day before Charges recover, add -½, to a maximum total Charges value of -1¾. **Restricted Recovery** adds -¼ or more when replenishment requires a dangerous, costly, or rare act. **Never Recovers** adds -2 and cannot combine with Increased Recovery Time. Requiring several Charges per use gives -¼ for 2, -½ for 3-7, -¾ for 8-12, and -1 for 13-17; add another -¼ per comparable increase.
 
-Fuel Charges remain Charges and use this doubled scale.
-
-> [!conversion]- Source-System Note
-> Ignore any source rule that converts Fuel Charges to END or otherwise couples them to END.
+Fuel Charges use the doubled Charges scale; they do not convert to END.
 
 # Power Limitations
 
 ## Activation Roll
 
-> [!conversion] Source-System Status: **Retained**
-
 Roll whenever the Power is activated. Failure wastes the Action but does not activate the Power. A **Burnout** Power works on a failed roll and then becomes unusable until repaired or recovered. A **Jammed** Power fails and remains unusable until the character succeeds with the same roll as a Full Phase Action.
 
-| Roll | Activation | Burnout | Jammed |
-| ---: | ---: | ---: | ---: |
-| 8- | -2 | -1½ | -2½ |
-| 9- | -1½ | -1¼ | -2 |
-| 10- | -1¼ | -1 | -1¾ |
-| 11- | -1 | -¾ | -1½ |
-| 12- or 13- | -¾ | -½ | -1¼ |
-| 14- | -½ | -¼ | -1 |
-| 15- | -¼ | -0 | -¾ |
+|       Roll | Activation | Burnout | Jammed |
+| ---------: | ---------: | ------: | -----: |
+|         8- |         -2 |     -1½ |    -2½ |
+|         9- |        -1½ |     -1¼ |     -2 |
+|        10- |        -1¼ |      -1 |    -1¾ |
+|        11- |         -1 |      -¾ |    -1½ |
+| 12- or 13- |         -¾ |      -½ |    -1¼ |
+|        14- |         -½ |      -¼ |     -1 |
+|        15- |         -¼ |      -0 |     -¾ |
 
 An Activation Roll may apply once when turned on, once per use, once per Phase for a Constant Power, or only under defined circumstances. A less restrictive application reduces the Limitation value by at least ¼.
 
@@ -2054,15 +1924,11 @@ The Power cannot be turned off and must be Persistent. It must cause a genuine r
 
 ## Concentration
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** -¼ for half DCV; -½ for DCV 0; additional -¼ for complete unawareness; double the value when concentration is required throughout a Constant Power
 
 While concentrating, the character cannot take another Action, use another Concentration Power, or move more than 1 inch. A Targeting PER Roll at -3 may notice other events unless complete unawareness was purchased. Damage, Stunning, unconsciousness, an Abort, or another substantial interruption ends concentration.
 
 ## Instant
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** -½ Limitation
 
@@ -2080,19 +1946,19 @@ A Persistent Power with Nonpersistent turns off at the end of the Segment in whi
 
 > [!conversion] Source-System Status: **Revised**
 
-| Value | Required Time |
-| ---: | --- |
-| -¼ | Delayed Phase |
-| -½ | Extra Segment or Full Phase |
-| -¾ | Extra Phase |
-| -1¼ | One Turn |
-| -1½ | One minute |
-| -2 | Five minutes |
-| -2½ | Twenty minutes |
-| -3 | One hour |
-| -3½ | Six hours |
-| -4 | One day |
-| Each later Time Chart step | Additional -½ |
+|                      Value | Required Time               |
+| -------------------------: | --------------------------- |
+|                         -¼ | Delayed Phase               |
+|                         -½ | Extra Segment or Full Phase |
+|                         -¾ | Extra Phase                 |
+|                        -1¼ | One Turn                    |
+|                        -1½ | One minute                  |
+|                         -2 | Five minutes                |
+|                        -2½ | Twenty minutes              |
+|                         -3 | One hour                    |
+|                        -3½ | Six hours                   |
+|                         -4 | One day                     |
+| Each later Time Chart step | Additional -½               |
 
 Choose targets and other use conditions when activation begins. Movement, an Attack Action, Stunning, unconsciousness, losing a required Focus, or another substantial interruption spoils the attempt. Halve the value if Extra Time applies only when the Power is first activated or if the character may take unrelated Actions during the delay.
 
@@ -2100,20 +1966,18 @@ Choose targets and other use conditions when activation begins. Movement, an Att
 
 > [!conversion] Source-System Status: **Revised**
 
-| Value | Focus Type |
-| ---: | --- |
-| -¼ | Inobvious Inaccessible Focus (IIF) |
-| -½ | Inobvious Accessible Focus (IAF) |
-| -½ | Obvious Inaccessible Focus (OIF) |
-| -1 | Obvious Accessible Focus (OAF) |
+| Value | Focus Type                         |
+| ----: | ---------------------------------- |
+|    -¼ | Inobvious Inaccessible Focus (IIF) |
+|    -½ | Inobvious Accessible Focus (IAF)   |
+|    -½ | Obvious Inaccessible Focus (OIF)   |
+|    -1 | Obvious Accessible Focus (OAF)     |
 
 An **Obvious** Focus is recognizable as the Power's source when used. An **Inobvious** Focus appears ordinary or its connection to the Power is difficult to recognize. An **Accessible** Focus can be taken with a Grab or Disarm; an **Inaccessible** Focus ordinarily requires time, helplessness, or specialized effort to remove.
 
 A Focus is a physical object with Defense and Durability under Chapter Four. Define whether it is personal, universal, mobile, immobile, expendable, or difficult to replace. Expendability or unusual immobility may add -¼ to -1 or more according to how often the restriction matters. A replacement that is cheap, automatic, or immediately available reduces the value. Powers bought through a lost, broken, or unavailable Focus cannot be used.
 
 ## Gestures
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** -¼; additional -¼ when both hands are required; double when required throughout a Constant Power
 
@@ -2125,22 +1989,20 @@ The character must make obvious, deliberate movements throughout activation. Res
 
 Gradual Effect divides the Power's total dice or effect into approximately equal portions delivered across the chosen interval. Make the Attack Roll once when the effect begins. Apply defenses separately to each damaging portion; the portions remain one use for maximum-effect rules.
 
-| Value | Total Delivery Time |
-| ---: | --- |
-| -¼ | One Turn |
-| -½ | One minute |
-| -¾ | Five minutes |
-| -1 | Twenty minutes |
-| -1¼ | One hour |
-| -1½ | Six hours |
-| -1¾ | One day |
-| -2 | One week |
-| -2¼ | One month |
-| Each later Time Chart step | Additional -¼ |
+|                      Value | Total Delivery Time |
+| -------------------------: | ------------------- |
+|                         -¼ | One Turn            |
+|                         -½ | One minute          |
+|                         -¾ | Five minutes        |
+|                         -1 | Twenty minutes      |
+|                        -1¼ | One hour            |
+|                        -1½ | Six hours           |
+|                        -1¾ | One day             |
+|                         -2 | One week            |
+|                        -2¼ | One month           |
+| Each later Time Chart step | Additional -¼       |
 
 ## Incantations
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** -¼; double when required throughout a Constant Power
 
@@ -2148,32 +2010,26 @@ The character must speak, sing, chant, or otherwise produce an audible and recog
 
 ## Independent
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** -2 Limitation
 
 The Character Points invested in the Power are attached to an object, place, creature, or other external thing and can be permanently lost if it is destroyed, transferred, or taken. The GM must approve Independent and should use it only when permanent loss is a genuine campaign possibility.
 
 ## Limited Power
 
-> [!conversion] Source-System Status: **Retained**
-
 Limited Power covers a restriction not represented more accurately elsewhere. Define exactly when or how the Power is restricted.
 
 | Value | Approximate Loss Of Usefulness |
-| ---: | --- |
-| -0 | Less than one-quarter |
-| -¼ | About one-quarter |
-| -½ | About one-third |
-| -1 | About one-half |
-| -1½ | About two-thirds |
-| -2 | Almost all |
+| ----: | ------------------------------ |
+|    -0 | Less than one-quarter          |
+|    -¼ | About one-quarter              |
+|    -½ | About one-third                |
+|    -1 | About one-half                 |
+|   -1½ | About two-thirds               |
+|    -2 | Almost all                     |
 
 Frequency alone is not enough: consider severity, available workarounds, preparation, and whether the condition is under the character's control.
 
 ## Linked
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** -½ when a lesser Power requires a greater Power; -¼ when a greater Power requires a lesser Power
 
@@ -2181,23 +2037,17 @@ The Linked Power can be used only when the designated Power is used or remains a
 
 ## Lockout
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** -½ Limitation
 
 Using the Power makes one or more other comparably useful Powers unavailable, and using any of them makes this Power unavailable. Define the locked group and when access returns. Framework allocation alone does not qualify for Lockout.
 
 ## No Conscious Control
 
-> [!conversion] Source-System Status: **Retained**
-
 **Value:** -2 when the GM controls activation and effect; -1 when the character activates it but cannot control the result
 
 The GM determines when an uncontrolled Power activates, what it targets, or how it behaves, according to the form purchased. A Power that reliably helps the character despite nominal lack of control receives a smaller value or none.
 
 ## Only In Heroic Identity
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** -¼ Limitation
 
@@ -2221,21 +2071,17 @@ Choose an appropriate 3/2 Characteristic-based Skill when the Power is purchased
 
 ## Requires Multiple Users
 
-> [!conversion] Source-System Status: **Retained**
-
-| Value | Required Users | Penalty For Fewer Users |
-| ---: | ---: | ---: |
-| -¼ | 2 | -3 |
-| -½ | 3-4 | -6 |
-| -¾ | 5-8 | -9 |
-| -1 | 9-16 | Cannot operate alone |
-| Each doubling | Additional -¼ | As determined by the GM |
+|         Value | Required Users | Penalty For Fewer Users |
+| ------------: | -------------: | ----------------------: |
+|            -¼ |              2 |                      -3 |
+|            -½ |            3-4 |                      -6 |
+|            -¾ |            5-8 |                      -9 |
+|            -1 |           9-16 |    Cannot operate alone |
+| Each doubling |  Additional -¼ | As determined by the GM |
 
 Every required participant must spend the Power's activation Action, remain able to cooperate, and satisfy any Gestures, Incantations, Focus, or Skill requirements assigned to them.
 
 ## Restrainable
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** -½ when Grabs and Entangles restrain it; -¼ when only a narrower defined restraint applies
 
@@ -2245,25 +2091,21 @@ The Power depends on freely moving particular limbs, wings, appendages, or mecha
 
 > [!conversion] Source-System Status: **Revised**
 
-| Value | Side Effect Strength |
-| ---: | --- |
-| -¼ | 15 Active Points or one-quarter of the Power's Active Points, whichever is greater |
-| -½ | 30 Active Points or half of the Power's Active Points, whichever is greater |
-| -1 | 60 Active Points or the Power's full Active Points, whichever is greater |
+| Value | Side Effect Strength                                                               |
+| ----: | ---------------------------------------------------------------------------------- |
+|    -¼ | 15 Active Points or one-quarter of the Power's Active Points, whichever is greater |
+|    -½ | 30 Active Points or half of the Power's Active Points, whichever is greater        |
+|    -1 | 60 Active Points or the Power's full Active Points, whichever is greater           |
 
 Define the Side Effect when the Power is purchased. It ordinarily occurs when activation fails; reduce the value by ¼ if it occurs only on an 18. If it always occurs when the Power is used, double the value. A Side Effect may inflict Normal or Killing Damage, Drain a Phasmonic Characteristic, cause a Transform, activate another Power, or create a comparably serious consequence. Apply normal defenses unless **No Defense Applies** adds another -¼.
 
 ## Variable Limitations
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** Twice the maximum total of Limitations selected for each use
 
 Choose a permitted Limitation or combination whenever the Power is activated. The chosen total must equal the required amount and must genuinely restrict that use. Reduce the value by ¼ if the choices come from a narrowly limited group, but never below -½.
 
 ## Visible
-
-> [!conversion] Source-System Status: **Retained**
 
 **Value:** -¼ Limitation
 
@@ -2273,16 +2115,13 @@ A Power that would normally be imperceptible has an obvious sensory effect while
 
 Power Frameworks group related Powers at a discount or allow a reserve to be allocated among several effects. The GM must approve every Framework and may prohibit combinations that evade a Power's intended cost or restrictions.
 
-> [!conversion]- Source-System Note
-> Discard any source-system requirement that a Framework Power cost END.
-
 ### Framework Summary
 
-| Framework | Reserve or base cost | Slot or control cost | Central restriction |
-| --- | ---: | ---: | --- |
-| Elemental Control | 1 point per point of base | Pay the Active Points above the base for each slot | At least two Powers with one strong special effect; every slot has at least twice the base in Active Points |
-| Multipower | 1 point per reserve point | Fixed slot: Real Cost/10; Flexible slot: Real Cost/5 | Allocated Active Points across all slots cannot exceed the reserve |
-| Variable Power Pool | 1 point per Pool point | Control Cost equals half the Pool | Total Real Cost in the Pool and Active Points of any one Power cannot exceed the Pool |
+| Framework           | Reserve Or Base Point Cost |                           Slot Or Control Point Cost | Central Restriction                                                                                         |
+| ------------------- | -------------------------: | ---------------------------------------------------: | ----------------------------------------------------------------------------------------------------------- |
+| Elemental Control   |  1 point per point of base |   Pay the Active Points above the base for each slot | At least two Powers with one strong special effect; every slot has at least twice the base in Active Points |
+| Multipower          |  1 point per reserve point | Fixed slot: Real Cost/10; Flexible slot: Real Cost/5 | Allocated Active Points across all slots cannot exceed the reserve                                          |
+| Variable Power Pool |     1 point per Pool point |                    Control Cost equals half the Pool | Total Real Cost in the Pool and Active Points of any one Power cannot exceed the Pool                       |
 
 ### Elemental Control
 
