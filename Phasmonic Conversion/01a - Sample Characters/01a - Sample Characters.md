@@ -1,13 +1,13 @@
 ---
 current view: live
-modified: 2026-09-05
+modified: 2026-10-15
 created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
 
 These characters demonstrate complete 250-point Phasmonic builds. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
 
-Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, Everyman Skills, and starting Running 6", Swimming 2", and Leaping 2" unless an entry says otherwise.
+Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, Everyman Skills, and starting Running 6", Swimming 2", and forward Leaping of 1" per 5 Strength unless an entry says otherwise.
 
 These sample characters use the standard Phasmonic starting value: **175 Base Points plus 75 points of Disadvantages, for 250 Total Character Points**.
 
@@ -206,7 +206,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 19 | **Integrated Armor:** Defense +12, Only In Heroic Identity (-1/4) |
 | 16 | **Tentacles:** Stretching 4", Only In Heroic Identity (-1/4) |
 | 4 | Extra Limbs, Only In Heroic Identity (-1/4) |
-| 16 | **Bladed Claws:** Hand-to-Hand Attack +4d6 Killing Damage, Only In Heroic Identity (-1/4) |
+| 24 | **Bladed Claws:** Hand-to-Hand Attack +6d6 Killing Damage, Only In Heroic Identity (-1/4) |
 | 10 | High Range Radio Perception, Only In Heroic Identity (-1/4) |
 | 4 | Mental Awareness, Only In Heroic Identity (-1/4) |
 | 4 | Infrared Perception, Only In Heroic Identity (-1/4) |
@@ -218,15 +218,12 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 2 | SS: Cybernetics 14- |
 | 2 | SS: Genetics 14- |
 | 2 | SS: Medicine 14- |
-| 2 | SS: Xenobiology 14- |
 | 3 | Computer Programming 14- |
-| 3 | Criminology 14- |
 | 3 | Electronics 14- |
 | 3 | Inventor 14- |
 | 3 | Security Systems 14- |
 | 3 | Systems Operation 14- |
 | 3 | Tactics 14- |
-| 3 | Bureaucratics 12- |
 | 10 | +2 with all hand-to-hand combat |
 | 5 | Eidetic Memory |
 | 3 | Paramedics 14- |
@@ -242,7 +239,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Overconfident, Common, Moderate |
 
 
-**Point summary:** Characteristics 88 + Powers 97 + Skills 50 + Talents 15 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 88 + Powers 105 + Skills 42 + Talents 15 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Fiera
 

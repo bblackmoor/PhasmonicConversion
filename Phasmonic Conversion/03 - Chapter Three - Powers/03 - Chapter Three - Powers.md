@@ -59,6 +59,16 @@ Damaging Powers use one of two basic forms:
 > [!conversion]- Source-System Note
 > A standard HKA becomes Hand-to-Hand Attack bought as Killing Damage. A standard RKA becomes Energy Blast bought as Killing Damage.
 
+## Standard Effect
+
+**Value:** +0 Advantage
+
+With GM approval, define a Power that normally adds the face values of its effect dice as Standard Effect when purchased. Each full die provides 3 points of damage or effect instead of being rolled; a half die provides 1 point. For example, a 6d6 Energy Blast inflicts 18 Stamina damage before Defense, while 2d6 Healing restores 6 Stamina before its other restrictions apply.
+
+The choice is fixed; the character cannot switch between Standard Effect and rolling on each use. The GM may approve Standard Effect for a fixed portion of a Power. When Strength or other bonuses add dice, apply Standard Effect to the same proportion of the final dice. Attack Rolls, defenses, resistance rolls, effect thresholds, and maximum-effect limits remain unchanged.
+
+Standard Effect does not alter DC, Knockback, structural damage, Flash duration, Entangle's Defense or Durability, or any other effect already determined without rolling. It cannot replace rolls that count particular faces, such as Luck, or replace Attack, Characteristic, Skill, or Breakout Rolls.
+
 ## Mental Power Effect And Breakout Rolls
 
 Mental Attacks use an MCV Attack Roll and require Line Of Sight unless the Power says otherwise. On a hit, roll the Power's dice and add the face values, then subtract the target's Mental Defense. Compare the remaining effect with the target's Mind and the Power's effect table. If the result does not reach the declared level, the attack has no effect, but the target normally notices the attempt.
@@ -590,7 +600,7 @@ Continue doubling velocity for each additional 2 Character Points.
 **Range:** Self  
 **Point Cost:** 10 Character Points for an 11- roll with one attack; +10 Points for a related group of attacks; +10 more for all attacks; +5 Character Points per +1 to the roll
 
-Find Weakness is a Half Phase Action. Select one target and roll before making the benefiting attack. Apply the Range Modifier. On success, halve the target's Defense against the attacks covered by this purchase, rounding in the attacker's favor. With GM permission, the character may instead select one unusual defense, such as Mental, Flash, or Power Defense; Find Weakness never halves Damage Reduction unless the GM expressly allows it.
+Find Weakness is a Half Phase Attack Action and ends the character's Phase. Select one target and roll; a found weakness benefits subsequent attacks and does not permit an attack later in the same Phase. Apply the Range Modifier. On success, halve the target's Defense against the attacks covered by this purchase, rounding in the attacker's favor. With GM permission, the character may instead select one unusual defense, such as Mental, Flash, or Power Defense; Find Weakness never halves Damage Reduction unless the GM expressly allows it.
 
 Each further attempt against the same target in the encounter has a cumulative -2 penalty. Failure prevents any more attempts against that target during the encounter. Successes are cumulative: the second success reduces the selected defense to one-quarter, the third to one-eighth, and so on. Preparing for a Full Phase grants +1. A found weakness benefits only the character who found it and ends when the encounter ends or the target substantially changes form.
 
@@ -657,7 +667,7 @@ Flight provides controlled three-dimensional movement. A character may Hover, ri
 **Point Cost:** Buy Defense at 2 Character Points per +1, before Power Modifiers
 
 > [!conversion]- Source-System Note
-> Force Field is folded into Defense. Buy Defense; apply Nonpersistent (-¼) if it collapses when the character is [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Stunning|Stunned]] or unconscious.
+> Force Field is folded into Defense. Buy Defense with Nonpersistent (-¼) to make it Constant rather than Persistent. It turns off at the end of the Segment in which the character becomes [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Stunning|Stunned]] or unconscious and must be reactivated normally.
 
 ## Force Wall
 
@@ -701,9 +711,9 @@ Gliding provides three-dimensional movement sustained by gravity, altitude, wind
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Point Cost:** 5 Character Points per +5 STR, +1 TGH, +1 STA, -1" Knockback, and ×2 mass; every 15 Character Points also gives -2 DCV, +2 to PER Rolls made to perceive the character, ×2 height and width, and ×2 reach
+**Point Cost:** 5 Character Points per +5 STR, +1 TGH, +1 STA, -1" Knockback, and ×2 mass; every 15 Character Points also gives -2 DCV, +2 to PER Rolls made to perceive the character, and ×2 height and width; added reach is +1" at 15 points and doubles for each additional 15 points
 
-Growth increases the character's size and physical capabilities. Every 5 Character Points provides +5 Strength, +1 Toughness, +1 maximum Stamina, 1" of Knockback Resistance, and twice the mass. Every 15 Character Points also doubles height, width, and reach, imposes -2 DCV, and gives others +2 on PER Rolls to perceive the character.
+Growth increases the character's size and physical capabilities. Every 5 Character Points provides +5 Strength, +1 Toughness, +1 maximum Stamina, 1" of Knockback Resistance, and twice the mass. Every 15 Character Points also doubles height and width, imposes -2 DCV, and gives others +2 on PER Rolls to perceive the character. Added reach is +1" at 15 points and doubles for each additional 15 points, as shown in the table; this doubles the added reach, not the character's total reach.
 
 The Toughness granted by Growth affects Toughness Rolls and the threshold for becoming Stunned. It does not recalculate Defense or Stamina; Growth supplies its listed Stamina directly. Treat that Stamina as a separate pool. Add it to both current and maximum Stamina while Grown, and apply damage to it before the character's ordinary Stamina. When Growth ends, remove any granted Stamina that remains, but continue tracking Stamina missing from that pool. Each successful Recovery Roll restores 1 Stamina as usual; the character may apply it to ordinary Stamina or missing Growth Stamina. When the character Grows again, the Growth Stamina pool returns at its recorded current value.
 
@@ -1430,6 +1440,7 @@ A Modifier may apply to only part of a Power if the affected portion and cost ar
 | Line Of Sight                 |                                                                 +½ |
 | No Range Modifier             |                                                                 +½ |
 | Ranged                        |                                                                 +½ |
+| Standard Effect | +0; fixed effect instead of rolling |
 | Sticky                        |                             +½; +¼ if freeing one target frees all |
 | Time Delay                    |                                                                 +¼ |
 | Transdimensional              |                                                           +½ to +1 |
@@ -1455,11 +1466,13 @@ A Modifier may apply to only part of a Power if the affected portion and cost ar
 | Independent               |                                 -2 |
 | Instant                   |                                 -½ |
 | Limited Power             |                             Varies |
+| Limited Defense | Varies; use Limited Power for the restricted defense |
 | Linked                    |                           -¼ or -½ |
 | Lockout                   |                                 -½ |
 | No Conscious Control      |                           -1 or -2 |
 | Nonpersistent             |                                 -¼ |
 | Only In Heroic Identity   |                                 -¼ |
+| Self Only | -½ |
 | Physical Manifestation    |                                 -¼ |
 | Limited Range             |                                 -¼ |
 | No Range                  |                                 -½ |
@@ -1471,7 +1484,7 @@ A Modifier may apply to only part of a Power if the affected portion and cost ar
 | Requires Multiple Users   |                         -¼ or more |
 | Restrainable              |                           -¼ or -½ |
 | Side Effects              |                   -¼ to -1 or more |
-| Variable Limitations      | Twice the maximum Limitation value |
+| Variable Limitations | Half the required total of selected Limitations; round discount down to the nearest ¼ |
 | Visible                   |                                 -¼ |
 
 ## Affects Desolidified
@@ -1764,6 +1777,12 @@ The Power gains a maximum Range of 5 inches times Active Points and uses the nor
 
 The Power's maximum Range is materially shorter than 5 inches times Active Points. Define the exact maximum when purchased. A trivial reduction is worth no Limitation.
 
+### No Range
+
+**Value:** -½ Limitation
+
+A Power that normally has Range can affect only a target the user touches or reaches in hand-to-hand combat. Make any required Attack Roll normally; the Power gains no Strength damage. No Range gives no discount to a Power that already has No Range or affects only its user, including Hand-to-Hand Attack.
+
 ### Range Based On Strength
 
 **Value:** -¼ Limitation
@@ -2029,6 +2048,12 @@ Limited Power covers a restriction not represented more accurately elsewhere. De
 
 Frequency alone is not enough: consider severity, available workarounds, preparation, and whether the condition is under the character's control.
 
+### Limited Defense
+
+Limited Defense is Defense or another defensive ability bought with Limited Power, not a separate Power or a return to separate Physical and Energy Defense. Define the attacks or special effects it protects against when purchased. It provides no protection against excluded attacks and combines normally with other applicable defense against included attacks.
+
+Apply Limited Power only to the restricted defense, using the Approximate Loss Of Usefulness table above. Judge the attacks expected in the campaign, their severity, and available workarounds; the name of the special effect does not determine a fixed discount. For example, a restriction that removes about half the defense's practical usefulness is worth -1. Protection against energy special effects alone may receive that value only if it actually loses about half its usefulness in that campaign.
+
 ## Linked
 
 **Value:** -½ when a lesser Power requires a greater Power; -¼ when a greater Power requires a lesser Power
@@ -2052,6 +2077,14 @@ The GM determines when an uncontrolled Power activates, what it targets, or how 
 **Value:** -¼ Limitation
 
 The Power works only in one identity or form, and changing into that identity requires at least a Full Phase plus an observable or meaningfully inconvenient process. If the character can change instantly and without risk, the restriction is worth no Limitation.
+
+## Self Only
+
+**Value:** -½ Limitation
+
+A Power that can normally benefit another target can affect only the character who possesses it. It cannot benefit another character, object, or device. For example, Healing with Self Only restores only the user's lost Stamina or eligible abilities. The Power retains its normal activation Action, duration, effect limits, and other requirements.
+
+Self Only gives no discount to a Power already restricted to its user. It cannot turn an offensive Power into a beneficial effect or substitute for the No Range Limitation on an attack against other targets.
 
 ## Physical Manifestation
 
@@ -2101,9 +2134,9 @@ Define the Side Effect when the Power is purchased. It ordinarily occurs when ac
 
 ## Variable Limitations
 
-**Value:** Twice the maximum total of Limitations selected for each use
+**Value:** Half the required total of Limitations selected for each use, rounded down to the nearest ¼ in discount magnitude
 
-Choose a permitted Limitation or combination whenever the Power is activated. The chosen total must equal the required amount and must genuinely restrict that use. Reduce the value by ¼ if the choices come from a narrowly limited group, but never below -½.
+Choose a permitted Limitation or combination whenever the Power is activated. Its total must be at least twice the Variable Limitations discount and must genuinely restrict that use. For example, Variable Limitations at -¼ requires -½ worth of Limitations with each use; at -½ it requires -1. A required total of -¾ grants only a -¼ discount. The GM approves the available Limitations.
 
 ## Visible
 

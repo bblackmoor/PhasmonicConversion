@@ -1,6 +1,6 @@
 ---
 created: 2026-08-31
-modified: 2026-09-04
+modified: 2026-10-15
 ---
 
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
@@ -317,7 +317,7 @@ A damaging poison normally inflicts Killing Damage with NND or AVLD. Define the 
 
 ## Armor
 
-Armor supplies unified Defense. There is no resistant distinction and no separate protection against physical and energy attacks. Armor limited to one special effect is bought as Limited Defense.
+Armor supplies unified Defense. There is no resistant distinction and no separate protection against physical and energy attacks. Armor limited to one special effect is bought as [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Limited Defense|Limited Defense]].
 
 | Fantasy Armor | Defense |
 | --- | ---: |
@@ -338,7 +338,7 @@ Armor supplies unified Defense. There is no resistant distinction and no separat
 | Advanced Polymers | 12 |
 | Plasteel | 15 |
 
-Light Reflect and Full Reflect add +3 and +6 Defense respectively, but only against energy special effects. Treat that protection as Limited Defense. Coverage Activation Rolls, Mass, Real Armor, and Focus use the rules and tables below. Real Armor loses 1 Defense for every two weeks without required maintenance.
+Light Reflect and Full Reflect add +3 and +6 Defense respectively, but only against energy special effects. Treat that protection as [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Limited Defense|Limited Defense]]. Coverage Activation Rolls, Mass, Real Armor, and Focus use the rules and tables below. Real Armor loses 1 Defense for every two weeks without required maintenance.
 
 | Armor Mass | Limitation |
 | --- | ---: |
@@ -509,7 +509,7 @@ Sunburn inflicts Normal Damage that bypasses Defense after prolonged exposure. A
 
 ## General Hazard Rule
 
-Decide whether a hazard acts once, once per Segment, once per Phase, or over a longer interval. Unless a particular hazard says otherwise, a hazard that acts once per Phase does so at the beginning of each exposed character's regular Phase. State how the hazard ends and what defense applies. A hazard capable of killing uses Killing Damage; a merely exhausting or incapacitating hazard uses Normal Damage. Damage over time is rolled separately at each interval.
+Decide whether a hazard acts once, once per Phase, or over a longer interval. Unless a particular hazard says otherwise, a hazard that acts once per Phase does so at the beginning of each exposed character's regular Phase. State how the hazard ends and what defense applies. A hazard capable of killing uses Killing Damage; a merely exhausting or incapacitating hazard uses Normal Damage. Damage over time is rolled separately at each interval.
 
 | Hazard Description | Recommended Construction |
 | --- | --- |

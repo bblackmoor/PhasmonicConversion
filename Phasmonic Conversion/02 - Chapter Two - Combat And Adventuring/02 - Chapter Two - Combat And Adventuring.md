@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-09-13T14:37:28-04:00
+modified: 2026-10-15
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -68,7 +68,7 @@ The GM assigns an unlisted Action the closest time shown below.
 | Action                                           | Time Required      | Notes                                                                                                   |
 | ------------------------------------------------ | ------------------ | ------------------------------------------------------------------------------------------------------- |
 | Brace                                            | Zero Phase         | May be combined with Set                                                                                |
-| Find Weakness                                    | Half Phase         | Attack Action                                                                                           |
+| Find Weakness | Half Phase | Attack Action; ends the Phase and benefits later attacks |
 | Grab                                             | Half Phase         | Attack Action; a successful Grab may be followed immediately by a Squeeze or Throw                      |
 | Haymaker                                         | Half Phase         | Attack Action; takes effect after ordinary Actions in the following Segment                             |
 | Missile Deflection                               | Half Phase         | Attack Action; may Abort                                                                                |
@@ -124,7 +124,7 @@ An Abort cannot activate an attack merely because it might discourage or incapac
 
 # Movement
 
-Movement is measured in inches; one inch ordinarily represents a two-meter hex. Unless sold back or altered by the campaign, a character begins with Running 6", Swimming 2", and a forward Leap of 1" per 5 Strength. Upward Leaping is half the forward distance. Purchased Running, Swimming, and Leaping add to these starting rates.
+Movement is measured in inches; one inch ordinarily represents a two-meter hex. Unless sold back or altered by the campaign, a character begins with Running 6", Swimming 2", and a forward Leap of 1" per 5 Strength. Upward Leaping is half the forward distance. Apply the standard rounding rule. Purchased Running, Swimming, and Leaping add to these starting rates.
 
 ## Half Moves And Full Moves
 
@@ -313,7 +313,7 @@ An appropriate Skill Roll or the matching Environmental Movement Talent cancels 
 
 | Condition            | Typical Effect                                                                               |
 | -------------------- | -------------------------------------------------------------------------------------------- |
-| Climbing             | -1 DCV on an easy climb; difficult climbs may reduce DCV to half and attacks by -2 DC        |
+| Climbing | Half DCV; difficult climbs may also reduce attacks by -2 DC |
 | Cluttered or cramped | -1 OCV and -2 DCV; Acrobatics may cancel                                                     |
 | Intoxicated          | -2 OCV and -2 DCV                                                                            |
 | Narrow surface       | -2 DCV and -2 DC to attacks; Acrobatics may cancel                                           |
@@ -335,7 +335,7 @@ Only one halving modifier applies to DCV, though flat penalties apply before the
 | Cannot perceive attacker; failed Nontargeting PER                     |                             Half |
 | Attacked from behind or Surprised                                     |                             Half |
 | Braced                                                                |                             Half |
-| Climbing                                                              | -1 to 0, depending on difficulty |
+| Climbing | Half |
 | Encumbered                                                            |                          0 to -5 |
 | Entangled                                                             |                                0 |
 | Fighting in cluttered or cramped area                                 |                               -2 |
@@ -517,7 +517,7 @@ Using a Held Action does not begin a new Phase or extend such an effect. A Phase
 
 A Constant attack inflicts its effect immediately when it first hits. Thereafter, it inflicts its effect again at the beginning of each of the attacker's regular Phases. Roll the effect separately each time, but do not make another Attack Roll.
 
-Maintaining a Constant attack requires no Action or Stamina, but the attacker must retain Line Of Sight and satisfy the Power's other continuing requirements. It ends immediately if the attacker turns it off, loses Line Of Sight, becomes unconscious, or the Power otherwise turns off. If the attacker becomes Stunned, a Nonpersistent Constant attack turns off at the end of the Segment as normal.
+Maintaining a Constant attack requires no Action or Stamina, but the attacker must retain Line Of Sight and satisfy the Power's other continuing requirements. It ends immediately if the attacker turns it off, loses Line Of Sight, or the Power otherwise turns off. It also ends immediately if the attacker becomes unconscious unless it is Persistent. Uncontrolled attacks and Continuing Charges follow their own stated maintenance and ending conditions. If the attacker becomes Stunned, a Nonpersistent Constant attack turns off at the end of the Segment as normal.
 
 One purchase of a Constant attack can maintain only one use at a time. Using it against a new target or creating it in a new location ends the previous use, unless the Power was specifically constructed to maintain multiple uses. An Uncontrolled attack follows its own ending conditions instead.
 
@@ -558,8 +558,8 @@ A Presence Attack takes no time, but an Action used to demonstrate violence, pow
 |              -1d6 to -3d6 | Runs against the target group's established mood                              |
 |                    Varies | Relevant Reputation Perk                                                      |
 |        +1d6 / +2d6 / +3d6 | Agrees with a Moderate / Strong / Total Psychological Limitation              |
-|                      +1d6 | Appropriate Interaction Skill Roll succeeds                                   |
-|                      +2d6 | Appropriate Interaction Skill Roll succeeds by half the target number or more |
+|                      +1d6 | Appropriate Social Skill Roll succeeds                                   |
+|                      +2d6 | Appropriate Social Skill Roll succeeds by half the target number or more |
 |                      +1d6 | Target is Surprised                                                           |
 |                      +1d6 | Exhibiting a Power or clearly superior technology                             |
 |        +1d6 / +2d6 / +3d6 | Violent / extremely violent / incredible action                               |

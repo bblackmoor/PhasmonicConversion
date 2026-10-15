@@ -20,11 +20,13 @@ These values are starting guidelines. The GM may choose any total appropriate to
 | Incompetent Normal       |         -25 |                          25 |                                 25 |     0 |
 | Skilled Normal           |          25 |                          25 |                                 25 |    50 |
 | Competent Normal         |          75 |                          25 |                                 25 |   100 |
-| Standard Heroic          |         100 |                          50 |                                 25 |   150 |
-| Powerful Heroic          |         150 |                          50 |                                 25 |   200 |
-| Standard Superheroic     |         175 |                          75 |                                 25 |   250 |
+| Standard Heroic          |         100 |                          50 |                                 50 |   150 |
+| Powerful Heroic          |         150 |                          50 |                                 50 |   200 |
+| Standard Superheroic     |         175 |                          75 |                                 50 |   250 |
 | High-Powered Superheroic |         300 |                         150 |                                 50 |   450 |
-| Cosmically Powerful      |         500 |                         200 |                                 75 |   700 |
+| Cosmically Powerful      |         500 |                         200 |                                 50 |   700 |
+
+Unless the GM sets a different limit, no more than 50 Character Points may be credited from any one Disadvantage type, subject to the campaign's total Disadvantage allowance.
 
 The point total alone does not determine whether a campaign is Heroic or Superheroic. The distinction concerns how characters obtain equipment and how freely they may buy extraordinary abilities.
 
@@ -154,7 +156,7 @@ Normal Characteristic Maxima generally do not apply in Superheroic campaigns unl
 
 With GM approval, a character may reduce a starting Characteristic below 10 and receive its normal Character Point cost for each point removed. Defense and Stamina may likewise be reduced below their calculated starting values. No Characteristic may be reduced below 0. A value below ordinary human capability should be reflected in the character's description and may also justify a Physical Limitation, but the same loss cannot award points twice.
 
-Every character begins with 6 inches of Running, 2 inches of Swimming, and 2 inches of Leaping. Starting movement may be sold back at its purchase cost: 2 Character Points per inch of Running and 1 Character Point per inch of Swimming or Leaping. Movement cannot be sold below 1 inch without specific GM approval. A character cannot sell back movement granted by a Power, package, form, or piece of equipment unless that construction expressly permits it.
+Every character begins with 6 inches of Running, 2 inches of Swimming, and 1 inch of forward Leaping per 5 Strength. Upward Leaping is half the forward distance; apply the standard rounding rule. Starting movement may be sold back at its purchase cost: 2 Character Points per inch of Running and 1 Character Point per inch of Swimming or Leaping. Movement cannot be sold below 1 inch without specific GM approval. A character cannot sell back movement granted by a Power, package, form, or piece of equipment unless that construction expressly permits it.
 
 ## Strength, Lifting, And Throwing
 
@@ -564,7 +566,7 @@ Martial Arts is a group of purchased maneuvers, not a Skill Roll. A character mu
 | Martial Escape   |          4 | Varies | +0  | +0  | +15 Strength for escaping a Grab                       |
 | Martial Grab     |          3 |   ½    | -1  | -1  | Grab two limbs; +10 Strength for holding on            |
 | Martial Strike   |          4 |   ½    | +0  | +2  | Strength Strike +2 DC                                  |
-| Martial Throw    |          3 |   ½    | +0  | +1  | Strength plus velocity damage; target falls            |
+| Martial Throw    |          3 |   ½    | +0  | +1  | Strength plus target's velocity/5 dice; target falls    |
 | Nerve Strike     |          4 |   ½    | -1  | +1  | 2d6 Normal NND                                         |
 | Offensive Strike |          5 |   ½    | -2  | +1  | Strength Strike +4 DC                                  |
 | Sacrifice Throw  |          3 |   ½    | +2  | +1  | Strength Strike; attacker and target fall              |
@@ -572,6 +574,8 @@ Martial Arts is a group of purchased maneuvers, not a Skill Roll. A character mu
 | Weapon Element   |          1 |   —    |  —  |  —  | Permits the style with one Weapon Familiarity category |
 
 Choke Hold's defined defenses are rigid neck protection, a suitable Force Field, or Self-Contained Breathing. Nerve Strike's defined defenses are rigid protection over vulnerable areas, a suitable Force Field, or Lack Of Weakness. Once a Choke Hold has rendered a target unconscious, continued application inflicts 1 Killing Stamina damage per Phase without Defense. Extra Damage Classes increase the Choke Hold's NND dice rather than its holding Strength.
+
+Martial Throw is a Half Phase Attack Action using its listed OCV and DCV modifiers. On a hit, it inflicts the thrower's Strength damage plus 1d6 Normal Damage per 5 inches of the target's velocity immediately before the Throw. Retain a remaining half die and discard any smaller fraction; apply the normal damage-doubling limit. The target lands Prone in an adjacent hex unless the thrower chooses a legal throwing distance under Chapter One's throwing rules. A successful Breakfall Roll at -1 per 2d6 of the Throw's total damage halves the Stamina loss after Defense. An Acrobatics Roll at -3 lets the target land on their feet but does not reduce damage. A Martial Throw cannot affect a target heavier than the thrower could lift with Pushed Strength and does not change side-based action order.
 
 When used with a weapon, substitute the weapon's damage for Strength and add the maneuver's listed DCs. A Killing Strike inflicts Killing Damage. Each purchased Damage Class adds +1d6. The combined bonus from Strength, maneuvers, Combat Skill Levels, velocity, and similar sources remains subject to the normal doubling limit.
 
@@ -1119,7 +1123,6 @@ Loss Of Power and Incompetence use the values below. Weakness applies -3 per int
 
 | Added Value | Deprivation Interval   |
 | ----------: | ---------------------- |
-|         +25 | Each Segment           |
 |         +20 | Each Phase             |
 |         +15 | Each Turn              |
 |         +10 | Each minute            |
@@ -1320,7 +1323,6 @@ A Susceptibility bought twice may inflict Killing Damage from the first exposure
 | Added Value | Occurrence            |
 | ----------: | --------------------- |
 |          +0 | Instant exposure only |
-|         +15 | Each Segment          |
 |         +10 | Each Phase            |
 |          +5 | Each Turn             |
 |          +0 | Each minute           |

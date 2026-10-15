@@ -1,6 +1,6 @@
 ---
 created: 2026-06-16T10:20:37-04:00
-modified: 2026-09-04
+modified: 2026-10-15
 ---
 
 # CHAPTER FIVE: CHANGING THE SYSTEM
@@ -29,7 +29,7 @@ The object of the rules is enjoyable play. Accuracy, detail, tactical choice, ge
 5. **Do not use one Power to duplicate another.** Use Entangle to restrain, Images to create sensory images, and Change Environment to alter conditions. Choose another mechanic only when its operation better matches the special effect.
 6. **When two constructions are equally faithful, use the more expensive one.** This prevents selecting an unintended bargain solely for point efficiency.
 7. **Mechanics and special effects are separate.** A flame jet, laser, thrown blade, and psychic wound might use the same attack mechanic but interact differently with the environment and Limited Defenses.
-8. **Fixed effects should be intuitive and reliable.** Use Standard Effect when predictable results are important, but preserve Attack Rolls, resistance rolls, and other uncertainty that creates meaningful play.
+8. **Fixed effects should be intuitive and reliable.** Use [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Standard Effect|Standard Effect]] when predictable results are important, but preserve Attack Rolls, resistance rolls, and other uncertainty that creates meaningful play.
 9. **The GM may change any rule, but changes have consequences.** Test them, document them, and be willing to revise or remove them.
 
 ## Protected Relationships
@@ -41,8 +41,8 @@ The following relationships are structural. Changing one side requires reviewing
 | One Phase per Segment or side-based action order | Held Actions, Aborts, Recoveries, movement, ongoing effects, computers, vehicles, automatons, and Extra Time |
 | Damage or Damage Class | Normal and Killing Damage, Stamina, Stunning, Knockback, Pushing, Absorption, barriers, Durability, Entangle, and weapon tables |
 | Toughness | Toughness Rolls, base Defense, base Stamina, Stunning threshold, and quick-conversion formulas |
-| Mind | Mind Rolls, Perception, MCV, Mental Defense, Intellect Skills, Mental Powers, computers, and quick conversion |
-| Dexterity | OCV, DCV, Agility Skills, initiative rules, vehicle control, and quick conversion |
+| Mind | Mind Rolls, Perception, MCV, Mental Defense, Mental Skills, Mental Powers, computers, and quick conversion |
+| Dexterity | OCV, DCV, Physical Skills, initiative rules, vehicle control, and quick conversion |
 | Unified Defense | Armor, Force Field, Limited Defense, Armor Piercing, Hardened, Penetrating, objects, and vehicles |
 | Resource-free Power use | Resource modifiers, Pushing, fuel, Charges, continuing Powers, movement, and equipment costs |
 | Stamina as the sole living damage track | Healing, Adjustment Powers, unconsciousness, death, environmental harm, poison, and living automata |
@@ -124,13 +124,13 @@ If the proposed value is used only in one subsystem, it is usually better as a c
 
 ## Creating New Skills
 
-First decide whether the Skill is Agility, Intellect, Interaction, or Background. Agility uses Dexterity, Intellect uses Mind, and Interaction uses Presence. A Characteristic-based Skill normally costs 3 points for its base roll and 2 points per +1. A Background Skill normally costs 2 points for 11-, may be based on Mind for +1 point, and improves for 1 point per +1 unless its description says otherwise.
+First decide whether the Skill is Physical, Mental, Social, or Background. Physical uses Dexterity, Mental uses Mind, and Social uses Presence. A Characteristic-based Skill normally costs 3 points for its base roll and 2 points per +1. A Background Skill normally costs 2 points for 11-, may be based on Mind for +1 point, and improves for 1 point per +1 unless its description says otherwise.
 
 Define what ordinary success accomplishes, what greater success adds, what failure costs, how long an attempt takes, whether it can be retried, which Skills complement it, and the most common situational modifiers.
 
 ### Leadership
 
-**Type:** Interaction  
+**Type:** Social  
 **Base Roll:** 9 + PRE/5  
 **Cost:** 3 Character Points; +1 to the roll for +2 points  
 **Time:** As described below

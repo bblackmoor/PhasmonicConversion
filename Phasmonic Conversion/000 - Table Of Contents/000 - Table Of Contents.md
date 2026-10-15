@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-09-04
+modified: 2026-10-15
 ---
 
 # Table Of Contents
@@ -258,6 +258,7 @@ modified: 2026-09-04
     - [[03 - Chapter Three - Powers#Sensing Powers And Special Effects|Sensing Powers And Special Effects]]
     - [[03 - Chapter Three - Powers#Adjustment Powers And Characteristics|Adjustment Powers And Characteristics]]
     - [[03 - Chapter Three - Powers#Buying Damaging Attacks|Buying Damaging Attacks]]
+    - [[03 - Chapter Three - Powers#Standard Effect|Standard Effect]]
     - [[03 - Chapter Three - Powers#Mental Power Effect And Breakout Rolls|Mental Power Effect And Breakout Rolls]]
     - [[03 - Chapter Three - Powers#Conversion Status|Conversion Status]]
   - [[03 - Chapter Three - Powers#Power Summary|Power Summary]]
@@ -367,6 +368,7 @@ modified: 2026-09-04
       - [[03 - Chapter Three - Powers#No Range Modifier|No Range Modifier]]
       - [[03 - Chapter Three - Powers#Ranged|Ranged]]
       - [[03 - Chapter Three - Powers#Limited Range|Limited Range]]
+      - [[03 - Chapter Three - Powers#No Range|No Range]]
       - [[03 - Chapter Three - Powers#Range Based On Strength|Range Based On Strength]]
       - [[03 - Chapter Three - Powers#Reduced By Range|Reduced By Range]]
       - [[03 - Chapter Three - Powers#Subject To Range Modifier|Subject To Range Modifier]]
@@ -393,10 +395,12 @@ modified: 2026-09-04
     - [[03 - Chapter Three - Powers#Incantations|Incantations]]
     - [[03 - Chapter Three - Powers#Independent|Independent]]
     - [[03 - Chapter Three - Powers#Limited Power|Limited Power]]
+      - [[03 - Chapter Three - Powers#Limited Defense|Limited Defense]]
     - [[03 - Chapter Three - Powers#Linked|Linked]]
     - [[03 - Chapter Three - Powers#Lockout|Lockout]]
     - [[03 - Chapter Three - Powers#No Conscious Control|No Conscious Control]]
     - [[03 - Chapter Three - Powers#Only In Heroic Identity|Only In Heroic Identity]]
+    - [[03 - Chapter Three - Powers#Self Only|Self Only]]
     - [[03 - Chapter Three - Powers#Physical Manifestation|Physical Manifestation]]
     - [[03 - Chapter Three - Powers#Requires A Skill Roll|Requires A Skill Roll]]
     - [[03 - Chapter Three - Powers#Requires Multiple Users|Requires Multiple Users]]
