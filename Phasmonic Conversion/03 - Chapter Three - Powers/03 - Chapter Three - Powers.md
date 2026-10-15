@@ -752,7 +752,23 @@ The basic hand-to-hand damaging Power. It has No Range and adds the character's 
 
 Healing restores one defined resource: lost Stamina, or Character Points removed from one Phasmonic Characteristic or Power. Roll the Healing dice and add the face values. Restore up to that many Stamina, or convert that many Character Points through the affected ability's normal cost. Healing cannot raise an ability above its normal maximum, grant an ability the target lacks, or reverse a condition that requires a different Power. Restoring missing limbs or organs requires Can Heal Limbs; restoring a dead character requires Resurrection.
 
-The maximum restored to one target is 6 points per die of Healing. After receiving the maximum, that target cannot benefit from the same Healing again until enough of the prior Healing has been lost or one day has passed. Healing Stamina can revive an unconscious character if it raises current Stamina above 0; it does not by itself erase the Stunned condition. Healing a damaged object requires **Affects Objects**, a +½ Advantage, and restores Durability rather than Stamina. It cannot restore an object above its normal Durability or repair a completely destroyed object unless the GM rules that enough of it remains to be repaired.
+Unless modified by Regeneration, the maximum restored to one target is 6 points per die of Healing. After receiving the maximum, that target cannot benefit from the same Healing again until enough of the prior Healing has been lost or one day has passed. Healing Stamina can revive an unconscious character if it raises current Stamina above 0; it does not by itself erase the Stunned condition. Healing a damaged object requires **Affects Objects**, a +½ Advantage, and restores Durability rather than Stamina. It cannot restore an object above its normal Durability or repair a completely destroyed object unless the GM rules that enough of it remains to be repaired.
+
+### Regeneration
+
+**Point Cost:** +5 Character Points
+
+Regeneration is an Adder to Healing Stamina. It changes that Healing purchase into automatic, Persistent self-healing. It requires no Action or activation roll and continues while the character is Stunned or unconscious. Other Power Modifiers and requirements still apply.
+
+At the end of each Turn, restore the Healing's Standard Effect amount: 3 Stamina per full die and 1 Stamina per half die, up to the character's current maximum Stamina. Outside combat, restore the same amount every 12 seconds. For example, 1d6 Healing with Regeneration restores 3 Stamina per Turn; 2d6 restores 6.
+
+Regeneration can restore all lost Stamina over time. Healing's normal maximum-effect and daily reuse restrictions do not apply. It restores current Stamina, not Character Points removed from Characteristics or Powers.
+
+The Adder replaces that purchase's ordinary activated Healing use and restricts it to the user. Do not also apply Self Only for the same restriction. No separate Continuous or Persistent Advantage is required for the automatic healing described here. Buy ordinary Healing separately if the character can also heal others or perform additional activated Healing.
+
+Can Heal Limbs permits automatic regrowth of missing limbs and organs. Resurrection permits self-resurrection, and Reconstitution permits return from a fragment or ashes under those Adders' rules. Without them, Regeneration cannot regrow missing parts or restore the dead.
+
+Add the +5 Character Points before applying Advantages and Limitations. For example, 2d6 Healing with Regeneration has a base cost of 25 Character Points before Power Modifiers.
 
 ### Can Heal Limbs
 

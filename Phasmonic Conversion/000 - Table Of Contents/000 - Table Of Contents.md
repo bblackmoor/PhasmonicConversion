@@ -299,6 +299,7 @@ modified: 2026-10-15
     - [[03 - Chapter Three - Powers#Growth|Growth]]
     - [[03 - Chapter Three - Powers#Hand-to-Hand Attack (HA)|Hand-to-Hand Attack (HA)]]
     - [[03 - Chapter Three - Powers#Healing|Healing]]
+      - [[03 - Chapter Three - Powers#Regeneration|Regeneration]]
       - [[03 - Chapter Three - Powers#Can Heal Limbs|Can Heal Limbs]]
       - [[03 - Chapter Three - Powers#Resurrection|Resurrection]]
       - [[03 - Chapter Three - Powers#Reconstitution|Reconstitution]]
