@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-09-13T14:26:17-04:00
+modified: 2026-10-15
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
@@ -894,6 +894,7 @@ A Vehicle or Base costs 1 Character Point per 5 Character Points in its construc
 | Eidetic Memory         |          5 | Exact recall of deliberately memorized sensory information              |
 | Environmental Movement |        1-4 | Cancels specified environmental penalties                               |
 | Lightning Calculator   |          3 | Performs mathematical calculations rapidly                              |
+| Lightning Reflexes      |     3/+1 | Improves Block, Missile Deflection, and Dodge when Aborting              |
 | Lightsleep             |          3 | Makes an unpenalized Hearing PER Roll to awaken                         |
 | Perfect Pitch          |          3 | Identifies exact pitch and grants +1 to music-related rolls             |
 | Resistance             |         1+ | +1 per point to resist interrogation or questioning                     |
@@ -971,10 +972,11 @@ The character performs correct mathematical operations at extraordinary speed, p
 
 ### Lightning Reflexes
 
-> [!conversion] Source-System Status: **Removed**
+> [!conversion] Source-System Status: **Revised**
 
-> [!conversion]- Source-System Note
-> The Phasmonic Conversion does not use effective Dexterity to determine ordinary action order. Existing Lightning Reflexes should be refunded. A narrow benefit such as faster Fast Draw should instead be bought as a Skill bonus or another GM-approved ability that does not grant an extra or earlier Phase.
+**Cost:** 3 Character Points per +1
+
+The character gains +1 OCV with Block and Missile Deflection, and an additional +1 DCV when Dodging. These bonuses apply only when the character Aborts to the defensive Action.
 
 ### Lightsleep
 
