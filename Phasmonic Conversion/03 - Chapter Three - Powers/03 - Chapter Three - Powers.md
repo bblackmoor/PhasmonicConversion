@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-14
+modified: 2026-10-15
 ---
 
 # CHAPTER THREE: POWERS
@@ -2109,7 +2109,7 @@ Choose a permitted Limitation or combination whenever the Power is activated. Th
 
 **Value:** -¼ Limitation
 
-A Power that would normally be imperceptible has an obvious sensory effect while active. Define the Sense Group. Visible receives no value when the Power or its ordinary consequences were already perceptible.
+A Power that would normally be imperceptible has an obvious sensory effect while active. Define three Sense Groups through which the Power can be perceived, appropriate to its special effect. Visible receives no value when the Power or its ordinary consequences were already perceptible.
 
 ## Power Frameworks
 
