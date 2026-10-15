@@ -770,3 +770,5 @@ A dying character loses 1 Stamina at the end of each Turn. If this reduces them 
 An adjacent ally may spend a Half Phase stabilizing a dying character. No roll is required. Stabilizing the character stops the continuing Stamina loss but does not restore Stamina or consciousness.
 
 A dying character dies when their Stamina reaches negative maximum Stamina or lower, using their normal, unadjusted maximum Stamina. Adjustment Powers cannot cause dying or death, regardless of the current or adjusted maximum Stamina they produce.
+
+Ordinary Healing cannot restore a dead character. See [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Resurrection|Resurrection]] and [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Reconstitution|Reconstitution]] for the Healing Adders that permit a return from death.

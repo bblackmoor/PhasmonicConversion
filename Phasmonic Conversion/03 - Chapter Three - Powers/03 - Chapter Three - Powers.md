@@ -750,9 +750,41 @@ The basic hand-to-hand damaging Power. It has No Range and adds the character's 
 **Range:** No Range  
 **Point Cost:** 10 Character Points per 1d6
 
-Healing restores one defined resource: lost Stamina, or Character Points removed from one Phasmonic Characteristic or Power. Roll the Healing dice and add the face values. Restore up to that many Stamina, or convert that many Character Points through the affected ability's normal cost. Healing cannot raise an ability above its normal maximum, grant an ability the target lacks, restore a dead character, or reverse a condition that requires a different Power.
+Healing restores one defined resource: lost Stamina, or Character Points removed from one Phasmonic Characteristic or Power. Roll the Healing dice and add the face values. Restore up to that many Stamina, or convert that many Character Points through the affected ability's normal cost. Healing cannot raise an ability above its normal maximum, grant an ability the target lacks, or reverse a condition that requires a different Power. Restoring missing limbs or organs requires Can Heal Limbs; restoring a dead character requires Resurrection.
 
 The maximum restored to one target is 6 points per die of Healing. After receiving the maximum, that target cannot benefit from the same Healing again until enough of the prior Healing has been lost or one day has passed. Healing Stamina can revive an unconscious character if it raises current Stamina above 0; it does not by itself erase the Stunned condition. Healing a damaged object requires **Affects Objects**, a +½ Advantage, and restores Durability rather than Stamina. It cannot restore an object above its normal Durability or repair a completely destroyed object unless the GM rules that enough of it remains to be repaired.
+
+### Can Heal Limbs
+
+**Point Cost:** +5 Character Points
+
+Healing Stamina with this Adder can regrow a missing limb or organ. A successful use begins regrowing one missing part, even if the target has no lost Stamina. The part returns to full function after 24 hours, provided the character remains alive. Further Healing does not shorten this period. Each missing part requires a separate application, but several may regrow simultaneously.
+
+When combined with Regeneration, regrowth begins automatically. Stamina recovery and regrowth occur concurrently; neither consumes the other's healing.
+
+### Resurrection
+
+**Point Cost:** +20 Character Points; requires GM approval
+
+Healing Stamina with Resurrection can restore life to a dead character. For this purpose, treat the corpse as starting at negative normal maximum Stamina, regardless of damage beyond that threshold. Excess damage does not increase the healing required; bodily destruction instead determines whether resurrection is possible.
+
+The character returns to life when Resurrection Healing raises their Stamina above 0. They return stable and conscious and may act on their next Phase. For example, a character with 40 normal maximum Stamina requires 41 points of healing. Ordinary Healing retains its normal maximum-effect restriction. Regeneration with Resurrection continues accumulating healing until the character returns to life and can permit self-resurrection without an outside healer.
+
+Enough of the body must remain to support life. Can Heal Limbs permits missing limbs and organs to regrow afterward; it does not permit resurrection from ashes or a severed hand. Resurrection does not remove an ongoing cause of death; the character needs appropriate treatment or support if that condition would otherwise kill them again.
+
+When purchasing Resurrection, define a reasonably common condition that prevents it from working, such as burning the body or destroying the brain. The GM must approve the condition. Resurrection does not make ordinary Healing work on the dead without this Adder.
+
+### Reconstitution
+
+**Point Cost:** +20 Character Points; requires Resurrection and Can Heal Limbs
+
+Reconstitution allows Resurrection Healing to restore a character from a fragment of their body or its ashes. The three Adders cost a total of +45 Character Points before the underlying Healing or Regeneration is priced and before Power Modifiers.
+
+Choose one remnant when reconstruction begins. The missing body regrows before resurrection completes, taking at least 24 hours. Stamina restoration may proceed concurrently, but the character returns only when both reconstruction and Resurrection's Stamina requirement are complete. Ordinary Healing retains its normal maximum-effect restriction; Regeneration with Resurrection can continue accumulating healing.
+
+Only one character returns. Dividing the remains, healing several fragments, or retaining fragments from an earlier death cannot create duplicates or another copy of a surviving character.
+
+The defined resurrection-prevention condition still applies and must prevent this form of recovery. A character who can return from ashes cannot choose ordinary burning as that condition. Complete destruction of the remains, a specified substance, or a supernatural intervention may qualify with GM approval.
 
 ## Images
 
