@@ -1,8 +1,7 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-09-11T16:34:42-04:00
+modified: 2026-10-16T17:51:51-04:00
 ---
-
 # Introduction
 
 THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for the fifth edition of the world's greatest superhero roleplaying game. It reduces bookkeeping while preserving point construction, tactical choice, and compatibility with existing material.
@@ -44,4 +43,4 @@ THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for t
 - Capitalized game terms refer to defined rules. Ordinary-language uses are not necessarily game terms.
 - If two active chapters appear to conflict, use the more specific rule. Chapter Five explains how to document and test any campaign ruling that remains necessary.
 
-The [[../000 - Table Of Contents/000 - Table Of Contents|Table Of Contents]] links to every active rule catalog and description.
+

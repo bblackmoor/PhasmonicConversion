@@ -1,6 +1,6 @@
 ---
 created: 2026-06-16T10:20:37-04:00
-modified: 2026-10-15
+modified: 2026-10-16T19:47:14-04:00
 ---
 
 # CHAPTER FIVE: CHANGING THE SYSTEM
@@ -20,7 +20,7 @@ This chapter explains how to extend or alter the Phasmonic Conversion while pres
 
 Rules should make play enjoyable. Accuracy, detail, tactical choice, genre emulation, and balance serve that purpose. A change should solve an observed problem or create a desired campaign effect.
 
-## Phasmonic Metarules
+## Phasmonic Conversion Metarules
 
 1. **Five Character Points normally buy 1d6 or 1 DC of direct effect.** More restricted effects may cost less and unusually versatile effects may cost more, but departures need a specific reason.
 2. **Every offensive effect needs a defense, resistance, avoidance method, or meaningful condition that prevents it.** The protection should usually cost less than the attack.
@@ -186,7 +186,7 @@ Build the desired Detect with all necessary Sense Modifiers, then compare the re
 
 ### Converting A Power Into A Talent
 
-Build the restricted Power first, excluding resource modifiers unavailable in Phasmonic. Use its Real Cost as the starting point, then adjust for ease of use, reliability, and whether an ordinary person could plausibly learn it. Preserve the Power's defenses and action requirements.
+Build the restricted Power first, excluding resource modifiers unavailable in the Phasmonic Conversion. Use its Real Cost as the starting point, then adjust for ease of use, reliability, and whether an ordinary person could plausibly learn it. Preserve the Power's defenses and action requirements.
 
 ### Hypnosis
 
@@ -244,9 +244,6 @@ A Limitation's value measures how much it restricts the Power in the actual camp
 
 A restriction that has no effect in the Phasmonic Conversion is worth no points.
 
-> [!conversion]- Source-System Note
-> Costs Endurance, Increased Endurance Cost, Reduced Endurance, END Reserve requirements, STUN-only distinctions, Does BODY, STUN Multiplier modifiers, and similar constructions were removed and remain unavailable.
-
 ## Creating New Disadvantages
 
 Use an existing Disadvantage whenever possible. Define its trigger, frequency, severity, resistance, recovery, and ordinary countermeasures. A Disadvantage that never constrains the character is worth no points.
@@ -282,10 +279,10 @@ Core changes can affect rules elsewhere in the system. Introduce them as trials 
 ## Final Conversion Check
 
 > [!conversion]- Source-System Note
-> Any rule imported from Appendix 1 must pass this checklist before entering active Phasmonic text:
+> Any rule imported from Appendix 1 must pass this checklist before entering active Phasmonic Conversion text:
 >
 > - Replace SPD schedules with one Phase per Segment and the Chapter Two action order.
-> - Replace END and REC costs or recovery with concrete Phasmonic limits; never grant points for a restriction that no longer exists.
+> - Replace END and REC costs or recovery with concrete Phasmonic Conversion limits; never grant points for a restriction that no longer exists.
 > - Replace living BODY and STUN damage with Stamina, and rolled BODY magnitude with DC where the rule needs a fixed attack value.
 > - Replace object BODY with Durability.
 > - Replace CON with Toughness, INT and EGO with Mind, COM with Presence, and PD or ED with Defense unless a Limited Defense is specifically intended.

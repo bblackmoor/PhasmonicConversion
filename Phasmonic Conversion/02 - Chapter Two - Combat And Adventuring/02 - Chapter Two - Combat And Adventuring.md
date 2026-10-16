@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-15
+modified: 2026-10-16T19:18:52-04:00
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -9,7 +9,7 @@ modified: 2026-10-15
 
 ## Order Of Play
 
-Characters act by side. At the beginning of combat, the side that initiated the conflict acts first. If neither side clearly initiated, the players' side acts first. A side that is Surprised acts second. The sequence established in the first Segment is repeated in every subsequent Segment.
+Characters act by side. At the beginning of combat, the side that initiated the conflict acts first (a side that is Surprised acts second). If neither side clearly initiated, the players' side acts first. The sequence established in the first Segment is repeated in every subsequent Segment.
 
 If more than two independent sides are involved, the GM establishes their order at the beginning of combat.
 
@@ -22,25 +22,25 @@ If more than two independent sides are involved, the GM establishes their order 
 
 ### Time Chart
 
-Rules that move an interval up or down the Time Chart use the previous or next row. A Phase and a Segment are the same length in Phasmonic because every character receives one Phase in every Segment.
+Rules that move an interval up or down the Time Chart use the previous or next row. A Phase and a Segment are the same length in the Phasmonic Conversion because every character receives one Phase in every Segment.
 
-| Step | Time Period Or Duration                |
-| ---: | -------------------------------------- |
-|    1 | 1 Segment or Phase, about 2 seconds    |
-|    2 | 1 Turn, 6 Segments or about 12 seconds |
-|    3 | 1 minute, 5 Turns                      |
-|    4 | 5 minutes                              |
-|    5 | 20 minutes                             |
-|    6 | 1 hour                                 |
-|    7 | 6 hours                                |
-|    8 | 1 day                                  |
-|    9 | 1 week                                 |
-|   10 | 1 month                                |
-|   11 | 1 season, about 3 months               |
-|   12 | 1 year                                 |
-|   13 | 5 years                                |
-|   14 | 25 years                               |
-|   15 | 1 century                              |
+| Step | Time Period Or Duration              |
+| ---: | ------------------------------------ |
+|    1 | 1 Segment or Phase, about 2 seconds  |
+|    2 | 1 Turn, 6 Segments, about 12 seconds |
+|    3 | 1 minute, 5 Turns                    |
+|    4 | 5 minutes                            |
+|    5 | 20 minutes                           |
+|    6 | 1 hour                               |
+|    7 | 6 hours                              |
+|    8 | 1 day                                |
+|    9 | 1 week                               |
+|   10 | 1 month                              |
+|   11 | 1 season, about 3 months             |
+|   12 | 1 year                               |
+|   13 | 5 years                              |
+|   14 | 25 years                             |
+|   15 | 1 century                            |
 
 ## Action Order Details
 
@@ -155,7 +155,7 @@ If a character reaches an obstacle, they may stop if sufficient deceleration rem
 
 ## Optional Velocity-Based DCV
 
-For fast chases, the GM may replace half DCV from Noncombat Movement with velocity-based DCV. Because every Phasmonic character has six Phases per Turn, multiply the current velocity per Phase by 6, then use the table. Use relative velocity: subtract velocities moving in the same direction and add velocities moving directly toward one another.
+For fast chases, the GM may replace half DCV from Noncombat Movement with velocity-based DCV. Because every Phasmonic Conversion character has six Phases per Turn, multiply the current velocity per Phase by 6, then use the table. Use relative velocity: subtract velocities moving in the same direction and add velocities moving directly toward one another.
 
 | Relative Velocity Per Turn | Base DCV |
 | -------------------------: | -------: |
@@ -223,7 +223,7 @@ Mental attacks use the attacker's MCV against the target's MCV:
 
 > **11 + attacker's MCV - target's MCV**
 
-They require Line Of Sight but do not suffer the Range Modifier. Ordinary physical Combat Modifiers usually do not apply unless they interfere with Line Of Sight or the Mental Power says otherwise. The Power's effect and Breakout Rolls are resolved under [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Mental Power Effect And Breakout Rolls|Mental Power Effect And Breakout Rolls]].
+Mental attacks require Line Of Sight but do not suffer the Range Modifier. Ordinary physical Combat Modifiers usually do not apply unless they interfere with Line Of Sight or the Mental Power says otherwise. The Power's effect and Breakout Rolls are resolved under [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Mental Power Effect And Breakout Rolls|Mental Power Effect And Breakout Rolls]].
 
 ## Multiple-Power Attacks
 
@@ -261,7 +261,7 @@ Apply only modifiers that describe distinct circumstances; do not count the same
 | Off Hand                                     |                         -3 |                     — | Ambidexterity removes the penalty                                                 |
 | Spreading: accuracy                          |               +1 per -1 DC |                     — | Ranged attack only                                                                |
 | Spreading: area                              |                          — |                     — | -1 DC per additional adjacent hex; roll against each target                       |
-| Surprised                                    |                          — |                  Half | No separate damage multiplier in Phasmonic                                        |
+| Surprised                                    |                          — |                  Half | No separate damage multiplier in the Phasmonic Conversion                                        |
 | Surprise Move                                |                   +1 to +3 |                     — | GM awards for a genuinely unexpected tactic                                       |
 | Target A Hex                                 |                          — |                     — | Hex DCV 3, or 0 if adjacent                                                       |
 | Target Prone                                 |                          — |                  Half | Concealment may also apply                                                        |
@@ -405,9 +405,6 @@ The Phase column gives the Action required. The dagger (†) means the maneuver 
 
 A character may voluntarily use less Strength or fewer damage dice when the attack's special effect permits; Club Weapon converts a suitable Killing weapon to Normal Damage.
 
-> [!conversion]- Source-System Note
-> Hipshot and Hurry are discarded because action order is side-based rather than Dexterity-count initiative. Pulling A Punch is discarded because it depends on separate injury and stunning damage tracks.
-
 ## Standard Maneuver Descriptions
 
 ### Block
@@ -432,7 +429,7 @@ Begin a Haymaker as a Half Phase Attack Action. It takes effect after all ordina
 
 ### Move By
 
-Plot the movement path and attack a target along it. Whether the attack hits or misses, complete the declared path unless another effect stops the movement. Damage is half the character's Strength dice plus 1d6 per 5" of relative velocity. Apply Phasmonic's half-die rule to the calculation. The attacker then suffers one-third of the Stamina damage rolled for the target, before either character's Defense; apply the attacker's Defense normally. A blocked Move By causes no self-damage.
+Plot the movement path and attack a target along it. Whether the attack hits or misses, complete the declared path unless another effect stops the movement. Damage is half the character's Strength dice plus 1d6 per 5" of relative velocity. Apply the Phasmonic Conversion's half-die rule to the calculation. The attacker then suffers one-third of the Stamina damage rolled for the target, before either character's Defense; apply the attacker's Defense normally. A blocked Move By causes no self-damage.
 
 ### Move Through
 
@@ -460,7 +457,7 @@ Declare up to five uses of one attack, or fewer if Charges or another resource i
 
 ### Club Weapon
 
-Use a suitable edge, point, haft, flat, or butt to make a Killing weapon inflict Normal Damage instead. Keep the same number of DCs and roll that many d6 under Phasmonic's common damage scale. The GM decides whether a weapon can be used this way.
+Use a suitable edge, point, haft, flat, or butt to make a Killing weapon inflict Normal Damage instead. Keep the same number of DCs and roll that many d6 under the Phasmonic Conversion's common damage scale. The GM decides whether a weapon can be used this way.
 
 ### Cover
 
@@ -603,7 +600,7 @@ Advantages increase Active Points normally:
 
 For damage calculations, an Advantaged attack's DCs equal the Active Points contributed by its base damage and damage-affecting Advantages, divided by 5. Ignore Advantages that do not directly affect damage. Combine bonuses expressed in DCs before converting them to dice. Martial Maneuver and Combat Skill Level bonuses are not reduced for Advantages; they add their DCs directly. For Strength and other bonuses, each DC supplies 5 Active Points toward the Advantaged cost of additional dice.
 
-Half dice are retained. A purchased ½d6 costs 3 Active Points before Advantages and counts as ½ DC when determining base damage, structural effect, and the doubling limit. Roll it separately, halve the face value, and round up. When added DCs do not produce a whole number of dice after accounting for Advantages, retain a remaining half die but discard any smaller fraction. Half DCs are used only for half dice; Phasmonic does not use smaller partial Damage Classes.
+Half dice are retained. A purchased ½d6 costs 3 Active Points before Advantages and counts as ½ DC when determining base damage, structural effect, and the doubling limit. Roll it separately, halve the face value, and round up. When added DCs do not produce a whole number of dice after accounting for Advantages, retain a remaining half die but discard any smaller fraction. Half DCs are used only for half dice; the Phasmonic Conversion does not use smaller partial Damage Classes.
 
 ## Normal Damage
 
@@ -676,9 +673,6 @@ An attacker directly above a target may declare downward Knockback before attack
 
 Use an opposed Strength Roll whenever two characters contest direct physical force. Each character rolls 3d6 against their Strength Roll. If both succeed, the character who succeeds by the greater amount wins. If only one succeeds, that character wins. If both fail, the situation does not change.
 
-> [!conversion]- Source-System Note
-> This opposed Strength Roll replaces rules that roll Strength damage and compare BODY.
-
 Ties favor the attacker when attempting a Disarm. Ties favor the Grabber when a character attempts to escape a Grab.
 
 ### Making And Maintaining A Grab
@@ -719,9 +713,6 @@ An Entangle is not an opposed Strength contest. A character breaks an Entangle b
 ## Breaking Objects
 
 **Durability** is an object's current and maximum structural capacity; it is not Stamina, is not rolled, and does not make Recovery or Characteristic Rolls.
-
-> [!conversion]- Source-System Note
-> Durability replaces an object's BODY. When using a standard system object, wall, vehicle, or equipment table, read its listed BODY as maximum Durability without changing the number.
 
 To damage an object, subtract its Defense from the attack's DC. Subtract any remainder from the object's Durability. Normal and Killing Damage affect objects in the same way unless the special effect clearly makes an attack more or less effective.
 

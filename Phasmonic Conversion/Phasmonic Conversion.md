@@ -1,6 +1,6 @@
 ---
 current view: live
-modified: 2026-09-04T22:49:24-04:00
+modified: 2026-10-16T17:51:26-04:00
 created: 2026-06-07T20:40:06-04:00
 ---
 # THE PHASMONIC CONVERSION
@@ -8,14 +8,15 @@ created: 2026-06-07T20:40:06-04:00
 THE PHASMONIC CONVERSION (pronounced _faz-MON-ik_) is a set of house rules for the fifth edition of the world's greatest superhero roleplaying game.
 
 %% Begin Waypoint %%
-- **[[00 - Introduction]]**
-- **[[000 - Table Of Contents]]**
-- **[[01 - Chapter One - Character Creation]]**
-- **[[01a - Sample Characters]]**
-- **[[02 - Chapter Two - Combat And Adventuring]]**
-- **[[03 - Chapter Three - Powers]]**
-- **[[04 - Chapter Four - Equipment And Environment]]**
-- **[[05 - Chapter Five - Changing The System]]**
-- **[[Appendix 2 - Phasmonic Character Sheet]]**
+- **[00 - Introduction](./00%20-%20Introduction/00%20-%20Introduction.md)**
+- **[000 - Table Of Contents](./000%20-%20Table%20Of%20Contents/000%20-%20Table%20Of%20Contents.md)**
+- **[01 - Chapter One - Character Creation](./01%20-%20Chapter%20One%20-%20Character%20Creation/01%20-%20Chapter%20One%20-%20Character%20Creation.md)**
+- **[01a - Sample Characters](./01a%20-%20Sample%20Characters/01a%20-%20Sample%20Characters.md)**
+- **[02 - Chapter Two - Combat And Adventuring](./02%20-%20Chapter%20Two%20-%20Combat%20And%20Adventuring/02%20-%20Chapter%20Two%20-%20Combat%20And%20Adventuring.md)**
+- **[03 - Chapter Three - Powers](./03%20-%20Chapter%20Three%20-%20Powers/03%20-%20Chapter%20Three%20-%20Powers.md)**
+- **[04 - Chapter Four - Equipment And Environment](./04%20-%20Chapter%20Four%20-%20Equipment%20And%20Environment/04%20-%20Chapter%20Four%20-%20Equipment%20And%20Environment.md)**
+- **[05 - Chapter Five - Changing The System](./05%20-%20Chapter%20Five%20-%20Changing%20The%20System/05%20-%20Chapter%20Five%20-%20Changing%20The%20System.md)**
+- **[Appendix 1 - Hero System 5e](./Appendix%201%20-%20Hero%20System%205e/Appendix%201%20-%20Hero%20System%205e.md)**
+- **[Appendix 2 - Phasmonic Character Sheet](./Appendix%202%20-%20Phasmonic%20Character%20Sheet/Appendix%202%20-%20Phasmonic%20Character%20Sheet.md)**
 
 %% End Waypoint %%

@@ -1,6 +1,6 @@
 ---
 created: 2026-08-31
-modified: 2026-10-15
+modified: 2026-10-16T19:40:49-04:00
 ---
 
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
@@ -10,13 +10,13 @@ This chapter covers equipment, environmental hazards, objects, computers, vehicl
 # General Conversion Rules
 
 > [!conversion]- Source-System Note
-> Apply these conversions whenever outside source material uses an element that Phasmonic replaces.
+> Apply these conversions whenever outside source material uses an element that the Phasmonic Conversion replaces.
 >
 > - Replace **BODY rolled** for an attack or hazard with the effect's fixed **Damage Class (DC)**. Do not roll the dice or count BODY.
 > - Replace an object's, wall's, vehicle's, base's, or structural automaton's **BODY score** with **Durability** at the same numerical value.
 > - Replace damage to a living target's BODY or STUN with **Stamina damage**. Use Normal Damage for nonlethal effects and Killing Damage for effects that can make the target begin dying.
 > - Replace an HKA with a Hand-to-Hand Attack bought as Killing Damage. Replace an RKA with an Energy Blast bought as Killing Damage.
-> - Ignore END costs and all REC, END, SPD, resistant-defense, Physical-versus-Energy Defense, and STUN Multiplier rules unless a Phasmonic rule specifically restores one.
+> - Ignore END costs and all REC, END, SPD, resistant-defense, Physical-versus-Energy Defense, and STUN Multiplier rules unless a Phasmonic Conversion rule specifically restores one.
 
 ## Building And Buying Equipment
 
@@ -29,7 +29,7 @@ At the GM's option, each additional 5 Character Points doubles the number of oth
 ## Converting Standard Killing Damage Dice
 
 > [!conversion]- Source-System Note
-> The standard system bought 1d6 of Killing Damage for 15 Active Points. Phasmonic buys 1d6 of either damage type for 5 Active Points. To preserve Active Points and Damage Classes, convert standard Killing Damage as follows:
+> The standard system bought 1d6 of Killing Damage for 15 Active Points. The Phasmonic Conversion buys 1d6 of either damage type for 5 Active Points. To preserve Active Points and Damage Classes, convert standard Killing Damage as follows:
 >
 > | Standard Killing Damage | Phasmonic Killing Damage |  DC |
 > | ----------------------: | -----------------------: | --: |
@@ -43,7 +43,7 @@ At the GM's option, each additional 5 Character Points doubles the number of oth
 > |                    2½d6 |                      8d6 |   8 |
 > |                     3d6 |                      9d6 |   9 |
 >
-> For larger attacks, calculate the standard attack's DCs: each full d6 supplies 3 DCs, a trailing +1 supplies 1 DC, a half die supplies 2 DCs, and a trailing -1 subtracts 1 DC. The Phasmonic attack rolls that many d6 of Killing Damage. Standard Normal Damage dice do not change.
+> For larger attacks, calculate the standard attack's DCs: each full d6 supplies 3 DCs, a trailing +1 supplies 1 DC, a half die supplies 2 DCs, and a trailing -1 subtracts 1 DC. The Phasmonic Conversion attack rolls that many d6 of Killing Damage. Standard Normal Damage dice do not change.
 
 # Weapons And Armor
 
@@ -60,7 +60,7 @@ At the GM's option, each additional 5 Character Points doubles the number of oth
 > - Hand-to-hand weapons are built from Hand-to-Hand Attack; ranged weapons are built from Energy Blast. Either Power may be bought as Normal or Killing Damage.
 > - An old reference to an attack's BODY, such as for penetrating a barrier, uses the weapon's DC.
 >
-> Converting Killing Damage by DC preserves the base attack's Active Points. It does not necessarily preserve the complete item's cost. The standard weapon builds commonly use Reduced Endurance (0 END), Does BODY, STUN Multiplier modifiers, and other retired modifiers; remove them before calculating a final point cost. **Appendix A/R** lists the original Active Points and Real Cost for reference; these are not converted Phasmonic costs.
+> Converting Killing Damage by DC preserves the base attack's Active Points. It does not necessarily preserve the complete item's cost. The standard weapon builds commonly use Reduced Endurance (0 END), Does BODY, STUN Multiplier modifiers, and other retired modifiers; remove them before calculating a final point cost. **Appendix A/R** lists the original Active Points and Real Cost for reference; these are not converted Phasmonic Conversion costs.
 
 ## Weapon Table Key
 
@@ -119,57 +119,57 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 
 ## Hand-To-Hand Weapons
 
-| Weapon              | OCV | Phasmonic Damage | STR Min | Appendix A/R | Length | Notes               |
-| ------------------- | --: | ---------------- | ------: | ------------ | ------ | ------------------- |
-| Battle axe          |   0 | 6d6 K            |      13 | 45/15        | M      | 1½H                 |
-| Francisca           |   0 | 5d6 K            |      12 | 44/16        | M      | Can be thrown       |
-| Great axe           |   0 | 7d6 K            |      16 | 52/15        | M      | 2H                  |
-| Hand axe or hatchet |   0 | 3d6 K            |       6 | 26/9         | S      | Can be thrown       |
-| Small axe           |   0 | 4d6 K            |       8 | 30/11        | M      | —                   |
-| Hammer              |   0 | 3d6 K            |      10 | 26/9         | M      | —                   |
-| Small hammer        |   0 | 2d6 K            |       8 | 21/8         | M      | —                   |
-| War hammer          |  -1 | 4d6 K            |      13 | 35/10        | M      | 1½H                 |
-| Mace                |   0 | 4d6 K            |      10 | 30/11        | M      | —                   |
-| Great mace          |   0 | 6d6 K            |      15 | 45/13        | M      | 2H                  |
-| Small mace          |   0 | 3d6 K            |       8 | 22/8         | M      | —                   |
-| Maul                |   0 | 5d6 K            |      18 | 44/12        | M      | 2H                  |
-| Pick                |   0 | 3d6 K, AP        |      11 | 30/11        | M      | —                   |
-| Great pick          |   0 | 5d6 K, AP        |      14 | 50/15        | M      | 2H                  |
-| Military pick       |   0 | 4d6 K, AP        |      13 | 40/13        | M      | 1½H                 |
-| Small pick          |   0 | 2d6 K, AP        |       8 | 24/9         | M      | —                   |
-| Baton or shillelagh |   0 | 3d6 N            |       8 | 22/7         | M      | —                   |
-| Club                |   0 | 4d6 N            |      10 | 30/9         | M      | —                   |
-| Great club          |   0 | 6d6 N            |      15 | 45/11        | M      | 2H                  |
-| War club            |   0 | 5d6 N            |      12 | 37/11        | M      | 1½H                 |
-| Stick               |   0 | 2d6 N            |       5 | 15/6         | S      | —                   |
-| Dagger or dirk      |   0 | 2d6 K            |       6 | 21/8         | S      | Can be thrown       |
-| Knife               |   0 | 2d6 K            |       4 | 17/7         | M      | Can be thrown       |
-| Stiletto            |   0 | 2d6 K, AP        |       5 | 22/9         | S      | Can be thrown       |
-| Bastard sword       |   0 | 5d6 K            |      13 | 37/12        | M      | 1½H                 |
-| Broad or long sword |   0 | 4d6 K            |      12 | 30/11        | M      | —                   |
-| Great sword         |  +1 | 6d6 K            |      17 | 50/15        | M      | 2H                  |
-| Short sword         |   0 | 3d6 K            |      10 | 22/8         | M      | —                   |
-| Javelin             |   0 | 4d6 K            |       8 | 35/13        | L      | Can be thrown       |
-| Pole arm            |  -1 | 6d6 K            |      16 | 52/13        | L      | 2H                  |
-| Long spear          |  -1 | 6d6 K            |      13 | 60/17        | L2     | 2H                  |
-| Medium spear        |   0 | 5d6 K            |      10 | 51/18        | L      | Can be thrown       |
-| Short spear         |   0 | 4d6 K            |       8 | 35/13        | L      | Can be thrown       |
-| Flail               |   0 | 3d6 K            |       9 | 27/10        | M      | —                   |
-| Battle flail        |   0 | 6d6 K            |      18 | 56/15        | M      | 2H                  |
-| Bladed flail        |   0 | 4d6 K            |      13 | 37/13        | M      | —                   |
-| Military flail      |  -1 | 5d6 K            |      15 | 46/13        | M      | 1½H                 |
-| War flail           |   0 | 3d6 K            |      13 | 32/11        | M      | —                   |
-| Lance               |   0 | 5d6 K            |      13 | 44/10        | L2     | Only on horseback   |
-| Quarterstaff        |  +1 | 4d6 N            |      10 | 35/11        | M      | 2H                  |
-| Whip                |   0 | 2d6 K            |       5 | 9            | M      | 3\" reach; can Grab |
-| Electric whip       |   0 | 3d6 K, energy    |       6 | 44/16        | M      | 3\" reach; can Grab |
-| Energy saber        |  +1 | 5d6 K, energy    |      10 | 49/15        | M      | —                   |
-| Shock prod          |   0 | 3d6 N, energy    |       6 | 22/7         | M      | —                   |
-| Vibro-blade         |  +1 | 5d6 K, AP        |      11 | 42/15        | M      | —                   |
+| Weapon              | OCV | Damage        | STR Min | Appendix A/R | Length | Notes               |
+| ------------------- | --: | ------------- | ------: | ------------ | ------ | ------------------- |
+| Battle axe          |   0 | 6d6 K         |      13 | 45/15        | M      | 1½H                 |
+| Francisca           |   0 | 5d6 K         |      12 | 44/16        | M      | Can be thrown       |
+| Great axe           |   0 | 7d6 K         |      16 | 52/15        | M      | 2H                  |
+| Hand axe or hatchet |   0 | 3d6 K         |       6 | 26/9         | S      | Can be thrown       |
+| Small axe           |   0 | 4d6 K         |       8 | 30/11        | M      | —                   |
+| Hammer              |   0 | 3d6 K         |      10 | 26/9         | M      | —                   |
+| Small hammer        |   0 | 2d6 K         |       8 | 21/8         | M      | —                   |
+| War hammer          |  -1 | 4d6 K         |      13 | 35/10        | M      | 1½H                 |
+| Mace                |   0 | 4d6 K         |      10 | 30/11        | M      | —                   |
+| Great mace          |   0 | 6d6 K         |      15 | 45/13        | M      | 2H                  |
+| Small mace          |   0 | 3d6 K         |       8 | 22/8         | M      | —                   |
+| Maul                |   0 | 5d6 K         |      18 | 44/12        | M      | 2H                  |
+| Pick                |   0 | 3d6 K, AP     |      11 | 30/11        | M      | —                   |
+| Great pick          |   0 | 5d6 K, AP     |      14 | 50/15        | M      | 2H                  |
+| Military pick       |   0 | 4d6 K, AP     |      13 | 40/13        | M      | 1½H                 |
+| Small pick          |   0 | 2d6 K, AP     |       8 | 24/9         | M      | —                   |
+| Baton or shillelagh |   0 | 3d6 N         |       8 | 22/7         | M      | —                   |
+| Club                |   0 | 4d6 N         |      10 | 30/9         | M      | —                   |
+| Great club          |   0 | 6d6 N         |      15 | 45/11        | M      | 2H                  |
+| War club            |   0 | 5d6 N         |      12 | 37/11        | M      | 1½H                 |
+| Stick               |   0 | 2d6 N         |       5 | 15/6         | S      | —                   |
+| Dagger or dirk      |   0 | 2d6 K         |       6 | 21/8         | S      | Can be thrown       |
+| Knife               |   0 | 2d6 K         |       4 | 17/7         | M      | Can be thrown       |
+| Stiletto            |   0 | 2d6 K, AP     |       5 | 22/9         | S      | Can be thrown       |
+| Bastard sword       |   0 | 5d6 K         |      13 | 37/12        | M      | 1½H                 |
+| Broad or long sword |   0 | 4d6 K         |      12 | 30/11        | M      | —                   |
+| Great sword         |  +1 | 6d6 K         |      17 | 50/15        | M      | 2H                  |
+| Short sword         |   0 | 3d6 K         |      10 | 22/8         | M      | —                   |
+| Javelin             |   0 | 4d6 K         |       8 | 35/13        | L      | Can be thrown       |
+| Pole arm            |  -1 | 6d6 K         |      16 | 52/13        | L      | 2H                  |
+| Long spear          |  -1 | 6d6 K         |      13 | 60/17        | L2     | 2H                  |
+| Medium spear        |   0 | 5d6 K         |      10 | 51/18        | L      | Can be thrown       |
+| Short spear         |   0 | 4d6 K         |       8 | 35/13        | L      | Can be thrown       |
+| Flail               |   0 | 3d6 K         |       9 | 27/10        | M      | —                   |
+| Battle flail        |   0 | 6d6 K         |      18 | 56/15        | M      | 2H                  |
+| Bladed flail        |   0 | 4d6 K         |      13 | 37/13        | M      | —                   |
+| Military flail      |  -1 | 5d6 K         |      15 | 46/13        | M      | 1½H                 |
+| War flail           |   0 | 3d6 K         |      13 | 32/11        | M      | —                   |
+| Lance               |   0 | 5d6 K         |      13 | 44/10        | L2     | Only on horseback   |
+| Quarterstaff        |  +1 | 4d6 N         |      10 | 35/11        | M      | 2H                  |
+| Whip                |   0 | 2d6 K         |       5 | 9            | M      | 3\" reach; can Grab |
+| Electric whip       |   0 | 3d6 K, energy |       6 | 44/16        | M      | 3\" reach; can Grab |
+| Energy saber        |  +1 | 5d6 K, energy |      10 | 49/15        | M      | —                   |
+| Shock prod          |   0 | 3d6 N, energy |       6 | 22/7         | M      | —                   |
+| Vibro-blade         |  +1 | 5d6 K, AP     |      11 | 42/15        | M      | —                   |
 
 ## Muscle-Powered Ranged Weapons
 
-| Weapon         | OCV | RMod | Phasmonic Damage | STR Min | Shots | Appendix A/R | Notes                        |
+| Weapon         | OCV | RMod | Damage | STR Min | Shots | Appendix A/R | Notes                        |
 | -------------- | --: | ---: | ---------------- | ------: | ----- | ------------ | ---------------------------- |
 | Arbalest       |   0 |   +2 | 6d6 K            |      16 | 4 RC  | 30/8         | 2H, Conc, 2 Phases to reload |
 | Very light bow |   0 |    0 | 2d6 K            |       5 | 10 RC | 15/4         | 2H, Conc                     |
@@ -187,7 +187,7 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 
 ## Firearms And Other Ranged Weapons
 
-| Weapon                          | OCV | RMod | Phasmonic Damage  | Shots | STR Min | Appendix A/R | Notes                                            |
+| Weapon                          | OCV | RMod | Damage  | Shots | STR Min | Appendix A/R | Notes                                            |
 | ------------------------------- | --: | ---: | ----------------- | ----: | ------: | ------------ | ------------------------------------------------ |
 | **Revolvers**                   |     |      |                   |       |         |              |                                                  |
 | .38 Derringer                   |  -2 |   -2 | 3d6 K             |     2 |       4 | 15/3         | —                                                |
@@ -284,7 +284,7 @@ For every muscle-powered ranged weapon except the throwing knife, STR Minimum on
 
 The table below lists explosive damage. Apply each explosive's falloff, Charges, Range, and Activation rules normally.
 
-| Explosive                  | Phasmonic Damage  | Notes                           |
+| Explosive                  | Damage  | Notes                           |
 | -------------------------- | ----------------- | ------------------------------- |
 | Fragmentation grenade      | 6d6 K, Explosion  | Thrown; Range Based On Strength |
 | Concussion grenade         | 6d6 N, Explosion  | Thrown; Range Based On Strength |
@@ -412,9 +412,6 @@ For a sideswipe or glancing collision, use the standard Move By calculation. For
 Use only the vehicle's Strength from its base and Size, not extra lifting Strength. A sideswipe or controlled low-speed collision normally inflicts Normal Damage. A head-on, crushing, sharp, or high-speed collision normally inflicts Killing Damage.
 
 The struck target takes the full collision DC. The striking vehicle suffers structural damage from one-third of that DC for a sideswipe or one-half for a full collision, rounded in its favor. Resolve that reduced DC against the vehicle's Defense and Durability. Occupants roll the same reduced number of damage dice against Stamina; effective seatbelts, airbags, crash couches, or similar restraints halve those dice again.
-
-> [!conversion]- Source-System Note
-> Phasmonic does not use the Appendix's optional Velocity Factor or optional Velocity Damage tables. The Chapter Two Move By, Move Through, and Throw rules and the collision formula above replace that subsystem; do not combine them.
 
 # Breathing, Drowning, And Exposure
 
@@ -893,7 +890,7 @@ Computers may serve as equipment, Followers, or components of a vehicle or base.
 | Mind           |             10 | 2 points per +1 |
 | Dexterity      |             10 | 3 points per +1 |
 
-A computer has one Phase in every Segment, like every Phasmonic character. It calculates OCV and DCV from Dexterity and MCV from Mind. It has no Strength, Toughness, Presence, Defense, Stamina, movement, or free senses unless a particular construction supplies them. It does not make Recovery Rolls or spend a resource to use its abilities.
+A computer has one Phase in every Segment, like every Phasmonic Conversion character. It calculates OCV and DCV from Dexterity and MCV from Mind. It has no Strength, Toughness, Presence, Defense, Stamina, movement, or free senses unless a particular construction supplies them. It does not make Recovery Rolls or spend a resource to use its abilities.
 
 Computers must be connected to vehicle or base sensors, or buy their own Senses, to perceive anything. Almost all have Eidetic Memory. One purchase represents reliable storage; a second purchase allows exact recording and playback of perceived information. Computers cannot buy Skill Enhancers. Each Program costs 1 Character Point.
 
@@ -1055,9 +1052,6 @@ Use the lower of the driver's Dexterity and the vehicle's Dexterity to calculate
 
 Use Move By for sideswipes and Move Through for rams. Chapter Two supplies the attack modifiers; the collision rules above supply damage to the target, vehicle, and occupants.
 
-> [!conversion]- Source-System Note
-> Phasmonic does not use the Appendix's optional non-mapped Dogfight and Intercept subsystems because their relative-position results depend on SPD and on gaining multiple attacks in one Turn. Use mapped vehicle combat and the rules above instead; do not combine the systems.
-
 ## Vehicle Damage
 
 Apply structural attacks to vehicle Durability. Each time an attack removes at least 1 Durability, roll 1d6 on the damage table. Reroll or choose another result if the vehicle lacks the affected system.
@@ -1207,10 +1201,10 @@ Vehicles and bases may take suitable Disadvantages, including Dependent NPC, Dis
 An automaton may be built in either of two ways.
 
 > [!conversion]- Source-System Note
-> | Standard Automaton Power | Phasmonic Treatment                                                                                                                                    |
+> | Standard Automaton Power | Phasmonic Conversion                                                                                                                                    |
 > | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 > | Cannot Be Stunned        | 15 points. The automaton ignores the Stunned condition but may still be Knocked Down, restrained, disabled, or rendered unconscious if it has Stamina. |
-> | Does Not Bleed           | Removed; 0 points, because Phasmonic has no general bleeding rule.                                                                                     |
+> | Does Not Bleed           | Removed; 0 points, because the Phasmonic Conversion has no general bleeding rule.                                                                                     |
 > | No Hit Locations         | Retain only in a campaign using optional Hit Locations. It prevents location-based modifiers and effects.                                              |
 > | Takes No STUN            | Replaced by Structural Automaton below; choose the 45- or 60-point form.                                                                               |
 
@@ -1218,7 +1212,7 @@ An automaton has one Phase in every Segment and uses its own Dexterity for OCV a
 
 ## Character Automaton
 
-A character automaton has the seven Phasmonic Characteristics and uses Defense and Stamina normally. This is appropriate for robots, undead, artificial people, and other beings that can be worn down, knocked unconscious, or repaired like living characters. Buy appropriate Life Support and limitations for the form.
+A character automaton has the seven Phasmonic Conversion Characteristics and uses Defense and Stamina normally. This is appropriate for robots, undead, artificial people, and other beings that can be worn down, knocked unconscious, or repaired like living characters. Buy appropriate Life Support and limitations for the form.
 
 An unintelligent automaton normally has Mind 0, cannot make Mind-based rolls, and follows its programs. Whether Mental Powers can affect it depends on whether the effect can target machine, undead, or other appropriate minds. Sentient automatons buy Mind normally and do not receive blanket immunity merely for being artificial.
 
@@ -1238,7 +1232,7 @@ At 0 Durability it is disabled. At negative maximum Durability it is destroyed. 
 > [!conversion]- Source-System Note
 > For a quick conversion of a standard stock character or animal, use the following values. Round fractions in the subject's favor.
 >
-> | Phasmonic Value | Standard Source         |
+> | Phasmonic Conversion | Standard Source         |
 > | --------------- | ----------------------- |
 > | STR             | STR                     |
 > | DEX             | DEX                     |
@@ -1248,7 +1242,7 @@ At 0 Durability it is disabled. At negative maximum Durability it is destroyed. 
 > | Defense         | Average of PD and ED    |
 > | Stamina         | STUN                    |
 >
-> Remove COM, SPD, REC, and END. Recalculate OCV, DCV, MCV, rolls, and Character Point costs from the Phasmonic values. Convert Powers, Skills, Talents, and Disadvantages using Chapters One through Three. This quick method preserves an old supporting cast member's approximate role; important characters should be rebuilt.
+> Remove COM, SPD, REC, and END. Recalculate OCV, DCV, MCV, rolls, and Character Point costs from the Phasmonic Conversion values. Convert Powers, Skills, Talents, and Disadvantages using Chapters One through Three. This quick method preserves an old supporting cast member's approximate role; important characters should be rebuilt.
 
 ## Standard Normal NPCs
 

@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-15
+modified: 2026-10-16T19:34:27-04:00
 ---
 
 # CHAPTER THREE: POWERS
@@ -11,7 +11,6 @@ This chapter describes Powers and Power Modifiers available in the Phasmonic Con
 
 - Powers activate and remain active without spending a resource unless their own rules say otherwise.
 - Point costs are base costs before Advantages and Limitations.
-- Powers may affect only the seven Phasmonic Characteristics: Strength, Dexterity, Toughness, Mind, Presence, Defense, and Stamina.
 - Constant attacks use the timing and maintenance rules in [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Constant Attacks|Constant Attacks]].
 - Activating an Attack Power is an Attack Action and ends the character's Phase after any permitted Half Phase Action. Unless an entry says otherwise, the character makes an Attack Roll against the listed target value.
 - A Power with a range of **5 inches × Active Points** uses the normal Range Modifier. Self and No Range Powers do not.
@@ -78,16 +77,16 @@ Mental Illusions, Mind Control, Mind Scan, and Telepathy may continue after the 
 A specific Advantage or Constant construction may prevent deterioration if the GM approves it. Stunned or unconscious attackers do not automatically end an already established Instant Mental Power.
 
 > [!conversion]- Source-System Note
-> Because Phasmonic has no END, an attacker cannot spend END to prevent the progressive Breakout bonus.
+> Because the Phasmonic Conversion does not use END, an attacker cannot spend END to prevent the progressive Breakout bonus.
 
 ## Conversion Status
 
 > [!conversion]- Source-System Note
-> - **Revised:** Has a defined Phasmonic change.
+> - **Revised:** Has a defined Phasmonic Conversion change.
 > - **Folded:** Replaced by another Power or Characteristic.
 > - **Folded into Defense:** No longer exists as a separate Power.
-> - **Removed:** Not available in Phasmonic.
-> - **New:** Added by Phasmonic.
+> - **Removed:** Not available in the Phasmonic Conversion.
+> - **New:** Added by the Phasmonic Conversion.
 
 # Power Summary
 
@@ -96,7 +95,7 @@ A specific Advantage or Constant construction may prevent deterioration if the G
 | Absorption                      | Adjustment               | 5 Character Points per 1d6                                                      |
 | Aid                             | Adjustment               | 10 Character Points per 1d6                                                     |
 | Change Environment              | Standard                 | 5 Character Points for 1-inch radius; double area for +5 Points                 |
-| Characteristics                 | Standard                 | Phasmonic Characteristic cost                                                   |
+| Characteristics                 | Standard                 | Characteristic cost                                                             |
 | Clairsentience                  | Sensory                  | 20 Character Points for one Sense Group; +10 per additional Group               |
 | Clinging                        | Standard                 | 10 Character Points at normal Strength; +3 Clinging Strength per +1 Point       |
 | Damage Reduction                | Defense                  | 15/30/60 Character Points for 25%/50%/75%                                       |
@@ -166,7 +165,7 @@ A specific Advantage or Constant construction may prevent deterioration if the G
 **Range:** Self  
 **Point Cost:** 5 Character Points per 1d6
 
-When the character is struck by an eligible attack, the amount available to Absorb equals the attack's DC before Defense. Roll the Absorption dice and add the face values. The character gains Character Points equal to the lower of the attack's DC or the Absorption roll. These points go to the Phasmonic Characteristic or Power chosen when Absorption was purchased.
+When the character is struck by an eligible attack, the amount available to Absorb equals the attack's DC before Defense. Roll the Absorption dice and add the face values. The character gains Character Points equal to the lower of the attack's DC or the Absorption roll. These points go to the Characteristic or Power chosen when Absorption was purchased.
 
 Absorption does not reduce the attack's Stamina damage. Its maximum is 6 Character Points per die of Absorption, and absorbed points fade at the standard rate of 5 Character Points per Turn.
 
@@ -180,7 +179,7 @@ Absorption does not reduce the attack's Stamina damage. Its maximum is 6 Charact
 **Range:** No Range  
 **Point Cost:** 10 Character Points per 1d6
 
-Roll the Aid dice and add the face values. The total is Character Points temporarily added to one existing Phasmonic Characteristic or Power defined when Aid is purchased. Convert points to the affected ability at its normal base cost. Aid cannot grant an ability the target does not possess. Use Transform to alter a target so it possesses a new ability, or buy the ability with Usable On Others when the user grants their own Power to another character.
+Roll the Aid dice and add the face values. The total is Character Points temporarily added to one existing Characteristic or Power defined when Aid is purchased. Convert points to the affected ability at its normal base cost. Aid cannot grant an ability the target does not possess. Use Transform to alter a target so it possesses a new ability, or buy the ability with Usable On Others when the user grants their own Power to another character.
 
 The maximum amount added at one time is 6 Character Points per die of Aid. Added points fade at 5 Character Points per Turn, beginning one Turn after the last Aid. Repeated uses add together only until the maximum is reached. Power Defense does not resist willing Aid. Aid to Stamina uses [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Adjusting Stamina Directly|Adjusting Stamina Directly]].
 
@@ -231,9 +230,9 @@ The first purchased combat effect is included in the base cost. An affected char
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Point Cost:** Use the Phasmonic Characteristic costs
+**Point Cost:** Use the Characteristic costs
 
-Buys Strength, Dexterity, Toughness, Mind, Presence, Defense, or Stamina at their Phasmonic Characteristic costs. Characteristics bought through a Power may take appropriate Advantages and Limitations. Permanent Toughness and Mind purchased this way recalculate figured values only while the Power is active; temporary Adjustment effects follow the rules under [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Permanent And Temporary Changes|Permanent And Temporary Changes]]. A character cannot sell back or buy a removed Characteristic.
+Buys Strength, Dexterity, Toughness, Mind, Presence, Defense, or Stamina at their Characteristic costs. Characteristics bought through a Power may take appropriate Advantages and Limitations. Permanent Toughness and Mind purchased this way recalculate figured values only while the Power is active; temporary Adjustment effects follow the rules under [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Permanent And Temporary Changes|Permanent And Temporary Changes]]. A character cannot sell back or buy a removed Characteristic.
 
 ## Clairsentience
 
@@ -379,7 +378,7 @@ Power Defense does not directly subtract from Dispel, but a Power may be made Di
 **Range:** No Range  
 **Point Cost:** 10 Character Points per 1d6
 
-Roll the Drain dice and add the face values, then subtract the target's Power Defense. The remainder is Character Points temporarily removed from one defined Phasmonic Characteristic or Power. Convert those points at the ability's normal base cost. An ability cannot fall below 0 unless its own rules allow negative values.
+Roll the Drain dice and add the face values, then subtract the target's Power Defense. The remainder is Character Points temporarily removed from one defined Characteristic or Power. Convert those points at the ability's normal base cost. An ability cannot fall below 0 unless its own rules allow negative values.
 
 The maximum removed is 6 Character Points per die. Drained points return at 5 Character Points per Turn, beginning one Turn after the last Drain. Repeated uses add only to the maximum. Drain to Toughness, Mind, or Stamina follows the temporary-adjustment rules in Chapter One; Adjustment Powers cannot cause dying or death.
 
@@ -393,7 +392,7 @@ The maximum removed is 6 Character Points per die. Drained points return at 5 Ch
 
 Duplication creates independently acting copies built on no more Character Points than purchased. Creating one Duplicate is a Half Phase Action. A newly created Duplicate spends the rest of that Segment orienting and cannot act or Abort until a later Segment. Each Duplicate then has its own Phase, senses, Stamina, equipment, and continuing effects.
 
-Recombining is a Full Phase Action for the base character and all participating Duplicates. They must be touching, willing, and at half DCV. Average the Stamina loss, used Charges, and other depleted resources of the combining forms and apply the averaged loss to the recombined character, using standard Phasmonic rounding. If any form is Stunned or unconscious, the recombined character has that condition. Injury present before Duplication cannot be reduced merely by dividing and immediately recombining; if no healing occurred, restore the original loss. A Duplicate that dies cannot be restored by recombination.
+Recombining is a Full Phase Action for the base character and all participating Duplicates. They must be touching, willing, and at half DCV. Average the Stamina loss, used Charges, and other depleted resources of the combining forms and apply the averaged loss to the recombined character, using standard rounding. If any form is Stunned or unconscious, the recombined character has that condition. Injury present before Duplication cannot be reduced merely by dividing and immediately recombining; if no healing occurred, restore the original loss. A Duplicate that dies cannot be restored by recombination.
 
 The base purchase creates one Duplicate. Each additional 5 Character Points doubles the maximum number. Duplicates normally resemble the original and are built when the Power is purchased. **Altered Duplicates** permits 1-25% of each Duplicate's points or Disadvantages to differ for a +¼ Advantage, 26-50% for +½, or 51-100% for +1. A Duplicate built on more total points than the base character always requires the +1 form, and the base character also pays 1 Character Point for each point by which the Duplicate exceeds the base character. If a Duplicate dies, replacing it requires the recovery method defined for the Power and GM approval.
 
@@ -402,7 +401,7 @@ The base purchase creates one Duplicate. Each additional 5 Character Points doub
 > [!conversion] Source-System Status: **Removed**
 
 > [!conversion]- Source-System Note
-> Endurance Reserve is removed because Phasmonic has no END to store, spend, or recover. Refund the Reserve and every Advantage, Limitation, or separate ability whose only function is to supply or manage it. A finite power supply may instead use Charges, fuel as an equipment requirement, Extra Time to recharge, Activation Roll, Burnout, or another concrete restriction appropriate to the special effect. Do not require a character to buy a replacement unless the finite supply actually limits the ability in play.
+> Endurance Reserve is removed because the Phasmonic Conversion does not have END. Refund the Reserve and every Advantage, Limitation, or separate ability whose only function is to supply or manage it. A finite power supply may instead use Charges, fuel as an equipment requirement, Extra Time to recharge, Activation Roll, Burnout, or another concrete restriction appropriate to the special effect. Do not require a character to buy a replacement unless the finite supply actually limits the ability in play.
 
 ## Energy Blast
 
@@ -750,7 +749,7 @@ The basic hand-to-hand damaging Power. It has No Range and adds the character's 
 **Range:** No Range  
 **Point Cost:** 10 Character Points per 1d6
 
-Healing restores one defined resource: lost Stamina, or Character Points removed from one Phasmonic Characteristic or Power. Roll the Healing dice and add the face values. Restore up to that many Stamina, or convert that many Character Points through the affected ability's normal cost. Healing cannot raise an ability above its normal maximum, grant an ability the target lacks, or reverse a condition that requires a different Power. Restoring missing limbs or organs requires Can Heal Limbs; restoring a dead character requires Resurrection.
+Healing restores one defined resource: lost Stamina, or Character Points removed from one Characteristic or Power. Roll the Healing dice and add the face values. Restore up to that many Stamina, or convert that many Character Points through the affected ability's normal cost. Healing cannot raise an ability above its normal maximum, grant an ability the target lacks, or reverse a condition that requires a different Power. Restoring missing limbs or organs requires Can Heal Limbs; restoring a dead character requires Resurrection.
 
 Unless modified by Regeneration, the maximum restored to one target is 6 points per die of Healing. After receiving the maximum, that target cannot benefit from the same Healing again until enough of the prior Healing has been lost or one day has passed. Healing Stamina can revive an unconscious character if it raises current Stamina above 0; it does not by itself erase the Stunned condition. Healing a damaged object requires **Affects Objects**, a +½ Advantage, and restores Durability rather than Stamina. It cannot restore an object above its normal Durability or repair a completely destroyed object unless the GM rules that enough of it remains to be repaired.
 
@@ -960,7 +959,7 @@ The GM calls for a Luck Roll when coincidence could plausibly rescue, reveal, or
 **Range:** Self  
 **Point Cost:** 1 Character Point per +1 Mental Defense
 
-Protects against Mental Powers. Base Mental Defense equals Mind/5, using standard Phasmonic rounding. Purchased Mental Defense costs 1 Character Point per +1.
+Protects against Mental Powers. Base Mental Defense equals Mind/5, using standard rounding. Purchased Mental Defense costs 1 Character Point per +1.
 
 Temporary changes to Mind do not change Mental Defense.
 
@@ -1154,11 +1153,11 @@ Reflection requires a second ordinary Attack Roll using the reflector's OCV, wit
 **Range:** Self  
 **Point Cost:** 1 Character Point for every 5 Points in most expensive form; double the number of forms for +5 Character Points
 
-Multiform lets the character change among separately built forms. Each form is a complete Phasmonic character whose total points cannot exceed the amount purchased; abilities are not shared unless each form buys them. The base purchase provides one alternate form, and every additional 5 Character Points doubles the number of available forms.
+Multiform lets the character change among separately built forms. Each form is a complete character whose total points cannot exceed the amount purchased; abilities are not shared unless each form buys them. The base purchase provides one alternate form, and every additional 5 Character Points doubles the number of available forms.
 
 Changing form is a Half Phase Action. A character may change directly between any two purchased forms. The form being left ceases to provide its abilities; Persistent abilities of the new form become active when the change completes. **Instant Change** (+5 Character Points) makes changing a Zero Phase Action.
 
-Stamina loss, used Charges, continuing conditions, and similar depletion carry between forms. When maxima differ, preserve the percentage lost and apply that percentage to the new maximum, using standard Phasmonic rounding. Changing form cannot heal damage, clear Stunning, escape an ongoing Transform, or replenish resources. The character retains memories across forms unless a Disadvantage says otherwise. Multiform changes capabilities; use Shape Shift for appearance alone and Transform to force a change on someone else.
+Stamina loss, used Charges, continuing conditions, and similar depletion carry between forms. When maxima differ, preserve the percentage lost and apply that percentage to the new maximum, using standard rounding. Changing form cannot heal damage, clear Stunning, escape an ongoing Transform, or replenish resources. The character retains memories across forms unless a Disadvantage says otherwise. Multiform changes capabilities; use Shape Shift for appearance alone and Transform to force a change on someone else.
 
 ## Power Defense
 
@@ -1264,11 +1263,11 @@ The character may Stretch and retract in the same Phase. At 0 OCV and half DCV, 
 **Range:** No Range  
 **Point Cost:** 1 Character Point per 5 Character Points in the Summoned being; double the number of beings for +5 Character Points
 
-Summon creates or calls one approved class of being. The summoned being is a complete Phasmonic character built on no more Character Points than purchased. The base purchase summons one being; each additional 5 Character Points doubles the maximum number. Expanded Class, Specific Being, and Amicable or Antagonistic Modifiers are required when the concept is broader, narrower, friendlier, or more hostile than a neutral example of one class.
+Summon creates or calls one approved class of being. The summoned being is a complete character built on no more Character Points than purchased. The base purchase summons one being; each additional 5 Character Points doubles the maximum number. Expanded Class, Specific Being, and Amicable or Antagonistic Modifiers are required when the concept is broader, narrower, friendlier, or more hostile than a neutral example of one class.
 
 Using Summon is a Full Phase Action. The being appears in the nearest open space large enough to contain it and spends its first available Full Phase orienting; before then it cannot act or Abort. A summoned being is independent, arrives with its own knowledge and motives, and may leave by any means it possesses.
 
-Unless made Amicable, the being initially regards the summoner neutrally. To command it, make an opposed Mind Roll, with the summoner at -1 per 10 Active Points in Summon. If the summoner wins, the being performs a number of tasks equal to Mind/5, using standard Phasmonic rounding. Each later contest gives the being a cumulative +1. If the being ever wins, the summoner loses control permanently. In combat, one Phase of fighting is usually one task; for routine labor, a day may be one task. Summon cannot substitute for another Power, create free lasting wealth, or call a particular unwilling person without GM permission and the required Advantage.
+Unless made Amicable, the being initially regards the summoner neutrally. To command it, make an opposed Mind Roll, with the summoner at -1 per 10 Active Points in Summon. If the summoner wins, the being performs a number of tasks equal to Mind/5, using standard rounding. Each later contest gives the being a cumulative +1. If the being ever wins, the summoner loses control permanently. In combat, one Phase of fighting is usually one task; for routine labor, a day may be one task. Summon cannot substitute for another Power, create free lasting wealth, or call a particular unwilling person without GM permission and the required Advantage.
 
 **Expanded Class** broadens the beings available: a Very Limited Group is +¼, a Limited Group is +½, and any type of being is +1. Every selected being must still fit the purchased point limit.
 
@@ -1295,7 +1294,7 @@ Unless made Amicable, the being initially regards the summoner neutrally. To com
 **Range:** 5" × Active Points  
 **Point Cost:** 5 Character Points per 1d6
 
-Choose one Power or Phasmonic Characteristic when Suppress is purchased. Make an Attack Roll, then roll the Suppress dice and add the face values. Subtract the target's Power Defense; the remainder is Character Points of the chosen ability that stop functioning. Convert those points through the ability's normal base cost. Repeated uses are cumulative, but cannot suppress more than 6 Character Points per die from one target.
+Choose one Power or Characteristic when Suppress is purchased. Make an Attack Roll, then roll the Suppress dice and add the face values. Subtract the target's Power Defense; the remainder is Character Points of the chosen ability that stop functioning. Convert those points through the ability's normal base cost. Repeated uses are cumulative, but cannot suppress more than 6 Character Points per die from one target.
 
 The reduction lasts while the attacker maintains that use of Suppress and ends immediately when maintenance ends. One purchase of Suppress may maintain only one successful use at a time; attacking a new target or applying a new roll ends the previous use unless the Power has an Advantage or separate construction that explicitly maintains several. If reduced to 0 Active Points, a Power turns off and must be reactivated after the Suppress ends. Suppress cannot cause dying or death.
 
@@ -1423,7 +1422,7 @@ Changes a target into another form or condition. Define the result and reversal 
 
 A physical Transform takes effect when the accumulated total equals twice the target's normal, unadjusted Toughness. A Mental Transform uses twice the target's normal Mind; a Spirit Transform uses twice the target's normal Presence. An object uses twice its normal Durability. Transform effect from different Powers does not combine.
 
-An incomplete Transform may cause perceptible cosmetic changes but has no mechanical effect. The reversal method is defined when the Transform is purchased. If the Transform heals normally, remove accumulated Transform effect equal to half the target's normal Toughness each month, using standard Phasmonic rounding and a minimum of 1.
+An incomplete Transform may cause perceptible cosmetic changes but has no mechanical effect. The reversal method is defined when the Transform is purchased. If the Transform heals normally, remove accumulated Transform effect equal to half the target's normal Toughness each month, using standard rounding and a minimum of 1.
 
 Transform cannot be used on the character who possesses it, cannot kill or directly injure a target, and cannot give life to an inanimate object. One purchase affects only physical form, mind, or spirit. A physical Transform can change substance or bodily function but does not automatically change personality or memories. A Mental Transform can change memories, knowledge, or Psychological Limitations and uses an MCV Attack Roll. A Spirit Transform changes spiritual nature or personality as defined by the campaign. Affecting more than one trait requires separate Linked Transforms.
 
@@ -1658,7 +1657,7 @@ A damaging AVLD ordinarily does Normal Damage. It may do Killing Damage only wit
 > [!conversion] Source-System Status: **Removed**
 
 > [!conversion]- Source-System Note
-> Every damaging Phasmonic Power already inflicts Stamina damage and is bought as either Normal or Killing Damage. Does BODY therefore grants no additional effect. Remove it and recalculate the Power's Active and Real Costs. A damaging NND or AVLD may inflict Killing Damage only with the GM's permission; it does not purchase Does BODY.
+> Every damaging Power already inflicts Stamina damage and is bought as either Normal or Killing Damage. Does BODY therefore grants no additional effect. Remove it and recalculate the Power's Active and Real Costs. A damaging NND or AVLD may inflict Killing Damage only with the GM's permission; it does not purchase Does BODY.
 
 ## Does Knockback
 
@@ -1666,7 +1665,7 @@ A damaging AVLD ordinarily does Normal Damage. It may do Killing Damage only wit
 
 **Value:** +¼ Advantage
 
-An attack or other offensive Power that does not ordinarily cause Knockback may use the Phasmonic Knockback rules. Use the Power's DC when determining Knockback, even if the Power does not inflict Stamina damage.
+An attack or other offensive Power that does not ordinarily cause Knockback may use the Knockback rules. Use the Power's DC when determining Knockback, even if the Power does not inflict Stamina damage.
 
 ## Double Knockback
 
@@ -1676,7 +1675,7 @@ An attack or other offensive Power that does not ordinarily cause Knockback may 
 
 Double the attack's DC before subtracting the 2d6 Knockback roll. This increases both the likelihood and distance of Knockback. Double Knockback may be purchased only once for a Power.
 
-At the GM's option, **One-And-A-Half Knockback** is a +½ Advantage and multiplies DC by 1½ before the Knockback roll. Apply standard Phasmonic rounding after multiplying.
+At the GM's option, **One-And-A-Half Knockback** is a +½ Advantage and multiplies DC by 1½ before the Knockback roll. Apply standard rounding after multiplying.
 
 ## Continuous
 
@@ -1754,14 +1753,14 @@ Apply MegaScale separately to Range, Area Of Effect, or Movement as purchased. *
 
 **Value:** -¼ Limitation
 
-The Power never causes Knockback or Knockdown. This Limitation may be applied only to a Power whose special effect would ordinarily cause Knockback under the Phasmonic rule. A Power that already lacks direct physical force receives no Limitation for No Knockback.
+The Power never causes Knockback or Knockdown. This Limitation may be applied only to a Power whose special effect would ordinarily cause Knockback. A Power that already lacks direct physical force receives no Limitation for No Knockback.
 
 ## Increased STUN Multiplier
 
 > [!conversion] Source-System Status: **Removed**
 
 > [!conversion]- Source-System Note
-> Phasmonic does not roll a STUN Multiplier or maintain a separate STUN damage total. Remove this Advantage and recalculate the Power's Active and Real Costs. If the original concept is simply more effective at incapacitating without becoming lethal, buy additional Normal Damage dice or another approved effect that directly produces that result.
+> The Phasmonic Conversion does not roll a STUN Multiplier or maintain a separate STUN damage total. Remove this Advantage and recalculate the Power's Active and Real Costs. If the original concept is simply more effective at incapacitating without becoming lethal, buy additional Normal Damage dice or another approved effect that directly produces that result.
 
 ## Reduced Penetration
 
@@ -1785,7 +1784,7 @@ Damage Shield turns a Constant Attack Power into a field that affects characters
 
 The Shield affects a character who successfully hits or Grabs the protected character, or whom the protected character Grabs. It applies once per Attack Roll. A Grabbed character is also affected during each of the protected character's Phases while the Grab continues. The additional +¼ allows the protected character to apply the Shield when hitting with other hand-to-hand attacks.
 
-Damage Shield provides no Defense. Apply the target's defenses and the Phasmonic Knockback rules normally. A Mental Damage Shield is built from an eligible Mental Attack, uses the protected character's MCV against the contacting target's MCV, and applies Mental Defense.
+Damage Shield provides no Defense. Apply the target's defenses and the Knockback rules normally. A Mental Damage Shield is built from an eligible Mental Attack, uses the protected character's MCV against the contacting target's MCV, and applies Mental Defense.
 
 ## Personal Immunity
 
@@ -1933,7 +1932,7 @@ Pushing costs Stamina. See [[../02 - Chapter Two - Combat And Adventuring/02 - C
 
 Charges limit the number of times a Power can be used before its supply must recover, reload, recharge, or be replaced. Unless specified otherwise, all Charges recover after one day outside immediate danger. Using a Charge requires the Power's normal Action.
 
-Phasmonic doubles the number of Charges at every value:
+The number of Charges double at every value:
 
 | Number Of Uses |   Standard | Boostable | Recoverable |
 | -------------: | ---------: | --------: | ----------: |
@@ -2178,7 +2177,7 @@ The Power depends on freely moving particular limbs, wings, appendages, or mecha
 |    -½ | 30 Active Points or half of the Power's Active Points, whichever is greater        |
 |    -1 | 60 Active Points or the Power's full Active Points, whichever is greater           |
 
-Define the Side Effect when the Power is purchased. It ordinarily occurs when activation fails; reduce the value by ¼ if it occurs only on an 18. If it always occurs when the Power is used, double the value. A Side Effect may inflict Normal or Killing Damage, Drain a Phasmonic Characteristic, cause a Transform, activate another Power, or create a comparably serious consequence. Apply normal defenses unless **No Defense Applies** adds another -¼.
+Define the Side Effect when the Power is purchased. It ordinarily occurs when activation fails; reduce the value by ¼ if it occurs only on an 18. If it always occurs when the Power is used, double the value. A Side Effect may inflict Normal or Killing Damage, Drain a Characteristic, cause a Transform, activate another Power, or create a comparably serious consequence. Apply normal defenses unless **No Defense Applies** adds another -¼.
 
 ## Variable Limitations
 

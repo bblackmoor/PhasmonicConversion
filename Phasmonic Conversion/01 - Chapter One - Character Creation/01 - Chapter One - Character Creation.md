@@ -1,15 +1,15 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-15
+modified: 2026-10-16T18:56:43-04:00
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
 
 # Character Creation Basics
 
-Characters are constructed with **Character Points**. The GM establishes each character's Base Points and the maximum number of additional points that may come from Disadvantages. A character's total available points equal Base Points plus the value of approved Disadvantages. Unspent points may be saved and later spent like Experience Points.
+Characters are constructed with **Character Points**. The GM establishes each character's Base Points and the maximum number of additional points that may come from Disadvantages. A character's total available points equal Base Points plus the value of approved Disadvantages. Unspent points may be saved and spent later like Experience Points.
 
-Character Points buy Characteristics, Skills, Perks, Talents, Powers, and equipment that the campaign requires characters to purchase. Disadvantages award points in exchange for genuine complications. Every purchase and Disadvantage is subject to the GM's campaign limits, special-effect requirements, and approval.
+Character Points buy Characteristics, Skills, Perks, Talents, Powers, and equipment that the campaign requires characters to purchase. Disadvantages award points in exchange for significant complications. Every purchase and Disadvantage is subject to the GM's campaign limits, special-effect requirements, and approval.
 
 ## Character Types And Point Totals
 
@@ -26,13 +26,11 @@ These values are starting guidelines. The GM may choose any total appropriate to
 | High-Powered Superheroic |         300 |                         150 |                                 50 |   450 |
 | Cosmically Powerful      |         500 |                         200 |                                 50 |   700 |
 
-Unless the GM sets a different limit, no more than 50 Character Points may be credited from any one Disadvantage type, subject to the campaign's total Disadvantage allowance.
-
 The point total alone does not determine whether a campaign is Heroic or Superheroic. The distinction concerns how characters obtain equipment and how freely they may buy extraordinary abilities.
 
 ## Heroic And Superheroic Campaigns
 
-In a **Heroic campaign**, characters ordinarily pay Character Points for Characteristics, Skills, Perks, Talents, and innate or extraordinary abilities. They acquire ordinary equipment with money, authority, contacts, or events in play. Normal Characteristic Maxima usually apply. The GM decides which Powers are available and whether they represent magic, unusual training, species abilities, technology, or another permitted source.
+In a **Heroic campaign**, characters ordinarily pay Character Points for Characteristics, Skills, Perks, Talents, and innate or extraordinary abilities. They acquire ordinary equipment with money, authority, contacts, or events during play. Normal Characteristic Maxima usually apply. The GM decides which Powers are available and whether they represent magic, unusual training, species abilities, technology, or another permitted source.
 
 In a **Superheroic campaign**, characters ordinarily pay Character Points for every important recurring ability and item, including significant mundane equipment. Normal Characteristic Maxima usually do not apply. Temporary objects obtained during play may be used without an immediate point expenditure, but a character must pay for an item or ability that becomes a dependable part of the character.
 
@@ -54,7 +52,7 @@ A **Package Deal** is a campaign-approved list of abilities and Disadvantages as
 
 A Package Deal should contain only abilities or restrictions common to substantially every member. Professional Packages ordinarily emphasize Skills, Familiarities, Contacts, licenses, and obligations. Species Packages may include Characteristics, Senses, Movement, Life Support, or other inherent abilities. Cultural training should not be treated as biologically universal, and a Package should not dictate personality unless the setting genuinely imposes that restriction.
 
-Most ordinary Packages should cost about 3-10 Character Points before Disadvantages, with 15 points as a useful upper guideline. Highly trained professions and species with substantial innate abilities may cost more. The GM approves every Package and may require a character to meet fictional prerequisites before acquiring one during play.
+Most ordinary Packages should cost about 3-10 Character Points before Disadvantages, with 15 points as a useful upper limit. Highly trained professions and species with substantial innate abilities may cost more. The GM approves every Package and may require a character to meet fictional prerequisites before acquiring one during play.
 
 ## Character Creation Checklist
 
@@ -62,12 +60,26 @@ Most ordinary Packages should cost about 3-10 Character Points before Disadvanta
 2. Select any appropriate Package Deals.
 3. Buy Characteristics and calculate Combat Values, rolls, Defense, Mental Defense, and Stamina.
 4. Buy Skills, Perks, Talents, Powers, and paid equipment.
-5. Choose genuine Disadvantages within the campaign limits.
+5. Choose significant Disadvantages within the campaign limits.
 6. Confirm Active Points, Damage Classes, defenses, movement, and other campaign benchmarks.
 7. Record ordinary equipment obtained without Character Points, if the campaign permits it.
 8. Balance the final cost against available Character Points and obtain GM approval.
 
 # Characteristics
+
+> [!conversion]- Source-System Note
+> The fourteen standard characteristics have been reduced to seven.
+>
+> - **Speed**, **Recovery**, and **Endurance** have been removed.
+> - **Constitution**, together with the living-durability role of **Body**, becomes **Toughness** (TGH).
+> - **Intelligence** and **Ego** are combined into **Mind** (MND).
+> - **Presence** and **Comeliness** are combined into **Presence** (PRE).
+> - Injury formerly tracked through **Body** and **Stun** is tracked through **Stamina** (STA).
+> - **Body** rolled on attacks becomes **Damage Class** (DC), while an object's listed **Body** becomes **Durability**.
+> - **Physical Defense** and **Energy Defense** are combined into **Defense** (DEF).
+> - **Strength** (STR) and **Dexterity** (DEX) are unchanged.
+>
+> For changes to Powers, see [[03 - Chapter Three - Powers|Chapter Three: Powers]].
 
 Characters have five primary characteristics and two figured characteristics. These characteristics may each be increased at a fixed cost. In the Point Cost column, "3/+1" means 3 Character Points for each +1. 
 
@@ -138,7 +150,7 @@ Mental Powers normally affect one class of minds chosen when the Power is purcha
 
 A character's base Defense equals Toughness/5. Add any Defense purchased directly to this value.
 
-A character's base maximum Stamina equals Toughness x2. Add any Stamina purchased directly to this value. A character normally begins with current Stamina equal to maximum Stamina.
+A character's base maximum Stamina equals Toughness x2. Add any Stamina purchased directly to this value.
 
 ## Mental Defense
 
@@ -177,7 +189,7 @@ Continue doubling for every +5 Strength. A character can normally carry half the
 
 To throw an object, find the Strength required to lift it and subtract that value from the thrower's Strength. A standing throw travels 1 inch for every full 5 points remaining, minimum 1 inch if the object can be lifted. A running throw travels twice as far; a prone throw travels half as far, rounded in the thrower's favor. An unbalanced or unaerodynamic object halves the final distance. A throw at a target is an Attack Action and uses the normal Range Modifier.
 
-An improvised thrown or hand-held object normally inflicts the user's Strength damage. Its Damage Classes cannot exceed the object's Defense plus current Durability; excess force breaks the object without increasing the attack. The GM may reduce damage for soft, flexible, or poorly shaped objects or change it to Normal Damage when appropriate.
+An improvised thrown or hand-held object normally inflicts the user's Strength damage. Its Damage Classes cannot exceed the object's Defense plus current Durability; excess force breaks the object without increasing the attack. The GM may reduce damage for soft, flexible, or poorly shaped objects.
 
 ## Permanent And Temporary Changes
 
@@ -195,25 +207,9 @@ Stamina costs 1 Character Point per point for Adjustment Powers.
 
 A character reduced to 0 Stamina or less by an Adjustment Power becomes unconscious but is stable. Adjustment Powers do not cause dying or death. The death threshold always uses the character's normal, unadjusted maximum Stamina.
 
-## Changes
-
-> [!conversion]- Source-System Note
-> The fourteen standard characteristics have been reduced to seven.
->
-> - **Speed**, **Recovery**, and **Endurance** have been removed.
-> - **Constitution**, together with the living-durability role of **Body**, becomes **Toughness** (TGH).
-> - **Intelligence** and **Ego** are combined into **Mind** (MND).
-> - **Presence** and **Comeliness** are combined into **Presence** (PRE).
-> - Injury formerly tracked through **Body** and **Stun** is tracked through **Stamina** (STA).
-> - **Body** rolled on attacks becomes **Damage Class** (DC), while an object's listed **Body** becomes **Durability**.
-> - **Physical Defense** and **Energy Defense** are combined into **Defense** (DEF).
-> - **Strength** (STR) and **Dexterity** (DEX) are unchanged.
->
-> For changes to Powers, see [[03 - Chapter Three - Powers|Chapter Three: Powers]].
-
 # Skills
 
-Skills use the rules in this section. A Skill Roll succeeds on 3d6 if the total is equal to or less than the modified target number. Routine tasks performed without pressure do not normally require a roll. A roll is appropriate when the task is difficult, dangerous, opposed, time-sensitive, or dramatically important. Unless a description says otherwise, using a Skill is a Half Phase Action.
+A Skill Roll succeeds on 3d6 if the total is equal to or less than the modified target number. Routine tasks performed without pressure do not normally require a roll. A roll is appropriate when the task is difficult, dangerous, opposed, time-sensitive, or dramatically important. Unless a description says otherwise, using a Skill is a Half Phase Action.
 
 ## Baseline Competence And Untrained Use
 
@@ -226,6 +222,9 @@ A character may attempt an unfamiliar Characteristic-based Skill at 8- when comm
 **Success by N points** means the target number minus the 3d6 roll equals at least N. **Success by half** means the dice total is no more than half the final target number, rounded in the character's favor. These are different tests; use the one the rule specifies.
 
 ## Skill Rolls And Costs
+
+> [!conversion]- Source-System Note
+> An INT-based Skill becomes Mind-based, a COM-based roll becomes a Presence Roll, and a CON Roll becomes a Toughness Roll.
 
 Characteristic-based Skills use one of three rolls:
 
@@ -240,9 +239,6 @@ Apply the standard Phasmonic Conversion rounding rule. A Background Skill normal
 A Familiarity costs 1 Character Point and provides an 8- roll with a Characteristic-based, Knowledge, Professional, or Science Skill. Familiarity cannot benefit from Skill Levels, though situational modifiers still apply. If the character later buys the full Skill, the Familiarity's point counts toward the cost.
 
 A Mind-based Skill Roll, Mind Roll, PER Roll, and Mental Power roll may have the same starting number, but they are separate rolls. A bonus to one does not improve the others unless it expressly says so. Mental Skills are Mind-based. A Background Skill based on a Characteristic is ordinarily Mind-based unless another Characteristic is clearly more appropriate.
-
-> [!conversion]- Source-System Note
-> An INT-based Skill becomes Mind-based, a COM-based complementary roll becomes a Presence Roll, and a CON Roll becomes a Toughness Roll.
 
 | Characteristic Value | Base Roll | General Proficiency    |
 | -------------------- | --------: | ---------------------- |
@@ -309,7 +305,7 @@ In the Point Cost column, "3/2" means 3 Character Points for the base roll and 2
 | Acrobatics            | Physical   |                   9 + DEX/5 |              3/2 |
 | Acting                | Social     |                   9 + PRE/5 |              3/2 |
 | Analyze               | Mental     |                   9 + MND/5 |              3/2 |
-| Animal Handler        | Social     |                   9 + PRE/5 |              2/2 |
+| Animal Handler        | Social     |                   9 + PRE/5 |              3/2 |
 | Autofire Skills       | Combat     |                           — |           5 each |
 | Breakfall             | Physical   |                   9 + DEX/5 |              3/2 |
 | Bribery               | Social     |                   9 + PRE/5 |              3/2 |
@@ -333,8 +329,8 @@ In the Point Cost column, "3/2" means 3 Character Points for the base roll and 2
 | Electronics           | Mental     |                   9 + MND/5 |              3/2 |
 | Fast Draw             | Physical   |                   9 + DEX/5 |              3/2 |
 | Forensic Medicine     | Mental     |                   9 + MND/5 |              3/2 |
-| Forgery               | Mental     |                   9 + MND/5 |              2/2 |
-| Gambling              | Mental     |                   9 + MND/5 |              2/2 |
+| Forgery               | Mental     |                   9 + MND/5 |              3/2 |
+| Gambling              | Mental     |                   9 + MND/5 |              3/2 |
 | High Society          | Social     |                   9 + PRE/5 |              3/2 |
 | Interrogation         | Social     |                   9 + PRE/5 |              3/2 |
 | Inventor              | Mental     |                   9 + MND/5 |              3/2 |
@@ -345,7 +341,7 @@ In the Point Cost column, "3/2" means 3 Character Points for the base roll and 2
 | Martial Arts          | Combat     |                           — | 3-5 per maneuver |
 | Mechanics             | Mental     |                   9 + MND/5 |              3/2 |
 | Mimicry               | Mental     |                   9 + MND/5 |              3/2 |
-| Navigation            | Mental     |                   9 + MND/5 |              2/2 |
+| Navigation            | Mental     |                   9 + MND/5 |              3/2 |
 | Oratory               | Social     |                   9 + PRE/5 |              3/2 |
 | Paramedics            | Mental     |                   9 + MND/5 |              3/2 |
 | Penalty Skill Levels  | Combat     |                           — |   1½-3 per level |
@@ -362,7 +358,7 @@ In the Point Cost column, "3/2" means 3 Character Points for the base roll and 2
 | Sleight Of Hand       | Physical   |                   9 + DEX/5 |              3/2 |
 | Stealth               | Physical   |                   9 + DEX/5 |              3/2 |
 | Streetwise            | Social     |                   9 + PRE/5 |              3/2 |
-| Survival              | Mental     |                   9 + MND/5 |              2/2 |
+| Survival              | Mental     |                   9 + MND/5 |              3/2 |
 | Systems Operation     | Mental     |                   9 + MND/5 |              3/2 |
 | Tactics               | Mental     |                   9 + MND/5 |              3/2 |
 | Teamwork              | Physical   |                   9 + DEX/5 |              3/2 |
@@ -390,7 +386,7 @@ Examines one defined class of phenomena, such as combat techniques, magic, or te
 
 ### Animal Handler
 
-Calms, trains, commands, and cares for one category of animals. The first category costs 2 Character Points and each additional category costs 1; +1 with all categories costs 2. An unfamiliar, frightened, injured, or hostile animal imposes penalties. Sapient beings are not animals for this Skill merely because of their appearance.
+Calms, trains, commands, and cares for animals. An unfamiliar, frightened, injured, or hostile animal imposes penalties. Sapient beings are not animals for this Skill merely because of their appearance.
 
 ### Autofire Skills
 
@@ -506,11 +502,11 @@ Determines cause and time of death, identifies injury and disease, and analyzes 
 
 ### Forgery
 
-Creates or detects false documents, money, art, credentials, or other items. One broad category costs 2 Character Points; a narrow subcategory costs 1; +1 with all purchased categories costs 2. Forgery normally opposes Forgery or a suitable PER Roll, with equipment, specimens, and time as major modifiers.
+Creates or detects false documents, money, art, credentials, or other items. Forgery normally opposes Forgery or a suitable PER Roll, with equipment, specimens, and time as major modifiers.
 
 ### Gambling
 
-Knows games of chance, evaluates odds, detects cheating, and cheats. One broad category costs 2 Character Points or a narrow subcategory costs 1; +1 with all categories costs 2. Opposed play uses Gambling versus Gambling; chance still matters when no character can control the outcome.
+Knows games of chance, evaluates odds, detects cheating, and cheats. Opposed play uses Gambling versus Gambling; chance still matters when no character can control the outcome.
 
 ### High Society
 
@@ -530,7 +526,7 @@ Represents factual knowledge of a subject. Common forms include Area Knowledge, 
 
 ### Language
 
-Each Language is purchased separately. Related languages may grant Familiarity or a bonus at the GM's discretion.
+Each Language is purchased separately. Related languages may grant basic conversation at the GM's discretion.
 
 | Points | Fluency                                                                     |
 | -----: | --------------------------------------------------------------------------- |
@@ -566,7 +562,7 @@ Martial Arts is a group of purchased maneuvers, not a Skill Roll. A character mu
 | Martial Escape   |          4 | Varies | +0  | +0  | +15 Strength for escaping a Grab                       |
 | Martial Grab     |          3 |   ½    | -1  | -1  | Grab two limbs; +10 Strength for holding on            |
 | Martial Strike   |          4 |   ½    | +0  | +2  | Strength Strike +2 DC                                  |
-| Martial Throw    |          3 |   ½    | +0  | +1  | Strength plus target's velocity/5 dice; target falls    |
+| Martial Throw    |          3 |   ½    | +0  | +1  | Strength plus target's velocity/5 dice; target falls   |
 | Nerve Strike     |          4 |   ½    | -1  | +1  | 2d6 Normal NND                                         |
 | Offensive Strike |          5 |   ½    | -2  | +1  | Strength Strike +4 DC                                  |
 | Sacrifice Throw  |          3 |   ½    | +2  | +1  | Strength Strike; attacker and target fall              |
@@ -589,7 +585,7 @@ Imitates voices and other reproducible sounds. It normally opposes a Hearing PER
 
 ### Navigation
 
-Finds position, plans routes, and avoids becoming lost in one environment category. The first category costs 2 Character Points and each additional category costs 1; +1 with all categories costs 2. Common categories include land, marine, air, and space. Maps, instruments, weather, unfamiliar terrain, and available landmarks modify the roll.
+Finds position, plans routes, and avoids becoming lost. Maps, instruments, weather, unfamiliar terrain, and available landmarks modify the roll.
 
 ### Oratory
 
@@ -597,10 +593,10 @@ Influences a group through a prepared or public address. Oratory changes mood an
 
 ### Paramedics
 
-Provides emergency diagnosis, first aid, and stabilization. It is Mind-based. A successful roll provides the benefit described under [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Assistance And Medical Care|Assistance And Medical Care]]; it does not directly restore Stamina.
-
 > [!conversion]- Source-System Note
 > Treat a standard reference to repairing BODY on an object, vehicle, or device as repairing the same amount of Durability.
+
+Provides emergency diagnosis, first aid, and stabilization.  A successful roll provides the benefit described under [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Assistance And Medical Care|Assistance And Medical Care]]; it does not directly restore Stamina.
 
 ### Penalty Skill Levels
 
@@ -674,7 +670,7 @@ Finds people, goods, rumors, and unwritten rules in criminal or informal communi
 
 ### Survival
 
-Finds food, water, shelter, and safe routes; predicts ordinary environmental dangers; and remains functional in one environment group. A broad environment costs 2 Character Points or a narrow subenvironment costs 1; +1 with all known environments costs 2. Survival does not negate Chapter Four hazards, but may avoid exposure or provide useful bonuses.
+Finds food, water, shelter, and safe routes; predicts ordinary environmental dangers; and remains functional in one environment group. Survival does not negate Chapter Four hazards, but may avoid exposure or provide useful bonuses.
 
 ### Systems Operation
 
@@ -682,7 +678,7 @@ Operates complex communications, sensor, electronic-warfare, or remote-control s
 
 ### Tactics
 
-Plans and evaluates combat, recognizes formations and likely intentions, and coordinates use of terrain and resources. Success supplies useful information or a situational advantage determined by the GM; it does not grant extra Actions or override side-based action order.
+Plans and evaluates combat, recognizes formations and likely intentions, and coordinates use of terrain and resources. Success supplies useful information or a situational advantage determined by the GM; it does not grant extra Actions or override the action order.
 
 ### Teamwork
 
@@ -700,13 +696,13 @@ Negotiates price and terms. Use an opposed Trading roll, or oppose it with a Min
 
 One point grants routine operation of a narrow class of vehicle or mount; 2 points buys a category marked as purchasable as a group. It also grants an 8- roll for difficult operation. Combat maneuvering requires Combat Driving, Combat Piloting, or Riding.
 
-| Group-purchasable categories | Separately purchased examples |
-| --- | --- |
-| Riding Animals | Camels, equines, flying beasts, huge beasts, swimming beasts |
-| Common Motorized Ground Vehicles | Small vehicles, large vehicles |
-| Science-Fiction And Space Vehicles | Early spacecraft, spaceplanes, grav vehicles, personal, commercial, industrial, military craft, mobile stations |
-| Mecha | Anthropomorphic, beast-shaped, hybrid or transforming mecha |
-| Must be purchased separately | Bicycles, carts, chariots, motorcycles, construction vehicles, military vehicles, trains, aircraft, helicopters, cold-weather vehicles, boats, ships, submarines, parachuting, SCUBA, skiing, skating, surfing, and similar specialist vehicles |
+| Group-purchasable categories       | Separately purchased examples                                                                                                                                                                                                                   |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Riding Animals                     | Camels, equines, flying beasts, huge beasts, swimming beasts                                                                                                                                                                                    |
+| Common Motorized Ground Vehicles   | Small vehicles, large vehicles                                                                                                                                                                                                                  |
+| Science-Fiction And Space Vehicles | Early spacecraft, spaceplanes, grav vehicles, personal, commercial, industrial, military craft, mobile stations                                                                                                                                 |
+| Mecha                              | Anthropomorphic, beast-shaped, hybrid or transforming mecha                                                                                                                                                                                     |
+| Must be purchased separately       | Bicycles, carts, chariots, motorcycles, construction vehicles, military vehicles, trains, aircraft, helicopters, cold-weather vehicles, boats, ships, submarines, parachuting, SCUBA, skiing, skating, surfing, and similar specialist vehicles |
 
 ### Two-Weapon Fighting
 
@@ -976,8 +972,6 @@ The character performs correct mathematical operations at extraordinary speed, p
 
 ### Lightning Reflexes
 
-> [!conversion] Source-System Status: **Revised**
-
 **Cost:** 3 Character Points per +1
 
 The character gains +1 OCV with Block and Missile Deflection, and an additional +1 DCV when Dodging. These bonuses apply only when the character Aborts to the defensive Action.
@@ -1018,7 +1012,7 @@ Universal Translator does not decode encryption, provide cultural context, read 
 
 # Disadvantages
 
-Disadvantages are recurring complications, restrictions, obligations, or vulnerabilities that award Character Points. The GM sets the maximum number of Disadvantage Points and may reject a Disadvantage that is unlikely to matter in the campaign. A description without a genuine limiting effect is worth no points.
+Disadvantages are recurring complications, restrictions, obligations, or vulnerabilities that award Character Points. The GM sets the maximum number of Disadvantage Points and may reject a Disadvantage that is unlikely to matter in the campaign. A complication without a genuine limiting effect is worth no points.
 
 A character may normally buy off, reduce, or replace a Disadvantage with earned Experience Points when events in play justify the change. A Disadvantage imposed during play does not automatically award Character Points; the GM may instead grant a replacement Disadvantage, future Experience, or another appropriate benefit.
 
@@ -1042,21 +1036,6 @@ A character may normally buy off, reduce, or replace a Disadvantage with earned 
 | Unluck                   | Harmful coincidences when events turn against the character |
 | Vulnerability            | Increased effect from a defined attack form                 |
 
-## General Disadvantage Conversions
-
-> [!conversion]- Source-System Note
-> | Standard system | Phasmonic Conversion |
-> | --- | --- |
-> | STUN damage | Normal Damage to Stamina unless the revised entry says otherwise |
-> | BODY damage intended to cause serious injury or death | Killing Damage to Stamina |
-> | BODY rolled as attack force or magnitude | Damage Class |
-> | BODY belonging to an object, barrier, vehicle, or device | Durability |
-> | Separate BODY and STUN choices or purchases | One Stamina effect; do not buy the distinction twice |
-> | INT or EGO Roll | Mind Roll |
-> | CON Roll | Toughness Roll |
->
-> Normal and Killing Damage use the same dice and Defense. Their difference is what happens at 0 Stamina: Normal Damage causes unconsciousness but not dying, while Killing Damage can cause dying or death. Damage Class measures an attack or effect; it is not a second damage track.
-
 ## Accidental Change
 
 The character involuntarily changes into another purchased form or identity when a defined circumstance occurs. Test once per Phase while the triggering circumstance applies. On a successful activation roll, the change occurs immediately. The character ordinarily cannot change back until the triggering circumstance ends or another defined condition permits it.
@@ -1078,8 +1057,6 @@ Accidental Change does not purchase the alternate form. Buy the form with Multif
 
 ## Age
 
-> [!conversion] Source-System Status: **Revised**
-
 Age is available only when Normal Characteristic Maxima apply. Its values are 5 Character Points for Age 40+, 10 for Age 60+, and 15 for Age 10 or younger. Use this maxima table:
 
 | Characteristic | Normal | Age 40+ | Age 60+ | Age 10- |
@@ -1098,8 +1075,6 @@ Age is available only when Normal Characteristic Maxima apply. Its values are 5 
 The optional **Normal Characteristic Maxima** Disadvantage is worth 20 points and subjects a character to the Chapter One maxima in a campaign where they would not otherwise apply.
 
 ## Dependence
-
-> [!conversion] Source-System Status: **Revised**
 
 At each deprivation interval, a Dependence that inflicts damage rolls its listed dice as Normal Damage directly against Stamina; Defense does not apply. Once the character is at 0 Stamina or less, later deprivation intervals inflict Killing Damage instead, so continued deprivation can cause dying or death. The character cannot Recover Stamina lost to the Dependence until obtaining the required substance. When the substance is obtained, that Stamina ordinarily returns immediately, though the GM may require normal Recovery or medical care when appropriate to the special effect.
 
@@ -1179,8 +1154,6 @@ Distinctive Features are unusual physical traits, behavior, clothing, aura, voic
 
 ## Enraged And Berserk
 
-> [!conversion] Source-System Status: **Revised**
-
 Test the listed chance in each Phase in which the triggering circumstance applies. An Enraged character cannot use defensive maneuvers or assign Combat Skill Levels to DCV and ordinarily uses their familiar attack at full strength. A Berserk character cannot distinguish friend from foe and must assign all applicable Combat Skill Levels to OCV or damage.
 
 The character may attempt the listed recovery roll after the provoking target is defeated or unavailable, when another character tries to calm them, or when another circumstance could reasonably end the frenzy. If the character has made no recovery attempt during the Turn, they receive one free attempt at the end of the Turn.
@@ -1243,8 +1216,6 @@ Increase or reduce the value by 5 points when the impairment is substantially mo
 
 ## Psychological Limitation
 
-> [!conversion] Source-System Status: **Revised**
-
 Use a Mind Roll to resist or temporarily overcome a Psychological Limitation when the intensity permits one.
 
 | Base Value | Situation   |
@@ -1305,8 +1276,6 @@ A Social Limitation is a recurring restriction imposed by laws, customs, identit
 
 ## Susceptibility
 
-> [!conversion] Source-System Status: **Revised**
-
 On exposure and at each listed interval, roll the Susceptibility dice as Normal Damage directly against Stamina; Defense does not apply. The character cannot Recover Stamina lost to the Susceptibility while exposure continues. Once the character is at 0 Stamina or less, later occurrences inflict Killing Damage instead and can cause dying or death.
 
 A Susceptibility bought twice may inflict Killing Damage from the first exposure. For a non-damaging effect, each listed 1d6 may be replaced with 10 Active Points of an appropriate attack with the GM's permission.
@@ -1351,12 +1320,10 @@ Unluck creates complications; it does not simply subtract from every roll or nul
 
 ## Vulnerability
 
-> [!conversion] Source-System Status: **Revised**
-
-Vulnerability multiplies the attack's rolled Stamina damage by 1½ or 2 before applying Defense. A character cannot buy more than one Vulnerability against the same attack form. The attack remains Normal or Killing Damage as defined.
-
 > [!conversion]- Source-System Note
 > Separate BODY and STUN Vulnerabilities become one Vulnerability. When converting a character that has both, retain one multiplier and recalculate the Disadvantage points.
+
+Vulnerability multiplies the attack's rolled Stamina damage by 1½ or 2 before applying Defense. A character cannot buy more than one Vulnerability against the same attack form. The attack remains Normal or Killing Damage as defined.
 
 Vulnerability does not alter the attack's DC, Knockback, or Active Points. Against a non-damaging attack, multiply the rolled effect total instead.
 
