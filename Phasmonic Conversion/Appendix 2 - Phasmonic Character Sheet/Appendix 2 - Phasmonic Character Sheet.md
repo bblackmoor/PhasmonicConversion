@@ -1,6 +1,6 @@
 ---
 created: 2026-09-03
-modified: 2026-09-03
+modified: 2026-10-17
 ---
 
 # APPENDIX 2: PHASMONIC CHARACTER SHEET
@@ -43,14 +43,14 @@ modified: 2026-09-03
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 |  |  |  |  |  |  |  |
 
-| Movement | Combat | Noncombat | Notes |
+| Movement | Combat (hexes) | Noncombat (hexes) | Notes |
 | --- | ---: | ---: | --- |
 | Running |  |  |  |
 | Swimming |  |  |  |
 | Leaping |  |  |  |
 | Other |  |  |  |
 
-| Attack Or Maneuver | OCV | DCV | Damage Or Effect | Range | Notes |
+| Attack Or Maneuver | OCV | DCV | Damage Or Effect | Range (hexes) | Notes |
 | --- | ---: | ---: | --- | ---: | --- |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
