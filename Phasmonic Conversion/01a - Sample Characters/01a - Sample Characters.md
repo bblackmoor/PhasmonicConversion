@@ -7,7 +7,7 @@ created: 2026-09-04
 
 These characters demonstrate complete 250-point Phasmonic builds. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
 
-Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, Everyman Skills, and starting Running 6 hexes, Swimming 2 hexes, and forward Leaping of 1 hex per 5 Strength unless an entry says otherwise.
+Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, and Everyman Skills. Unless an entry says otherwise, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength.
 
 These sample characters use the standard Phasmonic starting value: **175 Base Points plus 75 points of Disadvantages, for 250 Total Character Points**.
 
@@ -96,7 +96,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 18 (8) | 26 (48) | 18 (24) | 18 (16) | 15 (5) | 8 (8) | 40 (4) | **113** |
 
-**Combat:** OCV 9, DCV 9, MCV 6, PER 13-. Defense 8 normally, 14 in her armored costume. Running 22 hexes with the skates. Hyperkinetic Impact is 10 DC before Martial Maneuvers.
+**Combat:** OCV 9, DCV 9, MCV 6, PER 13-. Defense 8 normally, 14 in her armored costume. Combat Running: 22 hexes per Phase with the skates. Hyperkinetic Impact is 10 DC before Martial Maneuvers.
 
 | Cost | Ability |
 | ---: | --- |
