@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-17T15:33:03-04:00
+modified: 2026-10-17T16:12:23-04:00
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
@@ -187,7 +187,7 @@ Continue doubling for every +5 Strength. A character can normally carry half the
 
 **Casual Strength** is half the character's Strength, rounded in the character's favor. It represents force applied without devoting an Action, such as resisting incidental movement or handling an object comfortably. Using full Strength requires an appropriate Action.
 
-To throw an object, find the Strength required to lift it and subtract that value from the thrower's Strength. A standing throw travels 1 hex for every full 5 points remaining, minimum 1 hex if the object can be lifted. A running throw travels twice as far; a prone throw travels half as far, rounded in the thrower's favor. An unbalanced or unaerodynamic object halves the final distance. A throw at a target is an Attack Action and uses the normal Range Modifier.
+To throw an object, find the Strength required to lift it and subtract that value from the thrower's Strength. A standing throw travels 2 meters for every full 5 points remaining, minimum 2 meters if the object can be lifted. A running throw travels twice as far; a prone throw travels half as far, rounded in the thrower's favor. An unbalanced or unaerodynamic object halves the final distance. A throw at a target is an Attack Action and uses the normal Range Modifier.
 
 An improvised thrown or hand-held object normally inflicts the user's Strength damage. Its Damage Classes cannot exceed the object's Defense plus current Durability; excess force breaks the object without increasing the attack. The GM may reduce damage for soft, flexible, or poorly shaped objects.
 
@@ -710,7 +710,7 @@ Buy hand-to-hand and ranged versions separately for 10 Character Points each. Th
 
 ### Ventriloquism
 
-Makes the character's voice appear to originate elsewhere and conceals lip movement. It opposes Hearing PER and suffers -1 for every 1 hex between the character and the apparent source. Mimicry is required to reproduce another person's voice.
+Makes the character's voice appear to originate elsewhere and conceals lip movement. It opposes Hearing PER and suffers -1 for every 2 meters between the character and the apparent source. Mimicry is required to reproduce another person's voice.
 
 ### Weapon Familiarity
 
