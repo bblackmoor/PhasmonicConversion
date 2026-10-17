@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-17T16:36:25-04:00
+modified: 2026-10-17T17:13:06-04:00
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
@@ -162,17 +162,21 @@ Permanent changes to Mind recalculate base Mental Defense. Temporary changes to 
 
 When a campaign uses Normal Characteristic Maxima, the limits are Strength 20, Dexterity 20, Toughness 20, Mind 20, Presence 20, Defense 8, and Stamina 50. A character may exceed a Normal Characteristic Maximum, but each point above the maximum costs twice its normal price.
 
+When Normal Characteristic Maxima apply, the movement maxima are Running 10 hexes, Swimming 5 hexes, and forward Leaping 5 hexes. Each purchased hex above the applicable maximum costs twice its normal movement cost. Age may change both Characteristic and movement maxima as listed under **Age**.
+
 Normal Characteristic Maxima generally do not apply in Superheroic campaigns unless the GM decides otherwise.
 
 ## Selling Back Characteristics And Movement
 
 With GM approval, a character may reduce a starting Characteristic below 10 and receive its normal Character Point cost for each point removed. Defense and Stamina may likewise be reduced below their calculated starting values. No Characteristic may be reduced below 0. A value below ordinary human capability should be reflected in the character's description and may also justify a Physical Limitation, but the same loss cannot award points twice.
 
+A Characteristic of 0 uses the ordinary formulas and rules unless a specific rule says otherwise; it does not by itself prohibit Characteristic Rolls. For example, Strength 0 has a 9- Strength Roll and the 25 kg lifting capacity listed in the Strength Table, while Dexterity 0 gives OCV 0 and DCV 0. An unintelligent automaton's inability to make Mind-based rolls is a specific exception described in [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Character Automaton|Character Automaton]].
+
 Starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Upward Leaping is half the forward distance; apply the standard rounding rule. Starting movement may be sold back at its purchase cost: 2 Character Points per hex of Running and 1 Character Point per hex of Swimming or Leaping. Movement cannot be sold below 1 hex without specific GM approval. A character cannot sell back movement granted by a Power, package, form, or piece of equipment unless that construction expressly permits it.
 
 ## Strength, Lifting, And Throwing
 
-The Strength Table gives the greatest mass a character can lift clear of the ground with both hands. Each +5 Strength doubles the mass. Each -5 Strength halves it.
+The Strength Table gives the greatest mass a character can lift clear of the ground with both hands. Each +5 Strength approximately doubles the mass, and each -5 Strength approximately halves it. The listed masses are rounded benchmarks and take precedence at the Strength values shown.
 
 | STR | Maximum lift | STR | Maximum lift |
 | --: | -----------: | --: | -----------: |
@@ -183,13 +187,13 @@ The Strength Table gives the greatest mass a character can lift clear of the gro
 |  20 |       400 kg |  50 |    25,000 kg |
 |  25 |       800 kg |  55 |    50,000 kg |
 
-Continue doubling for every +5 Strength. A character can normally carry half their maximum lift without a roll. Lifting the maximum is a Full Phase Action and may require a Strength Roll under pressure. Lifting with one hand treats Strength as 5 lower. Dragging a suitable object treats Strength as 5 higher, subject to the surface and the object's shape.
+Beyond the table, continue doubling from the last listed benchmark for every +5 Strength. A character can normally carry half their maximum lift without a roll. Lifting the maximum is a Full Phase Action and may require a Strength Roll under pressure. Lifting with one hand treats Strength as 5 lower. Dragging a suitable object treats Strength as 5 higher, subject to the surface and the object's shape.
 
 **Casual Strength** is half the character's Strength, rounded in the character's favor. It represents force applied without devoting an Action, such as resisting incidental movement or handling an object comfortably. Using full Strength requires an appropriate Action.
 
 To throw an object, find the Strength required to lift it and subtract that value from the thrower's Strength. A standing throw travels 2 meters for every full 5 points of remaining Strength, with a minimum distance of 2 meters if the object can be lifted. A running throw travels twice as far; a prone throw travels half as far. When rounding a prone throw's distance, calculate it in hexes (2 meters per hex), round in the thrower's favor, then convert the result to meters. An unbalanced or unaerodynamic object halves the final distance. A throw at a target is an Attack Action and uses the normal Range Modifier.
 
-An improvised thrown or hand-held object normally inflicts the user's Strength damage. Its Damage Classes cannot exceed the object's Defense plus current Durability; excess force breaks the object without increasing the attack. The GM may reduce damage for soft, flexible, or poorly shaped objects.
+An improvised thrown or hand-held object normally inflicts the user's Strength damage. It can contribute no more Damage Classes than its Defense plus current Durability. If it contributes Damage Classes equal to that limit, or the wielder attempts to exceed the limit, it inflicts damage at the limit and then breaks. The GM may reduce damage for soft, flexible, or poorly shaped objects.
 
 ## Permanent And Temporary Changes
 
@@ -205,7 +209,7 @@ Stamina costs 1 Character Point per point for Adjustment Powers.
 - **Drain STA** and **Suppress STA** reduce current and maximum Stamina by the amount of the effect. Adjusted maximum Stamina cannot fall below 0. When the points return, add them back to both current and maximum Stamina, without raising current Stamina above its restored maximum.
 - These rules also apply to the corresponding portions of Transfer and other temporary Adjustment Powers.
 
-A character reduced to 0 Stamina or less by an Adjustment Power becomes unconscious but is stable. Adjustment Powers do not cause dying or death. The death threshold always uses the character's normal, unadjusted maximum Stamina.
+A character reduced to 0 Stamina or less by an Adjustment Power becomes unconscious. Adjustment Powers cannot start or stop dying: a previously stable character remains stable, while an already dying character remains dying until stabilized by another method. Adjustment Powers cannot cause death. The death threshold always uses the character's normal, unadjusted maximum Stamina.
 
 # Skills
 
@@ -435,7 +439,7 @@ Combat Skill Levels apply to the attacks or combat group chosen when purchased. 
 |           8 | All combat; OCV or DCV                                                         |
 |          10 | Overall Level; may also be used as a noncombat Skill Level                     |
 
-Two applicable levels may add +1 DC instead of +1 OCV or DCV. One DC adds +1d6 to either Normal or Killing Damage. A level cannot add half a DC.
+Two applicable levels may be assigned to add +1 DC instead of improving OCV or DCV. OCV-only levels, including the 2-point level, cannot be assigned to damage. One DC adds +1d6 to either Normal or Killing Damage. A level cannot add half a DC.
 
 ### Computer Programming
 
@@ -471,7 +475,7 @@ Draws useful conclusions from known facts. Deduction can point out connections o
 
 ### Defense Maneuver
 
-The levels must be purchased in order. Activating levels I-III is a Half Phase Action; level IV makes activation a Zero Phase Action.
+The levels must be purchased in order. Activating levels I-III is a Half Phase Action. Level IV functions continuously and requires no activation Action.
 
 | Total Cost | Benefit                                                                                          |
 | ---------: | ------------------------------------------------------------------------------------------------ |
@@ -1059,7 +1063,7 @@ Accidental Change does not purchase the alternate form. Buy the form with Multif
 
 Age is available only when Normal Characteristic Maxima apply. Its values are 5 Character Points for Age 40+, 10 for Age 60+, and 15 for Age 10 or younger. Use this maxima table:
 
-| Characteristic | Normal | Age 40+ | Age 60+ | Age 10- |
+| Characteristic Or Movement | Normal | Age 40+ | Age 60+ | Age 10- |
 | --- | ---: | ---: | ---: | ---: |
 | STR | 20 | 15 | 10 | 5 |
 | DEX | 20 | 20 | 20 | 12 |
@@ -1076,7 +1080,7 @@ The optional **Normal Characteristic Maxima** Disadvantage is worth 20 points an
 
 ## Dependence
 
-At each deprivation interval, a Dependence that inflicts damage rolls its listed dice as Normal Damage directly against Stamina; Defense does not apply. Once the character is at 0 Stamina or less, later deprivation intervals inflict Killing Damage instead, so continued deprivation can cause dying or death. The character cannot Recover Stamina lost to the Dependence until obtaining the required substance. When the substance is obtained, that Stamina ordinarily returns immediately, though the GM may require normal Recovery or medical care when appropriate to the special effect.
+At each deprivation interval, a Dependence that inflicts damage rolls its listed dice as Normal Damage directly against Stamina; Defense does not apply. Once the character is at 0 Stamina or less, later deprivation intervals inflict Killing Damage instead, so continued deprivation can cause dying or death. The character cannot Recover Stamina lost to the Dependence until obtaining the required substance. Ordinary Healing may restore that Stamina unless the particular Dependence explicitly prevents it. Healing does not satisfy the Dependence or reset its deprivation interval. When the substance is obtained, any Stamina still lost to the Dependence ordinarily returns immediately, up to the character's current maximum Stamina, though the GM may require normal Recovery or medical care when appropriate to the special effect.
 
 Loss Of Power and Incompetence use the values below. Weakness applies -3 per interval to Strength, Dexterity, Toughness, Mind, Presence, Defense, and both current and maximum Stamina as temporary adjustments; it uses the normal rules for temporary Characteristic changes. Addiction uses Mind Rolls to resist cravings and to buy off the Disadvantage.
 
@@ -1156,7 +1160,7 @@ Distinctive Features are unusual physical traits, behavior, clothing, aura, voic
 
 Test the listed chance in each Phase in which the triggering circumstance applies. An Enraged character cannot use defensive maneuvers or assign Combat Skill Levels to DCV and ordinarily uses their familiar attack at full strength. A Berserk character cannot distinguish friend from foe and must assign all applicable Combat Skill Levels to OCV or damage.
 
-The character may attempt the listed recovery roll after the provoking target is defeated or unavailable, when another character tries to calm them, or when another circumstance could reasonably end the frenzy. If the character has made no recovery attempt during the Turn, they receive one free attempt at the end of the Turn.
+The character may attempt the listed recovery roll after the provoking target is defeated or unavailable, when another character tries to calm them, or when another circumstance could reasonably end the frenzy. The character may make no more than one such recovery attempt per Phase, even if several qualifying circumstances occur. If the character has made no recovery attempt during the Turn, they receive one free attempt at the end of the Turn.
 
 | Base Value | Triggering Circumstance                       |
 | ---------: | --------------------------------------------- |
@@ -1278,7 +1282,7 @@ A Social Limitation is a recurring restriction imposed by laws, customs, identit
 
 On exposure and at each listed interval, roll the Susceptibility dice as Normal Damage directly against Stamina; Defense does not apply. The character cannot Recover Stamina lost to the Susceptibility while exposure continues. Once the character is at 0 Stamina or less, later occurrences inflict Killing Damage instead and can cause dying or death.
 
-A Susceptibility bought twice may inflict Killing Damage from the first exposure. For a non-damaging effect, each listed 1d6 may be replaced with 10 Active Points of an appropriate attack with the GM's permission.
+Double the Disadvantage's final value to inflict Killing Damage from the first exposure. For a non-damaging effect, each listed 1d6 may be replaced with 10 Active Points of an appropriate attack with the GM's permission.
 
 > [!conversion]- Source-System Note
 > The Killing Damage option replaces the option to inflict both BODY and STUN.
