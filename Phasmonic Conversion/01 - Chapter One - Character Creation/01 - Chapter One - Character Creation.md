@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-16T18:56:43-04:00
+modified: 2026-10-17T15:33:03-04:00
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
@@ -168,7 +168,7 @@ Normal Characteristic Maxima generally do not apply in Superheroic campaigns unl
 
 With GM approval, a character may reduce a starting Characteristic below 10 and receive its normal Character Point cost for each point removed. Defense and Stamina may likewise be reduced below their calculated starting values. No Characteristic may be reduced below 0. A value below ordinary human capability should be reflected in the character's description and may also justify a Physical Limitation, but the same loss cannot award points twice.
 
-Every character begins with 6 inches of Running, 2 inches of Swimming, and 1 inch of forward Leaping per 5 Strength. Upward Leaping is half the forward distance; apply the standard rounding rule. Starting movement may be sold back at its purchase cost: 2 Character Points per inch of Running and 1 Character Point per inch of Swimming or Leaping. Movement cannot be sold below 1 inch without specific GM approval. A character cannot sell back movement granted by a Power, package, form, or piece of equipment unless that construction expressly permits it.
+Every character begins with 6 hexes of Running, 2 hexes of Swimming, and 1 hex of forward Leaping per 5 Strength. Upward Leaping is half the forward distance; apply the standard rounding rule. Starting movement may be sold back at its purchase cost: 2 Character Points per hex of Running and 1 Character Point per hex of Swimming or Leaping. Movement cannot be sold below 1 hex without specific GM approval. A character cannot sell back movement granted by a Power, package, form, or piece of equipment unless that construction expressly permits it.
 
 ## Strength, Lifting, And Throwing
 
@@ -187,7 +187,7 @@ Continue doubling for every +5 Strength. A character can normally carry half the
 
 **Casual Strength** is half the character's Strength, rounded in the character's favor. It represents force applied without devoting an Action, such as resisting incidental movement or handling an object comfortably. Using full Strength requires an appropriate Action.
 
-To throw an object, find the Strength required to lift it and subtract that value from the thrower's Strength. A standing throw travels 1 inch for every full 5 points remaining, minimum 1 inch if the object can be lifted. A running throw travels twice as far; a prone throw travels half as far, rounded in the thrower's favor. An unbalanced or unaerodynamic object halves the final distance. A throw at a target is an Attack Action and uses the normal Range Modifier.
+To throw an object, find the Strength required to lift it and subtract that value from the thrower's Strength. A standing throw travels 1 hex for every full 5 points remaining, minimum 1 hex if the object can be lifted. A running throw travels twice as far; a prone throw travels half as far, rounded in the thrower's favor. An unbalanced or unaerodynamic object halves the final distance. A throw at a target is an Attack Action and uses the normal Range Modifier.
 
 An improvised thrown or hand-held object normally inflicts the user's Strength damage. Its Damage Classes cannot exceed the object's Defense plus current Durability; excess force breaks the object without increasing the attack. The GM may reduce damage for soft, flexible, or poorly shaped objects.
 
@@ -571,7 +571,7 @@ Martial Arts is a group of purchased maneuvers, not a Skill Roll. A character mu
 
 Choke Hold's defined defenses are rigid neck protection, a suitable Force Field, or Self-Contained Breathing. Nerve Strike's defined defenses are rigid protection over vulnerable areas, a suitable Force Field, or Lack Of Weakness. Once a Choke Hold has rendered a target unconscious, continued application inflicts 1 Killing Stamina damage per Phase without Defense. Extra Damage Classes increase the Choke Hold's NND dice rather than its holding Strength.
 
-Martial Throw is a Half Phase Attack Action using its listed OCV and DCV modifiers. On a hit, it inflicts the thrower's Strength damage plus 1d6 Normal Damage per 5 inches of the target's velocity immediately before the Throw. Retain a remaining half die and discard any smaller fraction; apply the normal damage-doubling limit. The target lands Prone in an adjacent hex unless the thrower chooses a legal throwing distance under Chapter One's throwing rules. A successful Breakfall Roll at -1 per 2d6 of the Throw's total damage halves the Stamina loss after Defense. An Acrobatics Roll at -3 lets the target land on their feet but does not reduce damage. A Martial Throw cannot affect a target heavier than the thrower could lift with Pushed Strength and does not change side-based action order.
+Martial Throw is a Half Phase Attack Action using its listed OCV and DCV modifiers. On a hit, it inflicts the thrower's Strength damage plus 1d6 Normal Damage per 5 hexes of the target's velocity immediately before the Throw. Retain a remaining half die and discard any smaller fraction; apply the normal damage-doubling limit. The target lands Prone in an adjacent hex unless the thrower chooses a legal throwing distance under Chapter One's throwing rules. A successful Breakfall Roll at -1 per 2d6 of the Throw's total damage halves the Stamina loss after Defense. An Acrobatics Roll at -3 lets the target land on their feet but does not reduce damage. A Martial Throw cannot affect a target heavier than the thrower could lift with Pushed Strength and does not change side-based action order.
 
 When used with a weapon, substitute the weapon's damage for Strength and add the maneuver's listed DCs. A Killing Strike inflicts Killing Damage. Each purchased Damage Class adds +1d6. The combined bonus from Strength, maneuvers, Combat Skill Levels, velocity, and similar sources remains subject to the normal doubling limit.
 
@@ -710,7 +710,7 @@ Buy hand-to-hand and ranged versions separately for 10 Character Points each. Th
 
 ### Ventriloquism
 
-Makes the character's voice appear to originate elsewhere and conceals lip movement. It opposes Hearing PER and suffers -1 for every 1 inch between the character and the apparent source. Mimicry is required to reproduce another person's voice.
+Makes the character's voice appear to originate elsewhere and conceals lip movement. It opposes Hearing PER and suffers -1 for every 1 hex between the character and the apparent source. Mimicry is required to reproduce another person's voice.
 
 ### Weapon Familiarity
 
@@ -1068,9 +1068,9 @@ Age is available only when Normal Characteristic Maxima apply. Its values are 5 
 | PRE | 20 | 25 | 30 | 8 |
 | DEF | 8 | 6 | 4 | 3 |
 | STA | 50 | 40 | 30 | 15 |
-| Running | 10" | 8" | 6" | 6" |
-| Swimming | 5" | 4" | 3" | 3" |
-| Leaping | 5" | 3" | 2" | 2" |
+| Running | 10 hexes | 8 hexes | 6 hexes | 6 hexes |
+| Swimming | 5 hexes | 4 hexes | 3 hexes | 3 hexes |
+| Leaping | 5 hexes | 3 hexes | 2 hexes | 2 hexes |
 
 The optional **Normal Characteristic Maxima** Disadvantage is worth 20 points and subjects a character to the Chapter One maxima in a campaign where they would not otherwise apply.
 
