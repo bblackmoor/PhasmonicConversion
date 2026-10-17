@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-17T16:40:54-04:00
+modified: 2026-10-17T17:26:53-04:00
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -61,6 +61,8 @@ A Phase contains either one Full Phase Action or two Half Phase Actions. Zero Ph
 - An Action that takes **no time** does not require the character's Phase, but it is still limited by its purpose and trigger.
 - An **Attack Action** ends the character's Phase after it resolves. A character may take a Half Phase Action before a Half Phase Attack Action, but not after it. All Combat Maneuvers and Powers requiring an Attack Roll are Attack Actions unless stated otherwise.
 
+Casual Strength used for incidental resistance, or for a reaction whose rule expressly takes no time, requires no Action and may operate outside the character's Phase. Deliberately using Casual Strength to manipulate an object is a Zero Phase Action, normally once per Phase; it does not grant another attack or replace an Action that has its own stated time.
+
 The GM assigns an unlisted Action the closest time shown below.
 
 ### Actions Table
@@ -70,7 +72,7 @@ The GM assigns an unlisted Action the closest time shown below.
 | Brace                                            | Zero Phase         | May be combined with Set                                                                                |
 | Find Weakness | Half Phase | Attack Action; ends the Phase and benefits later attacks |
 | Grab                                             | Half Phase         | Attack Action; a successful Grab may be followed immediately by a Squeeze or Throw                      |
-| Haymaker                                         | Half Phase         | Attack Action; takes effect after ordinary Actions in the following Segment                             |
+| Haymaker                                         | Half Phase, then next Phase | Attack Action; completing it consumes the following Phase and resolves after ordinary Actions in that Segment |
 | Missile Deflection                               | Half Phase         | Attack Action; may Abort                                                                                |
 | Move By or Move Through                          | Half or Full Phase | Attack Action; requires at least 1 hex of movement and uses a Full Phase when movement exceeds a Half Move |
 | Set                                              | Full Phase         | Aim at one visible target                                                                               |
@@ -91,7 +93,7 @@ The GM assigns an unlisted Action the closest time shown below.
 | Start a vehicle                                  | Half Phase         | Complex machinery may take longer                                                                       |
 | Take a Recovery                                  | Full Phase         | Roll occurs at the end of the Segment                                                                   |
 | Turn a Power on or off                           | Zero Phase         | Turning on each Power is limited to once per Segment                                                    |
-| Use Casual Strength                              | Zero Phase         | Once per Phase                                                                                          |
+| Deliberately use Casual Strength                 | Zero Phase         | Once per Phase; incidental resistance and expressly permitted reactions take no time                    |
 | Move up to half of a movement rate               | Half Phase         | Half Move                                                                                               |
 | Move more than half, up to the full rate         | Full Phase         | Full Move                                                                                               |
 
@@ -99,7 +101,9 @@ The GM assigns an unlisted Action the closest time shown below.
 
 A character may Hold all of their Phase, or take a Half Phase Action and Hold the remaining Half Phase. The character normally states what event will trigger the Held Action. With the GM's permission, the character may Hold without specifying a trigger.
 
-A Held Action may be used later in the same Segment. If it is carried into the next Segment, using it replaces the character's normal Phase in that Segment. A character can never use a Held Action to gain two Phases in one Segment. An unused Held Action is lost when the character's next regular Phase begins.
+A Held Action may be used later in the same Segment. If it is carried into the next Segment, it remains available only until the character's next regular Phase begins. Using it before that point replaces the character's entire normal Phase in the new Segment, even if only a Half Phase was Held. An unused Held Action is lost when that regular Phase begins; the character may then act normally. A character can never use a Held Action to gain two Phases in one Segment.
+
+For example, a character makes a Half Move and Holds an attack in Segment 1. They use that attack in Segment 2 before their next regular Phase begins. They receive no further Actions in Segment 2. Their next regular Phase still occurs, forfeited, at the point assigned by their side's action order; effects lasting until that Phase end at that point. Using the Held Action does not move that expiration point or extend an existing defensive effect.
 
 When a Held Action interrupts another Action, the interrupting character acts first if the Held Action is defensive. Otherwise, the characters make opposed Dexterity Rolls. The character who succeeds by the greater amount acts first; a tie is simultaneous.
 
@@ -134,7 +138,9 @@ Movement does not cost Stamina. Difficult terrain, insufficient traction, or a P
 
 ## Combat And Noncombat Movement
 
-Combat Movement uses the listed movement rate and leaves OCV and DCV unchanged. Noncombat Movement normally doubles that rate, or uses a larger purchased multiple. A character moving above their Combat Movement rate has OCV 0 and half DCV until their next regular Phase. An attack during the same Phase restricts the character to a Half Move, even when using a Noncombat rate, unless a maneuver such as Move By or Move Through expressly incorporates a Full Move.
+Combat Movement uses the listed movement rate and leaves OCV and DCV unchanged. Noncombat Movement normally doubles that rate. Each additional doubling of the Noncombat multiplier costs 5 Character Points for one movement mode: x4 costs +5 points, x8 costs +10, and so on. A movement mode's own restrictions on Noncombat Movement still apply.
+
+Declare Combat or Noncombat Movement before moving. Using Noncombat Movement gives OCV 0 and half DCV until the character's next regular Phase, including a Noncombat Half Move or a move shorter than the maximum distance. Use Combat Movement to move within its allowance without those penalties. An attack during the same Phase restricts the character to a Half Move, even when using a Noncombat rate, unless a maneuver such as Move By or Move Through expressly incorporates a Full Move.
 
 | Movement Use        |    Maximum Distance | Time       |    OCV |    DCV |
 | ------------------- | ------------------: | ---------- | -----: | -----: |
@@ -382,7 +388,7 @@ The Phase column gives the Action required. Velocity in the maneuver table and d
 | Dodge        |     Half      |             — |   +3 | Applies against all attacks; may Abort                             |
 | Grab         |     Half      |            -1 |   -2 | Immobilize two limbs; successful Grab changes both characters' CV  |
 | Grab By      |     Half†     |            -3 |   -4 | Move past and seize a person or object; add velocity/5 to Strength |
-| Haymaker     |     Half      |            +0 |   -5 | Delayed attack, +4 DC                                              |
+| Haymaker     | Half, then next Phase |       +0 |   -5 | Delayed attack, +4 DC; completing it consumes the following Phase |
 | Move By      | Half or Full† |            -2 |   -2 | Half Strength damage + velocity/5 dice; attacker takes one-third   |
 | Move Through | Half or Full† | -(velocity/5) |   -3 | Strength damage + velocity/3 dice; attacker takes half or full     |
 | Set          |     Full      |            +1 |   +0 | Aim at one target with a Ranged attack                             |
@@ -411,6 +417,8 @@ A character may voluntarily use less Strength or fewer damage dice when the atta
 
 Declare Block before the incoming hand-to-hand Attack Roll. Roll 3d6 against **11 + defender's OCV - attacker's OCV**. Success negates that attack, including its damage and Knockback. Failure does not make the attack hit automatically; the attacker still rolls normally against the defender's DCV. Block cannot ordinarily stop a Ranged or Area Of Effect attack. A successful Block ends a sequence such as Sweep as though the attacker missed.
 
+After a successful Block, the character may attempt to Block further eligible attacks until their next regular Phase without spending another Action. The second Block Roll is at -2 OCV, the third at -4, and so on. These continuing rolls are part of the original defensive Action, not additional Aborts. A failed Block ends further attempts until the character takes another legal Half Phase Block Action, on their Phase or by Aborting when permitted. A Zero Phase Action cannot reset Block or its accumulated penalty. Martial Block follows the same continuation rules with its own modifiers.
+
 ### Brace
 
 Brace is a Zero Phase Action that gives +2 OCV solely to offset the Range Modifier and halves DCV. It requires a stable position or support appropriate to the weapon. Brace may be combined with Set during the same Full Phase.
@@ -425,7 +433,9 @@ Plot the entire movement path, then make the attack at the listed modifiers. A G
 
 ### Haymaker
 
-Begin a Haymaker as a Half Phase Attack Action. It takes effect after all ordinary Actions in the following Segment and adds +4 DC to one attack. The -5 DCV begins when declared. The Haymaker fails if the target moves at least 1 hex, the attacker is Stunned, unconscious, Knocked Down or Back, Aborts, or can no longer make the selected attack before it takes effect. A Haymaker cannot modify an entire multiple-power attack or another maneuver except Strike.
+Begin a Haymaker as a Half Phase Attack Action, ending the current Phase. It adds +4 DC to one attack and takes effect after all ordinary Actions in the following Segment. Completing it consumes the character's next regular Phase; they cannot take other Actions during that Phase or make another ordinary attack before the Haymaker resolves. They may instead abandon the Haymaker before beginning that Phase and act normally. Aborting before the Haymaker resolves cancels it and follows the normal Abort rules.
+
+The -5 DCV begins when declared and lasts until the beginning of the regular Phase after the Haymaker resolves, fails, or is abandoned. The Haymaker fails if the target moves at least 1 hex, the attacker is Stunned, unconscious, Knocked Down or Back, Aborts, or can no longer make the selected attack before it takes effect. A Haymaker cannot modify an entire multiple-power attack or another maneuver except Strike.
 
 ### Move By
 
@@ -438,6 +448,8 @@ Move Through is a collision attack made after at least 1 hex of movement. Damage
 For Move By and Move Through, retain a remaining half die and discard any smaller fraction after calculating movement dice. Apply standard rounding to a Move Through's OCV penalty.
 
 If the attack misses, the attacker continues in a straight line through the target's former hex while movement remains and may collide with another obstacle. Teleportation, Extra-Dimensional Movement, FTL Travel, and MegaScaled movement cannot perform Move By or Move Through.
+
+The recoil calculations above apply to personal Move By and Move Through attacks. A vehicle sideswipe or ram instead uses [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Collisions|Chapter Four's collision rules]]: the target receives the collision's fixed DC, the striking vehicle takes structural damage from one-third of that DC for a sideswipe or one-half for a full collision, and occupants roll the corresponding reduced damage dice. Those vehicle-specific fractions replace the personal maneuver's rolled-damage recoil, including the personal Move Through rule for full recoil when the target suffers neither Knockdown nor Knockback.
 
 ### Set
 
@@ -479,7 +491,7 @@ The attacks occur in the same Segment. Every Ranged target must be within the at
 
 ### Roll With A Punch
 
-After a hand-to-hand Attack Roll hits but before damage is rolled, make a Block-like roll against the attacker's OCV at -2 OCV. On success, apply Defense normally, then halve the Stamina loss that remains, rounding in the defender's favor. Roll 1d6 rather than 2d6 when subtracting from the attack's DC for Knockback. Failure has no additional effect. Roll With A Punch cannot follow a failed Block or Dodge.
+After a hand-to-hand Attack Roll hits but before damage is rolled, make a Block-like roll against the attacker's OCV at -2 OCV. On success, apply Defense normally, then halve the Stamina loss that remains, rounding in the defender's favor. Apply -1d6 to the ordinary 2d6 Knockback subtraction, together with any other distinct applicable Knockback dice adjustments. Failure has no additional effect. Roll With A Punch cannot follow a failed Block or Dodge.
 
 ### Snap Shot
 
@@ -582,25 +594,38 @@ Normal and Killing Damage are rolled in exactly the same way and are reduced by 
 
 ## Damage Classes
 
-For an ordinary damaging attack, 5 Active Points equals one **Damage Class (DC)** and buys 1d6. Normal and Killing Damage use the same progression.
+On the ordinary Energy Blast, Hand-to-Hand Attack, and Strength damage scale, an unmodified attack costs 5 Character Points per 1d6, and each full die represents one **Damage Class (DC)**. Normal and Killing Damage use the same progression. With Advantages, distinguish the attack's damage dice from its DC for fixed effects.
 
-A DC used for force, penetration, or structural effect is a fixed magnitude, not Stamina damage, and is not reduced merely because the damage roll is low.
+- **Damage dice** are rolled and added to determine Stamina damage before Defense.
+- **DC for fixed effects** measures force, penetration, structural damage, Knockback, and similar effects without rolling damage again. It is not reduced merely because the Stamina damage roll is low.
+- **Total Active Points** include every purchased Advantage and remain the value used for campaign limits and Power construction. They need not equal the points used to calculate fixed-effect DC.
 
 > [!conversion]- Source-System Note
 > Damage Class replaces BODY when a standard rule uses BODY rolled as a measure of an attack's force, penetration, or structural effect. Use the attack or effect's DC instead; do not roll or count BODY. BODY listed as an object's capacity becomes Durability.
 
-- Each full 5 Strength provides 1 DC of unarmed damage and adds 1d6 to a Hand-to-Hand Attack or other hand-to-hand attack that permits Strength to add damage. Leftover Strength does not add damage.
-- A Martial Maneuver adds its listed DCs, including applicable Extra Damage Classes, directly: +1 DC adds +1d6, regardless of whether the attack does Normal or Killing Damage.
-- Two applicable Combat Skill Levels may be assigned to add +1 DC, or +1d6, instead of improving OCV or DCV. A single Combat Skill Level cannot add half a DC.
-- Damage added from Strength, Martial Maneuvers, Combat Skill Levels, movement, and other sources combined cannot exceed the attack's base DCs; in other words, they cannot more than double its base damage unless a specific rule says otherwise.
+Determine added damage as follows:
 
-Advantages increase Active Points normally:
+- Each full 5 Strength provides 1 DC of unarmed damage. Leftover Strength does not add damage. When Strength adds to an Advantaged hand-to-hand attack, each such DC supplies 5 Active Points toward additional damage dice at the cost below.
+- A Martial Maneuver adds its listed DCs, including applicable Extra Damage Classes, directly as damage dice: each +1 DC adds +1d6, regardless of whether the attack does Normal or Killing Damage. These bonuses are not reduced for Advantages.
+- Two applicable Combat Skill Levels may be assigned to add +1 DC, or +1d6, instead of improving OCV or DCV. OCV-only levels, including 2-point levels, cannot be assigned to damage. A single eligible level cannot add half a DC. These bonuses are not reduced for Advantages.
+- For Strength, movement, and other bonuses that do not expressly add dice directly, combine their added DCs first. Each supplies 5 Active Points toward the cost of additional dice.
+- Damage added from Strength, Martial Maneuvers, Combat Skill Levels, movement, and other sources combined cannot more than double the attack's base damage dice unless a specific rule says otherwise.
 
-> **Active Points per 1d6 = 5 × (1 + damage-affecting Advantages)**
+> **Active Points per additional 1d6 = 5 × (1 + damage-affecting Advantages)**
 
-For damage calculations, an Advantaged attack's DCs equal the Active Points contributed by its base damage and damage-affecting Advantages, divided by 5. Ignore Advantages that do not directly affect damage. Combine bonuses expressed in DCs before converting them to dice. Martial Maneuver and Combat Skill Level bonuses are not reduced for Advantages; they add their DCs directly. For Strength and other bonuses, each DC supplies 5 Active Points toward the Advantaged cost of additional dice.
+Damage-affecting Advantages, such as Armor Piercing or Penetrating, change the attack's effectiveness against its defenses. Include them when calculating the cost of added dice and DC for fixed effects. Advantages that change only area, targeting, or delivery, such as Area Of Effect, Autofire, Indirect, or increased Range, do not increase that DC.
 
-Half dice are retained. A purchased ½d6 costs 3 Active Points before Advantages and counts as ½ DC when determining base damage, structural effect, and the doubling limit. Roll it separately, halve the face value, and round up. When added DCs do not produce a whole number of dice after accounting for Advantages, retain a remaining half die but discard any smaller fraction. Half DCs are used only for half dice; the Phasmonic Conversion does not use smaller partial Damage Classes.
+After determining the final damage dice, calculate DC for fixed effects from those dice and their damage-affecting Advantages:
+
+> **DC for fixed effects = damage dice × (1 + damage-affecting Advantages)**
+
+For full dice on the ordinary 5-point-per-die scale, this equals the Active Points contributed by damage and damage-affecting Advantages divided by 5. A Power with a different base cost per die instead uses its applicable damage or effect Active Points divided by 5, unless its own entry gives a different rule. Keep a final half DC, but discard any remaining fraction smaller than half a DC. A Power or modifier may give a more specific rule for a particular fixed effect.
+
+For example, a 10d6 attack with Armor Piercing (+½) costs 75 Active Points and has 15 DC for fixed effects, but still rolls 10d6 Stamina damage. A 10d6 attack with Area Of Effect Cone (+1) costs 100 Active Points and has 10 DC for fixed effects; its area does not increase damage dice or that DC.
+
+For an Advantaged hand-to-hand example, a base 4d6 Hand-to-Hand Attack with Armor Piercing (+½) costs 30 Active Points. Strength 15 contributes 3 DC, or 15 Active Points of added damage, buying 2d6 at 7½ Active Points per die. The result is 6d6 damage and 9 DC for fixed effects. Martial Strike's +2 DC instead adds 2d6 directly. Combining both bonuses produces 8d6 and 12 DC for fixed effects, reaching the base attack's doubling limit.
+
+Half dice are retained. A purchased ½d6 costs 3 Active Points before Advantages. For damage dice, fixed-effect DC, and the doubling limit, count it as half a full die rather than increasing its effect to match its rounded purchase cost. Roll it separately, halve the face value, and round up. When added damage does not produce a whole number of dice after accounting for Advantages, retain a remaining half die but discard any smaller fraction. The Phasmonic Conversion does not use fractions smaller than half a damage die or half a DC.
 
 ## Normal Damage
 
@@ -632,37 +657,39 @@ An unconscious character does not also have to recover from being Stunned. If th
 
 An attack causes Knockback only if its special effect strikes the target with direct physical force. Normal and Killing Damage use the same Knockback rule.
 
-Roll 2d6 and subtract the result from the attack's DC:
+Begin with 2d6, apply the dice adjustments below, and subtract the roll from the attack's DC for fixed effects. Then apply mass modifiers and subtract passive Knockback Resistance from that result before interpreting it. Do not stop at 0 when subtracting Resistance.
 
-- A negative result causes no Knockback.
-- A result of 0 Knocks the target Down.
-- A positive result Knocks the target Back that many hexes.
+- A negative final result causes neither Knockback nor Knockdown.
+- A final result of 0 Knocks the target Down without moving them.
+- A positive final result Knocks the target Back that many hexes.
 
-A character who is Knocked Down or Knocked Back must spend a Half Phase getting to their feet or reorienting themselves. Knockback Resistance subtracts directly from the distance moved.
+A character who is Knocked Down or Knocked Back must spend a Half Phase getting to their feet or reorienting themselves. For example, a result of 2 becomes 0 with 2 hexes of passive Knockback Resistance: the character is Knocked Down but not moved. With 3 hexes of Resistance it becomes -1, preventing both Knockback and Knockdown.
 
 A character Knocked Back into a solid object takes 1d6 Normal Damage per hex of Knockback. A character who strikes the ground takes 1d6 Normal Damage per 2 hexes. Knockback damage does not itself cause additional Knockback.
 
 ### Knockback Modifiers
 
-The following rules change the number of dice subtracted from the attack's DC. Killing Damage does not receive a separate modifier; it uses the same Knockback procedure as Normal Damage.
+Start with 2d6 and apply every distinct applicable adjustment in the table cumulatively, to a minimum of 0 dice. With 0 dice, subtract no roll. Killing Damage does not receive a separate modifier; it uses the same Knockback procedure as Normal Damage. Freely airborne and zero gravity describe the same lack of support for this purpose; apply that -1d6 adjustment only once if both describe the target.
 
-| Circumstance                                            | Dice Subtracted From DC |
-| ------------------------------------------------------- | :---------------------: |
-| Ordinary attack                                         |           2d6           |
-| Target is freely airborne                               |           1d6           |
-| Target used Roll With A Punch                           |           1d6           |
-| Target is underwater                                    |           3d6           |
-| Attack uses a Martial Maneuver                          |           3d6           |
-| Target is using Clinging against the direction of force |           3d6           |
-| Target is in zero gravity                               |           1d6           |
+| Circumstance                                            | Adjustment To Base 2d6 |
+| ------------------------------------------------------- | :-------------------: |
+| Ordinary attack                                         |          +0           |
+| Target is freely airborne                               |         -1d6          |
+| Target used Roll With A Punch                           |         -1d6          |
+| Target is underwater                                    |         +1d6          |
+| Attack uses a Martial Maneuver                          |         +1d6          |
+| Target is using Clinging against the direction of force |         +1d6          |
+| Target is in zero gravity                               |         -1d6          |
 
-Every doubling of mass reduces Knockback distance by 1 hex; every halving of mass increases it by 1 hex. Apply the exact mass and Knockback modifiers listed by Growth, Shrinking, Density Increase, Knockback Resistance, and similar Powers rather than recalculating their size ranges.
+Every doubling of mass reduces the Knockback result by 1 hex; every halving of mass increases it by 1 hex. Apply these before determining whether the final result causes Knockdown or displacement. Use the exact mass and Knockback modifiers listed by Growth, Shrinking, Density Increase, Knockback Resistance, and similar Powers rather than recalculating their size ranges; do not count a Power's mass and its listed Knockback adjustment twice.
+
+For example, a Martial Maneuver against an underwater target subtracts 4d6: the base 2d6, +1d6 for the maneuver, and +1d6 for being underwater. A Martial Maneuver against a freely airborne target subtracts 2d6 because its +1d6 and the target's -1d6 cancel.
 
 ### Avoiding And Resisting Knockback
 
 A conscious, unstunned character may make a Breakfall Roll at -1 per 2 hexes of Knockback to avoid damage from striking the ground and land oriented. Breakfall cannot prevent damage from hitting a wall or another solid object.
 
-A character may spend a Half Phase, or Abort, to resist force from one declared direction. This halves DCV. Each full 5 Strength or each hex per Phase of suitable Flight committed reduces Knockback by 1 hex. If the reduction does not cancel all Knockback, the character takes the full original distance; partial resistance does not help. Strength requires stable footing, and Flight requires a special effect able to hold position.
+A character may spend a Half Phase, or Abort, to resist force from one declared direction. This halves DCV. Each full 5 Strength or each hex per Phase of suitable Flight committed reduces Knockback by 1 hex. This active resistance uses the positive distance remaining after passive Resistance and other modifiers. If the committed Strength or Flight cancels that entire distance, it prevents both displacement and its associated Knockdown. If it does not, the character takes the full distance determined before active resistance; partial active resistance does not help. Strength requires stable footing, and Flight requires a special effect able to hold position.
 
 An attacker directly above a target may declare downward Knockback before attacking. Any positive result Knocks the target Down in their current hex and inflicts ground-impact damage for the rolled distance instead of moving them horizontally.
 
@@ -730,11 +757,18 @@ A conscious character may spend a Full Phase taking a Recovery. The character is
 
 If the character suffers any Stamina damage after Defense, becomes Stunned, is Knocked Down or Knocked Back, or is otherwise prevented from resting after declaring the Recovery, it is interrupted. The character gains no Stamina and the Phase is lost. Damage or other effects suffered before the Recovery was declared do not interrupt it.
 
-During combat, an unconscious character makes a Recovery Roll at the end of each Turn. This automatic roll is not a Phase and is not interrupted merely because the character took damage earlier in the Turn.
+During combat, an unconscious character makes one Recovery Roll at the end of each Turn, following the sequence below. This automatic roll is not a Phase and is not interrupted merely because the character took damage earlier in the Turn. A dying character receives this same automatic roll, not a second roll.
+
+**End-Of-Turn Sequence:** After all end-of-Segment effects in the Turn's final Segment have resolved:
+
+1. Resolve scheduled Adjustment Power fade and return, including resulting changes to current and maximum Stamina. These adjustments cannot cause death or start or stop dying.
+2. Each dying character loses 1 Stamina. Check immediately against negative normal maximum Stamina. A character who reaches that threshold dies before Regeneration or an automatic Recovery Roll can help.
+3. Apply Regeneration and other healing scheduled for the end of the Turn. Healing that actually restores Stamina stabilizes a living, dying character even if current Stamina remains at 0 or below. If it raises Stamina above 0, the character regains consciousness and may act on their next Phase. Ordinary Regeneration cannot heal a dead character; returning from death requires the appropriate Resurrection construction.
+4. Each character who is still unconscious makes one automatic Recovery Roll. Success restores 1 Stamina and, if necessary, stabilizes them. A character brought to positive Stamina in step 3 is conscious and receives no automatic Recovery Roll.
 
 ### No End-Of-Turn Recovery
 
-There is no automatic Recovery for conscious characters at the end of a Turn. The end-of-Turn Recovery Rolls for unconscious and dying characters are specific exceptions.
+There is no automatic Recovery for conscious characters at the end of a Turn. Unconscious characters, including those who are dying, receive the one automatic Recovery Roll described in the End-Of-Turn Sequence. Regeneration is a separate healing effect, not a Recovery Roll.
 
 ### Assistance And Medical Care
 
@@ -756,10 +790,10 @@ See **Assistance And Medical Care** for helping an unconscious character recover
 
 A character whose Stamina is reduced to 0 or less by Killing Damage is unconscious. If the attack reduces the character to negative maximum Stamina or lower, using their normal, unadjusted maximum Stamina, they die instantly. Do not make a Toughness Roll, Recovery Roll, or stabilization attempt. Otherwise, they make a Toughness Roll. Failure means the character is dying. Success means the character is stable.
 
-A dying character loses 1 Stamina at the end of each Turn. If this reduces them to negative maximum Stamina or lower, they die before making a Recovery Roll. Otherwise, they make a Recovery Roll. A successful roll restores 1 Stamina and stabilizes the character. Once stabilized, the character stops losing Stamina and follows the normal rules for unconsciousness.
+At the end of each Turn, use the **End-Of-Turn Sequence** under **Recovery**: resolve scheduled Adjustment fade and return, apply the dying character's 1 Stamina loss and check for death, apply Regeneration and other scheduled healing, then make any eligible automatic Recovery Roll. If the dying loss reduces Stamina to negative normal maximum Stamina or lower, the character dies before healing or Recovery. A successful Recovery Roll restores 1 Stamina and stabilizes the character. Once stabilized, the character stops losing Stamina and follows the normal rules for unconsciousness.
 
-An adjacent ally may spend a Half Phase stabilizing a dying character. No roll is required. Stabilizing the character stops the continuing Stamina loss but does not restore Stamina or consciousness.
+An adjacent ally may spend a Half Phase stabilizing a dying character. No roll is required. Stabilizing the character stops the continuing Stamina loss but does not restore Stamina or consciousness. Healing or Regeneration that actually restores at least 1 Stamina also stabilizes a living, dying character, even if Stamina remains at 0 or below. Merely increasing Stamina with an Adjustment Power does not stabilize them.
 
-A dying character dies when their Stamina reaches negative maximum Stamina or lower, using their normal, unadjusted maximum Stamina. Adjustment Powers cannot cause dying or death, regardless of the current or adjusted maximum Stamina they produce.
+A dying character dies when their Stamina reaches negative maximum Stamina or lower, using their normal, unadjusted maximum Stamina. Adjustment Powers cannot cause death or start or stop dying, regardless of the current or adjusted maximum Stamina they produce.
 
 Ordinary Healing cannot restore a dead character. See [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Resurrection|Resurrection]] and [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Reconstitution|Reconstitution]] for the Healing Adders that permit a return from death.

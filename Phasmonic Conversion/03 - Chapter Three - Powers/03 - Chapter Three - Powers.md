@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-17T16:43:38-04:00
+modified: 2026-10-17T17:26:53-04:00
 ---
 
 # CHAPTER THREE: POWERS
@@ -813,7 +813,7 @@ Invisibility does not make an Attack Power's perceivable special effects invisib
 **Range:** Self  
 **Point Cost:** 2 Character Points per hex of Knockback prevented
 
-Subtract Knockback Resistance from the number of hexes a character would be moved by Knockback, to a minimum of 0. It does not reduce the attack's Stamina damage, prevent Knockdown caused by some other rule, or help the character resist being pushed, thrown, or Telekinetically moved unless the GM rules that the special effect applies.
+Subtract passive Knockback Resistance from the Knockback result before determining its outcome, as described under [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Knockback And Knockdown|Knockback And Knockdown]]. Do not floor the result at 0: a negative result prevents both Knockback and Knockdown, 0 causes Knockdown without displacement, and a positive result moves the character that many hexes. It does not reduce the attack's Stamina damage, prevent Knockdown caused by some other rule, or help the character resist being pushed, thrown, or Telekinetically moved unless the GM rules that the special effect applies.
 
 ## Lack Of Weakness
 
