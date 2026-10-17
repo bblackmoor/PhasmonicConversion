@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-17T16:34:51-04:00
+modified: 2026-10-17T17:07:37-04:00
 ---
 # Introduction
 
@@ -38,7 +38,7 @@ THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for t
 
 - Characteristic and Skill Rolls use 3d6, roll equal to or under the target number.
 - Tactical ranges and movement rates are normally expressed in hexes; physical dimensions and some distances are expressed in meters (m). A hex is two meters across unless a campaign explicitly changes the scale. Area effects specify their shape and dimensions or the number of hexes affected.
-- One Damage Class equals 5 Active Points and ordinarily adds 1d6 to either Normal or Killing Damage.
+- An unmodified damaging attack costs 5 Character Points per 1d6 of either Normal or Killing Damage. Damage Classes also measure an attack's fixed force, penetration, and structural effect. See Chapter Two, [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Damage Classes|Damage Classes]], for calculating DCs and added damage when Advantages apply.
 - Durability is the structural damage capacity used by objects, walls, vehicles, bases, and Structural Automatons.
 - Capitalized game terms refer to defined rules. Ordinary-language uses are not necessarily game terms.
 - If two active chapters appear to conflict, use the more specific rule. Chapter Five explains how to document and test any campaign ruling that remains necessary.
