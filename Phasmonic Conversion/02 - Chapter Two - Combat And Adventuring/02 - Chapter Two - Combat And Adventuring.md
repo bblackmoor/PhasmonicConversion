@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-17T16:23:54-04:00
+modified: 2026-10-17T16:40:54-04:00
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -124,7 +124,7 @@ An Abort cannot activate an attack merely because it might discourage or incapac
 
 # Movement
 
-Movement is measured in hexes. Each hex represents two meters unless a campaign explicitly changes the scale. Unless sold back or altered by the campaign, a character begins with Running 6 hexes, Swimming 2 hexes, and a forward Leap of 1 hex per 5 Strength. Upward Leaping is half the forward distance. Apply the standard rounding rule. Purchased Running, Swimming, and Leaping add to these starting rates.
+Movement rates are expressed in hexes per Phase. A hex is two meters across unless a campaign explicitly changes the scale. Unless sold back or altered by the campaign, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Upward Leaping is half the forward distance. Apply the standard rounding rule. Purchased Running, Swimming, and Leaping add to these starting rates.
 
 ## Half Moves And Full Moves
 
@@ -145,11 +145,11 @@ Combat Movement uses the listed movement rate and leaves OCV and DCV unchanged. 
 
 ## Acceleration, Deceleration, And Turning
 
-A character changes velocity as part of moving. For movement that tracks velocity, each hex traveled may add or remove up to 5 hexes of velocity, and total acceleration or deceleration in one Phase cannot exceed the movement mode's normal Combat rate. Declaring acceleration or deceleration is a Zero Phase Action and may normally occur once per Phase. Turning a Power off does not instantly cancel existing velocity.
+A character changes velocity as part of moving. For movement that tracks velocity, each hex traveled may increase or decrease velocity by up to 5 hexes per Phase, and total acceleration or deceleration in one Phase cannot exceed the movement mode's normal Combat rate. Declaring acceleration or deceleration is a Zero Phase Action and may normally occur once per Phase. Turning a Power off does not instantly cancel existing velocity.
 
 Running and Swimming have no Turn Mode under ordinary conditions. Leaping follows the chosen trajectory and cannot turn in midair. Flight and Gliding use a Turn Mode equal to the total distance traveled that Phase divided by 5, rounded normally. The first 60-degree turn is free; after it, the character must travel at least the Turn Mode before each further 60-degree turn. At Combat velocity, no more than five evenly spaced turns are normally allowed; at Noncombat velocity, no more than two.
 
-Moving with gravity may add 1 hex of velocity for each 1 hex traveled. Moving directly against gravity ordinarily costs 2 hexes of movement per 1 hex gained. Running, Swimming, Flight, Gliding, and Swinging are affected when the environment and special effect make gravity relevant.
+Moving with gravity may increase velocity by 1 hex per Phase for each hex traveled. Moving directly against gravity ordinarily costs 2 hexes of movement for each hex of distance gained. Running, Swimming, Flight, Gliding, and Swinging are affected when the environment and special effect make gravity relevant.
 
 If a character reaches an obstacle, they may stop if sufficient deceleration remains, use Casual Strength to move a trivial obstruction, or attempt a Move Through. A collision that is not an intentional successful Move Through is resolved under [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Collisions|Collisions]].
 
@@ -157,15 +157,15 @@ If a character reaches an obstacle, they may stop if sufficient deceleration rem
 
 For fast chases, the GM may replace half DCV from Noncombat Movement with velocity-based DCV. Because every Phasmonic Conversion character has six Phases per Turn, multiply the current velocity per Phase by 6, then use the table. Use relative velocity: subtract velocities moving in the same direction and add velocities moving directly toward one another.
 
-| Relative Velocity Per Turn | Base DCV |
+| Relative Velocity (hexes per Turn) | Base DCV |
 | -------------------------: | -------: |
-|                      1-32 hexes |        1 |
-|                     33-64 hexes |        3 |
-|                    65-125 hexes |        5 |
-|                   126-250 hexes |        7 |
-|                   251-500 hexes |        9 |
-|                 501-1,000 hexes |       11 |
-|               1,001-2,000 hexes |       13 |
+|                      1-32 |        1 |
+|                     33-64 |        3 |
+|                    65-125 |        5 |
+|                   126-250 |        7 |
+|                   251-500 |        9 |
+|                 501-1,000 |       11 |
+|               1,001-2,000 |       13 |
 |      Each further doubling |       +2 |
 
 # Attack Rolls And Combat Values
@@ -207,14 +207,14 @@ The body of the table is the number the attacker must roll or less on 3d6. Value
 
 Ranged physical attacks suffer the following OCV penalty. Count the complete path of a bounced or indirect attack. Range Skill Levels offset this penalty but never add OCV after reducing it to 0.
 
-| Range                 |  OCV Modifier |
+| Range (hexes) |  OCV Modifier |
 | --------------------- | ------------: |
-| Adjacent through 4 hexes   |             0 |
-| 5-8 hexes                  |            -2 |
-| 9-16 hexes                 |            -4 |
-| 17-32 hexes                |            -6 |
-| 33-64 hexes                |            -8 |
-| 65-128 hexes               |           -10 |
+| Adjacent through 4   |             0 |
+| 5-8                  |            -2 |
+| 9-16                 |            -4 |
+| 17-32                |            -6 |
+| 33-64                |            -8 |
+| 65-128               |           -10 |
 | Each further doubling | -2 additional |
 
 ## Mental Combat
@@ -298,14 +298,14 @@ If the campaign uses the optional Multiple Attackers rule, a successfully Coordi
 
 Compare carried mass with the character's maximum lifting capacity. Apply the listed penalty to DCV and Dexterity Rolls and subtract the movement shown from each applicable movement rate, to a minimum of 0 hexes. Encumbrance has no automatic Stamina cost.
 
-| Load As Percentage Of Maximum Lift | DCV And Dexterity Roll | Movement |
+| Load As Percentage Of Maximum Lift | DCV And Dexterity Roll | Movement Adjustment (hexes) |
 | ---------------------------------: | ---------------------: | -------: |
 |                          Up to 10% |                      0 |        0 |
 |                             10-24% |                     -1 |        0 |
-|                             25-49% |                     -2 |      -1 hex |
-|                             50-74% |                     -3 |      -2 hexes |
-|                             75-89% |                     -4 |      -4 hexes |
-|                            90-100% |                     -5 |      -8 hexes |
+|                             25-49% |                     -2 |      -1 |
+|                             50-74% |                     -3 |      -2 |
+|                             75-89% |                     -4 |      -4 |
+|                            90-100% |                     -5 |      -8 |
 
 ## Environmental Conditions Table
 
@@ -370,7 +370,7 @@ A character may drop prone as a Zero Phase defensive Action, including by Aborti
 
 Any character may use the standard maneuvers. Optional maneuvers are available only if the GM uses them. Declare the maneuver before rolling. Its OCV and DCV modifiers last until the beginning of the character's next regular Phase unless the description gives another duration.
 
-The Phase column gives the Action required. The dagger (†) means the maneuver requires at least 1 hex of movement and is often performed at the end of a Full Move. "Half" in a CV column means halve the final value after flat modifiers.
+The Phase column gives the Action required. Velocity in the maneuver table and descriptions is measured in hexes per Phase. The dagger (†) means the maneuver requires at least 1 hex of movement and is often performed at the end of a Full Move. "Half" in a CV column means halve the final value after flat modifiers.
 
 ## Standard Combat Maneuvers Table
 
@@ -421,7 +421,7 @@ Dodge adds +3 DCV against all attacks until the character's next regular Phase. 
 
 ### Grab By
 
-Plot the entire movement path, then make the attack at the listed modifiers. A Grab By may seize a falling character or an object held by another target. When contesting the Grab, add the attacker's velocity divided by 5 to Strength, using standard rounding; this bonus applies only to taking or retaining the object. An object or Accessible Focus imposes the Grab's additional -2 OCV. Unlike an ordinary successful Grab, Grab By does not halve DCV after the Segment ends.
+Plot the entire movement path, then make the attack at the listed modifiers. A Grab By may seize a falling character or an object held by another target. When contesting the Grab, add the attacker's velocity in hexes per Phase divided by 5 to Strength, using standard rounding; this bonus applies only to taking or retaining the object. An object or Accessible Focus imposes the Grab's additional -2 OCV. Unlike an ordinary successful Grab, Grab By does not halve DCV after the Segment ends.
 
 ### Haymaker
 
@@ -429,11 +429,11 @@ Begin a Haymaker as a Half Phase Attack Action. It takes effect after all ordina
 
 ### Move By
 
-Plot the movement path and attack a target along it. Whether the attack hits or misses, complete the declared path unless another effect stops the movement. Damage is half the character's Strength dice plus 1d6 per 5 hexes of relative velocity. Apply the Phasmonic Conversion's half-die rule to the calculation. The attacker then suffers one-third of the Stamina damage rolled for the target, before either character's Defense; apply the attacker's Defense normally. A blocked Move By causes no self-damage.
+Plot the movement path and attack a target along it. Whether the attack hits or misses, complete the declared path unless another effect stops the movement. Damage is half the character's Strength dice plus 1d6 for every 5 hexes per Phase of relative velocity. Apply the Phasmonic Conversion's half-die rule to the calculation. The attacker then suffers one-third of the Stamina damage rolled for the target, before either character's Defense; apply the attacker's Defense normally. A blocked Move By causes no self-damage.
 
 ### Move Through
 
-Move Through is a collision attack made after at least 1 hex of movement. Damage is the character's full Strength dice plus 1d6 per 3 hexes of relative velocity. The OCV penalty uses the attacker's own velocity; the damage uses relative velocity. After a hit, the attacker suffers half the Stamina damage rolled for the target before Defense, or the full amount if the target suffers neither Knockdown nor Knockback. Apply the attacker's Defense normally. A blocked Move Through causes no self-damage.
+Move Through is a collision attack made after at least 1 hex of movement. Damage is the character's full Strength dice plus 1d6 for every 3 hexes per Phase of relative velocity. The OCV penalty uses the attacker's own velocity; the damage uses relative velocity. After a hit, the attacker suffers half the Stamina damage rolled for the target before Defense, or the full amount if the target suffers neither Knockdown nor Knockback. Apply the attacker's Defense normally. A blocked Move Through causes no self-damage.
 
 For Move By and Move Through, retain a remaining half die and discard any smaller fraction after calculating movement dice. Apply standard rounding to a Move Through's OCV penalty.
 
@@ -662,7 +662,7 @@ Every doubling of mass reduces Knockback distance by 1 hex; every halving of mas
 
 A conscious, unstunned character may make a Breakfall Roll at -1 per 2 hexes of Knockback to avoid damage from striking the ground and land oriented. Breakfall cannot prevent damage from hitting a wall or another solid object.
 
-A character may spend a Half Phase, or Abort, to resist force from one declared direction. This halves DCV. Each full 5 Strength or each 1 hex of suitable Flight committed reduces Knockback by 1 hex. If the reduction does not cancel all Knockback, the character takes the full original distance; partial resistance does not help. Strength requires stable footing, and Flight requires a special effect able to hold position.
+A character may spend a Half Phase, or Abort, to resist force from one declared direction. This halves DCV. Each full 5 Strength or each hex per Phase of suitable Flight committed reduces Knockback by 1 hex. If the reduction does not cancel all Knockback, the character takes the full original distance; partial resistance does not help. Strength requires stable footing, and Flight requires a special effect able to hold position.
 
 An attacker directly above a target may declare downward Knockback before attacking. Any positive result Knocks the target Down in their current hex and inflicts ground-impact damage for the rolled distance instead of moving them horizontally.
 
