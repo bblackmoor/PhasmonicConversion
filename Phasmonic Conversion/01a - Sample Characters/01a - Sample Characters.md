@@ -151,7 +151,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 3 | Fixed slot: **Binding Shapes**, Entangle 5d6, OIF (-1/2) |
 | 4 | Fixed slot: **Gravitic Manipulator**, Telekinesis 40 STR, OIF (-1/2) |
 | 4 | Fixed slot: **Group Flight**, Flight 20 hexes, Usable Simultaneously by one other person (+1/2), OIF (-1/2); 60 Active Points |
-| 3 | Fixed slot: **Barrier Shape**, Force Wall +8 Defense, 3 hexes long, OIF (-1/2) |
+| 3 | Fixed slot: **Barrier Shape**, Force Wall +8 Defense, 6 meters long, OIF (-1/2) |
 | 2 | Fixed slot: **Protective Shapes**, Self-Contained Breathing and Safe Environments: vacuum, high radiation, intense cold, and intense heat; Usable Simultaneously by one other person (+1/2), OIF (-1/2) |
 | 8 | High Range Radio Perception, OIF ring (-1/2) |
 | 6 | Combat Luck: +3 Hardened Defense |
@@ -204,7 +204,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | --- |
 | 20 | **Augmented Musculature:** Strength +25, Only In Heroic Identity (-1/4) |
 | 19 | **Integrated Armor:** Defense +12, Only In Heroic Identity (-1/4) |
-| 16 | **Tentacles:** Stretching 4 hexes, Only In Heroic Identity (-1/4) |
+| 16 | **Tentacles:** Stretching 8 meters, Only In Heroic Identity (-1/4) |
 | 4 | Extra Limbs, Only In Heroic Identity (-1/4) |
 | 24 | **Bladed Claws:** Hand-to-Hand Attack +6d6 Killing Damage, Only In Heroic Identity (-1/4) |
 | 10 | High Range Radio Perception, Only In Heroic Identity (-1/4) |
@@ -398,7 +398,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | --- |
 | 17 | **Exploration Armor:** Defense +13, OIF (-1/2) |
 | 42 | **Conversion Cannon:** Energy Blast 10d6 Killing Damage, Indirect (fixed origin, fires only away from the user; +1/4), OIF (-1/2); 63 Active Points |
-| 13 | **Suit Mapper:** Spatial Awareness, OIF (-1/2), Limited Range 20 hexes (-1/4) |
+| 13 | **Suit Mapper:** Spatial Awareness, OIF (-1/2), Limited Range 40 meters (-1/4) |
 | 15 | Mental Defense +18, Hardened (+1/4), OIF (-1/2) |
 | 12 | Self-Contained Breathing; Safe Environments: vacuum, high radiation, intense cold, and intense heat; OIF (-1/2) |
 | 5 | Radio Perception, OIF (-1/2) |
