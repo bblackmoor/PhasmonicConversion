@@ -1,6 +1,6 @@
 ---
 created: 2026-08-31
-modified: 2026-10-16T19:40:49-04:00
+modified: 2026-10-17T14:29:05-04:00
 ---
 
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
@@ -187,7 +187,7 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 
 ## Firearms And Other Ranged Weapons
 
-| Weapon                          | OCV | RMod | Damage  | Shots | STR Min | Appendix A/R | Notes                                            |
+| Weapon                          | OCV | RMod | Damage            | Shots | STR Min | Appendix A/R | Notes                                            |
 | ------------------------------- | --: | ---: | ----------------- | ----: | ------: | ------------ | ------------------------------------------------ |
 | **Revolvers**                   |     |      |                   |       |         |              |                                                  |
 | .38 Derringer                   |  -2 |   -2 | 3d6 K             |     2 |       4 | 15/3         | —                                                |
@@ -256,7 +256,7 @@ Reloading an empty firearm normally takes one Phase unless its description says 
 
 ## Strength Minimum And Added Damage
 
-STR Minimum is a weapon-handling requirement. Unless the weapon has **STR Minimum Cannot Add Or Subtract Damage**, every full 5 points by which a wielder's Strength is below the minimum imposes -1 OCV and -1 DC. With that modifier, insufficient Strength imposes only the OCV penalty. Do not charge extra Stamina.
+STR Minimum is a weapon-handling requirement. Unless the weapon has **STR Minimum Cannot Add Or Subtract Damage**, every full 5 points by which a wielder's Strength is below the minimum imposes -1 OCV and -1 DC. With that modifier, insufficient Strength imposes only the OCV penalty.
 
 | STR Minimum | Limitation |
 | ----------: | ---------: |
@@ -581,7 +581,7 @@ These examples are intentionally extreme genre benchmarks. A realistic campaign 
 Radiation exposure is usually best handled as a delayed plot effect. When immediate rules are needed, radiation burns inflict Killing Damage with NND; appropriate Life Support or shielding is the defense. Radiation sickness may Drain Toughness, Strength, or maximum Stamina with a long recovery interval. Scarring is Transform.
 
 > [!conversion]- Source-System Note
-> A standard ½d6 NND Killing radiation burn becomes 2d6 Killing Damage. Do not carry over Drain to CON, BODY, STUN, or COM.
+> A standard ½d6 NND Killing radiation burn becomes 2d6 Killing Damage NND.
 
 # Objects And Walls
 

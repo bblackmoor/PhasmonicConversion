@@ -1,6 +1,6 @@
 ---
 created: 2026-06-16T10:20:37-04:00
-modified: 2026-10-16T19:47:14-04:00
+modified: 2026-10-17T14:35:11-04:00
 ---
 
 # CHAPTER FIVE: CHANGING THE SYSTEM
@@ -162,11 +162,7 @@ In a technology-heavy campaign, Systems Operation may cost 3 points for the firs
 
 Computer Programming provides ordinary familiarity with Computer Systems but does not replace Systems Operation when difficult operation under pressure is involved. It may act as a Complementary Skill.
 
-A campaign may also promote a specialty from Forgery, Gambling, Navigation, Survival, Transport Familiarity, Weapon Familiarity, or Weaponsmith into a full Skill when it deserves more detail.
-
-## Language Tables
-
-A campaign may replace the standard Language Table with one based on its own history and cultures. Determine which languages share roots, which populations have sustained contact, which writing systems are shared, and how much mutual intelligibility exists. Preserve the Chapter One fluency costs while changing language relationships and Familiarity benefits.
+A campaign may also promote a specialty from Transport Familiarity, Weapon Familiarity, or Weaponsmith into a full Skill when it deserves more detail.
 
 ## Skill Enhancers
 
@@ -279,7 +275,7 @@ Core changes can affect rules elsewhere in the system. Introduce them as trials 
 ## Final Conversion Check
 
 > [!conversion]- Source-System Note
-> Any rule imported from Appendix 1 must pass this checklist before entering active Phasmonic Conversion text:
+> Any rule imported from the standard system must pass this checklist before entering active Phasmonic Conversion text:
 >
 > - Replace SPD schedules with one Phase per Segment and the Chapter Two action order.
 > - Replace END and REC costs or recovery with concrete Phasmonic Conversion limits; never grant points for a restriction that no longer exists.
