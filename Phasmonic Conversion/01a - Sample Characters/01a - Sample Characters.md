@@ -1,13 +1,13 @@
 ---
 current view: live
-modified: 2026-10-15
+modified: 2026-10-17
 created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
 
 These characters demonstrate complete 250-point Phasmonic builds. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
 
-Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, Everyman Skills, and starting Running 6", Swimming 2", and forward Leaping of 1" per 5 Strength unless an entry says otherwise.
+Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, Everyman Skills, and starting Running 6 hexes, Swimming 2 hexes, and forward Leaping of 1 hex per 5 Strength unless an entry says otherwise.
 
 These sample characters use the standard Phasmonic starting value: **175 Base Points plus 75 points of Disadvantages, for 250 Total Character Points**.
 
@@ -25,7 +25,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | ---: | --- |
 | 32 | **Containment Field:** Defense +16, Hardened (+1/4), Only In Heroic Identity (-1/4); 40 Active Points |
 | 50 | **Conversion Beam:** Energy Blast 10d6 Normal Damage |
-| 16 | **Neutrino Flight:** Flight 10", Only In Heroic Identity (-1/4) |
+| 16 | **Neutrino Flight:** Flight 10 hexes, Only In Heroic Identity (-1/4) |
 | 32 | **Neutrino State:** Desolidification, Only In Heroic Identity (-1/4) |
 | 14 | **Environmental Envelope:** Self-Contained Breathing; Safe Environments: vacuum, high radiation, intense cold, and intense heat; Only In Heroic Identity (-1/4) |
 | 3 | Sight Group Flash Defense 5, OIF (-1/2) |
@@ -62,7 +62,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | Cost | Ability |
 | ---: | --- |
 | 36 | **Sonic Field:** Defense +18 |
-| 32 | **Sound-Riding:** Flight 16" |
+| 32 | **Sound-Riding:** Flight 16 hexes |
 | 67 | **Sonic Cone:** Energy Blast 10d6 Killing Damage, Area Of Effect Cone (+1), No Range (-1/2); 100 Active Points |
 | 2 | +2 with Normal Hearing PER Rolls |
 | 3 | Perfect Pitch |
@@ -96,11 +96,11 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 18 (8) | 26 (48) | 18 (24) | 18 (16) | 15 (5) | 8 (8) | 40 (4) | **113** |
 
-**Combat:** OCV 9, DCV 9, MCV 6, PER 13-. Defense 8 normally, 14 in her armored costume. Running 22" with the skates. Hyperkinetic Impact is 10 DC before Martial Maneuvers.
+**Combat:** OCV 9, DCV 9, MCV 6, PER 13-. Defense 8 normally, 14 in her armored costume. Running 22 hexes with the skates. Hyperkinetic Impact is 10 DC before Martial Maneuvers.
 
 | Cost | Ability |
 | ---: | --- |
-| 21 | **Maglev Skates:** Running +16", OIF (-1/2) |
+| 21 | **Maglev Skates:** Running +16 hexes, OIF (-1/2) |
 | 35 | **Hyperkinetic Impact:** Hand-to-Hand Attack +7d6 Normal Damage |
 | 8 | Armored costume: Defense +6, OIF (-1/2) |
 | 3 | Infrared Perception, OIF (-1/2) |
@@ -150,8 +150,8 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 3 | Fixed slot: **Energy Projection**, Energy Blast 10d6 Normal Damage, OIF (-1/2) |
 | 3 | Fixed slot: **Binding Shapes**, Entangle 5d6, OIF (-1/2) |
 | 4 | Fixed slot: **Gravitic Manipulator**, Telekinesis 40 STR, OIF (-1/2) |
-| 4 | Fixed slot: **Group Flight**, Flight 20", Usable Simultaneously by one other person (+1/2), OIF (-1/2); 60 Active Points |
-| 3 | Fixed slot: **Barrier Shape**, Force Wall +8 Defense, 3" long, OIF (-1/2) |
+| 4 | Fixed slot: **Group Flight**, Flight 20 hexes, Usable Simultaneously by one other person (+1/2), OIF (-1/2); 60 Active Points |
+| 3 | Fixed slot: **Barrier Shape**, Force Wall +8 Defense, 3 hexes long, OIF (-1/2) |
 | 2 | Fixed slot: **Protective Shapes**, Self-Contained Breathing and Safe Environments: vacuum, high radiation, intense cold, and intense heat; Usable Simultaneously by one other person (+1/2), OIF (-1/2) |
 | 8 | High Range Radio Perception, OIF ring (-1/2) |
 | 6 | Combat Luck: +3 Hardened Defense |
@@ -204,7 +204,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | --- |
 | 20 | **Augmented Musculature:** Strength +25, Only In Heroic Identity (-1/4) |
 | 19 | **Integrated Armor:** Defense +12, Only In Heroic Identity (-1/4) |
-| 16 | **Tentacles:** Stretching 4", Only In Heroic Identity (-1/4) |
+| 16 | **Tentacles:** Stretching 4 hexes, Only In Heroic Identity (-1/4) |
 | 4 | Extra Limbs, Only In Heroic Identity (-1/4) |
 | 24 | **Bladed Claws:** Hand-to-Hand Attack +6d6 Killing Damage, Only In Heroic Identity (-1/4) |
 | 10 | High Range Radio Perception, Only In Heroic Identity (-1/4) |
@@ -254,7 +254,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | Cost | Ability |
 | ---: | --- |
 | 50 | **Firebolt:** Energy Blast 10d6 Killing Damage |
-| 24 | **Flame Flight:** Flight 12" |
+| 24 | **Flame Flight:** Flight 12 hexes |
 | 26 | **Flame Shield:** Defense +13 |
 | 15 | **Feed On Fire:** Absorption 3d6 to Firebolt |
 | 30 | **Burning Aura:** Hand-to-Hand Attack +3d6 Killing Damage, Continuous (+1), Damage Shield (+1/2), Linked to Flame Shield (-1/4); 38 Active Points |
@@ -357,7 +357,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 6 | Fixed slot: **Ferrous Control**, Telekinesis 40 STR, ferrous materials only (-0) |
 | 6 | Fixed slot: **Power Sink**, Dispel 16d6, Expanded Effect (any one electrical Power; +1/4); 60 Active Points |
 | 7 | **Flux Rapier:** Hand-to-Hand Attack +3d6 Killing Damage, OAF (-1) |
-| 6 | Gliding 6" |
+| 6 | Gliding 6 hexes |
 | 8 | High Range Radio Perception, OIF mask (-1/2) |
 | 3 | Infrared Perception, OIF mask (-1/2) |
 | 3 | Sight Group Flash Defense 5, OIF mask (-1/2) |
@@ -398,7 +398,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | --- |
 | 17 | **Exploration Armor:** Defense +13, OIF (-1/2) |
 | 42 | **Conversion Cannon:** Energy Blast 10d6 Killing Damage, Indirect (fixed origin, fires only away from the user; +1/4), OIF (-1/2); 63 Active Points |
-| 13 | **Suit Mapper:** Spatial Awareness, OIF (-1/2), Limited Range 20" (-1/4) |
+| 13 | **Suit Mapper:** Spatial Awareness, OIF (-1/2), Limited Range 20 hexes (-1/4) |
 | 15 | Mental Defense +18, Hardened (+1/4), OIF (-1/2) |
 | 12 | Self-Contained Breathing; Safe Environments: vacuum, high radiation, intense cold, and intense heat; OIF (-1/2) |
 | 5 | Radio Perception, OIF (-1/2) |
@@ -448,10 +448,10 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | --- |
 | 6 | **Ghostly Armor:** Defense +3 |
 | 40 | Desolidification |
-| 11 | **Spectral Flight:** Flight 8", Only While Desolidified (-1/2) |
+| 11 | **Spectral Flight:** Flight 8 hexes, Only While Desolidified (-1/2) |
 | 21 | **Dead Physiology:** Self-Contained Breathing; Diminished Eating and Sleep: not at all; Longevity: Does Not Age |
 | 50 | **Ghostly Tricks:** Multipower, 50-point reserve |
-| 4 | Fixed slot: **Ghost Step**, Teleportation 20" |
+| 4 | Fixed slot: **Ghost Step**, Teleportation 20 hexes |
 | 4 | Fixed slot: **Spectral Chains**, Entangle 4d6 |
 | 3 | Fixed slot: **Invisible Hands**, Telekinesis 20 STR |
 | 5 | Fixed slot: **Ghost Bullets**, Energy Blast 10d6 Normal Damage |
@@ -494,7 +494,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | Fixed slot: **Blades**, Hand-to-Hand Attack +8d6 Killing Damage, OIF (-1/2) |
 | 3 | Fixed slot: **Bludgeons**, Hand-to-Hand Attack +8d6 Normal Damage, OIF (-1/2) |
 | 1 | Fixed slot: **Deflecting Talons**, Missile Deflection against all ranged attacks, OIF (-1/2) |
-| 30 | **Blink:** Teleportation 15" |
+| 30 | **Blink:** Teleportation 15 hexes |
 | 4 | Lack Of Weakness 4 |
 | 10 | +2 with all hand-to-hand combat |
 | 3 | Acrobatics 14- |
@@ -546,7 +546,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 16 | **Excursion Suit:** Defense +12, OIF (-1/2) |
 | 7 | **Direct Nanobiotic Repair:** Healing 1d6 Stamina, Self Only (-1/2) |
 | 25 | **Future Gadgets:** Multipower, 50-point reserve, OAF (-1) throughout |
-| 1 | Fixed slot: **Antigravity Harness**, Flight 10", OAF (-1) |
+| 1 | Fixed slot: **Antigravity Harness**, Flight 10 hexes, OAF (-1) |
 | 1 | Fixed slot: **Comfort Zone**, Self-Contained Breathing and Safe Environments: vacuum, high radiation, intense cold, and intense heat, OAF (-1) |
 | 1 | Fixed slot: **Energy Dampener**, Defense +12, OAF (-1) |
 | 2 | Fixed slot: **Collapsible Staff**, Hand-to-Hand Attack +8d6 Normal Damage, OAF (-1) |
