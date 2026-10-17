@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-17T15:38:26-04:00
+modified: 2026-10-17T16:26:29-04:00
 ---
 
 # CHAPTER THREE: POWERS
@@ -85,13 +85,13 @@ A specific Advantage or Constant construction may prevent deterioration if the G
 | ------------------------------- | ------------------------ | ------------------------------------------------------------------------------- |
 | Absorption                      | Adjustment               | 5 Character Points per 1d6                                                      |
 | Aid                             | Adjustment               | 10 Character Points per 1d6                                                     |
-| Change Environment              | Standard                 | 5 Character Points for 1-hex radius; double area for +5 Points                 |
+| Change Environment              | Standard                 | 5 Character Points for 2-meter radius; double area for +5 Points                 |
 | Characteristics                 | Standard                 | Characteristic cost                                                             |
 | Clairsentience                  | Sensory                  | 20 Character Points for one Sense Group; +10 per additional Group               |
 | Clinging                        | Standard                 | 10 Character Points at normal Strength; +3 Clinging Strength per +1 Point       |
 | Damage Reduction                | Defense                  | 15/30/60 Character Points for 25%/50%/75%                                       |
 | Defense                         | Defense                  | 2 Character Points per +1 Defense                                               |
-| Darkness                        | Attack/Sense-Affecting   | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-hex radius      |
+| Darkness                        | Attack/Sense-Affecting   | 10 Points per Targeting Group or 5 per Nontargeting Group in 2-meter radius      |
 | Density Increase                | Physical Alteration      | 5 Character Points per level                                                    |
 | Desolidification                | Physical Alteration      | 40 Character Points                                                             |
 | Dispel                          | Attack                   | 3 Character Points per 1d6                                                      |
@@ -107,12 +107,12 @@ A specific Advantage or Constant construction may prevent deterioration if the G
 | Flash                           | Attack/Sense-Affecting   | 5 Points per 1d6 Targeting Group; 3 Points per 1d6 Nontargeting Group           |
 | Flash Defense                   | Defense                  | 1 Character Point per +1 for one Sense Group                                    |
 | Flight                          | Movement                 | 2 Character Points per 1 hex                                                   |
-| Force Wall                      | Defense                  | 5 Points per +1 Defense or +2 unusual Defense; +2 per extra hex                |
+| Force Wall                      | Defense                  | 5 Points per +1 Defense or +2 unusual Defense; +2 per extra 2 meters of length or height                |
 | Gliding                         | Movement                 | 1 Character Point per 1 hex                                                    |
 | Growth                          | Size/Physical Alteration | 5 Character Points per level; see Growth table                                  |
 | Hand-to-Hand Attack (HA)        | Attack                   | 5 Character Points per 1d6                                                      |
 | Healing                         | Adjustment               | 10 Character Points per 1d6                                                     |
-| Images                          | Attack/Sense-Affecting   | 10 Points per Targeting Group or 5 per Nontargeting Group in 1-hex radius      |
+| Images                          | Attack/Sense-Affecting   | 10 Points per Targeting Group or 5 per Nontargeting Group in 2-meter radius      |
 | Invisibility                    | Sense-Affecting          | 20 Points per Targeting Group or 10 per Nontargeting Group                      |
 | Knockback Resistance            | Defense                  | 2 Character Points per -1 hex of Knockback                                     |
 | Lack Of Weakness                | Defense                  | 1 Character Point per +1                                                        |
@@ -132,7 +132,7 @@ A specific Advantage or Constant construction may prevent deterioration if the G
 | Shape Shift                     | Physical Alteration      | 10 Points per Targeting Group or 5 per Nontargeting Group and one shape         |
 | Shrinking                       | Size/Physical Alteration | 10 Character Points per level                                                   |
 | Skills                          | Special                  | Skill's normal Character Point cost                                             |
-| Stretching                      | Physical Alteration      | 5 Character Points per 1 hex                                                   |
+| Stretching                      | Physical Alteration      | 5 Character Points per 2 meters                                                   |
 | Summon                          | Standard                 | 1 Point per 5 Points in being; double number for +5 Points                      |
 | Suppress                        | Adjustment/Attack        | 5 Character Points per 1d6                                                      |
 | Swimming                        | Movement                 | 1 Character Point per 1 hex                                                    |
@@ -187,9 +187,9 @@ The maximum amount added at one time is 6 Character Points per die of Aid. Added
 **Duration:** Constant  
 **Target:** Hex  
 **Range:** 5 hexes × Active Points  
-**Point Cost:** 5 Character Points to Change Environment in 1 hex radius area; double the area for every +5 Points
+**Point Cost:** 5 Character Points to Change Environment in a 2-meter-radius area; double the area for every +5 Points
 
-Creates one defined environmental condition in a 1-hex-radius area. Place it with an Attack Roll against the target hex. The radius doubles for each additional 5 Character Points. The condition remains while maintained; physical consequences may linger naturally after the Power ends. Change Environment cannot duplicate another Power, grant positive combat bonuses, or create more damage or control than the same points spent on a direct Power.
+Creates one defined environmental condition in a 2-meter-radius area. Place it with an Attack Roll against the target hex. The radius doubles for each additional 5 Character Points. The condition remains while maintained; physical consequences may linger naturally after the Power ends. Change Environment cannot duplicate another Power, grant positive combat bonuses, or create more damage or control than the same points spent on a direct Power.
 
 The first purchased combat effect is included in the base cost. An affected character tests the relevant Characteristic, Skill, or PER Roll when entering the area and again in each Phase in which the condition materially challenges them. Penalties do not accumulate over time or for crossing several hexes of the same field.
 
@@ -267,7 +267,7 @@ Provides the Defense Characteristic, which protects against both Normal and Kill
 **Duration:** Constant  
 **Target:** Hex  
 **Range:** 5 hexes × Active Points  
-**Point Cost:** 10 Character Points for one Targeting Sense Group or 5 Character Points for one Nontargeting Sense Group in a 1-hex-radius area
+**Point Cost:** 10 Character Points for one Targeting Sense Group or 5 Character Points for one Nontargeting Sense Group in a 2-meter-radius area
 
 Darkness creates an area through which the selected Senses cannot perceive. It prevents perception into, out of, or through the field; it does not merely impose a PER penalty. Nightvision and Enhanced Perception do not overcome Darkness. The creator cannot perceive through it without Personal Immunity or an unaffected Sense.
 
@@ -275,10 +275,10 @@ Place the field with an Attack Roll against the target hex. It remains while mai
 
 | Purchase                                              | Point Cost |
 | ----------------------------------------------------- | ---------: |
-| One Targeting Sense Group in 1-hex radius            |         10 |
-| One Nontargeting Sense Group in 1-hex radius         |          5 |
-| Each additional hex of radius, Targeting Darkness    |        +10 |
-| Each additional hex of radius, Nontargeting Darkness |         +5 |
+| One Targeting Sense Group in 2-meter radius            |         10 |
+| One Nontargeting Sense Group in 2-meter radius         |          5 |
+| Each additional 2 meters of radius, Targeting Darkness    |        +10 |
+| Each additional 2 meters of radius, Nontargeting Darkness |         +5 |
 | Additional Targeting Sense Group                      |        +10 |
 | Additional Targeting Sense                            |         +5 |
 | Additional Nontargeting Sense Group                   |         +5 |
@@ -465,7 +465,7 @@ When an attack is directed at an Entangled character, the Entangle takes the att
 
 Simultaneous Entangles use the highest Defense and the highest Durability among them, plus 1 Durability for each additional Entangle. When a new Entangle is added to a damaged one, use the higher of the existing Entangle's current Durability or the new Entangle's Durability, then add 1. Use the higher Defense.
 
-An Entangle barrier is 1 hex long per point of its initial Durability, 1 hex tall, and ½ hex wide; its sections must form one connected shape. An Entangle normally restrains the whole target. A defined partial Entangle may leave particular limbs or abilities usable, but receives a Limitation appropriate to that reduced effect. Entangle does not prevent powers that require no movement or access to a restrained Focus. Teleportation may escape it unless the Entangle has Cannot Be Escaped With Teleportation.
+An Entangle barrier is 2 meters long per point of its initial Durability, 2 meters tall, and 1 meter wide; its sections must form one connected shape. An Entangle normally restrains the whole target. A defined partial Entangle may leave particular limbs or abilities usable, but receives a Limitation appropriate to that reduced effect. Entangle does not prevent powers that require no movement or access to a restrained Focus. Teleportation may escape it unless the Entangle has Cannot Be Escaped With Teleportation.
 
 ## Extra-Dimensional Movement
 
@@ -625,9 +625,9 @@ Flight provides controlled three-dimensional movement. A character may Hover, ri
 **Duration:** Constant  
 **Target:** Hex  
 **Range:** 5 hexes × Active Points  
-**Point Cost:** 5 Character Points per +1 Defense or +2 Flash, Mental, or Power Defense; +2 Character Points per additional 1 hex of length or height
+**Point Cost:** 5 Character Points per +1 Defense or +2 Flash, Mental, or Power Defense; +2 Character Points per additional 2 meters of length or height
 
-Creates a 1 hex long and 1 hex high defensive barrier at range. A Force Wall has no Durability. Choose the Defense and any Flash, Mental, or Power Defense it provides when the Power is purchased.
+Creates a defensive barrier 2 meters long and 2 meters high at range. A Force Wall has no Durability. Choose the Defense and any Flash, Mental, or Power Defense it provides when the Power is purchased.
 
 An attack must breach the applicable Force Wall defense to reach anything behind it. Compare the attack's DC with that defense. For a Flash, Mental Power, Adjustment Power, or another attack that does not inflict Stamina damage, calculate its DC from the Active Points that produce the attack's effect, at 1 DC per 5 Active Points. Ignore non-effect Advantages for this calculation.
 
@@ -637,7 +637,7 @@ An attack must breach the applicable Force Wall defense to reach anything behind
 
 For Knockback through a Force Wall, subtract the applicable Wall Defense from the attack's DC before determining Knockback. A broken Force Wall provides no further protection. Reactivating it requires a Zero Phase Action; the GM may prohibit reactivation during the Segment in which it broke.
 
-A Force Wall blocks attacks in either direction. When activated, place its connected hexes anywhere within Range and Line Of Sight; each segment must touch the next. It may form a line, curve, or closed shape. Englobing an unwilling target requires an Attack Roll, while placing a wall between combatants ordinarily targets DCV 3. The Wall remains where placed unless bought with an Advantage that lets it move.
+A Force Wall blocks attacks in either direction. When activated, place its connected sections anywhere within Range and Line Of Sight; each segment must touch the next. It may form a line, curve, or closed shape. Englobing an unwilling target requires an Attack Roll, while placing a wall between combatants ordinarily targets DCV 3. The Wall remains where placed unless bought with an Advantage that lets it move.
 
 The Wall is opaque to the Senses its special effect blocks. **Transparent** (+½ for one Sense Group, +1 for all Sense Groups) lets those Senses perceive through it but does not let attacks pass. A Wall defined as permeable to a class of attack receives no Defense against that class, and those attacks pass without breaking it.
 
@@ -657,20 +657,20 @@ Gliding provides three-dimensional movement sustained by gravity, altitude, wind
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Point Cost:** 5 Character Points per +5 STR, +1 TGH, +1 STA, -1 hex Knockback, and ×2 mass; every 15 Character Points also gives -2 DCV, +2 to PER Rolls made to perceive the character, and ×2 height and width; added reach is +1 hex at 15 points and doubles for each additional 15 points
+**Point Cost:** 5 Character Points per +5 STR, +1 TGH, +1 STA, -1 hex Knockback, and ×2 mass; every 15 Character Points also gives -2 DCV, +2 to PER Rolls made to perceive the character, and ×2 height and width; added reach is +2 meters at 15 points and doubles for each additional 15 points
 
-Growth increases the character's size and physical capabilities. Every 5 Character Points provides +5 Strength, +1 Toughness, +1 maximum Stamina, 1 hex of Knockback Resistance, and twice the mass. Every 15 Character Points also doubles height and width, imposes -2 DCV, and gives others +2 on PER Rolls to perceive the character. Added reach is +1 hex at 15 points and doubles for each additional 15 points, as shown in the table; this doubles the added reach, not the character's total reach.
+Growth increases the character's size and physical capabilities. Every 5 Character Points provides +5 Strength, +1 Toughness, +1 maximum Stamina, 1 hex of Knockback Resistance, and twice the mass. Every 15 Character Points also doubles height and width, imposes -2 DCV, and gives others +2 on PER Rolls to perceive the character. Added reach is +2 meters at 15 points and doubles for each additional 15 points, as shown in the table; this doubles the added reach, not the character's total reach.
 
 The Toughness granted by Growth affects Toughness Rolls and the threshold for becoming Stunned. It does not recalculate Defense or Stamina; Growth supplies its listed Stamina directly. Treat that Stamina as a separate pool. Add it to both current and maximum Stamina while Grown, and apply damage to it before the character's ordinary Stamina. When Growth ends, remove any granted Stamina that remains, but continue tracking Stamina missing from that pool. Each successful Recovery Roll restores 1 Stamina as usual; the character may apply it to ordinary Stamina or missing Growth Stamina. When the character Grows again, the Growth Stamina pool returns at its recorded current value.
 
 | Points |     Height |          Width |         Mass | TGH | STA | DCV | PER Rolls Against | Additional Reach | STR | Knockback |
 | -----: | ---------: | -------------: | -----------: | --: | --: | --: | ----------------: | ---------------: | --: | --------: |
-|      0 |   2 m (1 hex) | up to 1 m (½ hex) | up to 100 kg |  +0 |  +0 |  -0 |                +0 |               +0 |  +0 |       -0 hexes |
-|     15 |   4 m (2 hexes) |       2 m (1 hex) |       800 kg |  +3 |  +3 |  -2 |                +2 |              +1 hex | +15 |       -3 hexes |
-|     30 |   8 m (4 hexes) |       4 m (2 hexes) |     6,400 kg |  +6 |  +6 |  -4 |                +4 |              +2 hexes | +30 |       -6 hexes |
-|     45 |  16 m (8 hexes) |       8 m (4 hexes) |    50,000 kg |  +9 |  +9 |  -6 |                +6 |              +4 hexes | +45 |       -9 hexes |
-|     60 | 32 m (16 hexes) |      16 m (8 hexes) |   400,000 kg | +12 | +12 |  -8 |                +8 |              +8 hexes | +60 |      -12 hexes |
-|     75 | 64 m (32 hexes) |     32 m (16 hexes) | 3,200,000 kg | +15 | +15 | -10 |               +10 |             +16 hexes | +75 |      -15 hexes |
+|      0 |   2 m | up to 1 m | up to 100 kg |  +0 |  +0 |  -0 |                +0 |               +0 |  +0 |       -0 hexes |
+|     15 |   4 m |       2 m |       800 kg |  +3 |  +3 |  -2 |                +2 |              +2 m | +15 |       -3 hexes |
+|     30 |   8 m |       4 m |     6,400 kg |  +6 |  +6 |  -4 |                +4 |              +4 m | +30 |       -6 hexes |
+|     45 |  16 m |       8 m |    50,000 kg |  +9 |  +9 |  -6 |                +6 |              +8 m | +45 |       -9 hexes |
+|     60 | 32 m |      16 m |   400,000 kg | +12 | +12 |  -8 |                +8 |              +16 m | +60 |      -12 hexes |
+|     75 | 64 m |     32 m | 3,200,000 kg | +15 | +15 | -10 |               +10 |             +32 m | +75 |      -15 hexes |
 
 Growth increases reach but does not make the character's attacks Area Of Effect. The character occupies the space shown by height and width; movement through smaller openings and use of ordinary equipment may be restricted. The PER bonus applies only to perceiving the enlarged character. If the GM permits growth momentum, rapidly growing into a Strike adds +1d6 damage for every -1 DCV imposed by Growth, in addition to the damage from the extra Strength; after the Strike, the character remains at the new size.
 
@@ -750,7 +750,7 @@ The defined resurrection-prevention condition still applies and must prevent thi
 **Duration:** Constant  
 **Target:** Hex  
 **Range:** 5 hexes × Active Points  
-**Point Cost:** 10 Character Points for one Targeting Sense Group or 5 Character Points for one Nontargeting Sense Group in a 1-hex-radius area
+**Point Cost:** 10 Character Points for one Targeting Sense Group or 5 Character Points for one Nontargeting Sense Group in a 2-meter-radius area
 
 Images creates sensory phenomena in an area. Place an Image with an Attack Roll against DCV 3, then describe its appearance, behavior, and reactions. Anyone able to perceive it may make a PER Roll to recognize it as false. Success reveals the deception but does not erase the Image. Copying a specific person, object, sound, or other subject credibly requires a Mind Roll; failure normally grants observers at least +2 PER.
 
@@ -796,7 +796,7 @@ Invisibility makes the character, clothing, carried personal equipment, and inac
 | Additional Nontargeting Sense       |         +3 |
 | No Fringe                           |        +10 |
 
-An Invisible character normally has a Fringe perceptible with the affected Sense on a successful PER Roll from 1 hex or less. **Bright Fringe** (-¼) is perceptible normally from 8 hexes and at +2 PER within 2 hexes. **Chameleon** (-½) functions only while the character remains motionless.
+An Invisible character normally has a Fringe perceptible with the affected Sense on a successful PER Roll from 2 meters or less. **Bright Fringe** (-¼) is perceptible normally from 16 meters and at +2 PER within 4 meters. **Chameleon** (-½) functions only while the character remains motionless.
 
 Invisibility does not make an Attack Power's perceivable special effects invisible. Unarmed Strength and closely body-integrated attacks may remain covered when appropriate, but a carried weapon becomes perceptible for the Segment in which it attacks unless it has Invisible Power Effects. The character's location may then be attacked with the normal penalties for an unseen target. Physical Alteration and Movement Powers remain covered only when their special effects produce no separately perceptible phenomenon.
 
@@ -1174,11 +1174,11 @@ Purchases a Skill through a Power construction, allowing appropriate Power Modif
 **Duration:** Constant  
 **Target:** Self Only  
 **Range:** Self  
-**Point Cost:** 5 Character Points for every 1 hex of Stretching
+**Point Cost:** 5 Character Points for every 2 meters of Stretching
 
-Stretching extends the character's body or an equivalent appendage. The purchased hexes are the total extension available at once and may be divided among body parts. The character may touch, manipulate, Grab, pull, or make hand-to-hand attacks anywhere within that reach without a Range Modifier. Stretching can bend around obstacles when the special effect permits, but does not increase movement, let the character pass through small openings, or change the origin of an ordinary ranged attack.
+Stretching extends the character's body or an equivalent appendage. The purchased meters are the total extension available at once and may be divided among body parts. The character may touch, manipulate, Grab, pull, or make hand-to-hand attacks anywhere within that reach without a Range Modifier. Stretching can bend around obstacles when the special effect permits, but does not increase movement, let the character pass through small openings, or change the origin of an ordinary ranged attack.
 
-The character may Stretch and retract in the same Phase. At 0 OCV and half DCV, they may reach twice the purchased distance. Pulling an object or the character through a distance normally requires a Full Phase, or a Half Phase if the total extension and movement does not exceed half the purchased Stretching. A direct hand-to-hand attack may add +1 Damage Class for every full 3 hexes of Stretching used, up to the purchased reach; an indirect or around-the-corner attack gains no such damage. **Improved Noncombat Stretching** doubles the noncombat reach for +5 Character Points.
+The character may Stretch and retract in the same Phase. At 0 OCV and half DCV, they may reach twice the purchased distance. Pulling an object or the character through a distance normally requires a Full Phase, or a Half Phase if the total extension and movement does not exceed half the purchased Stretching. For this comparison, convert movement to meters at 2 meters per hex. A direct hand-to-hand attack may add +1 Damage Class for every full 6 meters of Stretching used, up to the purchased reach; an indirect or around-the-corner attack gains no such damage. **Improved Noncombat Stretching** doubles the noncombat reach for +5 Character Points.
 
 ## Summon
 
