@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-17T17:26:53-04:00
+modified: 2026-10-17T18:41:11-04:00
 ---
 
 # CHAPTER THREE: POWERS
@@ -12,9 +12,11 @@ This chapter describes Powers and Power Modifiers available in the Phasmonic Con
 - Powers activate and remain active without spending a resource unless their own rules say otherwise.
 - Point costs are base costs before Advantages and Limitations.
 - Constant attacks use the timing and maintenance rules in [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Constant Attacks|Constant Attacks]].
-- Activating an Attack Power is an Attack Action and ends the character's Phase after any permitted Half Phase Action. Unless an entry says otherwise, the character makes an Attack Roll against the listed target value.
+- Activating an Attack Power normally takes a Half Phase Attack Action and ends the character's Phase. Aid and activated Healing also take Half Phase Attack Actions. A completely willing recipient of Aid or Healing requires no Attack Roll; an unwilling target uses the listed target value. A character may take a compatible Half Phase Action before a Half Phase Attack Action.
+- Activating or turning off a personal defensive Power normally takes a Zero Phase Action. Movement uses its normal movement Actions, and sensory abilities use their stated perception or activation Actions. A Power's specific rules, including Regeneration's automatic healing, override these defaults.
 - A Power with a range of **5 hexes × Active Points** uses the normal Range Modifier. Self and No Range Powers do not.
 - An **Instant** Power resolves once. A **Constant** Power remains active until turned off, interrupted, or ended by its requirements. A **Persistent** Power remains active while the character is Stunned or unconscious unless a Limitation says otherwise.
+- Nonpersistent attacks that require maintenance end immediately when their user becomes unconscious. Other Nonpersistent Powers end at the end of that Segment. Stunning turns off Nonpersistent Powers at the end of the Segment. Established Instant Mental effects, Persistent Powers, Uncontrolled effects, and Continuing Charges follow their own stated ending conditions.
 - A Power may be used at any strength up to its purchased level unless it has a rule or Limitation requiring full strength. Advantages and Adders purchased for a Power apply whenever it is used.
 - A Power's special effect describes what it is in the game world. Special effects determine reasonable interactions, but do not add abilities, defenses, or exemptions that were not purchased.
 
@@ -72,7 +74,7 @@ Standard Effect does not alter DC, Knockback, structural damage, Flash duration,
 
 Mental Attacks use an MCV Attack Roll and require Line Of Sight unless the Power says otherwise. On a hit, roll the Power's dice and add the face values, then subtract the target's Mental Defense. Compare the remaining effect with the target's Mind and the Power's effect table. If the result does not reach the declared level, the attack has no effect, but the target normally notices the attempt.
 
-Mental Illusions, Mind Control, Mind Scan, and Telepathy may continue after the Instant attack establishes them. On the target's first Phase after the effect is established, the target makes a **Breakout Roll** as a Zero Phase Action before suffering the effect. The Breakout Roll is the target's Mind Roll, with -1 for every full 5 points by which the attack exceeded the minimum required effect. Success ends the Mental Power. After the first attempt, the target rolls again after each step on the Time Chart, with a cumulative +1: after 1 Turn, 1 Minute, 5 Minutes, and so on. A changed circumstance that contradicts an illusion or makes a command harder may grant an immediate additional roll or a bonus at the GM's discretion.
+Mental Illusions, Mind Control, and Telepathy may continue after their Instant attacks establish them. Mind Scan establishes a continuing lock-on while its Constant Power is maintained. On the target's first regular Phase after the effect is established, the target makes a **Breakout Roll** before suffering the effect. Breakout Rolls are resistance rolls that take no time, not Zero Phase Actions. The target receives the initial and subsequent scheduled rolls even while Stunned or unconscious; they do not require the target to spend or retain an Action. The Breakout Roll is the target's Mind Roll, with -1 for every full 5 points by which the attack exceeded the minimum required effect. Success ends the Mental Power. After the first attempt, the target rolls again after each step on the Time Chart, with a cumulative +1: after 1 Turn, 1 Minute, 5 Minutes, and so on. A changed circumstance that contradicts an illusion or makes a command harder may grant an immediate additional roll or a bonus at the GM's discretion.
 
 A specific Advantage or Constant construction may prevent deterioration if the GM approves it. Stunned or unconscious attackers do not automatically end an already established Instant Mental Power.
 
@@ -166,7 +168,7 @@ Absorption does not reduce the attack's Stamina damage. Its maximum is 6 Charact
 **Range:** No Range  
 **Point Cost:** 10 Character Points per 1d6
 
-Roll the Aid dice and add the face values. The total is Character Points temporarily added to one existing Characteristic or Power defined when Aid is purchased. Convert points to the affected ability at its normal base cost. Aid cannot grant an ability the target does not possess. Use Transform to alter a target so it possesses a new ability, or buy the ability with Usable On Others when the user grants their own Power to another character.
+Using Aid is a Half Phase Attack Action. No Attack Roll is needed for a completely willing recipient; otherwise roll against the target's DCV. Roll the Aid dice and add the face values. The total is Character Points temporarily added to one existing Characteristic or Power defined when Aid is purchased. Convert points to the affected ability at its normal base cost. Aid cannot grant an ability the target does not possess. Use Transform to alter a target so it possesses a new ability, or buy the ability with Usable On Others when the user grants their own Power to another character.
 
 The maximum amount added at one time is 6 Character Points per die of Aid. Added points fade at 5 Character Points per Turn, beginning one Turn after the last Aid. Repeated uses add together only until the maximum is reached. Power Defense does not resist willing Aid. Aid to Stamina uses [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Adjusting Stamina Directly|Adjusting Stamina Directly]].
 
@@ -249,7 +251,7 @@ Clinging lets the character remain attached to a surface and move across walls o
 **Range:** Self  
 **Point Cost:** 15/30/60 Character Points for 25%/50%/75%
 
-Damage Reduction applies after Defense and other fixed reductions. Reduce the remaining Stamina damage by 25%, 50%, or 75%, rounding the damage retained in the target's favor. Damage Reduction applies to both Normal and Killing Damage unless Limited by special effect. Multiple purchases do not add their percentages; apply each sequentially. Damage Reduction does not reduce Adjustment effects, Transform, Flash, Knockback distance, or other effects that are not Stamina damage.
+Damage Reduction applies after Defense and other fixed reductions. Reduce the remaining Stamina damage by 25%, 50%, or 75%, rounding the damage retained in the target's favor. Damage Reduction applies to both Normal and Killing Damage unless Limited by special effect. It also applies to Stamina damage from NND and AVLD: first resolve any NND immunity or AVLD's selected fixed defense, then reduce the Stamina damage that remains. Multiple purchases do not add their percentages; apply each sequentially. Damage Reduction does not reduce Adjustment effects, Transform, Flash, Knockback distance, or other effects that are not Stamina damage.
 
 ## Defense
 
@@ -499,7 +501,7 @@ Time is purchased separately from travel to other dimensions. Add +20 Character 
 | Related group of discrete moments                 |          +25 total temporal adders |
 | Any moment within 1 Turn forward or backward      |          +21 total temporal adders |
 | Each further step down the Time Chart             |                                 +1 |
-| Travel only into the past or only into the future | Halve the variable time-range cost |
+| Travel only into the past or only into the future | Halve only the variable range cost above the fixed +20 temporal Adder |
 
 | Physical Destination While Time Traveling      | Point Cost |
 | ---------------------------------------------- | ---------: |
@@ -507,6 +509,8 @@ Time is purchased separately from travel to other dimensions. Add +20 Character 
 | One other fixed physical location              |         +2 |
 | Related group of physical locations            |         +5 |
 | Any physical location in the current dimension |        +10 |
+
+The one-direction restriction halves only the variable time-range cost above the fixed +20 temporal Adder. It does not reduce the 20-point base, the fixed +20 temporal Adder, or physical-location Adders. Apply normal rounding after the calculation. For example, any moment within one minute in either direction costs 20 base +20 temporal +2 variable range = 42 Character Points. Restricting that same range to only the past or only the future halves the +2 to +1, for 41 Character Points.
 
 Time travel requires GM approval and is not a method for repeating failed combat Actions. The campaign must define whether history can change, whether alternate timelines form, and what occurs if a traveler encounters another version of themself.
 
@@ -629,6 +633,8 @@ Flight provides controlled three-dimensional movement. A character may Hover, ri
 
 Creates a defensive barrier 2 meters long and 2 meters high at range. A Force Wall has no Durability. Choose the Defense and any Flash, Mental, or Power Defense it provides when the Power is purchased.
 
+An NND attack is a specific exception: the Wall blocks it only if the Wall satisfies the NND's defined defense. Otherwise the NND passes through without breaking the Wall. For other attacks, use the applicable Wall defense, including an AVLD attack's selected defense.
+
 An attack must breach the applicable Force Wall defense to reach anything behind it. Compare the attack's DC with that defense. For a Flash, Mental Power, Adjustment Power, or another attack that does not inflict Stamina damage, calculate its DC from the Active Points that produce the attack's effect, at 1 DC per 5 Active Points. Ignore non-effect Advantages for this calculation.
 
 - If the DC is equal to or less than the applicable defense, the Wall blocks the entire attack and remains in place.
@@ -692,9 +698,13 @@ The basic hand-to-hand damaging Power. It has No Range and adds the character's 
 **Range:** No Range  
 **Point Cost:** 10 Character Points per 1d6
 
-Healing restores one defined resource: lost Stamina, or Character Points removed from one Characteristic or Power. Roll the Healing dice and add the face values. Restore up to that many Stamina, or convert that many Character Points through the affected ability's normal cost. Healing cannot raise an ability above its normal maximum, grant an ability the target lacks, or reverse a condition that requires a different Power. Restoring missing limbs or organs requires Can Heal Limbs; restoring a dead character requires Resurrection.
+Activated Healing is a Half Phase Attack Action. No Attack Roll is needed for a completely willing recipient; otherwise roll against the target's DCV. Healing restores one defined resource: lost Stamina, or Character Points removed from one Characteristic or Power. Roll the Healing dice and add the face values. Restore up to that many Stamina, or convert that many Character Points through the affected ability's normal cost. Healing cannot raise an ability above its normal maximum, grant an ability the target lacks, or reverse a condition that requires a different Power. Restoring missing limbs or organs requires Can Heal Limbs; restoring a dead character requires Resurrection.
 
-Unless modified by Regeneration, the maximum restored to one target is 6 points per die of Healing. After receiving the maximum, that target cannot benefit from the same Healing again until enough of the prior Healing has been lost or one day has passed. Healing Stamina can revive an unconscious character if it raises current Stamina above 0; it does not by itself erase the Stunned condition. Healing a damaged object requires **Affects Objects**, a +½ Advantage, and restores Durability rather than Stamina. It cannot restore an object above its normal Durability or repair a completely destroyed object unless the GM rules that enough of it remains to be repaired.
+Unless Regeneration or Resurrection provides an exception, each Healing purchase has a separate allowance for each target and resource it can restore. The allowance begins at 6 points per purchased die. Every point actually restored uses 1 point of that allowance; repeated applications share the remaining allowance. Later damage or loss of that same resource replenishes the allowance by the amount lost, up to its full 6-per-die maximum. Separate Healing purchases have independent allowances, including purchases belonging to different healers.
+
+The first application that actually restores the resource starts a 24-hour timer for that purchase and target. When the timer expires, reset the allowance to its full maximum; the next application that actually restores the resource starts a new timer. For example, 1d6 Healing may restore 4 Stamina and then another 2, exhausting its allowance. If the target subsequently loses 3 Stamina, that purchase may restore another 3 before the daily reset.
+
+Healing that actually restores Stamina stabilizes a living, dying character even if Stamina remains at 0 or below. If it raises current Stamina above 0, an unconscious character regains consciousness and may act on their next Phase. Healing does not by itself erase the Stunned condition. Healing a damaged object requires **Affects Objects**, a +½ Advantage, and restores Durability rather than Stamina. It cannot restore an object above its normal Durability or repair a completely destroyed object unless the GM rules that enough of it remains to be repaired.
 
 ### Regeneration
 
@@ -702,9 +712,9 @@ Unless modified by Regeneration, the maximum restored to one target is 6 points 
 
 Regeneration is an Adder to Healing Stamina. It changes that Healing purchase into automatic, Persistent self-healing. It requires no Action or activation roll and continues while the character is Stunned or unconscious. Other Power Modifiers and requirements still apply.
 
-At the end of each Turn, restore the Healing's Standard Effect amount: 3 Stamina per full die and 1 Stamina per half die, up to the character's current maximum Stamina. Outside combat, restore the same amount every 12 seconds. For example, 1d6 Healing with Regeneration restores 3 Stamina per Turn; 2d6 restores 6.
+At the end of each Turn, follow [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Recovery|Chapter Two's End-Of-Turn Sequence]]: Adjustment fade and return, dying loss and the death check, Regeneration and other scheduled healing, then eligible automatic Recovery Rolls. At the Regeneration step, restore the Healing's Standard Effect amount: 3 Stamina per full die and 1 Stamina per half die, up to the character's current maximum Stamina. Outside combat, restore the same amount every 12 seconds. For example, 1d6 Healing with Regeneration restores 3 Stamina per Turn; 2d6 restores 6.
 
-Regeneration can restore all lost Stamina over time. Healing's normal maximum-effect and daily reuse restrictions do not apply. It restores current Stamina, not Character Points removed from Characteristics or Powers.
+Regeneration can restore all lost Stamina over time. Healing's normal maximum-effect and daily reuse restrictions do not apply. Actual Stamina restoration stabilizes a living, dying character, even below 1 Stamina. A character who dies at the preceding death check requires Resurrection before Regeneration can restore them. It restores current Stamina, not Character Points removed from Characteristics or Powers.
 
 The Adder replaces that purchase's ordinary activated Healing use and restricts it to the user. Do not also apply Self Only for the same restriction. No separate Continuous or Persistent Advantage is required for the automatic healing described here. Buy ordinary Healing separately if the character can also heal others or perform additional activated Healing.
 
@@ -726,7 +736,9 @@ When combined with Regeneration, regrowth begins automatically. Stamina recovery
 
 Healing Stamina with Resurrection can restore life to a dead character. For this purpose, treat the corpse as starting at negative normal maximum Stamina, regardless of damage beyond that threshold. Excess damage does not increase the healing required; bodily destruction instead determines whether resurrection is possible.
 
-The character returns to life when Resurrection Healing raises their Stamina above 0. They return stable and conscious and may act on their next Phase. For example, a character with 40 normal maximum Stamina requires 41 points of healing. Ordinary Healing retains its normal maximum-effect restriction. Regeneration with Resurrection continues accumulating healing until the character returns to life and can permit self-resurrection without an outside healer.
+The character returns to life when Resurrection Healing raises their Stamina above 0. They return stable and conscious and may act on their next Phase. For example, a character with 40 normal maximum Stamina requires 41 points of healing.
+
+While restoring a dead character, Resurrection Healing bypasses Healing's maximum-effect allowance and daily reuse restrictions. Each activated application still requires its normal Action and effect roll; several applications may accumulate until revival. These applications do not consume or replenish the purchase's ordinary living-target allowance or reset its timer. Further damage to the corpse does not replenish that allowance. Once the target returns to life, ordinary Healing uses the normal allowance and any existing timer again. Regeneration with Resurrection provides automatic healing and can permit self-resurrection without an outside healer.
 
 Enough of the body must remain to support life. Can Heal Limbs permits missing limbs and organs to regrow afterward; it does not permit resurrection from ashes or a severed hand. Resurrection does not remove an ongoing cause of death; the character needs appropriate treatment or support if that condition would otherwise kill them again.
 
@@ -738,7 +750,7 @@ When purchasing Resurrection, define a reasonably common condition that prevents
 
 Reconstitution allows Resurrection Healing to restore a character from a fragment of their body or its ashes. The three Adders cost a total of +45 Character Points before the underlying Healing or Regeneration is priced and before Power Modifiers.
 
-Choose one remnant when reconstruction begins. The missing body regrows before resurrection completes, taking at least 24 hours. Stamina restoration may proceed concurrently, but the character returns only when both reconstruction and Resurrection's Stamina requirement are complete. Ordinary Healing retains its normal maximum-effect restriction; Regeneration with Resurrection can continue accumulating healing.
+Choose one remnant when reconstruction begins. The missing body regrows before resurrection completes, taking at least 24 hours. Stamina restoration may proceed concurrently, but the character returns only when both reconstruction and Resurrection's Stamina requirement are complete. Resurrection Healing bypasses the normal maximum-effect and daily reuse restrictions during reconstruction and revival. Activated applications retain their normal Actions and effect rolls; Regeneration with Resurrection provides automatic healing. Once the character returns to life, ordinary Healing's normal allowance applies again.
 
 Only one character returns. Dividing the remains, healing several fragments, or retaining fragments from an earlier death cannot create duplicates or another copy of a surviving character.
 
@@ -833,7 +845,9 @@ Lack Of Weakness conceals structural vulnerabilities. Subtract it from every Fin
 **Range:** Self  
 **Point Cost:** 1 Character Point for every +1 hex Leap
 
-Leaping increases the distance of a controlled jump. A Full Move covers the character's current horizontal Leap, including the starting distance from Strength; a Half Move covers half. A standing leap normally reaches half that distance, and an upward leap reaches half the horizontal distance. The character chooses a landing point they can perceive and makes any Attack Roll or Skill Roll required by terrain or precision. Leaping does not permit Hovering or a midair change of direction. If the leap ends without a safe landing, resolve a fall from the remaining height or velocity.
+Leaping increases the distance of a controlled jump. The listed distance, including starting Leaping from Strength, is the running horizontal Leap. A running start requires at least 1 hex of Running immediately before takeoff. That run uses normal movement Actions and grants no free movement; it may continue from the preceding Phase if the movement is uninterrupted. Without that running start, the character makes a standing leap.
+
+A Full Move covers the listed horizontal distance with a running start, or half that distance from standing. An upward Leap covers half the corresponding horizontal distance: half the listed distance with a running start, or one-quarter from standing. A Half Move covers half the applicable Full Move distance. Apply all relevant multipliers before rounding once, using the standard rounding rule. For example, listed Leaping 4 hexes permits a 4-hex running horizontal Leap, a 2-hex standing horizontal or running upward Leap, or a 1-hex standing upward Leap. The character chooses a landing point they can perceive and makes any Attack Roll or Skill Roll required by terrain or precision. Leaping does not permit Hovering or a midair change of direction. If the leap ends without a safe landing, resolve a fall from the remaining height or velocity.
 
 ## Life Support
 
@@ -1036,7 +1050,7 @@ Mind Scan searches a large area for one mind of a declared class, such as Human,
 | Unfamiliar or alien mind                        |     -1 to -5 |
 | Strange, unique, or exceptionally powerful mind |   +1 or more |
 
-On a successful Attack Roll, make a Mental Power Effect Roll. Failure to reach the declared effect establishes no lock-on, though the target normally detects the scan. Success creates a two-way mental circuit until the target succeeds with a Breakout Roll.
+On a successful Attack Roll, make a Mental Power Effect Roll. Failure to reach the declared effect establishes no lock-on, though the target normally detects the scan. Success creates a two-way mental circuit while the user maintains Mind Scan. The circuit does not require ordinary Line Of Sight, but ends when the user stops maintaining the Constant Power, it shuts down under the normal rules, or the target succeeds with a Breakout Roll.
 
 | Effect After Mental Defense | Lock-On Effect                                                                  |
 | --------------------------- | ------------------------------------------------------------------------------- |
@@ -1054,7 +1068,7 @@ At Mind +10 or better, either party may use eligible Mental Powers against the o
 **Range:** Self  
 **Point Cost:** 5-20 Character Points for Deflection; +20 or +30 Character Points for Reflection
 
-Missile Deflection blocks eligible ranged attacks. It is a Half Phase Attack Action, may be used by Aborting, and must be declared before the attacker rolls. Roll 11 + defender's OCV - attacker's OCV. A success negates the attack; failure does not make the attack hit automatically, but ends further Deflection attempts until the character activates the Power again.
+Missile Deflection blocks eligible ranged attacks. It is a Half Phase Attack Action, may be used by Aborting, and must be declared before the attacker rolls. Roll 11 + defender's OCV - attacker's OCV. A success negates the attack; failure does not make the attack hit automatically, but ends further Deflection attempts until the character takes another legal Half Phase Missile Deflection Action, on their Phase or by Aborting when permitted. A Zero Phase activation cannot reset Deflection or its accumulated penalty.
 
 | Deflectable Attacks                                        | Point Cost |
 | ---------------------------------------------------------- | ---------: |
@@ -1068,7 +1082,7 @@ Missile Deflection blocks eligible ranged attacks. It is a Half Phase Attack Act
 | Reflect back at the attacker |                   +20 |
 | Reflect toward any target    |                   +30 |
 
-After the first successful Deflection, the character may attempt further Deflections until their next regular Phase: the second roll is at -2, the third at -4, and so on. For an Autofire attack, success Deflects one hit plus one additional hit for every two points by which the roll succeeds. Separate Rapid Fire attacks require separate rolls and accumulate the normal penalty.
+After the first successful Deflection, the character may attempt further Deflections until their next regular Phase without another Action: the second roll is at -2, the third at -4, and so on. These continuing rolls belong to the original defensive Action and are not additional Aborts. For an Autofire attack, success Deflects one hit plus one additional hit for every two points by which the roll succeeds. Separate Rapid Fire attacks require separate rolls and accumulate the normal penalty.
 
 Reflection requires a second ordinary Attack Roll using the reflector's OCV, without bonuses purchased solely for Deflection. Area attacks and attacks the character cannot perceive cannot ordinarily be Deflected. A Constant attack is ended for that target by one successful Deflection. **Missile Deflection At Range** protects an adjacent target for +½ or targets at normal Power Range for +1.
 
@@ -1215,11 +1229,11 @@ Unless made Amicable, the being initially regards the summoner neutrally. To com
 **Range:** 5 hexes × Active Points  
 **Point Cost:** 5 Character Points per 1d6
 
-Choose one Power or Characteristic when Suppress is purchased. Make an Attack Roll, then roll the Suppress dice and add the face values. Subtract the target's Power Defense; the remainder is Character Points of the chosen ability that stop functioning. Convert those points through the ability's normal base cost. Repeated uses are cumulative, but cannot suppress more than 6 Character Points per die from one target.
+Choose one Power or Characteristic when Suppress is purchased. Make an Attack Roll, then roll the Suppress dice and add the face values. Subtract the target's Power Defense; the remainder is Character Points of the chosen ability that stop functioning. Convert those points through the ability's normal base cost. Repeated applications against the same target accumulate, to a maximum of 6 Character Points per purchased die. Each additional application requires another Half Phase Attack Action and Attack Roll; apply Power Defense separately to each application before adding its result.
 
-The reduction lasts while the attacker maintains that use of Suppress and ends immediately when maintenance ends. One purchase of Suppress may maintain only one successful use at a time; attacking a new target or applying a new roll ends the previous use unless the Power has an Advantage or separate construction that explicitly maintains several. If reduced to 0 Active Points, a Power turns off and must be reactivated after the Suppress ends. Suppress cannot cause dying or death.
+One purchase maintains accumulated suppression against one target. Maintaining it preserves the existing total without repeating the effect roll or adding more suppression each Phase; this is an exception to the ordinary repeating Constant-attack procedure. Applying it to a new target ends the old target's suppression. Ending maintenance or involuntary shutdown returns all points suppressed by that use immediately. Simultaneous independent targets require a construction that expressly permits them. If reduced to 0 Active Points, a Power turns off and must be reactivated after Suppress ends. Suppress cannot cause death or start or stop dying.
 
-Area Of Effect Suppress may create a suppression field. Place the field against DCV 3. The purchased effect applies once to each eligible ability generated within the area; with GM approval, it may also affect an eligible effect that passes into or through the field. A target inside the field applies Power Defense; a creator firing an effect through the field from outside does not.
+Area Of Effect Suppress may create a suppression field. Place the field against DCV 3. The field counts as one maintained use, with Area Of Effect permitting its multiple affected targets. The purchased effect applies once to each eligible ability generated within the area and does not automatically accumulate each Phase; with GM approval, it may also affect an eligible effect that passes into or through the field. A target inside the field applies Power Defense; a creator firing an effect through the field from outside does not.
 
 ## Swimming
 
@@ -1229,7 +1243,7 @@ Area Of Effect Suppress may create a suppression field. Place the field against 
 **Range:** Self  
 **Point Cost:** 1 Character Point per +1 to the Swimming rate (hexes per Phase)
 
-Swimming increases controlled movement through water or another defined liquid. A Half Move covers half the current Swimming and a Full Move covers all of it; Noncombat Movement normally doubles that distance. Rough water, current, encumbrance, or submerged obstacles may require a Swimming Roll. This Power does not provide breathing, pressure protection, or freedom from other underwater penalties; buy Life Support and Environmental Movement separately.
+Swimming increases controlled movement through water or another defined liquid. A Half Move covers half the current Swimming and a Full Move covers all of it; Noncombat Movement normally doubles that distance. Ordinary swimming within the character's capabilities requires no roll. Difficult maneuvers in rough water, currents, encumbrance, or submerged obstacles may require a Dexterity Roll. An appropriate Skill, such as Professional Skill: Swimming, may provide a Complementary Skill bonus. This Power does not provide breathing, pressure protection, or freedom from other underwater penalties; buy Life Support and Environmental Movement separately.
 
 ## Swinging
 
@@ -1253,7 +1267,7 @@ Telekinesis applies Strength at range. Make an Attack Roll, including the Range 
 
 Base Telekinesis permits gross manipulation: lifting, pushing, turning a large control, or pressing a broad button. **Fine Manipulation** costs +10 Character Points and permits precision tasks; make a roll of 9 + (Telekinesis Active Points/5) or less, applying the Range Modifier. **Affects Porous** costs +10 and permits lifting and crudely shaping liquids or similarly diffuse matter.
 
-A Telekinetic Grab uses the normal Grab modifiers and is resisted by Strength, but does not reduce the telekinetic character's DCV or their OCV against other targets. The Power may maintain Grabs on several targets only through separate successful uses. Weapons wielded telekinetically require the normal Familiarity, and ordinary Combat Skill Levels for wielding them by hand do not apply unless specifically purchased for Telekinesis.
+A Telekinetic Grab uses the normal Grab modifiers and is resisted by Strength, but does not reduce the telekinetic character's DCV or their OCV against other targets. One Telekinesis purchase may maintain one Grab at its full purchased Strength. Beginning a Grab against a new target releases the previous Grab. Holding several targets simultaneously requires an explicit construction, such as Area Of Effect, or separate Telekinesis purchases. Weapons wielded telekinetically require the normal Familiarity, and ordinary Combat Skill Levels for wielding them by hand do not apply unless specifically purchased for Telekinesis.
 
 ## Telepathy
 
@@ -1432,6 +1446,7 @@ A Modifier may apply to only part of a Power if the affected portion and cost ar
 | Linked                    |                           -¼ or -½ |
 | Lockout                   |                                 -½ |
 | No Conscious Control      |                           -1 or -2 |
+| No Knockback              |                                -¼ |
 | Nonpersistent             |                                 -¼ |
 | Only In Heroic Identity   |                                 -¼ |
 | Self Only | -½ |
@@ -1515,7 +1530,7 @@ The character prepares a Power in advance and later activates it as a Zero Phase
 
 **Value:** +¼ per doubling
 
-Each level doubles the Power's Active Points solely when it resists Dispel, Suppress, and other effects that compare against Active Points to turn it off. It does not increase effect, campaign limits, Framework allocation, or Real Cost except through the Advantage itself.
+Each level doubles the Power's effective Active Points solely against Dispel and other effects that compare against Active Points to switch it off. It does not protect against Suppress, Drain, or another effect that removes or suppresses Character Points rather than making that comparison. It does not increase effect, campaign limits, Framework allocation, or Real Cost except through the Advantage itself.
 
 ## Penetrating
 
@@ -1534,7 +1549,9 @@ Against a structure, replace Stamina damage with Durability loss in the procedur
 
 **Value:** +1 Advantage, or +½ when the defined defense is extraordinarily common or is an equally common substitute for the attack's usual defense
 
-A No Normal Defense attack ignores Defense and any other conventional defense that would ordinarily apply. When the Power is purchased, define a reasonably common Power, defense, circumstance, or appropriate group of uncommon defenses that prevents the effect entirely. A target with any defined defense is unaffected; a target without one receives the full effect.
+A No Normal Defense attack bypasses the ordinary fixed defense that would otherwise apply, including ordinary Defense. It does not bypass applicable Damage Reduction for Stamina damage. When the Power is purchased, define a reasonably common Power, defense, circumstance, or appropriate group of uncommon defenses that prevents the effect entirely. A target with any defined defense is unaffected; without one, resolve the effect without ordinary fixed Defense, then apply any applicable Damage Reduction to Stamina damage.
+
+A Force Wall blocks an NND only if the Wall satisfies one of the NND's defined defenses; ordinary Wall Defense alone does not stop it. For example, an NND that inflicts 20 Stamina damage inflicts 10 against applicable 50% Damage Reduction, or 0 if the target possesses its defined defense.
 
 The GM must approve the defined defenses. A damaging NND ordinarily does Normal Damage. It may do Killing Damage only with the GM's permission.
 
@@ -1542,7 +1559,7 @@ The GM must approve the defined defenses. A damaging NND ordinarily does Normal 
 
 **Value:** +1½ Advantage when replacing Defense; +¾ when replacing an unusual defense with another unusual defense, or when the new defense is extraordinarily common
 
-An AVLD Power applies against one unusual defense chosen when the Power is purchased instead of the defense that would ordinarily apply. Appropriate choices include Mental Defense, Flash Defense, Power Defense, or another defense approved by the GM. If the target lacks the selected defense, the Power's full effect applies.
+An AVLD Power applies against one unusual defense chosen when the Power is purchased instead of the defense that would ordinarily apply. Appropriate choices include Mental Defense, Flash Defense, Power Defense, or another defense approved by the GM. If the target lacks the selected defense, no fixed defense is subtracted. Applicable Damage Reduction still applies to any Stamina damage remaining after the selected defense, including when the target lacks that defense.
 
 A damaging AVLD ordinarily does Normal Damage. It may do Killing Damage only with the GM's permission. The GM must approve the selected defense and may reject an implausible or excessively rare choice. Autofire applied to AVLD costs an additional +1 Advantage; this surcharge is paid only once even if another feature of the attack would also require it.
 
@@ -1608,7 +1625,7 @@ Halve the value when only the Power's special effects are hidden but its source 
 
 ## MegaScale
 
-MegaScale scales linear distances: Range, the dimensions of an Area Of Effect, or movement distance. Each ordinary hex becomes the distance shown in the table. For dimensions expressed in meters, each 2-meter interval becomes that same distance. The user cannot normally interact at personal scale while using it and must possess a suitable means to perceive and navigate across the chosen scale.
+MegaScale scales linear distances: Range, the dimensions of an Area Of Effect, or movement distance. Each ordinary hex becomes the distance shown in the table. For dimensions expressed in meters, each 2-meter interval becomes that same distance. Before each use, the user may choose ordinary scale or the purchased MegaScale; this is a specific exception to the usual requirement to apply purchased Advantages. While using MegaScale, the Power operates at that scale and cannot normally interact at personal scale. The user must possess a suitable means to perceive and navigate across the chosen scale. Choosing ordinary scale does not reduce the Power's purchased Active Points or cost.
 
 |              Value | One Hex Represents |
 | -----------------: | ------------------: |
@@ -1622,7 +1639,7 @@ MegaScale scales linear distances: Range, the dimensions of an Area Of Effect, o
 |                 +2 |       10 million km |
 | Each additional +¼ |        x10 distance |
 
-Apply MegaScale separately to Range, Area Of Effect, or Movement as purchased. **No Personal Scale** is a -¼ reduction to the Advantage and prohibits choosing ordinary scale for that use.
+Apply MegaScale separately to Range, Area Of Effect, or Movement as purchased. **No Personal Scale** is a -¼ reduction to the Advantage and removes the ordinary-scale option from that purchase; every use must operate at its purchased MegaScale.
 
 ## No Knockback
 
@@ -1649,11 +1666,11 @@ Against a structure, divide the attack's total DC into two pools as evenly as po
 
 **Value:** +½ Advantage; an additional +¼ allows the Shield to affect targets the protected character hits with hand-to-hand attacks other than Grab
 
-Damage Shield turns a Constant Attack Power into a field that affects characters who make physical contact with the protected character. A damaging Damage Shield is built from Hand-to-Hand Attack or Energy Blast bought as Normal or Killing Damage, as appropriate. If its underlying Power ordinarily has Range, Damage Shield removes that Range without granting the No Range Limitation.
+Damage Shield turns a Constant Attack Power into a field that affects characters who make physical contact with the protected character. A damaging Damage Shield is built from Hand-to-Hand Attack or Energy Blast bought as Normal or Killing Damage, as appropriate. Its automatic contact damage uses only its purchased dice; Strength does not add, including when the underlying Power is Hand-to-Hand Attack. If its underlying Power ordinarily has Range, Damage Shield removes that Range without granting the No Range Limitation.
 
-The Shield affects a character who successfully hits or Grabs the protected character, or whom the protected character Grabs. It applies once per Attack Roll. A Grabbed character is also affected during each of the protected character's Phases while the Grab continues. The additional +¼ allows the protected character to apply the Shield when hitting with other hand-to-hand attacks.
+The Shield affects a character who successfully hits or Grabs the protected character with qualifying bodily contact, or whom the protected character Grabs. Qualifying physical contact triggers the Shield automatically, without another Attack Roll. It applies once per triggering Attack Roll. A weapon strike exposes the contacting weapon to the Shield; it affects the wielder only if the Shield's defined special effect can travel through that weapon. Mere use of a weapon does not automatically expose its wielder. A Grabbed character is also affected during each of the protected character's Phases while the Grab continues. The additional +¼ allows the protected character to apply the Shield when hitting with other hand-to-hand attacks.
 
-Damage Shield provides no Defense. Apply the target's defenses and the Knockback rules normally. A Mental Damage Shield is built from an eligible Mental Attack, uses the protected character's MCV against the contacting target's MCV, and applies Mental Defense.
+Damage Shield provides no Defense. Apply the target's defenses and the Knockback rules normally. A Mental Damage Shield is built from an eligible Mental Attack and retains an MCV Attack Roll for each qualifying trigger, using the protected character's MCV against the contacting target's MCV and applying Mental Defense.
 
 ## Personal Immunity
 
@@ -1799,35 +1816,64 @@ Pushing costs Stamina. See [[../02 - Chapter Two - Combat And Adventuring/02 - C
 
 Charges limit the number of times a Power can be used before its supply must recover, reload, recharge, or be replaced. Unless specified otherwise, all Charges recover after one day outside immediate danger. Using a Charge requires the Power's normal Action.
 
-The number of Charges double at every value:
+Use the table below. Its ranges include every count from 1 through 1,000. Negative values are Limitations, positive values are Advantages, and 0 means no cost modifier. A dash means that option is unavailable at that count.
 
-| Number Of Uses |   Standard | Boostable | Recoverable |
-| -------------: | ---------: | --------: | ----------: |
-|              2 |         -2 |         — |         -1¼ |
-|              4 |        -1½ |       -1¼ |          -1 |
-|              6 |        -1¼ |        -1 |          -¾ |
-|              8 |         -1 |        -¾ |          -½ |
-|          10-12 |         -¾ |        -½ |          -¼ |
-|          14-16 |         -½ |        -¼ |          -0 |
-|          18-24 |         -¼ |        -0 |          +¼ |
-|          26-32 |         -0 |        +¼ |          +½ |
-|          34-64 |         +¼ |        +½ |          +¾ |
-|         66-128 |         +½ |        +¾ |          +1 |
-|        130-250 |         +¾ |        +1 |         +1¼ |
-|        252-500 |         +1 |       +1¼ |         +1½ |
-|      502-1,000 | +1 maximum |       +1½ |         +1¾ |
+| Number Of Charges | Standard | Boostable | Recoverable |
+| ----------------: | -------: | --------: | ----------: |
+|                 1 |      -2½ |         — |         -1½ |
+|                 2 |       -2 |         — |         -1¼ |
+|               3-4 |      -1½ |       -1¼ |          -1 |
+|               5-6 |      -1¼ |        -1 |          -¾ |
+|               7-8 |       -1 |        -¾ |          -½ |
+|              9-12 |       -¾ |        -½ |          -¼ |
+|             13-16 |       -½ |        -¼ |           0 |
+|             17-24 |       -¼ |         0 |           0 |
+|             25-32 |        0 |        +¼ |           0 |
+|             33-64 |        0 |        +½ |           0 |
+|            65-128 |        0 |        +¾ |           0 |
+|           129-250 |        0 |        +1 |           0 |
+|           251-500 |        0 |       +1¼ |           0 |
+|         501-1,000 |        0 |       +1½ |           0 |
 
-Standard Charges cannot exceed a +1 Advantage. Boostable and Recoverable Charges may exceed it. A **Boostable Charge** may spend additional Charges to add +1 DC per additional Charge, to a maximum of +4 DC per use; the first boosted use gives the Power a 15- Burnout Roll, reduced by 1 after each later boosted use. A **Recoverable Charge** represents an item such as a thrown knife or arrow that can ordinarily be retrieved after combat; shift two rows down the table.
+If a count is not explicitly listed, use the next listed count or bracket large enough to contain the supply. For example, 3 Charges use the 3-4 row, 7 use 7-8, 13 use 13-16, and 25 use 25-32. Beyond 1,000, ordinary Standard and Recoverable Charges remain 0; each further doubling of the upper supply limit adds +¼ to the Boostable value.
 
-Charges may be divided into **Clips**. Moving one row down the table doubles the number of Clips; changing Clips takes a Full Phase, or a Half Phase with a successful Fast Draw Roll. Increased reloading time adds -¼ for two Full Phases, -½ for one Turn, -¾ for one minute, -1 for five minutes, and another -¼ per later Time Chart step.
+Ordinary Standard and Recoverable Charges cannot have a positive final value merely for providing a large finite supply: unmodified Powers already have unlimited resource-free use. Cap their final value at 0 after supply and Clip adjustments. Boostable and Continuing Charges may have positive values because they provide additional benefits.
 
-A **Continuing Charge** lasts beyond the Phase in which it is activated. Move one row down the Charges table for an Extra Phase, two for a Turn, three for a minute, four for five minutes, and one additional row per later Time Chart step. A continuing attack applies immediately and then at the beginning of each of the user's regular Phases. It remains active while the user is Stunned or unconscious. It must have a common ending condition.
+A **Boostable Charge** may spend additional Charges to add +1 DC per additional Charge, to a maximum of +4 DC per use. The first boosted use gives the Power a 15- Burnout Roll, reduced by 1 after each later boosted use.
 
-A **Fuel Charge** is a Continuing Charge whose remaining duration can be conserved by turning the Power off. Move one additional row down the table. Fuel is appropriate for Movement, Life Support, vehicles, and similar continuing equipment, not ordinarily for Attack Powers.
+A **Recoverable Charge** represents an item such as a thrown knife or arrow that can ordinarily be retrieved after combat. The Recoverable column already includes the pricing adjustment for that benefit; do not apply a second recovery adjustment. Its 1-Charge value follows the same two-price-step adjustment as the other entries.
 
-For every Time Chart step beyond one day before Charges recover, add -½, to a maximum total Charges value of -1¾. **Restricted Recovery** adds -¼ or more when replenishment requires a dangerous, costly, or rare act. **Never Recovers** adds -2 and cannot combine with Increased Recovery Time. Requiring several Charges per use gives -¼ for 2, -½ for 3-7, -¾ for 8-12, and -1 for 13-17; add another -¼ per comparable increase.
+**Price Steps:** Clip, Continuing, and Fuel adjustments move through the following sequence toward a smaller discount:
 
-Fuel Charges use the doubled Charges scale; they do not convert to END.
+> -2½, -2, -1½, -1¼, -1, -¾, -½, -¼, 0, +¼, +½, +¾, +1, and another +¼ per later step.
+
+Start from the actual value in the selected table column. For ordinary Standard and Recoverable Charges, Clip adjustments stop at 0. For an adjustment that grants continuing operation, boosting, or conserved fuel duration, steps beyond 0 add +¼ each.
+
+**Clips:** Price the number of Charges in one Clip, then move one price step for each doubling of the number of Clips. For an intermediate Clip count, use the next doubling large enough to contain it. Changing Clips takes a Full Phase, or a Half Phase with a successful Fast Draw Roll. For example, one Clip of 8 Standard shots is -1; two Clips of 8 are -¾; four Clips of 8 are -½. Price by shots per Clip before the Clip adjustment, rather than by total shots followed by another Clip adjustment.
+
+Increased reloading time adds -¼ for two Full Phases, -½ for one Turn, -¾ for one minute, -1 for five minutes, and another -¼ per later Time Chart step.
+
+A **Continuing Charge** lasts beyond the Phase in which it is activated. Apply the following price steps after any Clip adjustment:
+
+| Duration Per Charge         | Price Steps |
+| --------------------------- | ----------: |
+| One extra Phase             |           1 |
+| One Turn                    |           2 |
+| One minute                  |           3 |
+| Five minutes                |           4 |
+| Each later Time Chart step  |          +1 |
+
+For example, 8 Standard Charges lasting one Turn each move from -1 through -¾ to -½. Starting from a value of 0, that same two-step duration adjustment produces a +½ Advantage; do not revive an old positive supply surcharge before applying the duration adjustment.
+
+A continuing attack applies immediately and then at the beginning of each of the user's regular Phases. A Continuing Charge remains active while the user is Stunned or unconscious, as a specific exception to ordinary Nonpersistent shutdown. It must have a common ending condition. The Power's other requirements and the construction's stated ending conditions still apply.
+
+A **Fuel Charge** is a Continuing Charge whose unused duration is conserved when the Power is turned off. Turning it off pauses that Charge's remaining duration. Reactivating the Power uses its normal activation Action and resumes the remaining duration without spending another Charge. Apply one additional price step after the Continuing adjustment; once the value reaches 0, each further step adds +¼. For example, 8 one-Turn Continuing Charges cost -½; making them Fuel Charges changes this to -¼. Fuel is appropriate for Movement, Life Support, vehicles, and similar continuing equipment, not ordinarily for Attack Powers.
+
+**Recovery Time:** For every Time Chart step beyond one day before Charges recover, add -½. Cap this additional recovery-time discount at -1¾; it does not cap or reduce an already larger base Charges discount. For example, 2 Standard Charges recovered daily are -2. Recovering them weekly adds -½, for -2½ total.
+
+**Restricted Recovery** adds -¼ or more when replenishment requires a dangerous, costly, or rare act. **Never Recovers** adds -2 and cannot combine with Increased Recovery Time. Requiring several Charges per use gives -¼ for 2, -½ for 3-7, -¾ for 8-12, and -1 for 13-17; add another -¼ per comparable increase.
+
+Fuel Charges use these duration and price-step rules; they do not convert to END.
 
 # Power Limitations
 
@@ -1869,7 +1915,7 @@ Instant applies to a Constant or Persistent Power that functions only for the mo
 
 **Value:** -¼ Limitation
 
-A Persistent Power with Nonpersistent turns off at the end of the Segment in which the character becomes Stunned or unconscious. It must be reactivated normally after the character can act.
+A Persistent Power with Nonpersistent becomes subject to normal shutdown. A Nonpersistent attack requiring maintenance ends immediately when its user becomes unconscious; other Nonpersistent Powers end at the end of that Segment. Stunning turns off either type at the end of the Segment. The Power must be reactivated normally after the character can act. More specific ending conditions still apply.
 
 ## Extra Time
 

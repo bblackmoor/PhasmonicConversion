@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-17T17:13:06-04:00
+modified: 2026-10-17T18:41:11-04:00
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
@@ -172,7 +172,7 @@ With GM approval, a character may reduce a starting Characteristic below 10 and 
 
 A Characteristic of 0 uses the ordinary formulas and rules unless a specific rule says otherwise; it does not by itself prohibit Characteristic Rolls. For example, Strength 0 has a 9- Strength Roll and the 25 kg lifting capacity listed in the Strength Table, while Dexterity 0 gives OCV 0 and DCV 0. An unintelligent automaton's inability to make Mind-based rolls is a specific exception described in [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equipment And Environment#Character Automaton|Character Automaton]].
 
-Starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Upward Leaping is half the forward distance; apply the standard rounding rule. Starting movement may be sold back at its purchase cost: 2 Character Points per hex of Running and 1 Character Point per hex of Swimming or Leaping. Movement cannot be sold below 1 hex without specific GM approval. A character cannot sell back movement granted by a Power, package, form, or piece of equipment unless that construction expressly permits it.
+Starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Listed Leaping is running horizontal distance and requires at least 1 hex of Running immediately before takeoff. A standing horizontal Leap or running upward Leap covers half the listed distance; a standing upward Leap covers one-quarter. Apply all relevant multipliers before rounding once. See [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Leaping|Leaping]] for movement Actions and running starts. Starting movement may be sold back at its purchase cost: 2 Character Points per hex of Running and 1 Character Point per hex of Swimming or Leaping. Movement cannot be sold below 1 hex without specific GM approval. A character cannot sell back movement granted by a Power, package, form, or piece of equipment unless that construction expressly permits it.
 
 ## Strength, Lifting, And Throwing
 

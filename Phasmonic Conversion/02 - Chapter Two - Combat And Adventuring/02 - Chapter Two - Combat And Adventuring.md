@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-17T17:26:53-04:00
+modified: 2026-10-17T18:41:11-04:00
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -128,7 +128,7 @@ An Abort cannot activate an attack merely because it might discourage or incapac
 
 # Movement
 
-Movement rates are expressed in hexes per Phase. A hex is two meters across unless a campaign explicitly changes the scale. Unless sold back or altered by the campaign, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Upward Leaping is half the forward distance. Apply the standard rounding rule. Purchased Running, Swimming, and Leaping add to these starting rates.
+Movement rates are expressed in hexes per Phase. A hex is two meters across unless a campaign explicitly changes the scale. Unless sold back or altered by the campaign, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Listed Leaping is running horizontal distance and requires at least 1 hex of Running immediately before takeoff. A standing horizontal Leap or running upward Leap covers half the listed distance; a standing upward Leap covers one-quarter. Apply all relevant multipliers before rounding once. Purchased Running, Swimming, and Leaping add to these starting rates. See [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Leaping|Leaping]] for the running start's movement Actions.
 
 ## Half Moves And Full Moves
 

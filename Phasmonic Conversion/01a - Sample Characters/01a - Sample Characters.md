@@ -1,13 +1,13 @@
 ---
 current view: live
-modified: 2026-10-17T17:20:47-04:00
+modified: 2026-10-17T18:41:11-04:00
 created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
 
 These characters demonstrate complete 250-point Phasmonic builds. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
 
-Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, and Everyman Skills. Unless an entry says otherwise, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength.
+Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, and Everyman Skills. Unless an entry says otherwise, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Listed Leaping is horizontal distance with a running start of at least 1 hex. Standing horizontal and running upward Leaps cover half that distance; standing upward Leaps cover one-quarter. Apply the relevant multipliers before rounding once.
 
 The Containment Field, Sonic Field, Flame Shield, and Ascension Field are Constant Force Fields built as Defense with Nonpersistent (-1/4). They turn off at the end of the Segment in which their user becomes Stunned or unconscious and must be reactivated normally. Their Defense adds to the character's other applicable Defense while active.
 
@@ -251,7 +251,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 13 (3) | 18 (24) | 18 (24) | 13 (6) | 15 (5) | 6 (4) | 45 (9) | **75** |
 
-**Combat:** OCV 6, DCV 6, MCV 4, PER 12-. Defense 6 normally, 19 with the Flame Shield. Firebolt is 10 DC.
+**Combat:** OCV 6, DCV 6, MCV 4, PER 12-. Defense 6 normally, 19 with the Flame Shield. Firebolt is 10 DC. Burning Aura inflicts its purchased 3d6 Killing Damage without adding Strength.
 
 | Cost | Ability |
 | ---: | --- |
