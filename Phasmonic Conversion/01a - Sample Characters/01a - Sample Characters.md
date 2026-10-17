@@ -1,6 +1,6 @@
 ---
 current view: live
-modified: 2026-10-17
+modified: 2026-10-17T17:20:47-04:00
 created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
@@ -8,6 +8,8 @@ created: 2026-09-04
 These characters demonstrate complete 250-point Phasmonic builds. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
 
 Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, and Everyman Skills. Unless an entry says otherwise, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength.
+
+The Containment Field, Sonic Field, Flame Shield, and Ascension Field are Constant Force Fields built as Defense with Nonpersistent (-1/4). They turn off at the end of the Segment in which their user becomes Stunned or unconscious and must be reactivated normally. Their Defense adds to the character's other applicable Defense while active.
 
 These sample characters use the standard Phasmonic starting value: **175 Base Points plus 75 points of Disadvantages, for 250 Total Character Points**.
 
@@ -17,13 +19,13 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 
 | STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 13 (3) | 20 (30) | 15 (15) | 15 (10) | 18 (8) | 8 (10) | 38 (8) | **84** |
+| 13 (3) | 20 (30) | 15 (15) | 15 (10) | 18 (8) | 8 (10) | 43 (13) | **89** |
 
 **Combat:** OCV 7, DCV 7, MCV 5, PER 12-. Defense 8 normally, 24 with the Containment Field. Conversion Beam is 10 DC.
 
 | Cost | Ability |
 | ---: | --- |
-| 32 | **Containment Field:** Defense +16, Hardened (+1/4), Only In Heroic Identity (-1/4); 40 Active Points |
+| 27 | **Containment Field:** Defense +16, Hardened (+1/4), Nonpersistent (-1/4), Only In Heroic Identity (-1/4); 40 Active Points |
 | 50 | **Conversion Beam:** Energy Blast 10d6 Normal Damage |
 | 16 | **Neutrino Flight:** Flight 10 hexes, Only In Heroic Identity (-1/4) |
 | 32 | **Neutrino State:** Desolidification, Only In Heroic Identity (-1/4) |
@@ -47,7 +49,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 15 | Social Limitation: Secret identity, Frequently, Major |
 | 5 | Distinctive Features: Neutrino energy signature, not concealable, detectable only with specialized senses |
 
-**Point summary:** Characteristics 84 + Powers 147 + Skills 19 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 89 + Powers 142 + Skills 19 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Banshe
 
@@ -55,13 +57,13 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 
 | STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 13 (3) | 20 (30) | 18 (24) | 13 (6) | 15 (5) | 6 (4) | 36 (0) | **72** |
+| 13 (3) | 20 (30) | 18 (24) | 13 (6) | 15 (5) | 6 (4) | 43 (7) | **79** |
 
-**Combat:** OCV 7, DCV 7, MCV 4, PER 12-. Defense 6 normally, 24 with the Sonic Field. Sonic Cone is 10 DC.
+**Combat:** OCV 7, DCV 7, MCV 4, PER 12-. Defense 6 normally, 24 with the Sonic Field. Sonic Cone rolls 10d6 Killing Damage; its 100 Active Points include Area Of Effect Cone.
 
 | Cost | Ability |
 | ---: | --- |
-| 36 | **Sonic Field:** Defense +18 |
+| 29 | **Sonic Field:** Defense +18, Nonpersistent (-1/4) |
 | 32 | **Sound-Riding:** Flight 16 hexes |
 | 67 | **Sonic Cone:** Energy Blast 10d6 Killing Damage, Area Of Effect Cone (+1), No Range (-1/2); 100 Active Points |
 | 2 | +2 with Normal Hearing PER Rolls |
@@ -86,7 +88,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 5 | Reputation: Destructive and confrontational performer, 8- |
 | 10 | Unluck 2d6 |
 
-**Point summary:** Characteristics 72 + Powers 146 + Skills 29 + Talents 3 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 79 + Powers 139 + Skills 29 + Talents 3 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Blueshift
 
@@ -141,7 +143,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 15 (5) | 18 (24) | 15 (15) | 20 (20) | 18 (8) | 7 (8) | 40 (10) | **90** |
 
-**Combat:** OCV 6, DCV 6, MCV 7, PER 13-. Defense 7 normally or 19 with Starjade Armor. Barrier Shape projects a separate Defense 8 Force Wall. Energy Projection is 10 DC.
+**Combat:** OCV 6, DCV 6, MCV 7, PER 13-. Defense 7 without Starjade Armor or 19 with it; add +3 when Combat Luck applies, for Defense 10 or 22 respectively. Barrier Shape projects a separate Defense 8 Force Wall. Energy Projection is 10 DC.
 
 | Cost | Ability |
 | ---: | --- |
@@ -198,7 +200,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 15 (5) | 18 (24) | 18 (24) | 23 (26) | 15 (5) | 6 (4) | 36 (0) | **88** |
 
-**Combat:** OCV 6, DCV 6, MCV 8, PER 14-. Strength 40 and Defense 18 in her transformed identity. Bladed Claws are 12 DC.
+**Combat:** OCV 6, DCV 6, MCV 8, PER 14-. Strength 40 and Defense 18 in her transformed identity. Bladed Claws inflict 12d6 Killing Damage (12 DC), including Strength; this already reaches the attack's damage-doubling limit.
 
 | Cost | Ability |
 | ---: | --- |
@@ -247,7 +249,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 13 (3) | 18 (24) | 18 (24) | 13 (6) | 15 (5) | 6 (4) | 40 (4) | **70** |
+| 13 (3) | 18 (24) | 18 (24) | 13 (6) | 15 (5) | 6 (4) | 45 (9) | **75** |
 
 **Combat:** OCV 6, DCV 6, MCV 4, PER 12-. Defense 6 normally, 19 with the Flame Shield. Firebolt is 10 DC.
 
@@ -255,7 +257,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | --- |
 | 50 | **Firebolt:** Energy Blast 10d6 Killing Damage |
 | 24 | **Flame Flight:** Flight 12 hexes |
-| 26 | **Flame Shield:** Defense +13 |
+| 21 | **Flame Shield:** Defense +13, Nonpersistent (-1/4) |
 | 15 | **Feed On Fire:** Absorption 3d6 to Firebolt |
 | 30 | **Burning Aura:** Hand-to-Hand Attack +3d6 Killing Damage, Continuous (+1), Damage Shield (+1/2), Linked to Flame Shield (-1/4); 38 Active Points |
 | 3 | **Blazing Presence:** Presence +5, Linked to Burning Aura (-1/2) |
@@ -275,15 +277,19 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | Value | Disadvantage |
 | ---: | --- |
-| 10 | Accidental Change when subjected to Mental Powers, Uncommon, 11- |
+| 10 | Accidental Change when affected by a Mental Power, Uncommon, 11-; involuntarily activates Flame Shield and Burning Aura as described below |
 | 15 | Hunted by Genocide, more powerful, 8- |
 | 10 | Hunted by a megacorporation, as powerful, 8- |
 | 10 | Psychological Limitation: Overconfident novice hero, Common, Moderate |
 | 15 | Social Limitation: Secret identity, Frequently, Major |
-| 10 | Susceptibility: Power backlash after dangerous over-absorption, Uncommon, 2d6 |
+| 10 | Susceptibility: Absorption backlash upon reaching 18 absorbed Character Points, Uncommon, 2d6 Normal Damage on instant exposure; no Defense |
 | 5 | Reputation: Politically outspoken celebrity, 8- |
 
-**Point summary:** Characteristics 70 + Powers 148 + Skills 24 + Perks 8 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Accidental Change:** When Fiera is successfully affected by a Mental Power, test the listed 11- chance to change in each Phase while that effect continues. For an Instant Mental Power with no continuing effect, test once when it affects her. A successful change roll immediately activates Flame Shield and Burning Aura without an Action, visibly revealing her powered identity; it grants no additional abilities. She cannot voluntarily extinguish either Power until the Mental Power's continuing effect ends. If it has no continuing effect, she cannot voluntarily extinguish them for one Turn after the change. Their normal shutdown rules still apply if she becomes Stunned or unconscious.
+
+**Absorption Backlash:** Feed On Fire has a maximum of 18 absorbed Character Points. Whenever its current absorbed total rises from below 18 to that maximum, Fiera immediately takes 2d6 Normal Damage without Defense. An eligible attack received while the total remains at 18 does not trigger another backlash; the total must first fall below 18 and then rise to the maximum again. This is an instant-exposure Susceptibility: Uncommon (5) plus 2d6 damage (+5), for 10 Disadvantage Points.
+
+**Point summary:** Characteristics 75 + Powers 143 + Skills 24 + Perks 8 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Frank Jameson
 
@@ -291,7 +297,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 18 (8) | 18 (24) | 18 (24) | 18 (16) | 18 (8) | 8 (8) | 40 (4) | **92** |
+| 18 (8) | 18 (24) | 18 (24) | 18 (16) | 18 (8) | 8 (8) | 39 (3) | **91** |
 
 **Combat:** OCV 6, DCV 6, MCV 6, PER 13-. Defense 11 when Combat Luck applies, 14 in Kevlar, or 17 with both. Shotgun is 10 DC.
 
@@ -322,7 +328,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 2 | Weapon Familiarity: Small Arms |
 | 2 | Spanish, fluent conversation |
 | 3 | Forensic Medicine 13- |
-| 2 | Survival 13- |
+| 3 | Survival: Urban 13- |
 | 3 | Tracking 13- |
 | 3 | Fringe Benefit: National police powers |
 
@@ -336,7 +342,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Hates dogs, Uncommon, Strong |
 | 10 | Reputation: Makes people uneasy, 11- |
 
-**Point summary:** Characteristics 92 + Powers 78 + Skills 70 + Perks 3 + Talents 7 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 91 + Powers 78 + Skills 71 + Perks 3 + Talents 7 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Heretic
 
@@ -344,17 +350,17 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 18 (8) | 20 (30) | 18 (24) | 15 (10) | 15 (5) | 6 (4) | 40 (4) | **85** |
+| 18 (8) | 20 (30) | 18 (24) | 15 (10) | 15 (5) | 6 (4) | 44 (8) | **89** |
 
-**Combat:** OCV 7, DCV 7, MCV 5, PER 12-. Defense 6 normally, 18 in Renovator Armor, or 24 with the Ascension Field active. Arc Discharge is 12 DC.
+**Combat:** OCV 7, DCV 7, MCV 5, PER 12-. Defense 6 normally, 18 in Renovator Armor, or 24 with both Renovator Armor and the Ascension Field active. Arc Discharge is 12 DC.
 
 | Cost | Ability |
 | ---: | --- |
 | 16 | **Renovator Armor:** Defense +12, OIF (-1/2) |
-| 12 | **Ascension Field:** Defense +6 |
+| 10 | **Ascension Field:** Defense +6, Nonpersistent (-1/4) |
 | 60 | **Ascension Nanonetwork:** Multipower, 60-point reserve |
 | 6 | Fixed slot: **Arc Discharge**, Energy Blast 12d6 Normal Damage |
-| 6 | Fixed slot: **Ferrous Control**, Telekinesis 40 STR, ferrous materials only (-0) |
+| 4 | Fixed slot: **Ferrous Control**, Telekinesis 40 STR, Only Ferrous Materials (-1/2); 60 Active Points |
 | 6 | Fixed slot: **Power Sink**, Dispel 16d6, Expanded Effect (any one electrical Power; +1/4); 60 Active Points |
 | 7 | **Flux Rapier:** Hand-to-Hand Attack +3d6 Killing Damage, OAF (-1) |
 | 6 | Gliding 6 hexes |
@@ -382,7 +388,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 15 | Social Limitation: Public identity, Frequently, Major |
 | 5 | Vulnerability: x1 1/2 damage from biological attacks, Uncommon |
 
-**Point summary:** Characteristics 85 + Powers 133 + Skills 30 + Perks 2 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 89 + Powers 129 + Skills 30 + Perks 2 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## The Master
 
@@ -390,7 +396,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 13 (3) | 18 (24) | 18 (24) | 25 (30) | 15 (5) | 6 (4) | 36 (0) | **90** |
+| 13 (3) | 18 (24) | 18 (24) | 25 (30) | 15 (5) | 6 (4) | 35 (-1) | **89** |
 
 **Combat:** OCV 6, DCV 6, MCV 8, PER 14-. Defense 19 in the Exploration Armor. Conversion Cannon is 10 DC.
 
@@ -411,11 +417,11 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | Electronics 14- |
 | 3 | Inventor 14- |
 | 3 | Mechanics 14- |
-| 2 | Navigation 14- |
+| 3 | Navigation: Space 14- |
 | 3 | Paramedics 14- |
 | 3 | Security Systems 14- |
 | 3 | Systems Operation 14- |
-| 2 | Weaponsmith 14- |
+| 2 | Weaponsmith: Energy 14- |
 | 3 | Scientist |
 | 2 | SS: Astronomy 14- |
 | 2 | SS: Biology 14- |
@@ -432,7 +438,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Overconfident, Common, Moderate |
 | 15 | Social Limitation: Public identity, Frequently, Major |
 
-**Point summary:** Characteristics 90 + Powers 107 + Skills 43 + Talents 10 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 89 + Powers 107 + Skills 44 + Talents 10 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Nightfall
 
@@ -486,7 +492,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 13 (3) | 23 (39) | 18 (24) | 18 (16) | 15 (5) | 10 (12) | 40 (4) | **103** |
 
-**Combat:** OCV 8, DCV 8, MCV 6, PER 13-. Defense 10. Blades are 10 DC with Strength.
+**Combat:** OCV 8, DCV 8, MCV 6, PER 13-. Defense 10, or 13 when Combat Luck applies. Blades are 10 DC with Strength.
 
 | Cost | Ability |
 | ---: | --- |
@@ -552,7 +558,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 2 | Fixed slot: **Collapsible Staff**, Hand-to-Hand Attack +8d6 Normal Damage, OAF (-1) |
 | 2 | Fixed slot: **Emergency Stretcher**, Entangle 4d6, OAF (-1) |
 | 2 | Fixed slot: **Graviton Winch**, Telekinesis 30 STR, OAF (-1) |
-| 1 | Fixed slot: **Historical Archive**, Clairsentience with Sight, OAF (-1) |
+| 1 | Fixed slot: **Remote Viewer**, Clairsentience with Sight, OAF (-1) |
 | 2 | Fixed slot: **Pocket Computer**, Mind +20, OAF (-1) |
 | 2 | Fixed slot: **Neural Disruptor**, Energy Blast 5d6 Normal Damage, No Normal Defense: active defensive field or shielded nervous system (+1), No Range (-1/2), OAF (-1); 50 Active Points |
 | 3 | **Scanner Goggles:** Sight Group Flash Defense 5, OIF (-1/2) |
