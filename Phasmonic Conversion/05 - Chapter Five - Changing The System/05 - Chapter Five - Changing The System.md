@@ -1,6 +1,6 @@
 ---
 created: 2026-06-16T10:20:37-04:00
-modified: 2026-10-17T14:35:11-04:00
+modified: 2026-10-17T16:29:35-04:00
 ---
 
 # CHAPTER FIVE: CHANGING THE SYSTEM
@@ -204,7 +204,7 @@ New Powers should be rare. Build the effect with existing Powers and modifiers f
 
 Build Slipperiness with Change Environment.
 
-**Construction:** Change Environment, 1" radius, -3 to Dexterity Rolls made to remain standing, move safely, or retain a grip. The base cost is 11 Active Points: 5 points for the first step of effect and 3 points for each of the two additional penalty steps. Only Affects Characters Moving On Or Braced Against The Affected Surface is an appropriate Limitation.
+**Construction:** Change Environment, 2-meter radius, -3 to Dexterity Rolls made to remain standing, move safely, or retain a grip. The base cost is 11 Active Points: 5 points for the first step of effect and 3 points for each of the two additional penalty steps. Only Affects Characters Moving On Or Braced Against The Affected Surface is an appropriate Limitation.
 
 Place the area with an Attack Roll against the target hex. A character entering it, beginning a Phase there while moving, or attempting a forceful action there makes the relevant Dexterity Roll at -3. Failure makes the character Prone, causes a held object to be dropped, or produces the most directly threatened consequence. Greater speed or especially violent movement may impose an additional penalty. A character neither touching nor braced against an affected surface is unaffected.
 
