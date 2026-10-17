@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-15
+modified: 2026-10-17
 ---
 
 # Table Of Contents
@@ -30,7 +30,6 @@ modified: 2026-10-15
     - [[01 - Chapter One - Character Creation#Strength, Lifting, And Throwing|Strength, Lifting, And Throwing]]
     - [[01 - Chapter One - Character Creation#Permanent And Temporary Changes|Permanent And Temporary Changes]]
       - [[01 - Chapter One - Character Creation#Adjusting Stamina Directly|Adjusting Stamina Directly]]
-    - [[01 - Chapter One - Character Creation#Changes|Changes]]
   - [[01 - Chapter One - Character Creation#Skills|Skills]]
     - [[01 - Chapter One - Character Creation#Baseline Competence And Untrained Use|Baseline Competence And Untrained Use]]
     - [[01 - Chapter One - Character Creation#Skill Rolls And Costs|Skill Rolls And Costs]]
@@ -141,7 +140,6 @@ modified: 2026-10-15
       - [[01 - Chapter One - Character Creation#Universal Translator|Universal Translator]]
   - [[01 - Chapter One - Character Creation#Disadvantages|Disadvantages]]
     - [[01 - Chapter One - Character Creation#Disadvantage Summary|Disadvantage Summary]]
-    - [[01 - Chapter One - Character Creation#General Disadvantage Conversions|General Disadvantage Conversions]]
     - [[01 - Chapter One - Character Creation#Accidental Change|Accidental Change]]
     - [[01 - Chapter One - Character Creation#Age|Age]]
     - [[01 - Chapter One - Character Creation#Dependence|Dependence]]
@@ -260,7 +258,6 @@ modified: 2026-10-15
     - [[03 - Chapter Three - Powers#Buying Damaging Attacks|Buying Damaging Attacks]]
     - [[03 - Chapter Three - Powers#Standard Effect|Standard Effect]]
     - [[03 - Chapter Three - Powers#Mental Power Effect And Breakout Rolls|Mental Power Effect And Breakout Rolls]]
-    - [[03 - Chapter Three - Powers#Conversion Status|Conversion Status]]
   - [[03 - Chapter Three - Powers#Power Summary|Power Summary]]
   - [[03 - Chapter Three - Powers#Power Catalog|Power Catalog]]
     - [[03 - Chapter Three - Powers#Absorption|Absorption]]
@@ -271,7 +268,6 @@ modified: 2026-10-15
     - [[03 - Chapter Three - Powers#Clairsentience|Clairsentience]]
     - [[03 - Chapter Three - Powers#Clinging|Clinging]]
     - [[03 - Chapter Three - Powers#Damage Reduction|Damage Reduction]]
-    - [[03 - Chapter Three - Powers#Damage Resistance|Damage Resistance]]
     - [[03 - Chapter Three - Powers#Defense|Defense]]
     - [[03 - Chapter Three - Powers#Darkness|Darkness]]
     - [[03 - Chapter Three - Powers#Density Increase|Density Increase]]
@@ -279,7 +275,6 @@ modified: 2026-10-15
     - [[03 - Chapter Three - Powers#Dispel|Dispel]]
     - [[03 - Chapter Three - Powers#Drain|Drain]]
     - [[03 - Chapter Three - Powers#Duplication|Duplication]]
-    - [[03 - Chapter Three - Powers#Endurance Reserve|Endurance Reserve]]
     - [[03 - Chapter Three - Powers#Energy Blast|Energy Blast]]
     - [[03 - Chapter Three - Powers#Enhanced Senses|Enhanced Senses]]
       - [[03 - Chapter Three - Powers#Detect And Purchased Senses|Detect And Purchased Senses]]
@@ -351,7 +346,6 @@ modified: 2026-10-15
     - [[03 - Chapter Three - Powers#Penetrating|Penetrating]]
     - [[03 - Chapter Three - Powers#No Normal Defense (NND)|No Normal Defense (NND)]]
     - [[03 - Chapter Three - Powers#Attack Versus Limited Defense (AVLD)|Attack Versus Limited Defense (AVLD)]]
-    - [[03 - Chapter Three - Powers#Does BODY|Does BODY]]
     - [[03 - Chapter Three - Powers#Does Knockback|Does Knockback]]
     - [[03 - Chapter Three - Powers#Double Knockback|Double Knockback]]
     - [[03 - Chapter Three - Powers#Continuous|Continuous]]
@@ -486,7 +480,7 @@ modified: 2026-10-15
 - **Chapter Five: Changing The System**
   - [[05 - Chapter Five - Changing The System#Rationale|Rationale]]
   - [[05 - Chapter Five - Changing The System#Design Principles|Design Principles]]
-    - [[05 - Chapter Five - Changing The System#Phasmonic Metarules|Phasmonic Metarules]]
+    - [[05 - Chapter Five - Changing The System#Phasmonic Conversion Metarules|Phasmonic Conversion Metarules]]
     - [[05 - Chapter Five - Changing The System#Protected Relationships|Protected Relationships]]
   - [[05 - Chapter Five - Changing The System#Toolkitting A Campaign|Toolkitting A Campaign]]
     - [[05 - Chapter Five - Changing The System#Campaign Configuration|Campaign Configuration]]
@@ -499,7 +493,6 @@ modified: 2026-10-15
       - [[05 - Chapter Five - Changing The System#Leadership|Leadership]]
     - [[05 - Chapter Five - Changing The System#Breaking Down Broad Skills|Breaking Down Broad Skills]]
       - [[05 - Chapter Five - Changing The System#Systems Operation Categories|Systems Operation Categories]]
-    - [[05 - Chapter Five - Changing The System#Language Tables|Language Tables]]
     - [[05 - Chapter Five - Changing The System#Skill Enhancers|Skill Enhancers]]
     - [[05 - Chapter Five - Changing The System#Creating New Perks|Creating New Perks]]
     - [[05 - Chapter Five - Changing The System#Creating New Talents|Creating New Talents]]
