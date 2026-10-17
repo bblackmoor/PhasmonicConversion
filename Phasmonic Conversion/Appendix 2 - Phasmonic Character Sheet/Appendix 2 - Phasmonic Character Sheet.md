@@ -43,6 +43,8 @@ modified: 2026-10-17
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 |  |  |  |  |  |  |  |
 
+Movement values are in hexes per Phase; Leaping records distance in hexes.
+
 | Movement | Combat (hexes) | Noncombat (hexes) | Notes |
 | --- | ---: | ---: | --- |
 | Running |  |  |  |
