@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-17T15:36:56-04:00
+modified: 2026-10-17T16:23:54-04:00
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -362,7 +362,7 @@ A suitable Ranged attack may trade 1 DC for +1 OCV against one target. Alternati
 
 A target twice human size gives +2 OCV; each further doubling adds another +2. A target half human size imposes -2 OCV; each further halving imposes another -2. Use this modifier mainly for objects without their own DCV. Growth and Shrinking supply their own Combat Value modifiers and do not also use this table.
 
-Thrown improvised objects suffer the modifier in the Combat Modifiers Table plus the Range Modifier. An object at least one hex across may target a hex as an Area Of Effect. Its damage is limited by its Defense plus current Durability as described under **Breaking Objects**.
+Thrown improvised objects suffer the modifier in the Combat Modifiers Table plus the Range Modifier. An object at least two meters across may target a hex as an Area Of Effect. Its damage is limited by its Defense plus current Durability as described under **Breaking Objects**.
 
 A character may drop prone as a Zero Phase defensive Action, including by Aborting, and remains at half DCV until standing or reorienting with a Half Phase Action. An attack may Bounce from an appropriate surface by assigning one applicable Combat Skill Level per bounce; calculate Range along the complete path, and the GM may also award or replace a Surprise or Concealment modifier. Using a weapon in the off hand imposes -3 OCV unless Ambidexterity applies. When Weapon Familiarity is required, an unfamiliar weapon also imposes -3 OCV.
 
