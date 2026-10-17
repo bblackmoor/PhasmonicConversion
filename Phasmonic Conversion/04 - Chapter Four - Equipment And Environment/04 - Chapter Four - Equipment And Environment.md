@@ -1,6 +1,6 @@
 ---
 created: 2026-08-31
-modified: 2026-10-17T15:55:49-04:00
+modified: 2026-10-17T16:28:40-04:00
 ---
 
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
@@ -67,7 +67,7 @@ At the GM's option, each additional 5 Character Points doubles the number of oth
 | Abbreviation | Meaning                                                              |
 | ------------ | -------------------------------------------------------------------- |
 | 1½H, 2H      | One-and-a-half-handed or two-handed                                  |
-| AE1          | One-hex-radius Area Of Effect                                       |
+| AE1          | 2-meter-radius Area Of Effect                                       |
 | AF5, AF10    | Autofire, up to 5 or 10 shots                                        |
 | AP           | Armor Piercing                                                       |
 | Conc         | Concentration: half DCV while using the weapon                       |
@@ -89,7 +89,7 @@ At the GM's option, each additional 5 Character Points doubles the number of oth
 
 Weapon Length is **S** for short, **M** for medium, **L** for long, and **L2** for very long. The optional firearm malfunction rules use the table below; use the parenthetical ranges for unreliable weapons.
 
-An L weapon has 1 hex of reach; an L2 weapon has 2 hexes. Either may make hand-to-hand attacks through that reach without a Range Modifier. At the GM's option, an opponent who begins adjacent to the wielder and inside the effective head or point of an L or L2 weapon gives the wielder -2 OCV until the wielder steps back, changes grip, or uses another weapon. S and M are descriptive and have no automatic reach modifier.
+An L weapon has 2 meters of reach; an L2 weapon has 4 meters. Either may make hand-to-hand attacks through that reach without a Range Modifier. At the GM's option, an opponent who begins adjacent to the wielder and inside the effective head or point of an L or L2 weapon gives the wielder -2 OCV until the wielder steps back, changes grip, or uses another weapon. S and M are descriptive and have no automatic reach modifier.
 
 A 1½H weapon normally uses two hands. Used one-handed, increase its STR Minimum by 2; if its STR Minimum cannot modify damage, apply -1 OCV instead. A 2H weapon requires two hands unless the GM judges one-handed use physically possible; if allowed, increase its STR Minimum by 3 or apply -2 OCV when Strength cannot modify damage. A one-handed weapon used with two hands reduces its STR Minimum by 3 when its shape permits.
 
@@ -161,8 +161,8 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 | War flail           |   0 | 3d6 K         |      13 | 32/11        | M      | —                   |
 | Lance               |   0 | 5d6 K         |      13 | 44/10        | L2     | Only on horseback   |
 | Quarterstaff        |  +1 | 4d6 N         |      10 | 35/11        | M      | 2H                  |
-| Whip                |   0 | 2d6 K         |       5 | 9            | M      | 3 hexes reach; can Grab |
-| Electric whip       |   0 | 3d6 K, energy |       6 | 44/16        | M      | 3 hexes reach; can Grab |
+| Whip                |   0 | 2d6 K         |       5 | 9            | M      | 6 meters reach; can Grab |
+| Electric whip       |   0 | 3d6 K, energy |       6 | 44/16        | M      | 6 meters reach; can Grab |
 | Energy saber        |  +1 | 5d6 K, energy |      10 | 49/15        | M      | —                   |
 | Shock prod          |   0 | 3d6 N, energy |       6 | 22/7         | M      | —                   |
 | Vibro-blade         |  +1 | 5d6 K, AP     |      11 | 42/15        | M      | —                   |
@@ -571,7 +571,7 @@ Ingested, inhaled, injected, and contact poisons define their own delivery condi
 | Example Poison      | Effect                                                                                                                                                 |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Curare blade poison | 12d6 Killing Damage, NND; appropriate Immunity is the defense; the blade attack must first inflict at least 1 Stamina after Defense                    |
-| Cyanide gas         | 15d6 Killing Damage, NND, 7-hex-radius Area Of Effect; appropriate Immunity is the defense; ineffective in strong wind or rain                           |
+| Cyanide gas         | 15d6 Killing Damage, NND, 14-meter-radius Area Of Effect; appropriate Immunity is the defense; ineffective in strong wind or rain                           |
 | Strychnine          | 15d6 Killing Damage, NND, Invisible cause, Gradual Effect; appropriate Immunity is the defense; symptoms and final interval vary from minutes to hours |
 
 These examples are intentionally extreme genre benchmarks. A realistic campaign should reduce the dice or divide the total into repeated smaller applications so diagnosis and treatment can matter.
@@ -668,9 +668,9 @@ The following tables list Defense and maximum Durability. The GM may adjust eith
 | Stone, per hex                   |       5 |         19 |
 | Telephone pole                   |       5 |          5 |
 | **Trees**                        |         |            |
-| Small tree, less than 1 hex        |       4 |          5 |
-| Medium tree, less than 5 hexes       |       5 |          8 |
-| Large tree, 5 hexes or more          |       5 |         11 |
+| Small tree, less than 2 meters        |       4 |          5 |
+| Medium tree, less than 10 meters       |       5 |          8 |
+| Large tree, 10 meters or more          |       5 |         11 |
 | **Vehicles**                     |         |            |
 | Armored car                      |       8 |         18 |
 | Automobile                       |       3 |         15 |
@@ -713,7 +713,7 @@ The following tables list Defense and maximum Durability. The GM may adjust eith
 | Barrel                           |       3 |          6 |
 | Control console, per hex         |       4 |          4 |
 | 55-gallon steel drum             |       4 |          6 |
-| Wooden crate, 1 hex square         |       4 |          7 |
+| Wooden crate, 2 meters square         |       4 |          7 |
 
 The tank's front and side facings both have Durability 19; only Defense changes by facing.
 
@@ -987,24 +987,24 @@ A vehicle has Size, Strength, Dexterity, Durability, Defense, and one or more Mo
 
 Vehicle Size supplies Strength and Durability, replaces the vehicle's normal mass, modifies DCV and Knockback, and determines its exterior dimensions. Interior area is normally half the listed exterior area, with a minimum of half a hex; a normal passenger occupies about half a hex. Length and width may vary if total area remains approximately the same.
 
-| Point Cost | Size |      Length |         Width |        Area | Mass          | DCV | STR |  KB | Durability | Example                     |
+| Point Cost | Size |      Length (m) |         Width (m) |        Area (hexes) | Mass          | DCV | STR |  KB | Durability | Example                     |
 | ---------: | ---: | ----------: | ------------: | ----------: | ------------- | --: | --: | --: | ---------: | --------------------------- |
-|          0 |    0 | 1 hex or less | 0.5 hex or less | 0.5 or less | 100kg or less |   0 |  10 |   0 |         10 | Bicycle                     |
-|          5 |    1 |      1.25 hexes |        0.64 hex |         0.8 | 200kg         |   0 |  15 |  -1 |         11 | Motorcycle                  |
-|         10 |    2 |       1.6 hexes |         0.8 hex |        1.25 | 400kg         |  -1 |  20 |  -2 |         12 | Chariot                     |
-|         15 |    3 |         2 hexes |           1 hex |           2 | 800kg         |  -2 |  25 |  -3 |         13 | Sports car, stagecoach      |
-|         20 |    4 |       2.5 hexes |        1.25 hexes |         3.2 | 1.6t          |  -2 |  30 |  -4 |         14 | Four-door automobile        |
-|         25 |    5 |       3.2 hexes |         1.6 hexes |           5 | 3.2t          |  -3 |  35 |  -5 |         15 | Limousine, IFV              |
-|         30 |    6 |         4 hexes |           2 hexes |           8 | 6.4t          |  -4 |  40 |  -6 |         16 | Tank                        |
-|         35 |    7 |         5 hexes |         2.5 hexes |        12.5 | 12.5t         |  -4 |  45 |  -7 |         17 | School bus                  |
-|         40 |    8 |       6.4 hexes |         3.2 hexes |          20 | 25t           |  -5 |  50 |  -8 |         18 | Attack helicopter, Lear jet |
-|         45 |    9 |         8 hexes |           4 hexes |          32 | 50t           |  -6 |  55 |  -9 |         19 | Locomotive, jet fighter     |
-|         50 |   10 |        10 hexes |           5 hexes |          50 | 100t          |  -6 |  60 | -10 |         20 | Large cargo plane           |
-|         55 |   11 |      12.5 hexes |         6.4 hexes |          80 | 200t          |  -7 |  65 | -11 |         21 | ICBM                        |
-|         60 |   12 |        16 hexes |           8 hexes |         125 | 400t          |  -8 |  70 | -12 |         22 | Trawler, trireme            |
-|         65 |   13 |        20 hexes |          10 hexes |         200 | 800t          |  -8 |  75 | -13 |         23 | Cutter, longship            |
-|         70 |   14 |        25 hexes |        12.5 hexes |         320 | 1.6kt         |  -9 |  80 | -14 |         24 | Freighter                   |
-|         75 |   15 |        32 hexes |          16 hexes |         500 | 3.2kt         | -10 |  85 | -15 |         25 | Boeing 747-sized jetliner   |
+|          0 |    0 | 2 m or less | 1 m or less | 0.5 or less | 100kg or less |   0 |  10 |   0 |         10 | Bicycle                     |
+|          5 |    1 |      2.5 m |        1.28 m |         0.8 | 200kg         |   0 |  15 |  -1 |         11 | Motorcycle                  |
+|         10 |    2 |       3.2 m |         1.6 m |        1.25 | 400kg         |  -1 |  20 |  -2 |         12 | Chariot                     |
+|         15 |    3 |         4 m |           2 m |           2 | 800kg         |  -2 |  25 |  -3 |         13 | Sports car, stagecoach      |
+|         20 |    4 |       5 m |        2.5 m |         3.2 | 1.6t          |  -2 |  30 |  -4 |         14 | Four-door automobile        |
+|         25 |    5 |       6.4 m |         3.2 m |           5 | 3.2t          |  -3 |  35 |  -5 |         15 | Limousine, IFV              |
+|         30 |    6 |         8 m |           4 m |           8 | 6.4t          |  -4 |  40 |  -6 |         16 | Tank                        |
+|         35 |    7 |         10 m |         5 m |        12.5 | 12.5t         |  -4 |  45 |  -7 |         17 | School bus                  |
+|         40 |    8 |       12.8 m |         6.4 m |          20 | 25t           |  -5 |  50 |  -8 |         18 | Attack helicopter, Lear jet |
+|         45 |    9 |         16 m |           8 m |          32 | 50t           |  -6 |  55 |  -9 |         19 | Locomotive, jet fighter     |
+|         50 |   10 |        20 m |           10 m |          50 | 100t          |  -6 |  60 | -10 |         20 | Large cargo plane           |
+|         55 |   11 |      25 m |         12.8 m |          80 | 200t          |  -7 |  65 | -11 |         21 | ICBM                        |
+|         60 |   12 |        32 m |           16 m |         125 | 400t          |  -8 |  70 | -12 |         22 | Trawler, trireme            |
+|         65 |   13 |        40 m |          20 m |         200 | 800t          |  -8 |  75 | -13 |         23 | Cutter, longship            |
+|         70 |   14 |        50 m |        25 m |         320 | 1.6kt         |  -9 |  80 | -14 |         24 | Freighter                   |
+|         75 |   15 |        64 m |          32 m |         500 | 3.2kt         | -10 |  85 | -15 |         25 | Boeing 747-sized jetliner   |
 
 The DCV and KB columns are modifiers. Against another equivalently large vehicle or character, apply the standard relative-size rules instead of penalizing both merely for being large.
 
@@ -1073,37 +1073,37 @@ Lost Characteristics and systems remain impaired until repaired. At 0 Durability
 
 Recalculate exact vehicle point costs from the listed Characteristics and equipment when needed.
 
-| Vehicle                   | Size          | Size DCV Modifier | Mass (KB)   | STR |                DEF | DUR | DEX | Move    | Notes                                                 |
+| Vehicle                   | Dimensions (m) | Size DCV Modifier | Mass (KB)   | STR |                DEF | DUR | DEX | Move    | Notes                                                 |
 | ------------------------- | ------------- | ----------------: | ----------- | --: | -----------------: | --: | --: | ------- | ----------------------------------------------------- |
-| Compact car               | 2 hexes × 1 hex       |                -2 | 800kg (-3)  |  25 |                  3 |  13 |  15 | 18 hexes × 4  | —                                                     |
-| Midsize car               | 2.5 hexes × 1.25 hexes  |                -2 | 1.6t (-4)   |  30 |                  3 |  14 |  15 | 25 hexes × 4  | —                                                     |
-| Full-size car             | 3.2 hexes × 1.6 hexes   |                -2 | 1.6t (-4)   |  30 |                  3 |  16 |  14 | 24 hexes × 4  | —                                                     |
-| Limousine                 | 3.2 hexes × 1.6 hexes   |                -3 | 3.2t (-5)   |  35 |                  3 |  15 |  12 | 24 hexes × 4  | —                                                     |
-| Pickup truck              | 3.2 hexes × 1.6 hexes   |                -3 | 3.2t (-5)   |  40 |                  3 |  18 |  15 | 24 hexes × 4  | +3 against off-road penalties                         |
-| Sport utility vehicle     | 2.5 hexes × 1.25 hexes  |                -2 | 1.6t (-4)   |  35 |                  4 |  14 |  14 | 23 hexes × 4  | —                                                     |
-| Van                       | 3.2 hexes × 1.6 hexes   |                -3 | 3.2t (-5)   |  40 |                  3 |  18 |  12 | 23 hexes × 4  | —                                                     |
-| Panel truck               | 4 hexes × 2 hexes       |                -4 | 6.4t (-6)   |  45 |                  3 |  19 |  10 | 21 hexes × 4  | Limited Maneuverability                               |
-| School bus                | 5 hexes × 2.5 hexes     |                -4 | 12.5t (-7)  |  45 |                  4 |  17 |  10 | 22 hexes × 4  | Limited Maneuverability                               |
-| Tractor-trailer           | 10 hexes × 5 hexes      |                -6 | 100t (-10)  |  60 |                  4 |  20 |  10 | 21 hexes × 4  | Limited Maneuverability                               |
-| Armored car               | 4 hexes × 2 hexes       |                -4 | 6.4t (-6)   |  45 |                  8 |  20 |  10 | 20 hexes × 4  | Limited Maneuverability                               |
-| Police car                | 2.5 hexes × 1.25 hexes  |                -2 | 1.6t (-4)   |  30 |                  3 |  14 |  15 | 27 hexes × 4  | Radio, lights, siren, PA, +1 Ground Movement level    |
-| Lamborghini Diablo        | 2 hexes × 1 hex       |                -2 | 800kg (-3)  |  25 |                  3 |  13 |  23 | 35 hexes × 4  | +3 Ground Movement levels; distinctive                |
-| Lotus Esprit Turbo        | 2 hexes × 1 hex       |                -2 | 800kg (-3)  |  25 |                  3 |  13 |  21 | 30 hexes × 4  | +3 Ground Movement levels; distinctive                |
-| Porsche 911               | 2 hexes × 1 hex       |                -2 | 800kg (-3)  |  25 |                  3 |  14 |  23 | 31 hexes × 4  | +2 Ground Movement levels; distinctive                |
-| Harley-Davidson V-Rod     | 1.25 hexes × 0.64 hex |                 0 | 200kg (-1)  |  25 |                  4 |  11 |  18 | 24 hexes × 4  | DEF does not protect rider; +2 Ground Movement levels |
-| Kawasaki ZX12R Ninja      | 1.25 hexes × 0.64 hex |                 0 | 200kg (-1)  |  15 |                  4 |  11 |  23 | 32 hexes × 4  | DEF does not protect rider; +3 Ground Movement levels |
-| HMMWV Humvee              | 2.5 hexes × 1.25 hexes  |                -2 | 1.6t (-4)   |  30 |                  4 |  17 |  16 | 15 hexes × 4  | Unarmed standard configuration                        |
-| M1A1 Abrams MBT           | 4 hexes × 2 hexes       |                -4 | 6.4t (-6)   |  55 | 30 front, 20 other |  25 |  10 | 18 hexes × 2  | Hardened armor; see armament below                    |
-| M113A2 APC                | 2.5 hexes × 1.25 hexes  |                -2 | 1.6t (-4)   |  35 |                 10 |  18 |  14 | 19 hexes × 2  | Crew 2; carries 11; amphibious                        |
-| Bell JetRanger helicopter | 5 hexes × 2.5 hexes     |                -4 | 12.5t (-7)  |  25 |                  4 |  17 |  18 | 30 hexes × 4  | —                                                     |
-| Boeing 747-400            | 32 hexes × 16 hexes     |               -10 | 3.2kt (-15) |  85 |                  5 |  25 |  10 | 11 hexes × 16 | Stall Velocity 5 hexes                                    |
-| Learjet 31A               | 6.4 hexes × 3.2 hexes   |                -5 | 25t (-8)    |  42 |                  4 |  18 |  18 | 15 hexes × 32 | —                                                     |
-| Piper PA-28 Cherokee      | 4 hexes × 2 hexes       |                -4 | 6.4t (-6)   |  22 |                  4 |  16 |  16 | 17 hexes × 8  | Stall Velocity 8 hexes                                    |
-| F-15E Eagle               | 10 hexes × 5 hexes      |                -6 | 100t (-10)  |  50 |                  6 |  20 |  23 | 38 hexes × 8  | Military sensors, ECM, ejection seat, armament        |
-| AH-1W SuperCobra          | 8 hexes × 4 hexes       |                -6 | 50t (-9)    |  30 |                 10 |  20 |  20 | 29 hexes × 4  | Military sensors, armament                            |
-| AH-64 Apache              | 6.4 hexes × 3.2 hexes   |                -5 | 25t (-8)    |  42 |                 12 |  20 |  23 | 25 hexes × 4  | Military sensors, armament                            |
-| Medium speedboat          | 3.2 hexes × 1.6 hexes   |                -3 | 3.2t (-5)   |  35 |                  3 |  15 |  17 | 27 hexes × 2  | —                                                     |
-| Medium yacht              | 6.4 hexes × 3.2 hexes   |                -5 | 25t (-8)    |  50 |                  3 |  18 |  10 | 24 hexes × 2  | —                                                     |
+| Compact car               | 4 m × 2 m       |                -2 | 800kg (-3)  |  25 |                  3 |  13 |  15 | 18 hexes × 4  | —                                                     |
+| Midsize car               | 5 m × 2.5 m  |                -2 | 1.6t (-4)   |  30 |                  3 |  14 |  15 | 25 hexes × 4  | —                                                     |
+| Full-size car             | 6.4 m × 3.2 m   |                -2 | 1.6t (-4)   |  30 |                  3 |  16 |  14 | 24 hexes × 4  | —                                                     |
+| Limousine                 | 6.4 m × 3.2 m   |                -3 | 3.2t (-5)   |  35 |                  3 |  15 |  12 | 24 hexes × 4  | —                                                     |
+| Pickup truck              | 6.4 m × 3.2 m   |                -3 | 3.2t (-5)   |  40 |                  3 |  18 |  15 | 24 hexes × 4  | +3 against off-road penalties                         |
+| Sport utility vehicle     | 5 m × 2.5 m  |                -2 | 1.6t (-4)   |  35 |                  4 |  14 |  14 | 23 hexes × 4  | —                                                     |
+| Van                       | 6.4 m × 3.2 m   |                -3 | 3.2t (-5)   |  40 |                  3 |  18 |  12 | 23 hexes × 4  | —                                                     |
+| Panel truck               | 8 m × 4 m       |                -4 | 6.4t (-6)   |  45 |                  3 |  19 |  10 | 21 hexes × 4  | Limited Maneuverability                               |
+| School bus                | 10 m × 5 m     |                -4 | 12.5t (-7)  |  45 |                  4 |  17 |  10 | 22 hexes × 4  | Limited Maneuverability                               |
+| Tractor-trailer           | 20 m × 10 m      |                -6 | 100t (-10)  |  60 |                  4 |  20 |  10 | 21 hexes × 4  | Limited Maneuverability                               |
+| Armored car               | 8 m × 4 m       |                -4 | 6.4t (-6)   |  45 |                  8 |  20 |  10 | 20 hexes × 4  | Limited Maneuverability                               |
+| Police car                | 5 m × 2.5 m  |                -2 | 1.6t (-4)   |  30 |                  3 |  14 |  15 | 27 hexes × 4  | Radio, lights, siren, PA, +1 Ground Movement level    |
+| Lamborghini Diablo        | 4 m × 2 m       |                -2 | 800kg (-3)  |  25 |                  3 |  13 |  23 | 35 hexes × 4  | +3 Ground Movement levels; distinctive                |
+| Lotus Esprit Turbo        | 4 m × 2 m       |                -2 | 800kg (-3)  |  25 |                  3 |  13 |  21 | 30 hexes × 4  | +3 Ground Movement levels; distinctive                |
+| Porsche 911               | 4 m × 2 m       |                -2 | 800kg (-3)  |  25 |                  3 |  14 |  23 | 31 hexes × 4  | +2 Ground Movement levels; distinctive                |
+| Harley-Davidson V-Rod     | 2.5 m × 1.28 m |                 0 | 200kg (-1)  |  25 |                  4 |  11 |  18 | 24 hexes × 4  | DEF does not protect rider; +2 Ground Movement levels |
+| Kawasaki ZX12R Ninja      | 2.5 m × 1.28 m |                 0 | 200kg (-1)  |  15 |                  4 |  11 |  23 | 32 hexes × 4  | DEF does not protect rider; +3 Ground Movement levels |
+| HMMWV Humvee              | 5 m × 2.5 m  |                -2 | 1.6t (-4)   |  30 |                  4 |  17 |  16 | 15 hexes × 4  | Unarmed standard configuration                        |
+| M1A1 Abrams MBT           | 8 m × 4 m       |                -4 | 6.4t (-6)   |  55 | 30 front, 20 other |  25 |  10 | 18 hexes × 2  | Hardened armor; see armament below                    |
+| M113A2 APC                | 5 m × 2.5 m  |                -2 | 1.6t (-4)   |  35 |                 10 |  18 |  14 | 19 hexes × 2  | Crew 2; carries 11; amphibious                        |
+| Bell JetRanger helicopter | 10 m × 5 m     |                -4 | 12.5t (-7)  |  25 |                  4 |  17 |  18 | 30 hexes × 4  | —                                                     |
+| Boeing 747-400            | 64 m × 32 m     |               -10 | 3.2kt (-15) |  85 |                  5 |  25 |  10 | 11 hexes × 16 | Stall Velocity 5 hexes                                    |
+| Learjet 31A               | 12.8 m × 6.4 m   |                -5 | 25t (-8)    |  42 |                  4 |  18 |  18 | 15 hexes × 32 | —                                                     |
+| Piper PA-28 Cherokee      | 8 m × 4 m       |                -4 | 6.4t (-6)   |  22 |                  4 |  16 |  16 | 17 hexes × 8  | Stall Velocity 8 hexes                                    |
+| F-15E Eagle               | 20 m × 10 m      |                -6 | 100t (-10)  |  50 |                  6 |  20 |  23 | 38 hexes × 8  | Military sensors, ECM, ejection seat, armament        |
+| AH-1W SuperCobra          | 16 m × 8 m       |                -6 | 50t (-9)    |  30 |                 10 |  20 |  20 | 29 hexes × 4  | Military sensors, armament                            |
+| AH-64 Apache              | 12.8 m × 6.4 m   |                -5 | 25t (-8)    |  42 |                 12 |  20 |  23 | 25 hexes × 4  | Military sensors, armament                            |
+| Medium speedboat          | 6.4 m × 3.2 m   |                -3 | 3.2t (-5)   |  35 |                  3 |  15 |  17 | 27 hexes × 2  | —                                                     |
+| Medium yacht              | 12.8 m × 6.4 m   |                -5 | 25t (-8)    |  50 |                  3 |  18 |  10 | 24 hexes × 2  | —                                                     |
 
 Common armaments include:
 
@@ -1125,27 +1125,27 @@ A base has Size, Durability, and Defense.
 | Durability     | 2 per structural section |        1 point per +1 |
 | Defense        |                        2 |       2 points per +1 |
 
-| Point Cost | Size | Length |  Width |   Area | DCV |
+| Point Cost | Size | Length (m) |  Width (m) |   Area (hexes) | DCV |
 | ---------: | ---: | -----: | -----: | -----: | --: |
-|          0 |    0 |    4 hexes |    2 hexes |      8 |  -4 |
-|          2 |    1 |    5 hexes |    3 hexes |     15 |  -4 |
-|          4 |    2 |  6.4 hexes |  3.2 hexes |     20 |  -5 |
-|          6 |    3 |    8 hexes |    4 hexes |     32 |  -6 |
-|          8 |    4 |   10 hexes |    5 hexes |     50 |  -6 |
-|         10 |    5 | 12.5 hexes |  6.4 hexes |     80 |  -7 |
-|         12 |    6 |   16 hexes |    8 hexes |    125 |  -8 |
-|         14 |    7 |   20 hexes |   10 hexes |    200 |  -8 |
-|         16 |    8 |   25 hexes | 12.5 hexes |    320 |  -9 |
-|         18 |    9 |   32 hexes |   16 hexes |    500 | -10 |
-|         20 |   10 |   40 hexes |   20 hexes |    800 | -10 |
-|         22 |   11 |   50 hexes |   25 hexes |  1,250 | -11 |
-|         24 |   12 |   64 hexes |   32 hexes |  2,000 | -12 |
-|         26 |   13 |   80 hexes |   40 hexes |  3,200 | -12 |
-|         28 |   14 |  100 hexes |   50 hexes |  5,000 | -13 |
-|         30 |   15 |  125 hexes |   64 hexes |  8,000 | -14 |
-|         32 |   16 |  160 hexes |   80 hexes | 12,500 | -14 |
-|         34 |   17 |  200 hexes |  100 hexes | 20,000 | -15 |
-|         36 |   18 |  250 hexes |  125 hexes | 32,000 | -16 |
+|          0 |    0 |    8 m |    4 m |      8 |  -4 |
+|          2 |    1 |    10 m |    6 m |     15 |  -4 |
+|          4 |    2 |  12.8 m |  6.4 m |     20 |  -5 |
+|          6 |    3 |    16 m |    8 m |     32 |  -6 |
+|          8 |    4 |   20 m |    10 m |     50 |  -6 |
+|         10 |    5 | 25 m |  12.8 m |     80 |  -7 |
+|         12 |    6 |   32 m |    16 m |    125 |  -8 |
+|         14 |    7 |   40 m |   20 m |    200 |  -8 |
+|         16 |    8 |   50 m | 25 m |    320 |  -9 |
+|         18 |    9 |   64 m |   32 m |    500 | -10 |
+|         20 |   10 |   80 m |   40 m |    800 | -10 |
+|         22 |   11 |   100 m |   50 m |  1,250 | -11 |
+|         24 |   12 |   128 m |   64 m |  2,000 | -12 |
+|         26 |   13 |   160 m |   80 m |  3,200 | -12 |
+|         28 |   14 |  200 m |   100 m |  5,000 | -13 |
+|         30 |   15 |  250 m |   128 m |  8,000 | -14 |
+|         32 |   16 |  320 m |   160 m | 12,500 | -14 |
+|         34 |   17 |  400 m |  200 m | 20,000 | -15 |
+|         36 |   18 |  500 m |  250 m | 32,000 | -16 |
 
 The dimensions may be divided among floors or separated installations so long as the total purchased area is unchanged and the GM approves. A base also receives grounds equal to its area; each additional point doubles those grounds. Grounds have no rooms or walls unless separately built.
 
