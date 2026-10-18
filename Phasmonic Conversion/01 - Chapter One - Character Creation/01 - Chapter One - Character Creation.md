@@ -833,12 +833,12 @@ Perks represent useful access, authority, relationships, resources, and social a
 
 | Perk            |     Point Cost | Effect                                                                |
 | --------------- | -------------: | --------------------------------------------------------------------- |
-| Access          |            1-5 | Special access to a secured place or restricted information           |
+| Access          |            1-5 | A secret or otherwise reliable means of entry to a secured place           |
 | Anonymity       |             3+ | Few or no useful official records of the character exist              |
 | Computer Link   |           1-10 | Authorized access to a useful computer or information system          |
 | Contact         |             1+ | A person or organization sometimes provides information or assistance |
 | Deep Cover      |              2 | A documented and thoroughly supported alternate identity              |
-| Favor           |              1 | A person or organization owes one significant favor                   |
+| Favor           |             1+ | A person or organization owes one significant favor                   |
 | Follower        | 1 per 5 points | A loyal supporting character                                          |
 | Fringe Benefit  |         Varies | Membership, license, rank, legal authority, or privilege              |
 | Money           |           0-15 | Wealth and dependable income above or below the campaign norm         |
@@ -847,11 +847,11 @@ Perks represent useful access, authority, relationships, resources, and social a
 
 ## Access
 
-Access permits entry to one restricted place or category of information. One point grants minor or narrow access; 3 points grants substantial institutional access; 5 points grants extraordinary access to highly protected locations or secrets. Access does not provide legal authority, security clearance, or cooperation beyond what was purchased.
+Access provides a secret passage, copied key, forged pass, or similar means of entering a secured place. Its base cost is 1-5 Character Points according to its usefulness. The purchased access is normally reliable and undetectable; the GM may allow an appropriate Concealment, Forgery, or other Skill Roll to discover it when circumstances warrant. Each additional Character Point imposes -1 on rolls to detect the access. Access does not itself grant legal authority, Security Clearance, or cooperation from the occupants.
 
 ## Anonymity
 
-For 3 Character Points, ordinary searches find no useful official records of the character. Each additional point imposes -1 on attempts to reconstruct the character's identity or history. Anonymity does not erase eyewitnesses, evidence created during play, or records the character deliberately creates.
+For 3 Character Points, no useful official or police records of the character exist, provided the character has not already established a record with the authorities. Removing an existing record costs more according to its extent and significance, and requires an appropriate explanation or events in play with the GM's approval. Additional cost pays for eliminating that record; it does not impose a penalty on investigation rolls. Anonymity does not erase eyewitnesses, evidence created during play, or records the character deliberately creates. New records may diminish or eliminate its benefit; apply the general rule for lost Perks.
 
 ## Computer Link
 
@@ -859,7 +859,7 @@ A Computer Link provides legitimate remote or direct access to one computer syst
 
 ## Contact
 
-A Contact is a person or organization that may provide information, introductions, resources, or limited assistance. Roll the Contact's frequency when the character attempts to locate or reach the Contact. Once reached, the Contact decides what assistance is reasonable; an additional roll may be required when the request is costly, dangerous, or improper.
+A Contact is a person or organization that may provide information, introductions, resources, or limited assistance. Roll the Contact's frequency when the character attempts to locate or reach the Contact. Once reached, make a second Contact Roll to determine whether the Contact provides the requested assistance, applying the help modifiers below. The GM may waive a roll for routine help or refuse an impossible request. Define each Contact and obtain the GM's approval when purchasing it. Using the same NPC as a Contact and a Follower or Dependent NPC requires special GM permission.
 
 |    Point Cost | Contact Feature                      |
 | ------------: | ------------------------------------ |
@@ -876,7 +876,27 @@ A Contact is a person or organization that may provide information, introduction
 |            -2 | Unfriendly or resentful              |
 | x3 final cost | Organization Contact                 |
 
-Well-Connected reduces each Contact's final cost by 1 point, to a minimum of 1. Circumstances modify attempts to obtain help: a beneficial request may grant +1 or +2; a harmful request imposes -1 to -5; gifts, leverage, Persuasion, and the depth of the relationship may modify the roll as the GM considers appropriate.
+Apply additions and subtractions first, with a minimum cost of 1 point for an individual Contact, then multiply by three for an Organization Contact (minimum 3 points). Well-Connected reduces the final cost by 1 point after multiplication: the minimum is 1 point for an individual or 2 points for an organization.
+
+| Finding The Contact | Roll Modifier |
+| ------------------- | ------------: |
+| Long-lasting or deep relationship | +1 |
+| Exceptionally loyal | +3 |
+| Settled, with a steady job, family, or similar ties | +2 |
+| Being blackmailed by the character | -1 |
+| Substantial time spent finding the Contact | +2 |
+
+| Obtaining Help | Roll Modifier |
+| -------------- | ------------: |
+| Request beneficial to Contact | +1; +2 if very beneficial |
+| Request potentially harmful to Contact | -1 to -2; -3 to -5 if very harmful |
+| Successful Persuasion | +1 per 2 points of success, rounding up |
+| Gifts or similar inducements | +1 to +5 |
+| Long-lasting or deep relationship | +1 |
+| Exceptionally loyal | +2 |
+| Unfriendly or resentful | -1 to -2 |
+
+Approaching an associate of the Contact directly, without going through the Contact, imposes -2 on rolls to reach that person and obtain help. Contacts provide assistance within their resources and authority; they do not replace the player characters or solve adventures for them.
 
 ## Deep Cover
 
@@ -884,13 +904,21 @@ For 2 Character Points, the character possesses one alternate identity supported
 
 ## Favor
 
-A Favor costs 1 Character Point and represents one significant service owed by a person or organization. It is normally expended when used. A request exceeding the debtor's ability, authority, or original obligation may be refused or may require additional negotiation. Well-Connected permits two ordinary Favors for 1 point.
+A Favor normally costs 1 Character Point and represents one significant service owed by a person or organization. It functions as a Contact with a 14- roll; apply the Contact modifiers when reaching the debtor and obtaining help. Once used, the Favor is expended. Exceptionally large services may require several Favors, and Favors owed by especially powerful people or organizations may cost more, using Contact costs as a guide. A request exceeding the debtor's ability, authority, or original obligation may be refused or may require additional negotiation. The GM approves each Favor. Well-Connected permits two ordinary Favors for 1 point.
 
 ## Follower
 
-A Follower costs 1 Character Point per 5 Character Points used to build the Follower. The GM reviews the Follower as a character and may require the normal doubling rule for several similar Followers. Followers are loyal but remain independent characters with their own perceptions, motives, and limitations. They do not grant their Actions, Skills, or knowledge directly to the purchasing character.
+Build a Follower as a character, subject to the GM's review. The purchaser normally pays 1 Character Point per 5 points in the Follower, excluding points supplied by Disadvantages and including earned Experience Points. Round the final purchase cost up, to a minimum of 1 point. If the Follower's total points are below the campaign's starting Base Points, use its total points instead.
 
-A Follower more powerful than the purchasing character requires special GM permission. If a Follower is permanently lost through ordinary play, the GM should normally permit replacement, recovery, or reassignment of the invested points when the fiction allows.
+The 1-for-5 rate applies up to the purchaser's total Character Points, including the points spent on the Follower. Compare the Follower's total, including Disadvantages, with that threshold; points above it cost 1-for-1 rather than 1-for-5 and require special GM permission. Do not charge again for points already covered by the lower rate, or grant a refund if the purchaser later reaches the Follower's total.
+
+Each +5 Character Points doubles the number of Followers. They may differ, provided each is built on no more than the purchased point total. Followers are loyal but remain independent characters with their own perceptions, motives, and limitations. They do not grant their Actions, Skills, or knowledge directly to the purchasing character.
+
+A Follower cannot purchase Followers of their own without special GM permission. The same NPC cannot be both a Follower and a Contact or Dependent NPC without such permission. Disadvantages that merely benefit the purchaser, such as an obligation to obey them, award no points.
+
+Followers earn Experience Points for adventures in which they participate with the purchaser, normally fewer than a player character earns. They do not earn points through offstage solo adventures. Spending the purchaser's Experience Points to improve a Follower requires special GM permission.
+
+If a Follower is permanently lost through ordinary play, the GM should normally permit replacement, recovery, or reassignment of the invested points when the fiction allows.
 
 ## Fringe Benefit
 
@@ -942,9 +970,19 @@ The minimum cost is 1 Character Point per level. A Reputation that causes more d
 
 ## Vehicles And Bases
 
-A Vehicle or Base costs 1 Character Point per 5 Character Points in its construction. Build it with the Chapter Four rules. Several similar Vehicles or Bases use the five-point doubling rule. A Vehicle or Base that exceeds the purchasing character's total Character Points requires GM permission and may cost additional points.
+Build a Vehicle or Base with the Chapter Four rules. The purchaser normally pays 1 Character Point per 5 construction points, excluding points supplied by Disadvantages. Round the final purchase cost up, to a minimum of 1 point.
+
+The 1-for-5 rate applies up to the purchaser's total Character Points, including the purchase itself. Compare the Vehicle's or Base's total, including Disadvantages, with that threshold; points above it cost 1-for-1 rather than 1-for-5 and require GM permission. Do not charge again for points already covered by the lower rate. For a shared purchase, use the highest total among the contributing characters and divide the purchase cost as they agree.
+
+Each +5 Character Points doubles the number purchased. Additional examples may differ, provided each is built on no more than the purchased point total. Buy vehicle and base doublings separately; a vehicle doubling cannot supply a base, or vice versa.
 
 # Talents
+
+Talents are exceptional knacks between Skills and Powers. The GM determines which are available and what explanation or training is needed to acquire them.
+
+Applying Power Modifiers to a Talent or placing it in a Power Framework requires GM permission unless its description explicitly allows it. When permitted, use the Talent's listed cost; do not reconstruct its underlying Power or Skill build to obtain a different price.
+
+General Enhanced Perception and other bonuses to all Senses normally do not improve sensory Talents. Improve a Talent's roll through its own purchase rules unless the GM approves another method.
 
 ## Talent Summary
 
@@ -997,11 +1035,13 @@ Each purchase adds +3 unified Defense. This Defense is Hardened and combines wit
 
 **Cost:** 15 Character Points for 9 + MND/5; +1 to the roll per +1 Character Point; +2 Character Points to function as a Sense
 
-A successful roll lets the character locate and fight opponents in their own or an adjacent hex without the OCV or DCV penalty for lacking a Targeting Sense. Roll each Phase as a Half Phase Action unless bought as a Sense. It does not work at range or extend through Reach or Stretching. A failed roll leaves the ordinary perception penalties in place.
+A successful roll lets the character locate and fight opponents in their own or an adjacent hex without the OCV or DCV penalty for lacking a Targeting Sense. Roll each Phase as a Half Phase Action unless bought as a Sense. It does not work at range or extend through Reach or Stretching. A failed roll leaves the ordinary perception penalties in place. Combat Sense stands outside all Sense Groups; only Sense-Affecting Powers specifically purchased to affect it can interfere with it.
 
 ### Danger Sense
 
-Danger Sense uses the character's Mind-based PER Roll. The basic 15-point form requires a Half Phase Action and warns of danger to the character in combat. A successful roll prevents Surprise and permits full DCV; success by half identifies the danger well enough to attack it at full OCV when otherwise possible. Danger Sense is not part of an ordinary Sense Group.
+Danger Sense uses the character's Mind-based PER Roll. The basic 15-point form requires a Half Phase Action and warns of danger to the character in combat. A successful roll prevents Surprise and permits full DCV; success by half identifies the danger well enough to attack it at full OCV when otherwise possible. The basic form detects only dangers the character could perceive with their ordinary Senses. It stands outside all Sense Groups and remains usable when those Senses are blinded, inoperative, or suffering PER penalties; only Sense-Affecting Powers specifically purchased to affect Danger Sense can interfere with it. A normal PER Roll may serve as a Complementary Roll to Danger Sense. Its area coverage incurs no Range Modifier and needs no Telescopic or MegaScale.
+
+The character may buy one sensitivity upgrade (Out Of Combat or Any Danger) and one area upgrade; prices within each category are totals added to the base cost, not cumulative purchases. Any Danger includes out-of-combat detection. Intuitional Danger Sense cannot take Any Danger or cover more than the immediate vicinity.
 
 | Cost | Improvement                                                                                                           |
 | ---: | --------------------------------------------------------------------------------------------------------------------- |
@@ -1012,7 +1052,7 @@ Danger Sense uses the character's Mind-based PER Roll. The basic 15-point form r
 |   +5 | Covers anyone in the immediate vicinity                                                                               |
 |  +10 | Covers anyone in the general area, such as a city                                                                     |
 |  +15 | Covers any approved area, ordinarily no larger than a planet                                                          |
-|   -5 | Intuitional: no precise identification on a half roll; limited to the immediate vicinity and cannot detect any danger |
+|   -5 | Intuitional: no precise identification on a half roll; limited to the immediate vicinity and cannot take Any Danger |
 
 ### Double Jointed
 
@@ -1020,7 +1060,7 @@ Provides +1 to +3 to Contortionist and, when appropriate, Breakfall Rolls. The G
 
 ### Eidetic Memory
 
-The character precisely recalls sensory information deliberately studied or memorized. It applies to all Senses unless Limited. It does not grant Skills, prevent ordinary forgetting of information not memorized, or turn reading about a practical task into full proficiency. Its functional build is +5 to Mind Rolls only to recall memorized or perceived information.
+The character precisely recalls sensory information deliberately studied or memorized without a roll. It applies to all Senses unless Limited. It does not grant Skills, prevent ordinary forgetting of information not memorized, or turn reading about a practical task into full proficiency.
 
 ### Environmental Movement
 
@@ -1049,7 +1089,7 @@ The character makes an ordinary Mind-based Hearing PER Roll to awaken (a charact
 
 ### Perfect Pitch
 
-The character identifies the exact pitch of a musical tone without a roll and receives +1 to music-related Skill Rolls when pitch recognition helps.
+The character identifies the exact pitch of a musical tone without a roll and receives +1 to any music-related Skill Roll.
 
 ### Resistance
 
@@ -1064,6 +1104,8 @@ Preparing to enter the trance takes 5 minutes. The character chooses its duratio
 While simulating death, the character's Nonpersistent Powers turn off. The character cannot act, make PER Rolls, or perceive their surroundings, and gains no Life Support unless purchased separately. Only the chosen duration or waking condition ends the trance. The character's metabolic rate falls to one-tenth normal. A Paramedics Roll at -5 or a normal Forensic Medicine Roll given sufficient time detects the trance.
 
 On an ordinary failure, the character does not enter the trance. If the roll fails badly or is an 18, the character enters an uncontrolled trance and makes a Toughness Roll. Success extends the trance by 1d6 hours. Failure reduces current Stamina to 0 if it is higher and resolves [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Death And Dying|Death And Dying]] as though Killing Damage had reduced the character to 0 Stamina.
+
+The character may also use deliberate metabolic control to fool a polygraph while remaining awake and able to answer questions. Make a Simulate Death activation roll with a +2 bonus; success defeats the polygraph regardless of the operator's Skill. This use does not enter the deathlike trance or prevent questioning; failure simply fails to fool the polygraph.
 
 ### Speed Reading
 
