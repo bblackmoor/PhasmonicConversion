@@ -105,7 +105,7 @@ A Held Action may be used later in the same Segment. If it is carried into the n
 
 For example, a character makes a Half Move and Holds an attack in Segment 1. They use that attack in Segment 2 before their next regular Phase begins. They receive no further Actions in Segment 2. Their next regular Phase still occurs, forfeited, at the point assigned by their side's action order; effects lasting until that Phase end at that point. Using the Held Action does not move that expiration point or extend an existing defensive effect.
 
-When a Held Action interrupts another Action, the interrupting character acts first if the Held Action is defensive. Otherwise, the characters make opposed Dexterity Rolls. The character who succeeds by the greater amount acts first; a tie is simultaneous.
+When a Held Action interrupts another Action, the interrupting character acts first if the Held Action is defensive. If both characters are using Held Actions, apply Fast Draw's stated priority rule when applicable. Otherwise, the characters make opposed Dexterity Rolls. The character who succeeds by the greater amount acts first; a tie is simultaneous.
 
 ## Aborting
 
@@ -319,7 +319,7 @@ An appropriate Skill Roll or the matching Environmental Movement Talent cancels 
 
 | Condition            | Typical Effect                                                                               |
 | -------------------- | -------------------------------------------------------------------------------------------- |
-| Climbing | Half DCV; difficult climbs may also reduce attacks by -2 DC |
+| Climbing | Half OCV and half DCV; exceptionally difficult positions may reduce either to 0 |
 | Cluttered or cramped | -1 OCV and -2 DCV; Acrobatics may cancel                                                     |
 | Intoxicated          | -2 OCV and -2 DCV                                                                            |
 | Narrow surface       | -2 DCV and -2 DC to attacks; Acrobatics may cancel                                           |
@@ -606,7 +606,7 @@ On the ordinary Energy Blast, Hand-to-Hand Attack, and Strength damage scale, an
 Determine added damage as follows:
 
 - Each full 5 Strength provides 1 DC of unarmed damage. Leftover Strength does not add damage. When Strength adds to an Advantaged hand-to-hand attack, each such DC supplies 5 Active Points toward additional damage dice at the cost below.
-- A Martial Maneuver adds its listed DCs, including applicable Extra Damage Classes, directly as damage dice: each +1 DC adds +1d6, regardless of whether the attack does Normal or Killing Damage. These bonuses are not reduced for Advantages.
+- A Martial Maneuver adds its listed DCs directly as damage dice: each +1 DC adds +1d6, regardless of whether the attack does Normal or Killing Damage. These bonuses are not reduced for Advantages. Purchased Extra Damage Classes increase base damage for unarmed Martial Maneuvers, but count as added damage when used with a weapon. For maneuvers granting limited-purpose Strength, each Extra Damage Class instead adds +5 Strength for that purpose. See Chapter One's Martial Arts rules.
 - Two applicable Combat Skill Levels may be assigned to add +1 DC, or +1d6, instead of improving OCV or DCV. OCV-only levels, including 2-point levels, cannot be assigned to damage. A single eligible level cannot add half a DC. These bonuses are not reduced for Advantages.
 - For Strength, movement, and other bonuses that do not expressly add dice directly, combine their added DCs first. Each supplies 5 Active Points toward the cost of additional dice.
 - Damage added from Strength, Martial Maneuvers, Combat Skill Levels, movement, and other sources combined cannot more than double the attack's base damage dice unless a specific rule says otherwise.

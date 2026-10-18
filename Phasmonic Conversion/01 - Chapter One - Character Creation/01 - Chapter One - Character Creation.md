@@ -223,7 +223,7 @@ Every character knows their native language at the 4-point level for no Characte
 
 The default Everyman Skills are Acting, Climbing, Concealment, Conversation, Deduction, Paramedics, Persuasion, one Area Knowledge covering the character's home region, one Professional Skill covering the character's ordinary occupation, Shadowing, Stealth, and Transport Familiarity with commonly used local conveyances. The Professional Skill has an 11- roll; the other free Familiarities have 8- rolls. These abilities cost no Character Points. The GM may replace this list to fit the campaign; free Everyman Skills cannot be sold back. Buying a full Skill that replaces a free Everyman Familiarity costs the full normal price; the free Familiarity supplies no point credit.
 
-A character may attempt an unfamiliar Characteristic-based Skill at 8- when common sense and basic ability could plausibly suffice. Background Skills require relevant knowledge and cannot ordinarily be attempted untrained. Combat Skills, Skill Enhancers, Languages, Martial Arts, Power, Rapid Attack, Skill Levels, Transport Familiarities, Two-Weapon Fighting, Weapon Familiarities, and any Skill whose description requires training provide no untrained use. Professional Skills involving licensed or technical practice also require training. The GM has final authority when a task is too specialized to attempt without training.
+A character may attempt an unfamiliar Characteristic-based Skill at 8- when common sense and basic ability could plausibly suffice. Skill Levels, including Overall Levels, cannot improve an untrained roll; appropriate situational modifiers may still apply. Background Skills require relevant knowledge and cannot ordinarily be attempted untrained. Combat Skills, Skill Enhancers, Languages, Martial Arts, Power, Rapid Attack, Skill Levels, Transport Familiarities, Two-Weapon Fighting, Weapon Familiarities, and any Skill whose description requires training provide no untrained use. Professional Skills involving licensed or technical practice also require training. The GM has final authority when a task is too specialized to attempt without training.
 
 **Success by N points** means the target number minus the 3d6 roll equals at least N. **Success by half** means the dice total is no more than half the final target number, rounded up in the character's favor. For a 13- target number, a roll of 7 or less succeeds by half. These are different tests; use the one the rule specifies.
 
@@ -304,7 +304,7 @@ Taking one step more time than the minimum grants +1 to the roll per step. Perfo
 
 A Skill does not supply its required equipment unless its description expressly says so. When tools or facilities are essential, their absence prevents the attempt unless suitable improvised equipment or a Power can replace them. Otherwise, missing or poor equipment imposes an appropriate penalty.
 
-Animal Handler, Forgery, Gambling, Navigation, and Survival are each purchased as one complete Skill at the listed 3/2 cost; they are not divided into separately purchased categories.
+Animal Handler, Forgery, Gambling, Navigation, Survival, and Weaponsmith are each purchased as one complete Skill at the listed 3/2 cost; they are not divided into separately purchased categories.
 
 ## Skill Summary
 
@@ -378,7 +378,7 @@ In the Point Cost column, "3/2" means 3 Character Points for the base roll and 2
 | Two-Weapon Fighting   | Combat     |                           — |      10 per form |
 | Ventriloquism         | Mental     |                   9 + MND/5 |             3 /2 |
 | Weapon Familiarity    | Combat     |                           — |           1 or 2 |
-| Weaponsmith           | Mental     |                   9 + MND/5 |              2/2 |
+| Weaponsmith           | Mental     |                   9 + MND/5 |              3/2 |
 
 ## Skill Descriptions
 
@@ -442,7 +442,7 @@ Navigates organizations, forms, rules, and officials. Success locates the proper
 
 ### Climbing
 
-Climbs difficult surfaces. Routine ladders and similar surfaces require no roll. Poor handholds, speed, combat, weather, Encumbrance, or carrying another person impose penalties. Failure may mean no progress or a fall.
+Climbs difficult surfaces at a normal maximum speed of 1 hex per Phase. Routine ladders and similar surfaces require no roll. Climbing halves both OCV and DCV; exceptionally difficult positions may reduce either to 0. Appropriate climbing equipment may improve the roll or speed. Poor handholds, speed, combat, weather, Encumbrance, or carrying another person impose penalties. Failure may mean no progress or a fall.
 
 ### Combat Driving And Combat Piloting
 
@@ -455,12 +455,12 @@ Combat Skill Levels apply to the attacks or combat group chosen when purchased. 
 | Cost Per +1 | Application                                                                    |
 | ----------: | ------------------------------------------------------------------------------ |
 |           2 | One specific attack or maneuver; OCV only                                      |
-|           3 | Any three closely related attacks or maneuvers; OCV or DCV                     |
+|           3 | Three closely related attacks or maneuvers, one martial arts style, a tight weapon group, or abilities in one Power Framework; OCV or DCV |
 |           5 | A broad group of attacks, or all hand-to-hand or all ranged combat; OCV or DCV |
 |           8 | All combat; OCV or DCV                                                         |
 |          10 | Overall Level; may also be used as a noncombat Skill Level                     |
 
-A Level assigned to DCV protects against the same type of combat it covers: hand-to-hand or ranged. A 5-point Level may instead be purchased solely for +1 DCV against all physical attacks. Physical Combat Levels do not improve Mental Combat. Buy Mental Combat Levels expressly: 2 points for offensive MCV with one Mental attack, 3 points for a tight related group, or 5 points for offensive or defensive MCV with all Mental Combat. An 8-point All Combat Level covers physical and Mental Combat. A Level assigned to offensive MCV cannot simultaneously improve defensive MCV.
+A Level assigned to DCV protects against the same type of combat it covers: hand-to-hand or ranged. A 5-point Level may instead be purchased solely for +1 DCV against all physical attacks. Physical Combat Levels do not improve Mental Combat. Buy Mental Combat Levels expressly: 2 points for offensive MCV with one Mental attack, 3 points for a tight related group, or 5 points for offensive or defensive MCV with all Mental Combat. An 8-point All Combat Level covers physical and Mental Combat. A bonus to offensive MCV applies only to the attacker's MCV in a Mental Attack Roll; a bonus to defensive MCV applies only to the target's MCV when resisting a Mental Attack Roll. Neither changes the underlying MCV or benefits both uses at once. An eligible Level may be reassigned between those uses normally.
 
 Combat Skill Levels with Limitations must be based on Levels costing at least 5 points before Limitations. Such Levels improve only OCV, or offensive MCV when bought for Mental Combat, unless the GM expressly permits another use.
 
@@ -527,7 +527,7 @@ Builds, diagnoses, modifies, and repairs electronic devices. Computer Programmin
 
 Readies a weapon or accessible item as a Zero Phase Action on a successful roll. Failure requires the normal time to ready it; a severe failure may drop it. Fast Draw is bought by Weapon Familiarity group or another GM-approved group of related weapons or items.
 
-For a weapon with Clips, success permits changing one Clip as a Half Phase Action, or two Clips in a Full Phase with one roll. If two characters use Held Actions at the same time, an applicable Fast Draw Roll may replace the character's Dexterity Roll in the opposed interrupt contest. This grants no earlier regular Phase and does not override a defensive interrupt.
+For a weapon with Clips, success permits changing one Clip as a Half Phase Action, or two Clips in a Full Phase with one roll. If both characters use Held Actions at the same time, a successful applicable Fast Draw Roll lets the character act first instead of making an opposed Dexterity Roll. If both succeed with applicable Fast Draw Rolls, use their margins of success to determine order; a tie is simultaneous. If neither succeeds, use the normal opposed Dexterity Rolls. Fast Draw grants no earlier regular Phase and does not override a defensive interrupt.
 
 ### Forensic Medicine
 
@@ -547,7 +547,7 @@ Knows elite customs, etiquette, notable people, and institutions. Success avoids
 
 ### Interrogation
 
-Extracts information through sustained questioning, pressure, deception, or intimidation. Oppose it with a Mind Roll, Resistance, or an appropriate Skill. Interrogation does not guarantee truth; the GM should distinguish breaking resistance from verifying the answer.
+Extracts information through sustained questioning, pressure, deception, or intimidation. Oppose it with a Mind Roll, including any applicable Resistance bonus, or an appropriate Skill. Resistance supplies a bonus to the Mind Roll, not a separate roll. Interrogation does not guarantee truth; the GM should distinguish breaking resistance from verifying the answer.
 
 ### Inventor
 
@@ -598,15 +598,23 @@ Martial Arts is a group of purchased maneuvers, not a Skill Roll. A character mu
 | Martial Throw    |          3 |   ½    | +0  | +1  | Strength plus target's velocity/5 dice; target falls   |
 | Nerve Strike     |          4 |   ½    | -1  | +1  | 2d6 Normal NND                                         |
 | Offensive Strike |          5 |   ½    | -2  | +1  | Strength Strike +4 DC                                  |
-| Sacrifice Throw  |          3 |   ½    | +2  | +1  | Strength Strike; attacker and target fall              |
-| +1 Damage Class  |          4 |   —    |  —  |  —  | Adds +1 DC to all purchased Martial Maneuvers          |
-| Weapon Element   |          1 |   —    |  —  |  —  | Permits the style with one Weapon Familiarity category |
+| Sacrifice Throw  |          3 |   ½    | +2  | +1  | Martial Throw damage; attacker and target fall nearby |
+| +1 Damage Class  |          4 |   —    |  —  |  —  | +1 damage die or +5 limited-purpose Strength; see text |
+| Weapon Element   |          1 |   —    |  —  |  —  | Permits known styles with one narrow weapon category |
 
-Choke Hold's defined defenses are rigid neck protection, a suitable Force Field, or Self-Contained Breathing. Nerve Strike's defined defenses are rigid protection over vulnerable areas, a suitable Force Field, or Lack Of Weakness. Once a Choke Hold has rendered a target unconscious, continued application inflicts 1 Killing Stamina damage per Phase without Defense. Extra Damage Classes increase the Choke Hold's NND dice rather than its holding Strength.
+Choke Hold's defined defenses are rigid neck protection, a suitable Force Field, or Self-Contained Breathing. Nerve Strike's defined defenses are rigid protection over vulnerable areas, a suitable Force Field, or Lack Of Weakness. Once a Choke Hold has rendered a target unconscious, continued application inflicts 1 Killing Stamina damage per Phase without Defense. Extra Damage Classes increase the Choke Hold's NND dice rather than its holding Strength. Choke Hold restrains the head and neck as one limb and uses the normal Grab escape rules, including the immediate Casual Strength attempt. Its NND damage replaces squeezing or throwing; the attacker cannot also Squeeze or Throw while applying the choke. Continued NND damage on later Phases is a Half Phase Attack Action, following the normal rules for maintaining a Grab. The stated Killing damage after unconsciousness likewise requires continuing to apply the hold with a Half Phase Attack Action each Phase.
 
-Martial Throw is a Half Phase Attack Action using its listed OCV and DCV modifiers. On a hit, it inflicts the thrower's Strength damage plus 1d6 Normal Damage for every 5 hexes per Phase of the target's velocity immediately before the Throw. Discard any fractional die after calculating the Throw's total dice; apply the normal damage-doubling limit. The target lands Prone in an adjacent hex unless the thrower chooses a legal throwing distance under Chapter One's throwing rules. A successful Breakfall Roll at -1 per 2d6 of the Throw's total damage halves the Stamina loss after Defense. An Acrobatics Roll at -3 lets the target land on their feet but does not reduce damage. A Martial Throw cannot affect a target heavier than the thrower could lift with Pushed Strength and does not change side-based action order.
+Martial Throw is a Half Phase Attack Action using its listed OCV and DCV modifiers. On a hit, it inflicts the thrower's Strength damage plus 1d6 Normal Damage for every 5 hexes per Phase of the target's velocity immediately before the Throw. Discard any fractional die after calculating the Throw's total dice; apply the normal damage-doubling limit. The target lands Prone in an adjacent hex unless the thrower chooses a legal throwing distance under Chapter One's throwing rules. The thrower may reduce the Throw's damage by whole dice to add 1 hex of distance per die given up; determine the legal damage first, then subtract the sacrificed dice. A successful Breakfall Roll at -1 per 2d6 of the Throw's total damage halves the Stamina loss after Defense. An Acrobatics Roll at -3 lets the target land on their feet but does not reduce damage. A Martial Throw cannot affect a target heavier than the thrower could lift with Pushed Strength and does not change side-based action order.
 
-When used with a weapon, substitute the weapon's damage for Strength and add the maneuver's listed DCs. A Killing Strike inflicts Killing Damage. Each purchased Damage Class adds +1d6. The combined bonus from Strength, maneuvers, Combat Skill Levels, velocity, and similar sources remains subject to the normal doubling limit.
+**Legsweep** cannot affect a target heavier than the attacker could lift with Pushed Strength.
+
+**Sacrifice Throw** uses Martial Throw's damage, Breakfall and Acrobatics defenses, and weight restrictions, but the target must land in the attacker's hex or an adjacent hex. It cannot throw the target farther. The attacker also falls Prone and cannot use Breakfall or Acrobatics to avoid doing so; they may stand on a later Phase using the normal rules.
+
+**Extra Damage Classes** apply to all purchased Martial Maneuvers. Each adds +1d6 to a maneuver's damage, whether Normal or Killing, or +5 Strength to a maneuver that grants Strength solely for a limited purpose, such as Martial Grab, Martial Escape, or Martial Disarm. That Strength applies only to the maneuver's stated purpose and does not also increase Squeeze or Throw damage. Choke Hold is the stated exception: increase its NND damage rather than its holding Strength.
+
+For an unarmed Martial Maneuver, purchased Extra Damage Classes increase its base damage before applying the damage-doubling limit. Strength added to Killing Strike, Combat Skill Levels, velocity, and other added damage then remain subject to that limit. For example, Killing Strike's base 2d6 with two purchased Extra Damage Classes becomes base 4d6; added Strength and other bonuses can raise it to at most 8d6. When using a weapon, substitute the weapon's damage for Strength; maneuver bonuses and purchased Extra Damage Classes count as added damage and cannot increase the weapon's base damage for doubling purposes. All applicable added-damage sources together remain subject to the normal doubling limit.
+
+**Weapon Element** costs 1 point per narrow Weapon Familiarity category and permits the character's known Martial Maneuvers with that category of weapons. Where Weapon Familiarity is required, the character must also possess it. A purchased Weapon Element applies across the character's known styles and does not remove any weapon's inherent penalties. A style learned specifically with a weapon, such as fencing, includes use with that weapon without a separate Element, but grants neither unarmed use nor a free Element for other styles.
 
 ### Mechanics
 
@@ -655,7 +663,7 @@ Controls or improvises with a defined Power or coherent special effect. Choose t
 
 ### Professional Skill
 
-Represents practical competence in an occupation, craft, or routine activity. It costs 2 Character Points for 11-, +1 to base it on Mind or another appropriate Characteristic, and +1 for each +1 thereafter. Professional Skill includes ordinary tools and procedures but not separate specialized Skills the job genuinely requires.
+Represents practical competence in an occupation, craft, or routine activity. It costs 2 Character Points for 11-, +1 to base it on Mind or another appropriate Characteristic, and +1 for each +1 thereafter. Professional Skill includes knowledge of ordinary tools and procedures but not separate specialized Skills the job genuinely requires.
 
 ### Rapid Attack
 
@@ -747,7 +755,7 @@ One point grants routine operation of a narrow class of vehicle or mount; 2 poin
 
 ### Two-Weapon Fighting
 
-Buy hand-to-hand and ranged versions separately for 10 Character Points each. The Skill permits Sweep or Rapid Fire with two one-handed weapons, removes the off-hand penalty, removes the first -2 OCV multiple-attack penalty, and replaces halved DCV with -2 DCV. Further attacks take the normal cumulative penalty. It remains a Full Phase Action unless the character also has the applicable Rapid Attack. Strength adds normally to both eligible hand-to-hand attacks. The hand-to-hand and ranged versions cannot be combined to mix one hand-to-hand attack and one ranged attack in the same use. Using Autofire attacks requires Rapid Autofire. Additional limbs do not extend the exemption beyond the first two attacks; further attacks incur normal penalties. Two-Weapon Fighting grants attacks, not additional Phases.
+Buy hand-to-hand and ranged versions separately for 10 Character Points each. The Skill permits Sweep or Rapid Fire with two one-handed weapons, removes the off-hand penalty, removes the first -2 OCV multiple-attack penalty, and replaces halved DCV with -2 DCV. Further attacks take the normal cumulative penalty. It remains a Full Phase Action unless the character also has the applicable Rapid Attack. Strength adds normally to both eligible hand-to-hand attacks. The hand-to-hand and ranged versions cannot be combined to mix one hand-to-hand attack and one ranged attack in the same use. Using Autofire attacks requires Rapid Autofire. If an Autofire Skill is used, apply Two-Weapon Fighting's -2 DCV and then halve the result for the Autofire Skill; the Skill's halving is separate from the Rapid Fire or Sweep halving that Two-Weapon Fighting replaces. Additional limbs do not extend the exemption beyond the first two attacks; further attacks incur normal penalties. Two-Weapon Fighting grants attacks, not additional Phases.
 
 ### Ventriloquism
 
@@ -775,7 +783,7 @@ One point covers a narrow weapon category; 2 points covers a purchasable broad g
 
 ### Weaponsmith
 
-Builds, identifies, maintains, modifies, and repairs one weapon category. The first category costs 2 Character Points and each additional category costs 1; +1 with all categories costs 2. Demolitions is required for explosives and Inventor for genuinely new designs.
+Builds, identifies, maintains, modifies, and repairs weapons generally. Weaponsmith is one complete Mind-based Skill costing 3 Character Points for its base roll and 2 points per +1; the types below are examples of its scope, not separate purchases. Unfamiliar technology, unavailable tools, or unusual construction may impose penalties. Demolitions is required for explosives and Inventor for genuinely new designs.
 
 | Category                    | Examples                                     |
 | --------------------------- | -------------------------------------------- |
