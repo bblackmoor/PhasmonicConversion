@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-17T18:41:11-04:00
+modified: 2026-10-18
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
@@ -96,6 +96,8 @@ Characters have five primary characteristics and two figured characteristics. Th
 ## Rounding
 
 Round calculated values to the nearest whole number. An exact half rounds in the character's favor. Round only after completing the calculation.
+
+Dice pools and Damage Classes are exceptions: discard every fractional die or DC instead of rounding to the nearest whole number. Buy and roll only whole dice; a result below 1 die supplies no die.
 
 For example, Dexterity 10 gives OCV and DCV 3, while Dexterity 11 gives OCV and DCV 4. Toughness 12 gives Defense 2, while Toughness 13 gives Defense 3.
 
@@ -575,7 +577,7 @@ Martial Arts is a group of purchased maneuvers, not a Skill Roll. A character mu
 
 Choke Hold's defined defenses are rigid neck protection, a suitable Force Field, or Self-Contained Breathing. Nerve Strike's defined defenses are rigid protection over vulnerable areas, a suitable Force Field, or Lack Of Weakness. Once a Choke Hold has rendered a target unconscious, continued application inflicts 1 Killing Stamina damage per Phase without Defense. Extra Damage Classes increase the Choke Hold's NND dice rather than its holding Strength.
 
-Martial Throw is a Half Phase Attack Action using its listed OCV and DCV modifiers. On a hit, it inflicts the thrower's Strength damage plus 1d6 Normal Damage for every 5 hexes per Phase of the target's velocity immediately before the Throw. Retain a remaining half die and discard any smaller fraction; apply the normal damage-doubling limit. The target lands Prone in an adjacent hex unless the thrower chooses a legal throwing distance under Chapter One's throwing rules. A successful Breakfall Roll at -1 per 2d6 of the Throw's total damage halves the Stamina loss after Defense. An Acrobatics Roll at -3 lets the target land on their feet but does not reduce damage. A Martial Throw cannot affect a target heavier than the thrower could lift with Pushed Strength and does not change side-based action order.
+Martial Throw is a Half Phase Attack Action using its listed OCV and DCV modifiers. On a hit, it inflicts the thrower's Strength damage plus 1d6 Normal Damage for every 5 hexes per Phase of the target's velocity immediately before the Throw. Discard any fractional die after calculating the Throw's total dice; apply the normal damage-doubling limit. The target lands Prone in an adjacent hex unless the thrower chooses a legal throwing distance under Chapter One's throwing rules. A successful Breakfall Roll at -1 per 2d6 of the Throw's total damage halves the Stamina loss after Defense. An Acrobatics Roll at -3 lets the target land on their feet but does not reduce damage. A Martial Throw cannot affect a target heavier than the thrower could lift with Pushed Strength and does not change side-based action order.
 
 When used with a weapon, substitute the weapon's damage for Strength and add the maneuver's listed DCs. A Killing Strike inflicts Killing Damage. Each purchased Damage Class adds +1d6. The combined bonus from Strength, maneuvers, Combat Skill Levels, velocity, and similar sources remains subject to the normal doubling limit.
 
@@ -1362,3 +1364,4 @@ Characters normally spend Experience Points between adventures. The GM may permi
 | Resounding success                                   | Optional +1 |
 
 A one-session adventure is ordinarily worth about 2 Experience Points. Failure does not erase what characters learned, and the GM should not remove previously awarded Experience Points. In a Superheroic campaign, review improvements carefully against Active Point, Damage Class, defense, and niche-protection limits.
+

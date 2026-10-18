@@ -11,6 +11,7 @@ This chapter describes Powers and Power Modifiers available in the Phasmonic Con
 
 - Powers activate and remain active without spending a resource unless their own rules say otherwise.
 - Point costs are base costs before Advantages and Limitations.
+- Buy and roll only whole dice. Discard any fractional die after calculating the applicable dice pool. Fixed-effect Damage Classes are also whole numbers; discard fractional DCs.
 - Constant attacks use the timing and maintenance rules in [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Constant Attacks|Constant Attacks]].
 - Activating an Attack Power normally takes a Half Phase Attack Action and ends the character's Phase. Aid and activated Healing also take Half Phase Attack Actions. A completely willing recipient of Aid or Healing requires no Attack Roll; an unwilling target uses the listed target value. A character may take a compatible Half Phase Action before a Half Phase Attack Action.
 - Activating or turning off a personal defensive Power normally takes a Zero Phase Action. Movement uses its normal movement Actions, and sensory abilities use their stated perception or activation Actions. A Power's specific rules, including Regeneration's automatic healing, override these defaults.
@@ -64,7 +65,7 @@ Damaging Powers use one of two basic forms:
 
 **Value:** +0 Advantage
 
-With GM approval, define a Power that normally adds the face values of its effect dice as Standard Effect when purchased. Each full die provides 3 points of damage or effect instead of being rolled; a half die provides 1 point. For example, a 6d6 Energy Blast inflicts 18 Stamina damage before Defense, while 2d6 Healing restores 6 Stamina before its other restrictions apply.
+With GM approval, define a Power that normally adds the face values of its effect dice as Standard Effect when purchased. Each die provides 3 points of damage or effect instead of being rolled. For example, a 6d6 Energy Blast inflicts 18 Stamina damage before Defense, while 2d6 Healing restores 6 Stamina before its other restrictions apply.
 
 The choice is fixed; the character cannot switch between Standard Effect and rolling on each use. The GM may approve Standard Effect for a fixed portion of a Power. When Strength or other bonuses add dice, apply Standard Effect to the same proportion of the final dice. Attack Rolls, defenses, resistance rolls, effect thresholds, and maximum-effect limits remain unchanged.
 
@@ -712,7 +713,7 @@ Healing that actually restores Stamina stabilizes a living, dying character even
 
 Regeneration is an Adder to Healing Stamina. It changes that Healing purchase into automatic, Persistent self-healing. It requires no Action or activation roll and continues while the character is Stunned or unconscious. Other Power Modifiers and requirements still apply.
 
-At the end of each Turn, follow [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Recovery|Chapter Two's End-Of-Turn Sequence]]: Adjustment fade and return, dying loss and the death check, Regeneration and other scheduled healing, then eligible automatic Recovery Rolls. At the Regeneration step, restore the Healing's Standard Effect amount: 3 Stamina per full die and 1 Stamina per half die, up to the character's current maximum Stamina. Outside combat, restore the same amount every 12 seconds. For example, 1d6 Healing with Regeneration restores 3 Stamina per Turn; 2d6 restores 6.
+At the end of each Turn, follow [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Recovery|Chapter Two's End-Of-Turn Sequence]]: Adjustment fade and return, dying loss and the death check, Regeneration and other scheduled healing, then eligible automatic Recovery Rolls. At the Regeneration step, restore the Healing's Standard Effect amount: 3 Stamina per die, up to the character's current maximum Stamina. Outside combat, restore the same amount every 12 seconds. For example, 1d6 Healing with Regeneration restores 3 Stamina per Turn; 2d6 restores 6.
 
 Regeneration can restore all lost Stamina over time. Healing's normal maximum-effect and daily reuse restrictions do not apply. Actual Stamina restoration stabilizes a living, dying character, even below 1 Stamina. A character who dies at the preceding death check requires Resurrection before Regeneration can restore them. It restores current Stamina, not Character Points removed from Characteristics or Powers.
 
@@ -1650,19 +1651,19 @@ The Power never causes Knockback or Knockdown. This Limitation may be applied on
 ## Increased STUN Multiplier
 
 > [!conversion]- Source-System Note
-> The Phasmonic Conversion does not roll a STUN Multiplier or maintain a separate STUN damage total. Convert each +1 Increased STUN Multiplier into 25% more base damage dice instead of discarding its benefit. First convert the attack to the Phasmonic damage scale, then multiply its base dice by **1 + ¼ per +1 Increased STUN Multiplier**. A former +1 gives ×1¼; +2 gives ×1½. Apply this conversion once, before Strength, Martial Maneuvers, Combat Skill Levels, or other added damage. Retain half dice and discard any smaller remaining fraction, as under Damage Classes: 6d6 with +1 becomes 7½d6; 7d6 with +1 becomes 8½d6.
+> The Phasmonic Conversion does not roll a STUN Multiplier or maintain a separate STUN damage total. Convert each +1 Increased STUN Multiplier into 25% more base damage dice instead of discarding its benefit. First convert the attack to the Phasmonic damage scale, then multiply its base dice by **1 + ¼ per +1 Increased STUN Multiplier**. A former +1 gives ×1¼; +2 gives ×1½. Apply this conversion once, before Strength, Martial Maneuvers, Combat Skill Levels, or other added damage. Discard the entire fractional remainder, as under Damage Classes: 6d6 with +1 becomes 7d6; 7d6 with +1 becomes 8d6. A result below one full die supplies no die.
 >
-> Keep the attack's damage type. The resulting dice determine Stamina damage, DC, structural effects, and the base damage-doubling limit normally. Price each full die at 5 Character Points and a half die at 3 points before applying the remaining Advantages and Limitations; do not also charge for Increased STUN Multiplier. Recalculate Active Points and Real Cost from the converted attack.
+> Keep the attack's damage type. The resulting dice determine Stamina damage, DC, structural effects, and the base damage-doubling limit normally. Price each remaining die at 5 Character Points before applying the remaining Advantages and Limitations; do not also charge for Increased STUN Multiplier. Recalculate Active Points and Real Cost from the converted attack.
 
 ## Reduced Penetration
 
 **Value:** -¼ Limitation
 
-After adding any Strength damage or other damage bonuses, divide the attack's dice, partial dice, and added points into two pools as evenly as possible. If they cannot be divided exactly, assign the larger portion to either pool. Make one Attack Roll. On a hit, roll both damage pools separately and apply the target's Defense separately to each result. Add the Stamina damage remaining from both pools; it is one attack and one instance of Stamina loss for Stunning and other effects.
+After adding any Strength damage or other damage bonuses and discarding fractional dice, divide the attack's whole dice into two pools as evenly as possible. Put an odd remaining die in either pool; for example, 7d6 becomes 4d6 and 3d6. Do not split a die. A 1d6 attack produces one 1d6 pool and one empty pool. Make one Attack Roll. On a hit, roll both damage pools separately and apply the target's Defense separately to each result. Add the Stamina damage remaining from both pools; it is one attack and one instance of Stamina loss for Stunning and other effects.
 
 Determine Knockback using the DC of the larger pool. A Reduced Penetration attack can affect only one target unless another rule says otherwise.
 
-Against a structure, divide the attack's total DC into two pools as evenly as possible, apply structural Defense separately to each pool, and add the resulting Durability loss.
+Against a structure, divide the attack's whole DCs into two pools as evenly as possible, placing an odd remaining DC in either pool. Apply structural Defense separately to each pool and add the resulting Durability loss.
 
 ## Damage Shield
 
@@ -2119,3 +2120,4 @@ Advantages and Limitations on the entire Multipower modify the reserve and must 
 A VPP has a Pool and a Control Cost. The Pool's Character Points are never modified. Advantages and Limitations on the Framework apply to the Control Cost. At any moment, the combined Real Cost of Powers in the Pool cannot exceed the Pool, and no one Power may have more Active Points than the Pool.
 
 Changing Powers outside combat takes between 1 Turn and 1 Minute and requires no roll. To change them in combat, use an appropriate Power Skill as a Full Phase Action at -1 per 10 Active Points being created or reconfigured. The Skill costs 3 Character Points for a 9 + Mind/5 roll and +1 per additional 2 Character Points. Failure wastes the Action and leaves the prior allocation in place. Constant Powers end when their Pool points are reassigned unless an approved construction makes their effects independent. The GM approves every configuration for concept, legality, and balance.
+

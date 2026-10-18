@@ -50,7 +50,7 @@ Every damaging attack inflicts either Normal Damage or Killing Damage. Both use 
 
 Roll the damage dice and add the face values. Subtract the target's Defense, to a minimum of 0, and subtract the remaining damage from Stamina.
 
-Each 1d6 of damage supplies 1 Damage Class and normally costs 5 Character Points before modifiers. Advantages and Limitations change point cost, not DC.
+Each 1d6 of damage supplies 1 Damage Class and normally costs 5 Character Points before modifiers. Advantages and Limitations change point cost, not DC. All dice pools and Damage Classes use whole numbers; discard fractional dice and DCs. Less than one full die contributes no die.
 
 > [!conversion]- Source-System Note
 > Damage Class replaces BODY rolled when a standard rule uses BODY as a fixed measure of force, penetration, or structural effect.
@@ -90,3 +90,4 @@ Unliving structures use Defense and Durability. Subtract Defense from an attack'
 - `Phasmonic Conversion/000 - Table Of Contents/` contains the complete table of contents, including individual Skills, Talents, combat maneuvers, and Powers.
 - `Phasmonic Conversion/Appendix A - Phasmonic Character Sheet/` contains a printable, system-specific character record.
 - `Phasmonic Conversion/Appendix B - Hero System 5e/` contains the unchanged standard reference text. Its original terminology remains intact.
+

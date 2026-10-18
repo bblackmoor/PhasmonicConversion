@@ -53,14 +53,14 @@ At the GM's option, each additional 5 Character Points doubles the number of oth
 > The weapon tables reproduce the standard hand-to-hand, muscle-powered ranged, firearm, explosive, and vehicle weapon rules with these changes already applied:
 >
 > - Keep OCV, Range Modifier, Shots, STR Minimum, Length, mass, Areas Of Effect, Charges, and weapon notes.
-> - Convert each +1 Increased STUN Multiplier into 25% more converted base damage dice before deleting the STUNx column and multiplier notation. Apply the percentage once, retain half dice, and discard any smaller remaining fraction. Keep the damage type; the resulting dice determine DC and cost normally. Reduced STUN Multiplier grants no discount.
+> - Convert each +1 Increased STUN Multiplier into 25% more converted base damage dice before deleting the STUNx column and multiplier notation. Apply the percentage once and discard the entire fractional die remainder. Keep the damage type; the resulting dice determine DC and cost normally. Reduced STUN Multiplier grants no discount.
 > - An entry marked **N** keeps its listed number of dice and inflicts Normal Damage.
 > - Every other ordinary weapon-damage entry is Killing Damage and is converted with the table above. An explicit **K** confirms Killing Damage.
 > - An entry marked **E** describes an energy special effect only. Defense applies unless the attack has AVLD, NND, or another specific defense rule.
 > - Hand-to-hand weapons are built from Hand-to-Hand Attack; ranged weapons are built from Energy Blast. Either Power may be bought as Normal or Killing Damage.
 > - An old reference to an attack's BODY, such as for penetrating a barrier, uses the weapon's DC.
 >
-> First convert the standard Killing Damage dice by DC, then multiply those dice by 1 + ¼ per +1 Increased STUN Multiplier. For example, 6d6 with a former +1 multiplier becomes 7½d6; 7d6 becomes 8½d6 after discarding the final quarter die. Apply this increase before Strength or other added damage, and do not also retain the old Advantage. Price each full damage die at 5 points and a half die at 3 points before other modifiers. Recalculate the complete weapon with the Phasmonic rules; removed resource modifiers contribute no cost. The weapon tables below already include these conversions.
+> First convert the standard Killing Damage dice by DC, then multiply those dice by 1 + ¼ per +1 Increased STUN Multiplier. Discard all fractional dice: 6d6 with a former +1 multiplier becomes 7d6; 7d6 becomes 8d6. Apply this increase before Strength or other added damage, and do not also retain the old Advantage. Price each remaining damage die at 5 points before other modifiers. Recalculate the complete weapon with the Phasmonic rules; removed resource modifiers contribute no cost. The weapon tables below already include these conversions.
 
 ### Weapon Point Costs
 
@@ -68,7 +68,7 @@ At the GM's option, each additional 5 Character Points doubles the number of oth
 
 The listed costs use these constructions:
 
-- **Attack:** Hand-to-Hand Attack or Energy Blast at 5 points per full listed die plus 3 points for a half die, or Entangle at 10 points per die. Apply the listed Advantages and Limitations at their Chapter Three values. All weapons have OAF (-1); Bulky adds -½ to that Focus. Apply STR Minimum and Required Hands where listed. Ranged weapons with a STR Minimum also have STR Minimum Cannot Add Or Subtract Damage (-½), except the throwing knife. Negative OCV and RMod entries remain fixed weapon penalties and receive no separate discount. No unlisted restriction contributes a discount.
+- **Attack:** Hand-to-Hand Attack or Energy Blast at 5 points per listed die, or Entangle at 10 points per die. Use only whole dice. Apply the listed Advantages and Limitations at their Chapter Three values. All weapons have OAF (-1); Bulky adds -½ to that Focus. Apply STR Minimum and Required Hands where listed. Ranged weapons with a STR Minimum also have STR Minimum Cannot Add Or Subtract Damage (-½), except the throwing knife. Negative OCV and RMod entries remain fixed weapon penalties and receive no separate discount. No unlisted restriction contributes a discount.
 - **Accuracy:** Each +1 OCV is a 5-point Combat Skill Level covering the weapon's attacks. Each +1 RMod is a 3-point Penalty Skill Level against Range penalties with the weapon. These are separate components with the weapon's Focus and Required Hands Limitations; do not apply its damage Advantages, STR Minimum, or ammunition restrictions to them. The OCV levels included in a weapon cannot be reassigned to DCV or damage.
 - **Reach:** Buy Stretching at 5 points per 2 meters, with the weapon's Focus and Required Hands and Only To Extend Weapon Reach (-1). This permits attacks, Grabs, and Disarms that the weapon's shape allows, but provides no independent body extension, pulling movement, Noncombat extension, or Stretching damage bonus. L buys 2 meters, L2 buys 4 meters, and each whip buys its listed 6 meters.
 - **Thrown hand-to-hand weapons:** Can Be Thrown adds a Naked Ranged Advantage (+½) for that weapon's attack. Its Active Points are half the attack's base points. Calculate its cost as the weapon attack's Real Cost with Ranged minus its Real Cost without Ranged, then apply Range Based On Strength (-¼) to that difference and round. That restriction applies only to throwing; ordinary melee use remains available. The thrown weapon must be recovered before it can be used again. The separately listed throwing knife uses Energy Blast with Range Based On Strength (-¼), its listed Recoverable Charges, and its existing exception permitting Strength to add damage.
@@ -141,8 +141,8 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 | Great axe | 0 | 7d6 K | 16 | 35/11 | M | 2H |
 | Hand axe or hatchet | 0 | 3d6 K | 6 | 22/8 | S | Can be thrown |
 | Small axe | 0 | 4d6 K | 8 | 20/8 | M | — |
-| Hammer | 0 | 3½d6 K | 10 | 18/7 | M | — |
-| Small hammer | 0 | 2½d6 K | 8 | 13/5 | M | — |
+| Hammer | 0 | 3d6 K | 10 | 15/6 | M | — |
+| Small hammer | 0 | 2d6 K | 8 | 10/4 | M | — |
 | War hammer | -1 | 5d6 K | 13 | 25/9 | M | 1½H |
 | Mace | 0 | 4d6 K | 10 | 20/8 | M | — |
 | Great mace | 0 | 6d6 K | 15 | 30/9 | M | 2H |
@@ -173,7 +173,7 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 | Battle flail | 0 | 6d6 K | 18 | 30/9 | M | 2H |
 | Bladed flail | 0 | 4d6 K | 13 | 20/8 | M | — |
 | Military flail | -1 | 5d6 K | 15 | 25/8 | M | 1½H |
-| War flail | 0 | 3½d6 K | 13 | 18/7 | M | — |
+| War flail | 0 | 3d6 K | 13 | 15/6 | M | — |
 | Lance | 0 | 5d6 K | 13 | 35/11 | L2 | Only on horseback |
 | Quarterstaff | +1 | 4d6 N | 10 | 25/9 | M | 2H |
 | Whip | 0 | 2d6 K | 5 | 25/9 | M | Reach: 6 meters; can Grab |
@@ -209,7 +209,7 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 | .38 S&W Model 10 | +0 | +0 | 3d6 K | 6 | 7 | 15/4 | — |
 | .357 Magnum Colt Python | +1 | +0 | 5d6 K | 6 | 10 | 30/8 | — |
 | .41 Magnum S&W Model 57 | +0 | +0 | 5d6 K | 6 | 10 | 25/6 | — |
-| .44 Magnum Llama Super Comanche | -1 | +0 | 7½d6 K | 6 | 12 | 38/9 | — |
+| .44 Magnum Llama Super Comanche | -1 | +0 | 7d6 K | 6 | 12 | 35/8 | — |
 | .45 Colt Peacemaker | +0 | +0 | 6d6 K | 6 | 10 | 30/7 | — |
 | **Semiautomatic Pistols**       |     |      |                   |       |         |              |                                                  |
 | .22 LR High Standard Trophy | +1 | +1 | 2d6 K | 10 | 6 | 18/6 | — |
@@ -217,11 +217,11 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 | .380 ACP Walther PPK/S | +1 | -1 | 3d6 K | 7 | 6 | 20/6 | — |
 | 9mm Makarov PM | +0 | -1 | 4d6 K | 8 | 6 | 20/5 | — |
 | 9mm Browning Hi-Power | +0 | +0 | 4d6 K | 20 | 7 | 20/6 | — |
-| .44 Automag | +0 | +0 | 7½d6 K | 7 | 14 | 38/9 | — |
+| .44 Automag | +0 | +0 | 7d6 K | 7 | 14 | 35/9 | — |
 | .45 ACP Colt M1911 | +1 | +0 | 6d6 K | 7 | 9 | 35/9 | — |
-| .50 AE Desert Eagle | +1 | +0 | 8½d6 K | 9 | 13 | 48/13 | — |
+| .50 AE Desert Eagle | +1 | +0 | 8d6 K | 9 | 13 | 45/13 | — |
 | **Submachine Guns**             |     |      |                   |       |         |              |                                                  |
-| .223 Bushmaster | +1 | +1 | 7½d6 K | 30 | 12 | 65/22 | AF5 |
+| .223 Bushmaster | +1 | +1 | 7d6 K | 30 | 12 | 60/20 | AF5 |
 | .32 CZ Model 61 Skorpion | +1 | -1 | 3d6 K | 20 | 8 | 27/9 | AF5 |
 | 9mm Uzi | +1 | +0 | 4d6 K | 40 | 12 | 35/12 | AF5 |
 | 9mm H&K MP5 | +1 | +0 | 4d6 K | 30 | 12 | 35/12 | AF5 |
@@ -229,31 +229,31 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 | .45 ACP M3A1 Grease Gun | +0 | +0 | 6d6 K | 30 | 12 | 45/15 | AF5 only |
 | .45 ACP Thompson M1928 | +0 | +0 | 6d6 K | 50 | 14 | 45/15 | AF5 |
 | **Hunting And Sniper Rifles**   |     |      |                   |       |         |              |                                                  |
-| 7.62mm SVD Dragunov | +1 | +2 | 8½d6 K | 10 | 15 | 54/14 | 2H |
-| .30-06 Springfield M1903 | +1 | +1 | 8½d6 K | 5 | 13 | 51/12 | 2H |
-| .30-06 M1 Garand | +0 | +1 | 8½d6 K | 8 | 15 | 46/10 | 2H |
+| 7.62mm SVD Dragunov | +1 | +2 | 8d6 K | 10 | 15 | 51/13 | 2H |
+| .30-06 Springfield M1903 | +1 | +1 | 8d6 K | 5 | 13 | 48/11 | 2H |
+| .30-06 M1 Garand | +0 | +1 | 8d6 K | 8 | 15 | 43/9 | 2H |
 | .450 Magnum H&H African | +0 | +2 | 10d6 K | 2 | 16 | 56/11 | 2H |
 | **Assault Rifles**              |     |      |                   |       |         |              |                                                  |
 | .30 M2 Carbine | +0 | +1 | 5d6 K | 30 | 14 | 40/12 | 2H, AF5 |
-| 5.56mm Colt M16/M16A1 | +1 | +1 | 7½d6 K | 30 | 13 | 65/19 | 2H, AF5 |
-| 5.45mm AK-74 | +1 | +1 | 7½d6 K | 30 | 14 | 65/19 | 2H, AF5 |
-| 7.62mm AK-47/AKM | +1 | +1 | 7½d6 K | 30 | 14 | 65/19 | 2H, AF5 |
-| 7.62mm FN-FAL | +1 | +2 | 8½d6 K | 20 | 16 | 75/20 | 2H, AF5 |
+| 5.56mm Colt M16/M16A1 | +1 | +1 | 7d6 K | 30 | 13 | 60/18 | 2H, AF5 |
+| 5.45mm AK-74 | +1 | +1 | 7d6 K | 30 | 14 | 60/18 | 2H, AF5 |
+| 7.62mm AK-47/AKM | +1 | +1 | 7d6 K | 30 | 14 | 60/18 | 2H, AF5 |
+| 7.62mm FN-FAL | +1 | +2 | 8d6 K | 20 | 16 | 71/19 | 2H, AF5 |
 | **Shotguns**                    |     |      |                   |       |         |              |                                                  |
 | .410 shot | +0 | +0 | 6d6 K | 5 | 8 | 60/11 | 2H, AE1, LR 20 hexes, RR, RP |
 | .410 slug | +0 | +0 | 6d6 K | 5 | 8 | 30/6 | 2H, LR 50 hexes |
 | 12-gauge shot | +0 | +0 | 10d6 K | 5 | 12 | 100/18 | 2H, AE1, LR 20 hexes, RR, RP |
 | 12-gauge slug | +0 | +0 | 10d6 K | 5 | 12 | 50/10 | 2H, LR 50 hexes |
 | **Heavy Weapons**               |     |      |                   |       |         |              |                                                  |
-| 7.62mm M60 LMG | +1 | +1 | 8½d6 K | 250 | 16 | 94/26 | AF10, Bulky |
+| 7.62mm M60 LMG | +1 | +1 | 8d6 K | 250 | 16 | 88/24 | AF10, Bulky |
 | .50 M2HB HMG | +1 | +4 | 11d6 K | 110 | 20 | 127/31 | AF10, Bulky, Crew 3 |
 | M72A3 LAW rocket | +0 | +1 | 25d6 K, EX, AP | 1 | 12 | 253/38 | 2H, Extra Time: Extra Phase, SFW |
 | Wire-guided missile | +0 | +0 | 30d6 K, EX, AP ×2 | 1 | 12 | 487/67 | Crew 4, Extra Time: 1 Turn, IMR ×5, NRM |
-| 57mm M18 recoilless rifle | -1 | +3 | 23½d6 K, AP | 1 | 15 | 186/31 | 2H, Crew 2 |
-| FIM-92A Stinger SAM | +2 | +0 | 18½d6 K, EX | 1 | 12 | 219/32 | 2H, Crew 2, Extra Time: 1 Turn, IMR ×5, NRM, SFW |
+| 57mm M18 recoilless rifle | -1 | +3 | 23d6 K, AP | 1 | 15 | 181/31 | 2H, Crew 2 |
+| FIM-92A Stinger SAM | +2 | +0 | 18d6 K, EX | 1 | 12 | 212/31 | 2H, Crew 2, Extra Time: 1 Turn, IMR ×5, NRM, SFW |
 | **Science-Fiction Pistols**     |     |      |                   |       |         |              |                                                  |
 | Blaster pistol | +1 | +0 | 9d6 N, energy | 8 | 32 | 50/12 | — |
-| Gyrojet pistol | +2 | -1 | 7½d6 K | 7 | 16 | 48/14 | — |
+| Gyrojet pistol | +2 | -1 | 7d6 K | 7 | 16 | 45/13 | — |
 | Laser pistol | +1 | +0 | 6d6 K, AP, energy | 9 | 32 | 50/13 | — |
 | Neutron pistol | +1 | +0 | 4d6 N, NND | 7 | 32 | 45/11 | — |
 | **Science-Fiction Rifles**      |     |      |                   |       |         |              |                                                  |
@@ -282,7 +282,7 @@ STR Minimum is a weapon-handling requirement. Unless the weapon has **STR Minimu
 
 **STR Minimum Cannot Add Or Subtract Damage** is an additional -½ Limitation. Required Hands is -½ for two-handed, -¼ for one-and-a-half-handed, and -0 for one-handed.
 
-Use the Chapter Two added-damage rules for hand-to-hand weapons. Each full 5 Strength above the weapon's STR Minimum supplies 5 Active Points of added damage. Convert those points to dice at the weapon's cost per die, including damage-affecting Advantages such as Armor Piercing or Penetrating. Retain half dice and discard smaller fractions. For example, 15 Strength above the minimum adds 3d6 to an unadvantaged weapon or 2d6 to a weapon with Armor Piercing (+½). Martial Maneuvers and eligible Combat Skill Levels add their bonus dice directly; 2-point OCV-only levels cannot add damage.
+Use the Chapter Two added-damage rules for hand-to-hand weapons. Each full 5 Strength above the weapon's STR Minimum supplies 5 Active Points of added damage. Convert those points to dice at the weapon's cost per die, including damage-affecting Advantages such as Armor Piercing or Penetrating. Discard every fractional die. For example, 15 Strength above the minimum adds 3d6 to an unadvantaged weapon or 2d6 to a weapon with Armor Piercing (+½). Martial Maneuvers and eligible Combat Skill Levels add their bonus dice directly; 2-point OCV-only levels cannot add damage.
 
 Strength, Martial Maneuvers, Combat Skill Levels, movement, and similar bonuses combined cannot increase the attack beyond twice its base damage dice unless a specific rule says otherwise.
 
@@ -436,7 +436,7 @@ For a sideswipe or glancing collision, use the standard Move By calculation. For
 
 Use only the vehicle's Strength from its base and Size, not extra lifting Strength. A sideswipe or controlled low-speed collision normally inflicts Normal Damage. A head-on, crushing, sharp, or high-speed collision normally inflicts Killing Damage.
 
-Vehicle collisions are not capped by the vehicle's Defense plus current Durability; the Objects As Weapons cap applies to ordinary objects and improvised weapons. The struck target takes the full collision DC. The striking vehicle suffers structural damage from one-third of that DC for a sideswipe or one-half for a full collision, rounded in its favor. Resolve that reduced DC against the vehicle's Defense and Durability. Occupants roll the same reduced number of damage dice against Stamina; effective seatbelts, airbags, crash couches, or similar restraints halve those dice again.
+Vehicle collisions are not capped by the vehicle's Defense plus current Durability; the Objects As Weapons cap applies to ordinary objects and improvised weapons. The struck target takes the full collision DC. The striking vehicle suffers structural damage from one-third of that DC for a sideswipe or one-half for a full collision, discarding fractional DCs. Resolve that reduced DC against the vehicle's Defense and Durability. Occupants roll the same reduced number of damage dice against Stamina; effective seatbelts, airbags, crash couches, or similar restraints halve those dice again. Discard any fractional die; fewer than 1d6 inflicts no dice of occupant damage.
 
 # Breathing, Drowning, And Exposure
 
@@ -543,7 +543,7 @@ Direct contact with a caustic chemical inflicts Killing Damage each Segment unti
 
 | Chemical             | Killing Damage Per Segment |
 | -------------------- | -------------------------: |
-| Diluted, weak        |                        ½d6 |
+| Diluted, weak        | 0 (no damage dice) |
 | Concentrated, weak   |                        1d6 |
 | Diluted, strong      |                        2d6 |
 | Concentrated, strong |                        4d6 |
@@ -628,7 +628,7 @@ Apply attack modifiers as follows:
 
 - **Armor Piercing and Hardened:** Armor Piercing halves non-Hardened structural Defense as normal. Each applicable level of Hardened counters one level of Armor Piercing or Penetrating.
 - **Penetrating:** After applying Defense, the structure loses the greater of the normal Durability loss or the attack's DC. Applicable Hardened Defense negates this minimum but not any Durability loss that would ordinarily pass through Defense.
-- **Reduced Penetration:** Divide the attack's total DC into two pools as evenly as possible, apply structural Defense separately to each pool, and add the resulting Durability loss.
+- **Reduced Penetration:** Divide the attack's whole DCs into two pools as evenly as possible, placing an odd remaining DC in either pool. Apply structural Defense separately to each pool and add the resulting Durability loss.
 - **Vulnerability:** Multiply the attack's fixed DC by the structure's Vulnerability before applying structural Defense.
 
 Normal and Killing Damage affect structures identically unless the special effect is clearly unsuitable or especially effective. A small bullet may fail against a massive earthen bank; a cutting torch may be more effective against a metal lock than against stone.
@@ -1144,11 +1144,11 @@ Recalculate exact vehicle point costs from the listed Characteristics and equipm
 
 Common armaments include:
 
-- **M1A1:** main gun 30d6 Killing; two 7.62mm machine guns 8½d6 Killing Autofire 10; one 12.7mm machine gun 11d6 Killing Autofire 10.
+- **M1A1:** main gun 30d6 Killing; two 7.62mm machine guns 8d6 Killing Autofire 10; one 12.7mm machine gun 11d6 Killing Autofire 10.
 - **M113A2:** machine gun 11d6 Killing Autofire 5.
 - **F-15E:** cannon 15d6 Killing Autofire 10; bombs 12d6 Killing Explosion.
 - **SuperCobra:** cannon 15d6 Killing Autofire 10; anti-tank missiles 12d6 Killing Armor Piercing Explosion.
-- **Apache:** chain gun 17½d6 Killing Autofire 10 Armor Piercing.
+- **Apache:** chain gun 17d6 Killing Autofire 10 Armor Piercing.
 
 These armaments provide damage and firing-rate benchmarks. Where ammunition capacity or firing arcs are omitted, define them before play. A vehicle purchased with Character Points must include those details in its weapon builds; omitted details grant no Limitation discount. Apply the Charges and Limited Arc Of Fire rules to the completed builds.
 
@@ -1358,5 +1358,6 @@ All have one Phase each Segment. Perception, knowledge, and Mental Power rolls u
 **Limitations:** Animal Intelligence; Large, 4 m, with -2 DCV and +2 to Perception Rolls to notice it; very limited manipulation; Domesticated.
 
 Recalculate point totals if a campaign treats an animal as a paid Follower or other exact-cost resource.
+
 
 

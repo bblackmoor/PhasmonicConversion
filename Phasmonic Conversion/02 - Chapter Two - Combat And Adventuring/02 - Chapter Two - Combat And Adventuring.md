@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-17T21:03:53-04:00
+modified: 2026-10-18
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -439,13 +439,13 @@ The -5 DCV begins when declared and lasts until the beginning of the regular Pha
 
 ### Move By
 
-Plot the movement path and attack a target along it. Whether the attack hits or misses, complete the declared path unless another effect stops the movement. Damage is half the character's Strength dice plus 1d6 for every 5 hexes per Phase of relative velocity. Apply the Phasmonic Conversion's half-die rule to the calculation. The attacker then suffers one-third of the Stamina damage rolled for the target, before either character's Defense; apply the attacker's Defense normally. A blocked Move By causes no self-damage.
+Plot the movement path and attack a target along it. Whether the attack hits or misses, complete the declared path unless another effect stops the movement. Damage is half the character's Strength dice plus 1d6 for every 5 hexes per Phase of relative velocity. Calculate the combined damage dice, then discard any fractional die. The attacker then suffers one-third of the Stamina damage rolled for the target, before either character's Defense; apply the attacker's Defense normally. A blocked Move By causes no self-damage.
 
 ### Move Through
 
 Move Through is a collision attack made after at least 1 hex of movement. Damage is the character's full Strength dice plus 1d6 for every 3 hexes per Phase of relative velocity. The OCV penalty uses the attacker's own velocity; the damage uses relative velocity. After a hit, the attacker suffers half the Stamina damage rolled for the target before Defense, or the full amount if the target suffers neither Knockdown nor Knockback. Apply the attacker's Defense normally. A blocked Move Through causes no self-damage.
 
-For Move By and Move Through, retain a remaining half die and discard any smaller fraction after calculating movement dice. Apply standard rounding to a Move Through's OCV penalty.
+For Move By and Move Through, discard any fractional die after calculating the combined Strength and movement dice. Apply standard rounding to a Move Through's OCV penalty.
 
 If the attack misses, the attacker continues in a straight line through the target's former hex while movement remains and may collide with another obstacle. Teleportation, Extra-Dimensional Movement, FTL Travel, and MegaScaled movement cannot perform Move By or Move Through.
 
@@ -540,7 +540,7 @@ A Push of 1-5 Active Points costs 1 Stamina. A Push of 6-10 Active Points costs 
 
 A Presence Attack uses force of personality, authority, fear, inspiration, or spectacle to make others hesitate or comply. It affects intended listeners who can perceive and understand the display. Bystanders not specifically addressed apply one effect level less. It is not mental control: the GM interprets the result according to what was demanded, the target's motives, and the situation.
 
-Roll 1d6 per full 5 Presence. A remainder of 3-4 Presence adds ½d6; a remainder of 1-2 adds nothing. Apply the modifiers below, roll the dice, and compare the total with the target's Presence or Mind, whichever is higher. Defense and Mental Defense do not apply. The effect lasts as long as the GM considers appropriate.
+Roll 1d6 per full 5 Presence. Remaining Presence adds no die. Apply the modifiers below, roll the dice, and compare the total with the target's Presence or Mind, whichever is higher. Defense and Mental Defense do not apply. The effect lasts as long as the GM considers appropriate.
 
 A Presence Attack takes no time, but an Action used to demonstrate violence, power, or authority takes its normal time. A character normally makes no more than one directed Presence Attack in a Phase. Each repeated attempt against the same targets suffers a cumulative -1d6: -1d6 on the second attempt, -2d6 on the third, and so on. A Stunned character or a character recovering from being Stunned cannot make or be affected by a Presence Attack.
 
@@ -619,13 +619,13 @@ After determining the final damage dice, calculate DC for fixed effects:
 
 > **DC for fixed effects = final damage dice**
 
-Each full d6 supplies 1 DC and a half die supplies ½ DC. Advantages and Limitations do not change this value. For a non-damaging Power that needs a fixed-effect DC, use its base effect points before Advantages or Limitations divided by 5, unless its own entry gives a different rule. Keep a final half DC, but discard any remaining fraction smaller than half a DC. A Power or modifier may give a more specific procedure for a particular fixed effect without changing the attack's DC.
+Each d6 supplies 1 DC. Advantages and Limitations do not change this value. For a non-damaging Power that needs a fixed-effect DC, use its base effect points before Advantages or Limitations divided by 5, unless its own entry gives a different rule. Discard any fractional DC. A Power or modifier may give a more specific procedure for a particular fixed effect without changing the attack's DC.
 
 For example, a 10d6 attack with Armor Piercing (+½) costs 75 Active Points and has 10 DC. A 10d6 attack with Area Of Effect Cone (+1) costs 100 Active Points and also has 10 DC. Neither Advantage changes the damage dice or DC.
 
 For an Advantaged hand-to-hand example, a base 4d6 Hand-to-Hand Attack with Armor Piercing (+½) costs 30 Active Points. Strength 15 supplies 15 Active Points toward added damage, buying 2d6 at 7½ Active Points per die. The result is 6d6 damage and 6 DC for fixed effects. Martial Strike's +2 DC instead adds 2d6 directly. Combining both bonuses produces 8d6 and 8 DC for fixed effects, reaching the base attack's doubling limit.
 
-Half dice are retained. A purchased ½d6 costs 3 Active Points before Advantages. For damage dice, fixed-effect DC, and the doubling limit, count it as half a full die rather than increasing its effect to match its rounded purchase cost. Roll it separately, halve the face value, and round up. When added damage does not produce a whole number of dice after accounting for Advantages, retain a remaining half die but discard any smaller fraction. The Phasmonic Conversion does not use fractions smaller than half a damage die or half a DC.
+Use only whole dice and whole Damage Classes. Fractional dice cannot be purchased or rolled. After calculating a dice pool or fixed-effect DC, including applicable bonuses, Advantages, conversions, or reductions, discard every fractional remainder. For example, 7.5 dice becomes 7d6, 0.5 die contributes no die, and 15 Active Points of added damage at 10 Active Points per die adds only 1d6. This rule applies to all dice pools, including damage, Presence Attacks, Healing, Adjustment Powers, and other effect rolls. Other values, including Character Point costs and damage totals after rolling, keep their own rounding rules.
 
 ## Normal Damage
 
@@ -665,7 +665,7 @@ Begin with 2d6, apply the dice adjustments below, and subtract the roll from the
 
 A character who is Knocked Down or Knocked Back must spend a Half Phase getting to their feet or reorienting themselves. For example, a result of 2 becomes 0 with 2 hexes of passive Knockback Resistance: the character is Knocked Down but not moved. With 3 hexes of Resistance it becomes -1, preventing both Knockback and Knockdown.
 
-A character Knocked Back into a solid object takes 1d6 Normal Damage per hex of Knockback. A character who strikes the ground takes 1d6 Normal Damage per 2 hexes. Knockback damage does not itself cause additional Knockback.
+A character Knocked Back into a solid object takes 1d6 Normal Damage per hex of Knockback. A character who strikes the ground takes 1d6 Normal Damage per full 2 hexes. Knockback damage does not itself cause additional Knockback.
 
 ### Knockback Modifiers
 
@@ -731,7 +731,7 @@ Attacking a held weapon, Accessible Focus, or other carried object imposes an ad
 
 ### Disarm
 
-Make the Disarm Attack Roll at -2 OCV. On a hit, make the opposed Strength Roll; the attacker wins a tie. Success knocks the object ½d6 hexes in a reasonable direction chosen by the attacker. Failure leaves it in the defender's grasp.
+Make the Disarm Attack Roll at -2 OCV. On a hit, make the opposed Strength Roll; the attacker wins a tie. Success knocks the object out of the defender's grasp; it falls in the defender's hex. Failure leaves it in the defender's grasp.
 
 Trying to Disarm a two-handed weapon imposes another -2 OCV, or instead gives the defender +5 Strength, as the GM chooses. A Surprised defender may resist with only Casual Strength. A character may Hold an Action to Disarm an incoming hand-to-hand attack; use the Held Action interrupt rules to decide whether the Disarm occurs before or after that attack.
 
@@ -797,3 +797,4 @@ An adjacent ally may spend a Half Phase stabilizing a dying character. No roll i
 A dying character dies when their Stamina reaches negative maximum Stamina or lower, using their normal, unadjusted maximum Stamina. Adjustment Powers cannot cause death or start or stop dying, regardless of the current or adjusted maximum Stamina they produce.
 
 Ordinary Healing cannot restore a dead character. See [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Resurrection|Resurrection]] and [[../03 - Chapter Three - Powers/03 - Chapter Three - Powers#Reconstitution|Reconstitution]] for the Healing Adders that permit a return from death.
+
