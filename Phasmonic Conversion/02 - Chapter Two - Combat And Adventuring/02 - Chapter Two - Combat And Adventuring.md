@@ -723,7 +723,7 @@ Immediately after being Grabbed, the target may make one opposed Strength Roll u
 
 On a later Phase, the target may attempt an opposed roll with full Strength. If the target wins by 5 or more, escaping takes no time and the full Phase remains. If the target wins by 1-4, the target escapes and retains one Half Phase Action. If the target loses or ties, the attempt uses the entire Phase. A character may instead attempt to free one limb with +5 Strength for that contest; success frees only that limb.
 
-Contortionist, Stretching, Growth, Shrinking, Teleportation, or another appropriate ability may assist or bypass a Grab when its description or special effect permits. In particular, use Shrinking's own stated size ranges and escape rule without reinterpretation. A Ranged attack that merely exerts force cannot be substituted for the opposed Strength Roll.
+On a Phase after the initial Grab, Contortionist may assist one escape attempt per Phase without taking additional time. A successful Contortionist Roll grants +5 Strength per point by which it succeeds, with a minimum of +5 Strength, solely for that attempt's opposed Strength Roll. Stretching, Growth, Shrinking, Teleportation, or another appropriate ability may assist or bypass a Grab when its description or special effect permits. In particular, use Shrinking's own stated size ranges and escape rule without reinterpretation. A Ranged attack that merely exerts force cannot be substituted for the opposed Strength Roll.
 
 ### Grabbing An Object
 

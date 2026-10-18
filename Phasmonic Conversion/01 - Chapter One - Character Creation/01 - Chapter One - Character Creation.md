@@ -219,9 +219,9 @@ A Skill Roll succeeds on 3d6 if the total is equal to or less than the modified 
 
 ## Baseline Competence And Untrained Use
 
-Every character speaks their native language fluently for no Character Points. Literacy in that language is also free unless the campaign treats literacy as unusual. Additional Languages use the Language Skill rules.
+Every character knows their native language at the 4-point level for no Character Points. Literacy in that language is also free unless the campaign treats literacy as unusual. Additional Languages use the Language Skill rules.
 
-The default Everyman Skills are Acting, Climbing, Concealment, Conversation, Deduction, one Area Knowledge covering the character's home region, one Professional Skill covering the character's ordinary occupation, Shadowing, Stealth, and Transport Familiarity with commonly used local conveyances. Each is an 8- Familiarity and costs no Character Points. The GM may replace this list to fit the campaign; free Everyman Skills cannot be sold back.
+The default Everyman Skills are Acting, Climbing, Concealment, Conversation, Deduction, Paramedics, Persuasion, one Area Knowledge covering the character's home region, one Professional Skill covering the character's ordinary occupation, Shadowing, Stealth, and Transport Familiarity with commonly used local conveyances. The Professional Skill has an 11- roll; the other free Familiarities have 8- rolls. These abilities cost no Character Points. The GM may replace this list to fit the campaign; free Everyman Skills cannot be sold back. Buying a full Skill that replaces a free Everyman Familiarity costs the full normal price; the free Familiarity supplies no point credit.
 
 A character may attempt an unfamiliar Characteristic-based Skill at 8- when common sense and basic ability could plausibly suffice. Background Skills require relevant knowledge and cannot ordinarily be attempted untrained. Combat Skills, Skill Enhancers, Languages, Martial Arts, Power, Rapid Attack, Skill Levels, Transport Familiarities, Two-Weapon Fighting, Weapon Familiarities, and any Skill whose description requires training provide no untrained use. Professional Skills involving licensed or technical practice also require training. The GM has final authority when a task is too specialized to attempt without training.
 
@@ -267,7 +267,7 @@ Continue the progression by one point of roll for every additional five Characte
 
 In an opposed contest, the acting character rolls first. If they fail, the opposing character usually succeeds without a roll. If they succeed, record the amount by which they made the roll. The opposing character must use the relevant Skill or an alternative expressly permitted by that Skill's rules, and succeed by at least the same amount. A permitted Familiarity or untrained roll follows the normal restrictions on untrained use. Stealth, Concealment, Shadowing, and similar Skills may be opposed by PER rather than by the same Skill; Trading expressly permits a Mind Roll when the opponent lacks Trading.
 
-For a Complementary Skill, roll the supporting Skill first. Success grants +1 to the primary roll, plus another +1 for every full two additional points by which the supporting roll succeeds. A failed Complementary roll normally provides no modifier; the GM may impose a penalty when the failure actively makes the task worse. Another character may assist by making a suitable Complementary roll.
+For a Complementary Skill, roll the supporting Skill first. Success by 0-2 points grants +1 to the primary roll; success by 3-4 grants +2, success by 5-6 grants +3, and each additional two points of success adds another +1. A failed Complementary roll normally provides no modifier; the GM may impose a penalty when the failure actively makes the task worse. Another character may assist by making a suitable Complementary roll. A Familiarity may serve as a Complementary Skill. The GM may also permit an appropriate Characteristic Roll or PER Roll as a Complementary roll.
 
 After a failed Skill Roll, the character ordinarily cannot repeat exactly the same attempt until circumstances improve enough to provide at least +1, such as better tools, assistance, new information, or more time.
 
@@ -301,6 +301,10 @@ Taking one step more time than the minimum grants +1 to the roll per step. Perfo
 |   -3 to -5 | Extremely difficult                                                                                        |
 | -5 or more | Sheer folly                                                                                                |
 |   -1 to -5 | Poor conditions; poor or missing equipment; extremely unfamiliar subject                                   |
+
+A Skill does not supply its required equipment unless its description expressly says so. When tools or facilities are essential, their absence prevents the attempt unless suitable improvised equipment or a Power can replace them. Otherwise, missing or poor equipment imposes an appropriate penalty.
+
+Animal Handler, Forgery, Gambling, Navigation, and Survival are each purchased as one complete Skill at the listed 3/2 cost; they are not divided into separately purchased categories.
 
 ## Skill Summary
 
@@ -380,7 +384,9 @@ In the Point Cost column, "3/2" means 3 Character Points for the base roll and 2
 
 ### Acrobatics
 
-Balances, tumbles, swings, and performs difficult physical maneuvers. Acrobatics may stand the character up as a Zero Phase Action, cross narrow or unstable surfaces, or reduce penalties for unusual movement. Failure usually means lost time, falling, or ending Prone; spectacular failure may cause damage.
+Balances, tumbles, swings, crosses narrow or unstable surfaces, and performs difficult physical maneuvers. Failure usually means lost time, falling, or ending Prone; spectacular failure may cause damage.
+
+With GM approval, an unexpected acrobatic maneuver may provide a Surprise Move bonus, normally +1 OCV per full three points by which the Acrobatics Roll succeeds, usually to a maximum of +3. The roll normally takes no time or is a Zero Phase Action accompanying the maneuver; any movement still takes its normal Action. Apply the Surprise Move rules rather than counting the same surprise twice.
 
 ### Acting
 
@@ -388,7 +394,18 @@ Portrays emotions, identities, and behavior convincingly. Acting commonly oppose
 
 ### Analyze
 
-Examines one defined class of phenomena, such as combat techniques, magic, or technology, to learn detailed information. Each class is a separate purchase. Analyze does not automatically provide the equipment or other Skills needed to test the subject.
+Examines one defined class of phenomena, such as combat techniques, magic, or technology. Each class is a separate purchase. Analyze does not supply equipment or other Skills needed to test the subject.
+
+When analyzing a character's relevant abilities, use the best result achieved:
+
+| Result | Information Or Benefit |
+| --- | --- |
+| Success by 0 | General competence relative to the observer. |
+| Success by 1-2 | Where, how, and by whom the subject was trained, when applicable. |
+| Success by 3 or more | Distinctive techniques permit +1 DCV against the subject's attacks or impose -1 on the subject's relevant opposed Skill Rolls against the observer. |
+| Success by half | Two Overall Levels usable on relevant rolls against the subject, assignable from Phase to Phase under the normal Skill Level rules. These replace the preceding mechanical bonus. |
+
+Only one attempt per subject is allowed in an encounter. Bonuses expire at the encounter's end; general knowledge may remain, and the GM may grant a familiarity modifier on a later encounter. When Analyze evaluates an object or technology, it may instead act as a particularly effective Complementary Skill: success grants at least +1 to a related roll, with +1 per point by which the Analyze Roll succeeds.
 
 ### Animal Handler
 
@@ -400,14 +417,16 @@ Each Autofire Skill costs 5 Character Points. Using one is a Full Phase Action a
 
 | Skill | Effect |
 | --- | --- |
-| Accurate Sprayfire | Replaces the normal penalty for firing through multiple hexes with a flat -1 OCV. |
+| Accurate Sprayfire | Replaces the normal penalty for firing through multiple hexes with a flat -1 OCV; also applies to Suppression Fire across multiple hex lines. |
 | Concentrated Sprayfire | Permits multiple shots at selected targets during sprayfire; -1 OCV in addition to other modifiers. |
 | Rapid Autofire | Permits an Autofire attack as each attack in Rapid Fire; every burst uses the same number of shots. |
-| Skipover Sprayfire | Permits sprayfire into selected nonadjacent hexes without expending shots on the intervening hexes. |
+| Skipover Sprayfire | Permits sprayfire into selected nonadjacent hexes without expending shots on intervening hexes. Adds -1 OCV; all hexes traversed still count for normal Autofire penalties, and the total traversed cannot exceed the attack's number of shots. |
 
 ### Breakfall
 
-Lands safely, rolls with impacts, and avoids being knocked Prone. A successful roll can reduce falling distance for damage, preserve footing after Knockback or a Throw, or safely perform a controlled fall. The GM sets penalties for distance, poor surfaces, Encumbrance, and lack of preparation.
+Lands safely, preserves footing, and protects against falls and Throws. A successful roll lets the character stand from Prone or reorient as a Zero Phase Action instead of a Half Phase. The GM sets modifiers for surfaces, Encumbrance, injury, and preparation.
+
+Use Chapter Four's falling rules to reduce falling damage, Chapter Two's Knockback rules to land safely after Knockback, and Martial Throw's stated roll to reduce Throw damage. Except where a rule expressly combines benefits, each roll accomplishes only one task; reducing Throw damage and then standing immediately requires two rolls.
 
 ### Bribery
 
@@ -427,11 +446,11 @@ Climbs difficult surfaces. Routine ladders and similar surfaces require no roll.
 
 ### Combat Driving And Combat Piloting
 
-Combat Driving governs difficult maneuvers with ground and water vehicles; Combat Piloting governs aircraft and spacecraft. Routine operation requires only the appropriate Transport Familiarity. Use the lower of the operator's Dexterity and the vehicle's Dexterity when Chapter Four calls for a vehicle maneuver roll.
+Combat Driving governs vehicles operating in two dimensions, including ground vehicles and surface boats and ships. Combat Piloting governs vehicles operating in three dimensions, including aircraft, submarines, and spacecraft. Each Skill includes one free 1-point Transport Familiarity appropriate to it. Routine operation requires only the appropriate Transport Familiarity. Use the lower of the operator's Dexterity and the vehicle's Dexterity when Chapter Four calls for a vehicle maneuver roll.
 
 ### Combat Skill Levels
 
-Combat Skill Levels apply to the attacks or combat group chosen when purchased. Reassign applicable levels as a Zero Phase Action, normally no more than once per Phase.
+Combat Skill Levels apply to the attacks or combat group chosen when purchased. Reassign applicable levels as a Zero Phase Action, normally no more than once per Phase, or when Aborting to an appropriate defensive Action. Normally, the character must use an attack or ability covered by the Levels during that Phase to allocate them. Assigned Levels remain in place until reassigned, but DCV Levels are not Persistent unless Defense Maneuver IV applies.
 
 | Cost Per +1 | Application                                                                    |
 | ----------: | ------------------------------------------------------------------------------ |
@@ -441,6 +460,10 @@ Combat Skill Levels apply to the attacks or combat group chosen when purchased. 
 |           8 | All combat; OCV or DCV                                                         |
 |          10 | Overall Level; may also be used as a noncombat Skill Level                     |
 
+A Level assigned to DCV protects against the same type of combat it covers: hand-to-hand or ranged. A 5-point Level may instead be purchased solely for +1 DCV against all physical attacks. Physical Combat Levels do not improve Mental Combat. Buy Mental Combat Levels expressly: 2 points for offensive MCV with one Mental attack, 3 points for a tight related group, or 5 points for offensive or defensive MCV with all Mental Combat. An 8-point All Combat Level covers physical and Mental Combat. A Level assigned to offensive MCV cannot simultaneously improve defensive MCV.
+
+Combat Skill Levels with Limitations must be based on Levels costing at least 5 points before Limitations. Such Levels improve only OCV, or offensive MCV when bought for Mental Combat, unless the GM expressly permits another use.
+
 Two applicable levels may be assigned to add +1 DC instead of improving OCV or DCV. OCV-only levels, including the 2-point level, cannot be assigned to damage. One DC adds +1d6 to either Normal or Killing Damage. A level cannot add half a DC.
 
 ### Computer Programming
@@ -449,11 +472,11 @@ Writes, modifies, secures, and defeats software. It does not provide authorizati
 
 ### Concealment
 
-Hides objects or discovers hidden objects through careful search. Concealment normally opposes Concealment or PER. The available space, size of the object, time spent, and familiarity with the location modify the roll.
+Hides objects or motionless people for an extended period, or discovers them through careful search. Stealth governs movement and active or short-term concealment. Concealment normally opposes Concealment or PER. The available space, size of the object, time spent, and familiarity with the location modify the roll.
 
 ### Contortionist
 
-Escapes restraints, fits through narrow openings, and performs feats of flexibility. It does not allow passage through an opening smaller than the body could physically traverse or automatically defeat an Entangle; the GM may allow it as a Complementary Skill when the special effect is appropriate.
+Escapes restraints, fits through narrow openings, and performs feats of flexibility. It does not allow passage through an opening smaller than the body could physically traverse or automatically defeat an Entangle; the GM may allow it as a Complementary Skill when the special effect is appropriate. When escaping a Grab, use the specific Contortionist benefit under Chapter Two's **Escaping A Grab** rules.
 
 ### Conversation
 
@@ -461,7 +484,9 @@ Draws information from someone through natural discussion without making the pur
 
 ### Cramming
 
-For 5 Character Points, the character may spend several hours acquiring temporary Familiarity with one noncombat Skill appropriate to study. The temporary 8- roll lasts until the character uses Cramming again or enough time passes that the material is forgotten. Cramming cannot grant a Power, Talent, Combat Skill, or hands-on knowledge that cannot reasonably be studied.
+For 5 Character Points, the character may spend several hours with suitable learning resources to acquire temporary Familiarity with one noncombat Skill, basic conversation in one Language, or another eligible 1-point ability such as a Transport or Weapon Familiarity. A temporary Skill Familiarity has an 8- roll; Languages and Transport or Weapon Familiarities provide their normal 1-point benefits. Crammed abilities cannot be improved by Skill Levels, Skill Enhancers, or additional points.
+
+The knowledge lasts for the adventure. With sufficient time and resources, the character may replace it during the adventure, forgetting the previous subject. Each additional purchase of Cramming permits one additional subject at a time. Permanent learning requires the normal Character Point expenditure. Cramming cannot grant a Power, Talent, another Combat Skill beyond the stated Weapon Familiarity exception, or hands-on knowledge that cannot reasonably be studied.
 
 ### Criminology
 
@@ -477,7 +502,7 @@ Draws useful conclusions from known facts. Deduction can point out connections o
 
 ### Defense Maneuver
 
-The levels must be purchased in order. Activating levels I-III is a Half Phase Action. Level IV functions continuously and requires no activation Action.
+The levels must be purchased in order. Activating levels I-III is a Half Phase Action. Level IV functions continuously and requires no activation Action. These benefits do not remove penalties for being unable to perceive an attacker with a Targeting Sense.
 
 | Total Cost | Benefit                                                                                          |
 | ---------: | ------------------------------------------------------------------------------------------------ |
@@ -500,7 +525,9 @@ Builds, diagnoses, modifies, and repairs electronic devices. Computer Programmin
 
 ### Fast Draw
 
-Readies a weapon or accessible item as a Zero Phase Action on a successful roll. Failure means the character must spend the normal time to ready it; a severe failure may drop it. Fast Draw is bought by category when materially different techniques are involved.
+Readies a weapon or accessible item as a Zero Phase Action on a successful roll. Failure requires the normal time to ready it; a severe failure may drop it. Fast Draw is bought by Weapon Familiarity group or another GM-approved group of related weapons or items.
+
+For a weapon with Clips, success permits changing one Clip as a Half Phase Action, or two Clips in a Full Phase with one roll. If two characters use Held Actions at the same time, an applicable Fast Draw Roll may replace the character's Dexterity Roll in the opposed interrupt contest. This grants no earlier regular Phase and does not override a defensive interrupt.
 
 ### Forensic Medicine
 
@@ -508,11 +535,11 @@ Determines cause and time of death, identifies injury and disease, and analyzes 
 
 ### Forgery
 
-Creates or detects false documents, money, art, credentials, or other items. Forgery normally opposes Forgery or a suitable PER Roll, with equipment, specimens, and time as major modifiers.
+Creates or detects false documents, money, art, credentials, or other items. Equipment, specimens, and time modify the roll. Detecting a successful forgery requires Forgery, a detailed examination, and success in an opposed contest against the original Forgery Roll. An unsuccessful forgery may be detected with a Mind Roll, or Forgery with Mind as a Complementary roll; it is not automatically obvious.
 
 ### Gambling
 
-Knows games of chance, evaluates odds, detects cheating, and cheats. Opposed play uses Gambling versus Gambling; chance still matters when no character can control the outcome.
+Knows games of chance, evaluates odds, detects cheating, and cheats. Opposed play uses Gambling versus Gambling. Detecting successful cheating requires Gambling; a PER Roll may be Complementary. Unsuccessful cheating may be noticed with a PER Roll. Sleight Of Hand is required when the cheating depends on manual deception. Gambling can improve betting decisions in a purely random game, but reliable winnings require an actual opportunity to influence or cheat the game.
 
 ### High Society
 
@@ -539,10 +566,10 @@ Each Language is purchased separately. Related languages may grant basic convers
 |      1 | Basic conversation                                                          |
 |      2 | Fluent conversation                                                         |
 |      3 | Completely fluent, with an accent                                           |
-|      4 | Idiomatic; may imitate regional or native usage with a successful Mind Roll |
-|      5 | Native fluency; literacy included when normal for the setting               |
+|      4 | Idiomatic, native accent                                                   |
+|      5 | Imitate dialects                                                           |
 
-Literacy may be free, universal, restricted, or a separate 1-point purchase according to the campaign. Linguist reduces the cost of each Language by 1, to a minimum of 1 point; a 1-point Language bought with Linguist provides fluent conversation.
+Native language is free at the 4-point level. Below 5 points, the GM may require a Mind Roll to understand rapid, slurred, or unusually accented speech. Literacy is free when normal for the setting; otherwise it costs +1 point per Language, or +1 point for all known Languages if the GM chooses. Linguist reduces the cost of each Language by 1, to a minimum of 1 point; a 1-point Language bought with Linguist provides fluent conversation.
 
 ### Lipreading
 
@@ -550,7 +577,7 @@ Understands speech by observing visible mouth movements. Distance, angle, lighti
 
 ### Lockpicking
 
-Opens mechanical locks and similar devices without the proper key. Electronic systems ordinarily require Security Systems. Tools, lock quality, time, and attempts to avoid evidence of tampering modify the roll.
+Opens key, combination, electronic, and magnetic locks without the proper key. Security Systems locates or bypasses accompanying alarms and traps; Electronics may be Complementary for electronic or magnetic locks. Tools, lock quality, time, and attempts to avoid evidence of tampering modify the roll.
 
 ### Martial Arts
 
@@ -595,7 +622,9 @@ Finds position, plans routes, and avoids becoming lost. Maps, instruments, weath
 
 ### Oratory
 
-Influences a group through a prepared or public address. Oratory changes mood and opinion but does not grant direct control. Audience attitude, size, shared language, preparation, and competing speakers modify the roll.
+Influences a group through a prepared or public address. Oratory changes mood and opinion but does not grant direct control. Audience attitude, size, shared language, preparation, and competing speakers modify the roll. Success by four or more ordinarily sways the audience to the speaker's reasoning, subject to circumstances and the limits of ordinary persuasion.
+
+A successful Oratory Roll adds +1d6 to a Presence Attack against three or more people, or +2d6 on success by half. The speech takes its normal time.
 
 ### Paramedics
 
@@ -614,13 +643,15 @@ Penalty Skill Levels offset one specified kind of negative OCV modifier, such as
 |           2 | One specified penalty with three related attacks or a tight group |
 |           3 | One specified penalty with all attacks                            |
 
+Only 3-point Penalty Skill Levels may receive Limitations. Reassign Penalty Skill Levels as a Zero Phase Action, normally no more than once per Phase.
+
 ### Persuasion
 
 Convinces another person through argument, appeal, or negotiation. Persuasion normally opposes a Mind Roll or Persuasion. It cannot make a target accept an obviously ruinous proposition without extraordinary leverage and does not replace Mind Control.
 
 ### Power
 
-Controls or improvises with a defined Power or coherent special effect. Choose the governing Characteristic when purchased: Mind for Mental Powers and intellectual control, Dexterity for precise physical manipulation, Presence for force of personality, or another Characteristic approved by the GM. Power Skill cannot exceed the Power's purchased capabilities, permanently alter its build, or waive required Advantages.
+Controls or improvises with a defined Power or coherent special effect. Choose the governing Characteristic when purchased: Mind for Mental Powers and intellectual control, Dexterity for precise physical manipulation, Presence for force of personality, or another Characteristic approved by the GM. Power Skill may serve as the roll for Requires A Skill Roll. It cannot exceed the Power's purchased capabilities, permanently alter its build, or waive required Advantages. It does not ordinarily grant combat bonuses or bypass Limitations. The GM may permit an exceptional one-time stunt, but a stunt used repeatedly must be purchased as an ability.
 
 ### Professional Skill
 
@@ -636,11 +667,11 @@ Controls a living mount during combat or difficult maneuvers. Routine riding req
 
 ### Science Skill
 
-Represents formal knowledge of one science. It costs 2 Character Points for 11-, +1 to base it on Mind, and +1 for each +1 thereafter. Science explains and analyzes; Inventor designs new applications, and practical construction may require Electronics, Mechanics, or another Skill.
+Represents formal knowledge of one science. It costs 2 Character Points for 11-, +1 to base it on Mind, and +1 for each +1 thereafter. Science explains and analyzes; Inventor designs new applications, and practical construction may require Electronics, Mechanics, or another Skill. A Science Skill cannot exactly duplicate another listed Skill as a cheaper substitute.
 
 ### Security Systems
 
-Installs, operates, detects, bypasses, and repairs alarms, locks, traps, and access-control systems. Lockpicking governs ordinary mechanical locks, Electronics repairs components, and Computer Programming attacks software. A system may require several Skills.
+Installs, operates, detects, bypasses, and repairs alarms, traps, and access-control systems. Lockpicking opens locks, including electronic and magnetic locks; Security Systems handles their alarms and other security features. Electronics repairs components, and Computer Programming attacks software. A system may require several Skills.
 
 ### Seduction
 
@@ -662,13 +693,15 @@ Skill Levels add +1 to one eligible roll at a time and may be reassigned as a Ze
 |          8 | All noncombat Skills                                                                                                 |
 |         10 | Overall Level: any Skill, Characteristic, PER, Contact, or other approved roll; may function as a Combat Skill Level |
 
+Except for Overall Levels, ordinary Skill Levels do not apply to Combat Skills. A Skill Level must cost at least 3 points before any Limitations are applied.
+
 ### Sleight Of Hand
 
 Performs palming, picking pockets, covert exchanges, and similar manual deception. It normally opposes PER or Sleight Of Hand. Object size, clothing, attention, contact, and preparation modify the roll.
 
 ### Stealth
 
-Moves or remains unnoticed. Stealth normally opposes PER. Cover, lighting, sound, movement rate, Encumbrance, senses used, and observers' alertness modify the roll. Invisibility prevents perception by selected Senses; Stealth avoids notice through skill.
+Moves or remains unnoticed during active or short-term concealment; use Concealment for hiding motionless for an extended period. Stealth normally opposes PER. Cover, lighting, sound, movement rate, Encumbrance, senses used, and observers' alertness modify the roll. Invisibility prevents perception by selected Senses; Stealth avoids notice through skill.
 
 ### Streetwise
 
@@ -676,7 +709,9 @@ Finds people, goods, rumors, and unwritten rules in criminal or informal communi
 
 ### Survival
 
-Finds food, water, shelter, and safe routes; predicts ordinary environmental dangers; and remains functional in one environment group. Survival does not negate Chapter Four hazards, but may avoid exposure or provide useful bonuses.
+Finds food, water, shelter, and safe routes, recognizes dangerous plants and animals, and avoids ordinary environmental dangers. Survival is one complete Skill covering environments generally, with penalties for unfamiliar or unusually hostile conditions; no separate environment purchases are required. It does not provide Tracking or Weapon Familiarity.
+
+When inadequately equipped or supplied, make a Survival Roll each day to obtain necessities. Particularly harsh or dangerous conditions may require more frequent rolls. Survival does not negate Chapter Four hazards, but may avoid exposure or provide useful bonuses.
 
 ### Systems Operation
 
@@ -712,7 +747,7 @@ One point grants routine operation of a narrow class of vehicle or mount; 2 poin
 
 ### Two-Weapon Fighting
 
-Buy hand-to-hand and ranged versions separately for 10 Character Points each. The Skill permits Sweep or Rapid Fire with two one-handed weapons, removes the off-hand penalty, removes the first -2 OCV multiple-attack penalty, and replaces halved DCV with -2 DCV. Further attacks take the normal cumulative penalty. It remains a Full Phase Action unless the character also has the applicable Rapid Attack. Strength adds normally to both eligible hand-to-hand attacks. Two-Weapon Fighting grants attacks, not additional Phases.
+Buy hand-to-hand and ranged versions separately for 10 Character Points each. The Skill permits Sweep or Rapid Fire with two one-handed weapons, removes the off-hand penalty, removes the first -2 OCV multiple-attack penalty, and replaces halved DCV with -2 DCV. Further attacks take the normal cumulative penalty. It remains a Full Phase Action unless the character also has the applicable Rapid Attack. Strength adds normally to both eligible hand-to-hand attacks. The hand-to-hand and ranged versions cannot be combined to mix one hand-to-hand attack and one ranged attack in the same use. Using Autofire attacks requires Rapid Autofire. Additional limbs do not extend the exemption beyond the first two attacks; further attacks incur normal penalties. Two-Weapon Fighting grants attacks, not additional Phases.
 
 ### Ventriloquism
 
@@ -720,7 +755,7 @@ Makes the character's voice appear to originate elsewhere and conceals lip movem
 
 ### Weapon Familiarity
 
-One point covers a narrow weapon category; 2 points covers a purchasable broad group. Without the required Familiarity, the character suffers -3 OCV. Familiarity removes only that penalty, not a weapon's inherent modifiers. Everyone has Familiarity with Unarmed Combat, Clubs, Fist-Loads, and Thrown Rocks.
+One point covers a narrow weapon category; 2 points covers a purchasable broad group. Without the required Familiarity, the character suffers -3 OCV. Familiarity removes only that penalty, not a weapon's inherent modifiers. Everyone has Familiarity with Unarmed Combat, Clubs, Fist-Loads, and Thrown Rocks. Characters automatically know how to use weapons they purchase with Character Points; the GM determines when a separate Familiarity is required for other equipment.
 
 | Broad group (2 points where allowed) | Included or separately purchased categories                                                  |
 | ------------------------------------ | -------------------------------------------------------------------------------------------- |
@@ -735,6 +770,8 @@ One point covers a narrow weapon category; 2 points covers a purchasable broad g
 | Uncommon Modern Weapons              | Flamethrowers, grenade launchers, heavy machine guns, shoulder-fired weapons; buy separately |
 | Emplaced Weapons                     | Anti-aircraft and anti-tank guns, artillery, howitzers, mortars, recoilless guns             |
 | Vehicle Weapons                      | Buy separately for each vehicle or sufficiently similar weapon system                        |
+
+**WF: Off Hand** costs 1 Character Point, may be bought once, and grants +1 DCV in hand-to-hand combat while fighting with a weapon in each hand. It grants no extra attack. It may be combined with Two-Weapon Fighting.
 
 ### Weaponsmith
 
