@@ -22,6 +22,6 @@ modified: 2026-08-29T07:42:54-04:00
 
 %% End Waypoint %%
 
-# Hero System 5e
+# APPENDIX B: HERO SYSTEM 5E
 
 Accessibility text reconstruction.

@@ -272,6 +272,6 @@ Core changes can affect rules elsewhere in the system. Introduce them as trials 
 > - Recalculate point costs when a removed Characteristic, Power, Advantage, or Limitation contributed to the original cost.
 > - Preserve exact measurements, named ranges, and established table values unless the conversion explicitly changes them.
 > - Update the table of contents and every affected cross-reference.
-> - Leave Appendix 1 unchanged as the original reference text.
+> - Leave Appendix B unchanged as the original reference text.
 
 Keep changes that pass these checks and improve play.

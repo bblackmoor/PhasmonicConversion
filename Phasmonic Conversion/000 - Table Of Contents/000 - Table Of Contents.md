@@ -508,14 +508,16 @@ modified: 2026-10-17T21:03:53-04:00
     - [[05 - Chapter Five - Changing The System#Change-Control Procedure|Change-Control Procedure]]
     - [[05 - Chapter Five - Changing The System#Warning Signs|Warning Signs]]
     - [[05 - Chapter Five - Changing The System#Final Conversion Check|Final Conversion Check]]
-- **[[Appendix 2 - Phasmonic Character Sheet|Appendix 2: Phasmonic Character Sheet]]**
-  - [[Appendix 2 - Phasmonic Character Sheet#Character|Character]]
-  - [[Appendix 2 - Phasmonic Character Sheet#Character Points|Character Points]]
-  - [[Appendix 2 - Phasmonic Character Sheet#Characteristics|Characteristics]]
-  - [[Appendix 2 - Phasmonic Character Sheet#Combat And Movement|Combat And Movement]]
-  - [[Appendix 2 - Phasmonic Character Sheet#Skills|Skills]]
-  - [[Appendix 2 - Phasmonic Character Sheet#Perks And Talents|Perks And Talents]]
-  - [[Appendix 2 - Phasmonic Character Sheet#Powers|Powers]]
-  - [[Appendix 2 - Phasmonic Character Sheet#Disadvantages|Disadvantages]]
-  - [[Appendix 2 - Phasmonic Character Sheet#Equipment|Equipment]]
-  - [[Appendix 2 - Phasmonic Character Sheet#Conditions And Play Notes|Conditions And Play Notes]]
+- **[[Appendix A - Phasmonic Character Sheet|Appendix A: Phasmonic Character Sheet]]**
+  - [[Appendix A - Phasmonic Character Sheet#Character|Character]]
+  - [[Appendix A - Phasmonic Character Sheet#Character Points|Character Points]]
+  - [[Appendix A - Phasmonic Character Sheet#Characteristics|Characteristics]]
+  - [[Appendix A - Phasmonic Character Sheet#Combat And Movement|Combat And Movement]]
+  - [[Appendix A - Phasmonic Character Sheet#Skills|Skills]]
+  - [[Appendix A - Phasmonic Character Sheet#Perks And Talents|Perks And Talents]]
+  - [[Appendix A - Phasmonic Character Sheet#Powers|Powers]]
+  - [[Appendix A - Phasmonic Character Sheet#Disadvantages|Disadvantages]]
+  - [[Appendix A - Phasmonic Character Sheet#Equipment|Equipment]]
+  - [[Appendix A - Phasmonic Character Sheet#Conditions And Play Notes|Conditions And Play Notes]]
+- **[[Appendix B - Hero System 5e|Appendix B: Hero System 5e]]**
+

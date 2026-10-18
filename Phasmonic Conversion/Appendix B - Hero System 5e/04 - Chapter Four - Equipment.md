@@ -3,7 +3,7 @@ created: 2026-06-16T01:57:05-04:00
 modified: 2026-06-17T00:37:49-04:00
 ---
 
-[Gaming](../../Gaming.md) | [Phasmonic Conversion (362212)](Phasmonic%20Conversion%20(362212).md) | [Appendix 1 - Hero System 5e](Appendix%201%20-%20Hero%20System%205e.md)
+[Gaming](../../Gaming.md) | [Phasmonic Conversion (362212)](Phasmonic%20Conversion%20(362212).md) | [Appendix B - Hero System 5e](Appendix%20B%20-%20Hero%20System%205e.md)
 
 # CHAPTER FOUR: EQUIPMENT
 

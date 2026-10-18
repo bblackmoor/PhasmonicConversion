@@ -60,7 +60,7 @@ At the GM's option, each additional 5 Character Points doubles the number of oth
 > - Hand-to-hand weapons are built from Hand-to-Hand Attack; ranged weapons are built from Energy Blast. Either Power may be bought as Normal or Killing Damage.
 > - An old reference to an attack's BODY, such as for penetrating a barrier, uses the weapon's DC.
 >
-> Converting Killing Damage by DC preserves the base attack's Active Points. It does not necessarily preserve the complete item's cost. The standard weapon builds commonly use Reduced Endurance (0 END), Does BODY, STUN Multiplier modifiers, and other retired modifiers; remove them before calculating a final point cost. **Appendix A/R** lists the original Active Points and Real Cost for reference; these are not converted Phasmonic Conversion costs.
+> Converting Killing Damage by DC preserves the base attack's Active Points. It does not necessarily preserve the complete item's cost. The standard weapon builds commonly use Reduced Endurance (0 END), Does BODY, STUN Multiplier modifiers, and other retired modifiers; remove them before calculating a final point cost. **Source A/R** lists the original Active Points and Real Cost from Appendix B for reference; these are not converted Phasmonic Conversion costs.
 
 ## Weapon Table Key
 
@@ -97,7 +97,7 @@ A 1½H weapon normally uses two hands. Used one-handed, increase its STR Minimum
 
 For **Crew N**, at least N cooperating users must devote the Actions required by Requires Multiple Users. At least half the crew must possess the required Weapon Familiarity or all attacks suffer the -3 unfamiliar-weapon penalty.
 
-Unless a weapon entry states a Limited Range, its maximum Range is 25 hexes per die of listed damage. Apply IMR, RBS, and other listed range rules afterward. Use this range instead of calculating it from Appendix Active Points.
+Unless a weapon entry states a Limited Range, its maximum Range is 25 hexes per die of listed damage. Apply IMR, RBS, and other listed range rules afterward. Use this range instead of calculating it from the source Active Points in Appendix B.
 
 The neutron pistol and neutron auto rifle are NND attacks. Their defense is full Life Support against radiation or a sealed barrier specifically rated against neutron radiation; ordinary Defense does not apply.
 
@@ -119,7 +119,7 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 
 ## Hand-To-Hand Weapons
 
-| Weapon              | OCV | Damage        | STR Min | Appendix A/R | Length | Notes               |
+| Weapon              | OCV | Damage        | STR Min | Source A/R | Length | Notes               |
 | ------------------- | --: | ------------- | ------: | ------------ | ------ | ------------------- |
 | Battle axe          |   0 | 6d6 K         |      13 | 45/15        | M      | 1½H                 |
 | Francisca           |   0 | 5d6 K         |      12 | 44/16        | M      | Can be thrown       |
@@ -169,7 +169,7 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 
 ## Muscle-Powered Ranged Weapons
 
-| Weapon         | OCV | RMod | Damage | STR Min | Shots | Appendix A/R | Notes                        |
+| Weapon         | OCV | RMod | Damage | STR Min | Shots | Source A/R | Notes                        |
 | -------------- | --: | ---: | ---------------- | ------: | ----- | ------------ | ---------------------------- |
 | Arbalest       |   0 |   +2 | 6d6 K            |      16 | 4 RC  | 30/8         | 2H, Conc, 2 Phases to reload |
 | Very light bow |   0 |    0 | 2d6 K            |       5 | 10 RC | 15/4         | 2H, Conc                     |
@@ -187,7 +187,7 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 
 ## Firearms And Other Ranged Weapons
 
-| Weapon                          | OCV | RMod | Damage            | Shots | STR Min | Appendix A/R | Notes                                            |
+| Weapon                          | OCV | RMod | Damage            | Shots | STR Min | Source A/R | Notes                                            |
 | ------------------------------- | --: | ---: | ----------------- | ----: | ------: | ------------ | ------------------------------------------------ |
 | **Revolvers**                   |     |      |                   |       |         |              |                                                  |
 | .38 Derringer                   |  -2 |   -2 | 3d6 K             |     2 |       4 | 15/3         | —                                                |
