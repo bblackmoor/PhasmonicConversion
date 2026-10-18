@@ -157,9 +157,47 @@ A specific Advantage or Constant construction may prevent deterioration if the G
 **Range:** Self  
 **Point Cost:** 5 Character Points per 1d6
 
-When the character is struck by an eligible attack, the amount available to Absorb equals the attack's DC before Defense. Roll the Absorption dice and add the face values. The character gains Character Points equal to the lower of the attack's DC or the Absorption roll. These points go to the Characteristic or Power chosen when Absorption was purchased.
+Absorption converts the force or energy of an incoming attack into Character Points that temporarily increase a Characteristic or Power. When purchased, choose whether it works against **physical attacks** or **energy attacks**, and define the Characteristic or Power that receives the points. These choices remain fixed unless an appropriate Advantage permits changing them.
 
-Absorption does not reduce the attack's Stamina damage. Its maximum is 6 Character Points per die of Absorption, and absorbed points fade at the standard rate of 5 Character Points per Turn.
+Instead of one receiving ability, the character may define a fixed allocation between several abilities when purchasing Absorption. Allocate only whole Character Points; define how any indivisible remainder is assigned when the Power is purchased. The general **Variable Effect** Advantage permits changing the receiving ability or increasing several abilities simultaneously under the Adjustment Power rules. It does not change which incoming attacks qualify.
+
+### Using Absorption
+
+When first affected by an eligible attack in a Segment, roll the Absorption dice and add the face values. This roll takes no time and establishes a **shared allowance for that Segment**. Each eligible attack provides Character Points equal to its DC before Defense, limited by the unused allowance and the remaining capacity under the Power's overall maximum. Subtract the points gained from the Segment's allowance. Do not roll again for each attack; roll a new allowance when an eligible attack occurs in a later Segment.
+
+For example, a character rolls an allowance of 12 and is struck by two eligible 10 DC attacks in the same Segment. The first provides 10 Character Points and the second provides 2, assuming sufficient capacity remains under the overall maximum.
+
+Absorption normally requires a damaging attack or force appropriate to its special effect. Normal and Killing Damage can both qualify. An NND attack with a definite physical impact might qualify for physical Absorption, while a tranquilizer or an enervating effect might not. Absorbing from a nondamaging Power requires explicit GM approval and an agreed DC equivalent; do not automatically treat its effect dice or Active Points as DC.
+
+If two purchases of Absorption apply to the same incoming attack, choose one. The same attack cannot feed both.
+
+### Maximum Effect And Fading
+
+The maximum accumulated gain is **6 Character Points per die of Absorption**, measured before the general reduction for adjusting defensive abilities. Gains from successive attacks and Segments accumulate only up to this maximum. Once full, Absorption can gain further points only as room becomes available through fading, and only up to the maximum.
+
+Absorbed points fade at **5 Character Points per Turn**. If points are divided between several receiving abilities in a fixed allocation, divide this loss as evenly as possible using whole Character Points. Choose which ability loses any extra point when purchasing Absorption. For example, a two-way split can lose 3 points from one ability and 2 from the other each Turn. If Variable Effect grants the full gain to several abilities simultaneously, each ability loses the full 5 points per Turn.
+
+**Increased Maximum Effect:** Each +1 Character Point spent on this Adder increases the overall maximum by 2 Character Points. Apply Advantages after adding this cost. The Adder does not increase the dice or the allowance rolled each Segment.
+
+**Delayed Return Rate (+¼ per Time Chart step):** Each +¼ moves the interval between 5-point losses one step down the Time Chart, starting from one Turn.
+
+### Absorption And Damage
+
+Absorption provides no protection against Stamina damage or Knockback. Resolve the incoming attack using the character's existing defenses and apply its damage **before** applying the absorbed gain. Follow the normal temporary Adjustment rules for the receiving ability, including those for Stamina.
+
+A boost to Defense or another defensive ability can protect against subsequent attacks, including later attacks in the same Segment. It cannot protect against the attack that produced that boost. Temporary Toughness still does not increase Defense or maximum Stamina.
+
+To build Absorption that also protects the character, purchase the appropriate defense separately with **Linked** and **Only Up To Amount Rolled By Absorption (−½)**. Against an attack eligible for that Absorption, the defense provides up to the lower of its purchased protection or the Segment's Absorption roll. This limit uses the rolled allowance, not the allowance left after previous attacks. The defense provides no protection against an attack from which the character can no longer absorb because the allowance or overall capacity is exhausted. Resolve the defense before applying the absorbed gain.
+
+### Other Advantages And Limitations
+
+**Area Of Effect:** Absorption can draw from eligible attacks made anywhere within its purchased area, whether or not they target the character. All such attacks share the same Segment allowance and overall maximum. This Advantage does not allow drawing from nonattack phenomena such as running water or electrical lines.
+
+**Autofire:** Roll once for each declared Autofire shot, use the best roll, and add 1 to that allowance for each shot beyond the first. This establishes one shared Segment allowance; it does not permit absorbing repeatedly from a single attack or increase the overall maximum.
+
+**Varying Effect (+¾):** As a Zero Phase Action, choose physical or energy attacks for that Phase. Switching does not change the receiving ability or cause previously absorbed points to fade. To absorb both categories simultaneously, buy Absorption twice; the restriction against feeding two purchases from one attack still applies.
+
+**Limited Phenomenon:** Restricting Absorption to a subset of its purchased physical or energy category is worth **−¼** for a Slightly Limited Group, such as heat-producing energy or all hand-to-hand attacks; **−½** for a Limited Group, such as fire or hand-to-hand weapon attacks; or **−1** for a Very Limited Group, such as magical fire or knives.
 
 ## Aid
 
