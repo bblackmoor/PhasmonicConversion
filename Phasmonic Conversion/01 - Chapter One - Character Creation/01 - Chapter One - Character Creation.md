@@ -265,7 +265,7 @@ Continue the progression by one point of roll for every additional five Characte
 
 ## Opposed And Complementary Skills
 
-In an opposed contest, the acting character rolls first. If they fail, the opposing character usually succeeds without a roll. If they succeed, record the amount by which they made the roll. The opposing character must use the relevant Skill or an alternative expressly permitted by that Skill's rules, and succeed by at least the same amount. A permitted Familiarity or untrained roll follows the normal restrictions on untrained use. Stealth, Concealment, Shadowing, and similar Skills may be opposed by PER rather than by the same Skill; Trading expressly permits a Mind Roll when the opponent lacks Trading.
+In an opposed contest, the acting character rolls first. If they fail, the opposing character usually succeeds without a roll. Detection is an exception: failed Stealth or Sleight Of Hand does not automatically reveal the character or action. When noticing the attempt is uncertain, an observer must still succeed with an appropriate PER Roll. If they succeed, record the amount by which they made the roll. The opposing character must use the relevant Skill or an alternative expressly permitted by that Skill's rules, and succeed by at least the same amount. A permitted Familiarity or untrained roll follows the normal restrictions on untrained use. Stealth, Concealment, Shadowing, and similar Skills may be opposed by PER rather than by the same Skill; Trading expressly permits a Mind Roll when the opponent lacks Trading.
 
 For a Complementary Skill, roll the supporting Skill first. Success by 0-2 points grants +1 to the primary roll; success by 3-4 grants +2, success by 5-6 grants +3, and each additional two points of success adds another +1. A failed Complementary roll normally provides no modifier; the GM may impose a penalty when the failure actively makes the task worse. Another character may assist by making a suitable Complementary roll. A Familiarity may serve as a Complementary Skill. The GM may also permit an appropriate Characteristic Roll or PER Roll as a Complementary roll.
 
@@ -390,18 +390,18 @@ With GM approval, an unexpected acrobatic maneuver may provide a Surprise Move b
 
 ### Acting
 
-Portrays emotions, identities, and behavior convincingly. Acting commonly opposes a PER Roll, Conversation, or a relevant Knowledge Skill. Disguise changes appearance; Acting sustains the mannerisms and performance.
+Portrays emotions, identities, and behavior convincingly. Acting normally opposes a Mind Roll. The GM may permit another appropriate roll, such as Conversation or a relevant Knowledge Skill, when it directly applies to recognizing the performance. Disguise changes appearance; Acting sustains the mannerisms and performance.
 
 ### Analyze
 
 Examines one defined class of phenomena, such as combat techniques, magic, or technology. Each class is a separate purchase. Analyze does not supply equipment or other Skills needed to test the subject.
 
-When analyzing a character's relevant abilities, use the best result achieved:
+When analyzing a character's relevant abilities, information is cumulative: a better result also supplies the information available at lower margins of success. Apply only the highest mechanical benefit achieved; the +1 DCV or opposed-roll penalty does not stack with the two Overall Levels:
 
 | Result | Information Or Benefit |
 | --- | --- |
-| Success by 0 | General competence relative to the observer. |
-| Success by 1-2 | Where, how, and by whom the subject was trained, when applicable. |
+| Any success | General competence relative to the observer. |
+| Success by 1 or more | Where, how, and by whom the subject was trained, when applicable. |
 | Success by 3 or more | Distinctive techniques permit +1 DCV against the subject's attacks or impose -1 on the subject's relevant opposed Skill Rolls against the observer. |
 | Success by half | Two Overall Levels usable on relevant rolls against the subject, assignable from Phase to Phase under the normal Skill Level rules. These replace the preceding mechanical bonus. |
 
@@ -409,7 +409,7 @@ Only one attempt per subject is allowed in an encounter. Bonuses expire at the e
 
 ### Animal Handler
 
-Calms, trains, commands, and cares for animals. An unfamiliar, frightened, injured, or hostile animal imposes penalties. Sapient beings are not animals for this Skill merely because of their appearance.
+Calms, trains, commands, and cares for animals. An unfamiliar, frightened, injured, or hostile animal imposes penalties. Sapient beings are not animals for this Skill merely because of their appearance. An animal performing an ordinary behavior it has already been trained to perform needs no repeated Animal Handler Roll; unusual commands or circumstances may require one. Animal Followers purchased with Character Points are automatically friendly to their owner and need no handling roll merely to secure that cooperation.
 
 ### Autofire Skills
 
@@ -426,7 +426,7 @@ Each Autofire Skill costs 5 Character Points. Using one is a Full Phase Action a
 
 Lands safely, preserves footing, and protects against falls and Throws. A successful roll lets the character stand from Prone or reorient as a Zero Phase Action instead of a Half Phase. The GM sets modifiers for surfaces, Encumbrance, injury, and preparation.
 
-Use Chapter Four's falling rules to reduce falling damage, Chapter Two's Knockback rules to land safely after Knockback, and Martial Throw's stated roll to reduce Throw damage. Except where a rule expressly combines benefits, each roll accomplishes only one task; reducing Throw damage and then standing immediately requires two rolls.
+Use Chapter Four's falling rules to reduce falling damage, Chapter Two's Knockback rules to land safely after Knockback, and Martial Throw's stated roll to reduce Throw damage. Except where a rule expressly combines benefits, each roll accomplishes only one task. Breakfall reduces Martial Throw damage; Acrobatics at -3 determines whether the victim lands standing, as stated under Martial Throw. A victim who lands Prone may use Breakfall to stand as a Zero Phase Action on their own Phase. That later roll does not retroactively prevent the fall or grant an immediate Action outside their Phase.
 
 ### Bribery
 
@@ -434,7 +434,7 @@ Determines whether a person can be bribed and what inducement is effective. Brib
 
 ### Bugging
 
-Selects, plants, detects, and removes covert listening or tracking devices. It covers effective placement and counter-surveillance, while Electronics builds or repairs the device and Systems Operation runs complex monitoring equipment.
+Selects, plants, detects, and removes covert listening or tracking devices. It covers effective placement and counter-surveillance, while Electronics builds or repairs the device and Systems Operation runs complex monitoring equipment. Effective placement does not automatically hide the device: use Concealment to conceal it, with Bugging potentially serving as a Complementary Skill.
 
 ### Bureaucratics
 
@@ -573,7 +573,7 @@ Native language is free at the 4-point level. Below 5 points, the GM may require
 
 ### Lipreading
 
-Understands speech by observing visible mouth movements. Distance, angle, lighting, facial covering, unfamiliar language, and rapid or indistinct speech modify the roll. Lipreading provides only what can actually be seen and requires the character to know the language.
+Understands speech by observing visible mouth movements. Distance, angle, lighting, facial covering, unfamiliar language, and rapid or indistinct speech modify the roll. Lipreading provides only what can actually be seen and requires the character to know the language. When seeing the speaker's mouth clearly is uncertain, first make an appropriate Sight PER Roll; success permits the Lipreading Roll to interpret the visible speech.
 
 ### Lockpicking
 
@@ -610,7 +610,7 @@ Martial Throw is a Half Phase Attack Action using its listed OCV and DCV modifie
 
 **Sacrifice Throw** uses Martial Throw's damage, Breakfall and Acrobatics defenses, and weight restrictions, but the target must land in the attacker's hex or an adjacent hex. It cannot throw the target farther. The attacker also falls Prone and cannot use Breakfall or Acrobatics to avoid doing so; they may stand on a later Phase using the normal rules.
 
-**Extra Damage Classes** apply to all purchased Martial Maneuvers. Each adds +1d6 to a maneuver's damage, whether Normal or Killing, or +5 Strength to a maneuver that grants Strength solely for a limited purpose, such as Martial Grab, Martial Escape, or Martial Disarm. That Strength applies only to the maneuver's stated purpose and does not also increase Squeeze or Throw damage. Choke Hold is the stated exception: increase its NND damage rather than its holding Strength.
+**Extra Damage Classes** apply to all purchased Martial Maneuvers and cannot be purchased with Limitations. Each adds +1d6 to a maneuver's damage, whether Normal or Killing, or +5 Strength to a maneuver that grants Strength solely for a limited purpose, such as Martial Grab, Martial Escape, or Martial Disarm. That Strength applies only to the maneuver's stated purpose and does not also increase Squeeze or Throw damage. Choke Hold is the stated exception: increase its NND damage rather than its holding Strength.
 
 For an unarmed Martial Maneuver, purchased Extra Damage Classes increase its base damage before applying the damage-doubling limit. Strength added to Killing Strike, Combat Skill Levels, velocity, and other added damage then remain subject to that limit. For example, Killing Strike's base 2d6 with two purchased Extra Damage Classes becomes base 4d6; added Strength and other bonuses can raise it to at most 8d6. When using a weapon, substitute the weapon's damage for Strength; maneuver bonuses and purchased Extra Damage Classes count as added damage and cannot increase the weapon's base damage for doubling purposes. All applicable added-damage sources together remain subject to the normal doubling limit.
 
@@ -655,7 +655,7 @@ Only 3-point Penalty Skill Levels may receive Limitations. Reassign Penalty Skil
 
 ### Persuasion
 
-Convinces another person through argument, appeal, or negotiation. Persuasion normally opposes a Mind Roll or Persuasion. It cannot make a target accept an obviously ruinous proposition without extraordinary leverage and does not replace Mind Control.
+Convinces another person through argument, appeal, negotiation, or believable lies. Persuasion normally opposes a Mind Roll or Persuasion. It cannot make a target accept an obviously ruinous proposition without extraordinary leverage and does not replace Mind Control.
 
 ### Power
 
@@ -687,7 +687,7 @@ Uses personal appeal to create attraction, trust, or intimacy. Seduction normall
 
 ### Shadowing
 
-Follows or observes a subject without being noticed and detects or loses a tail. It normally opposes Shadowing or PER. Crowds, terrain, traffic, familiarity with the area, and abrupt changes of transport modify the roll. Bugging is required for covert electronic surveillance.
+Follows or observes a subject without being noticed and detects or loses a tail. It normally opposes Shadowing or PER. Crowds, terrain, traffic, familiarity with the area, and abrupt changes of transport modify the roll. Make a new Shadowing Roll whenever the subject does something that could lose the tail, such as changing vehicles, doubling back, or leaving through another exit. Bugging is required for covert electronic surveillance.
 
 ### Skill Levels
 
@@ -745,13 +745,25 @@ Negotiates price and terms. Use an opposed Trading roll, or oppose it with a Min
 
 One point grants routine operation of a narrow class of vehicle or mount; 2 points buys a category marked as purchasable as a group. It also grants an 8- roll for difficult operation. Combat maneuvering requires Combat Driving, Combat Piloting, or Riding.
 
-| Group-purchasable categories       | Separately purchased examples                                                                                                                                                                                                                   |
-| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Riding Animals                     | Camels, equines, flying beasts, huge beasts, swimming beasts                                                                                                                                                                                    |
-| Common Motorized Ground Vehicles   | Small vehicles, large vehicles                                                                                                                                                                                                                  |
-| Science-Fiction And Space Vehicles | Early spacecraft, spaceplanes, grav vehicles, personal, commercial, industrial, military craft, mobile stations                                                                                                                                 |
-| Mecha                              | Anthropomorphic, beast-shaped, hybrid or transforming mecha                                                                                                                                                                                     |
-| Must be purchased separately       | Bicycles, carts, chariots, motorcycles, construction vehicles, military vehicles, trains, aircraft, helicopters, cold-weather vehicles, boats, ships, submarines, parachuting, SCUBA, skiing, skating, surfing, and similar specialist vehicles |
+| Category | Purchase | Classes |
+| --- | --- | --- |
+| Riding Animals | 1 point per class, or 2 points for the group | Camels; dogs; equines; flying beasts; huge beasts; swimming beasts; other types as defined by the GM |
+| Muscle-Powered Ground Vehicles | Each class separately, 1 point | One-wheeled vehicles; two-wheeled vehicles; carts and carriages; chariots |
+| Common Motorized Ground Vehicles | 1 point per class, or 2 points for the group | Small vehicles; large vehicles |
+| Uncommon Motorized Ground Vehicles | Each class separately, 1 point | Motorcycles and scooters; construction and agricultural vehicles; tracked military vehicles; wheeled military vehicles; railed vehicles |
+| Air Vehicles | Each class separately, 1 point | Balloons and zeppelins; small planes; large planes; combat aircraft; helicopters |
+| Cold-Weather Vehicles | Each class separately, 1 point | Bobsleds; sleds; snowmobiles |
+| Water Vehicles | Each class separately, 1 point | Rafts; small rowed boats; large rowed boats; small wind-powered boats; large wind-powered boats; small motorized boats; large motorized boats; small military ships; large military ships; submarines |
+| Recreational Vehicles And Activities | Each class separately, 1 point | Hanggliding; jetskis; Basic Parachuting; Advanced Parachuting; SCUBA; skateboarding; skating; snow skiing; water skiing; snowboarding; surfing; windsurfing |
+| Science-Fiction And Space Vehicles | 1 point per class, or 2 points for the group | Early spacecraft; spaceplanes; grav vehicles and hovercraft; personal spacecraft; commercial spacecraft and space yachts; industrial and exploratory spacecraft; military spacecraft; mobile space stations |
+| Mecha | 1 point per class, or 2 points for the group | Anthropomorphic; beast-shaped; hybrid or transforming mecha |
+
+A class listed in a separately purchased category is its own 1-point purchase; that category cannot be bought as one 2-point group. Transport Familiarities retain these vehicle and activity classes even though Animal Handler, Forgery, Gambling, Navigation, Survival, and Weaponsmith are complete Skills.
+
+Carts, carriages, and chariots also require Transport Familiarity with the appropriate draft animal; dogsleds require TF: Dogs. Riding Animal Familiarity includes use of that animal in teams when applicable.
+
+Basic Parachuting covers ordinary parachute jumps. Advanced Parachuting requires Basic Parachuting and covers difficult jumps, aerial maneuvers, and military low- or high-altitude insertion techniques. Science-fiction vehicle Familiarities include FTL operation when that vehicle supports it.
+
 
 ### Two-Weapon Fighting
 
