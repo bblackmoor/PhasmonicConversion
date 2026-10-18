@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-17T21:03:53-04:00
+modified: 2026-10-18
 ---
 
 # Table Of Contents
@@ -417,6 +417,7 @@ modified: 2026-10-17T21:03:53-04:00
     - [[04 - Chapter Four - Equipment And Environment#Converting Standard Killing Damage Dice|Converting Standard Killing Damage Dice]]
   - [[04 - Chapter Four - Equipment And Environment#Weapons And Armor|Weapons And Armor]]
     - [[04 - Chapter Four - Equipment And Environment#Reading The Weapon Tables|Reading The Weapon Tables]]
+      - [[04 - Chapter Four - Equipment And Environment#Weapon Point Costs|Weapon Point Costs]]
     - [[04 - Chapter Four - Equipment And Environment#Weapon Table Key|Weapon Table Key]]
     - [[04 - Chapter Four - Equipment And Environment#Hand-To-Hand Weapons|Hand-To-Hand Weapons]]
     - [[04 - Chapter Four - Equipment And Environment#Muscle-Powered Ranged Weapons|Muscle-Powered Ranged Weapons]]

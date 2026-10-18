@@ -1,6 +1,6 @@
 ---
 created: 2026-08-31
-modified: 2026-10-17T20:12:06-04:00
+modified: 2026-10-18
 ---
 
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
@@ -60,7 +60,22 @@ At the GM's option, each additional 5 Character Points doubles the number of oth
 > - Hand-to-hand weapons are built from Hand-to-Hand Attack; ranged weapons are built from Energy Blast. Either Power may be bought as Normal or Killing Damage.
 > - An old reference to an attack's BODY, such as for penetrating a barrier, uses the weapon's DC.
 >
-> Converting Killing Damage by DC preserves the base attack's Active Points. It does not necessarily preserve the complete item's cost. The standard weapon builds commonly use Reduced Endurance (0 END), Does BODY, STUN Multiplier modifiers, and other retired modifiers; remove them before calculating a final point cost. **Source A/R** lists the original Active Points and Real Cost from Appendix B for reference; these are not converted Phasmonic Conversion costs.
+> Converting Killing Damage by DC preserves the base attack's Active Points, but the complete weapon must be priced with the Phasmonic rules. Removed resource and damage modifiers contribute no cost.
+
+### Weapon Point Costs
+
+**A/R Cost** gives the complete item's Phasmonic **Active Points / Real Cost**, including its attack, accuracy, and reach components. Calculate and round each component separately, then add the results. Keep fractions until each final cost is calculated; round to the nearest whole point, with an exact half rounded down. A purchased component costs at least 1 Character Point. For campaign attack limits, use the attack component's Active Points rather than the total item value.
+
+The listed costs use these constructions:
+
+- **Attack:** Hand-to-Hand Attack or Energy Blast at 5 points per listed die, or Entangle at 10 points per die. Apply the listed Advantages and Limitations at their Chapter Three values. All weapons have OAF (-1); Bulky adds -½ to that Focus. Apply STR Minimum and Required Hands where listed. Ranged weapons with a STR Minimum also have STR Minimum Cannot Add Or Subtract Damage (-½), except the throwing knife. Negative OCV and RMod entries remain fixed weapon penalties and receive no separate discount. No unlisted restriction contributes a discount.
+- **Accuracy:** Each +1 OCV is a 5-point Combat Skill Level covering the weapon's attacks. Each +1 RMod is a 3-point Penalty Skill Level against Range penalties with the weapon. These are separate components with the weapon's Focus and Required Hands Limitations; do not apply its damage Advantages, STR Minimum, or ammunition restrictions to them. The OCV levels included in a weapon cannot be reassigned to DCV or damage.
+- **Reach:** Buy Stretching at 5 points per 2 meters, with the weapon's Focus and Required Hands and Only To Extend Weapon Reach (-1). This permits attacks, Grabs, and Disarms that the weapon's shape allows, but provides no independent body extension, pulling movement, Noncombat extension, or Stretching damage bonus. L buys 2 meters, L2 buys 4 meters, and each whip buys its listed 6 meters.
+- **Thrown hand-to-hand weapons:** Can Be Thrown adds a Naked Ranged Advantage (+½) for that weapon's attack. Its Active Points are half the attack's base points. Calculate its cost as the weapon attack's Real Cost with Ranged minus its Real Cost without Ranged, then apply Range Based On Strength (-¼) to that difference and round. That restriction applies only to throwing; ordinary melee use remains available. The thrown weapon must be recovered before it can be used again. The separately listed throwing knife uses Energy Blast with Range Based On Strength (-¼), its listed Recoverable Charges, and its existing exception permitting Strength to add damage.
+- **Ammunition and loading:** Price the listed supply as Standard Charges for firearms and other ranged devices, or Recoverable Charges for muscle-powered ammunition. Each firearm's listed supply is one Clip; additional Clips must be priced separately using Chapter Three. Crossbows and the arbalest instead use one-shot Recoverable Clips, with the listed number of bolts as Clips; round an intermediate Clip count up to the next doubling. The normal Full Phase Clip change supplies a crossbow's listed reload; the arbalest's two-Full-Phase reload adds -¼. Bows and slings load as part of their attack and have no separate reload discount. Conc is Concentration at half DCV (-¼).
+- **Other notes:** AE1 retains its listed 2-meter radius and uses Area Of Effect Radius (+1), with no additional discount for that fixed size. Not From Horseback is Limited Power (-¼); Only On Horseback is Limited Power (-½). Crew, Extra Time, Limited Range, Reduced By Range, Reduced Penetration, and Range Based On Strength use their stated Phasmonic values. SFW and Autofire Only supply no additional discount. Energy special effects alone change no cost.
+
+For example, a battle axe has a 30-point attack with OAF (-1), STR Minimum 13 (-½), and Required Hands (-¼): 30 / (1 + 1 + ½ + ¼) rounds to 11 Real Cost, for **30/11**. A .357 Magnum Colt Python has a 25-point attack with OAF (-1), STR Minimum 10 (-½), Cannot Add Or Subtract Damage (-½), and 6 Standard Charges (-1¼), costing 6 points. Its +1 OCV costs another 2 points after OAF, for **30/8** in total.
 
 ## Weapon Table Key
 
@@ -97,7 +112,7 @@ A 1½H weapon normally uses two hands. Used one-handed, increase its STR Minimum
 
 For **Crew N**, at least N cooperating users must devote the Actions required by Requires Multiple Users. At least half the crew must possess the required Weapon Familiarity or all attacks suffer the -3 unfamiliar-weapon penalty.
 
-Unless a weapon entry states a Limited Range, its maximum Range is 25 hexes per die of listed damage. Apply IMR, RBS, and other listed range rules afterward. Use this range instead of calculating it from the source Active Points in Appendix B.
+Unless a weapon entry states a Limited Range, its maximum Range is 25 hexes per die of listed damage. Apply IMR, RBS, and other listed range rules afterward. This weapon-specific range uses listed attack dice, not the total item cost, and receives no additional Limited Range discount.
 
 The neutron pistol and neutron auto rifle are NND attacks. Their defense is full Life Support against radiation or a sealed barrier specifically rated against neutron radiation; ordinary Defense does not apply.
 
@@ -119,138 +134,138 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 
 ## Hand-To-Hand Weapons
 
-| Weapon              | OCV | Damage        | STR Min | Source A/R | Length | Notes               |
+| Weapon              | OCV | Damage        | STR Min | A/R Cost | Length | Notes               |
 | ------------------- | --: | ------------- | ------: | ------------ | ------ | ------------------- |
-| Battle axe          |   0 | 6d6 K         |      13 | 45/15        | M      | 1½H                 |
-| Francisca           |   0 | 5d6 K         |      12 | 44/16        | M      | Can be thrown       |
-| Great axe           |   0 | 7d6 K         |      16 | 52/15        | M      | 2H                  |
-| Hand axe or hatchet |   0 | 3d6 K         |       6 | 26/9         | S      | Can be thrown       |
-| Small axe           |   0 | 4d6 K         |       8 | 30/11        | M      | —                   |
-| Hammer              |   0 | 3d6 K         |      10 | 26/9         | M      | —                   |
-| Small hammer        |   0 | 2d6 K         |       8 | 21/8         | M      | —                   |
-| War hammer          |  -1 | 4d6 K         |      13 | 35/10        | M      | 1½H                 |
-| Mace                |   0 | 4d6 K         |      10 | 30/11        | M      | —                   |
-| Great mace          |   0 | 6d6 K         |      15 | 45/13        | M      | 2H                  |
-| Small mace          |   0 | 3d6 K         |       8 | 22/8         | M      | —                   |
-| Maul                |   0 | 5d6 K         |      18 | 44/12        | M      | 2H                  |
-| Pick                |   0 | 3d6 K, AP     |      11 | 30/11        | M      | —                   |
-| Great pick          |   0 | 5d6 K, AP     |      14 | 50/15        | M      | 2H                  |
-| Military pick       |   0 | 4d6 K, AP     |      13 | 40/13        | M      | 1½H                 |
-| Small pick          |   0 | 2d6 K, AP     |       8 | 24/9         | M      | —                   |
-| Baton or shillelagh |   0 | 3d6 N         |       8 | 22/7         | M      | —                   |
-| Club                |   0 | 4d6 N         |      10 | 30/9         | M      | —                   |
-| Great club          |   0 | 6d6 N         |      15 | 45/11        | M      | 2H                  |
-| War club            |   0 | 5d6 N         |      12 | 37/11        | M      | 1½H                 |
-| Stick               |   0 | 2d6 N         |       5 | 15/6         | S      | —                   |
-| Dagger or dirk      |   0 | 2d6 K         |       6 | 21/8         | S      | Can be thrown       |
-| Knife               |   0 | 2d6 K         |       4 | 17/7         | M      | Can be thrown       |
-| Stiletto            |   0 | 2d6 K, AP     |       5 | 22/9         | S      | Can be thrown       |
-| Bastard sword       |   0 | 5d6 K         |      13 | 37/12        | M      | 1½H                 |
-| Broad or long sword |   0 | 4d6 K         |      12 | 30/11        | M      | —                   |
-| Great sword         |  +1 | 6d6 K         |      17 | 50/15        | M      | 2H                  |
-| Short sword         |   0 | 3d6 K         |      10 | 22/8         | M      | —                   |
-| Javelin             |   0 | 4d6 K         |       8 | 35/13        | L      | Can be thrown       |
-| Pole arm            |  -1 | 6d6 K         |      16 | 52/13        | L      | 2H                  |
-| Long spear          |  -1 | 6d6 K         |      13 | 60/17        | L2     | 2H                  |
-| Medium spear        |   0 | 5d6 K         |      10 | 51/18        | L      | Can be thrown       |
-| Short spear         |   0 | 4d6 K         |       8 | 35/13        | L      | Can be thrown       |
-| Flail               |   0 | 3d6 K         |       9 | 27/10        | M      | —                   |
-| Battle flail        |   0 | 6d6 K         |      18 | 56/15        | M      | 2H                  |
-| Bladed flail        |   0 | 4d6 K         |      13 | 37/13        | M      | —                   |
-| Military flail      |  -1 | 5d6 K         |      15 | 46/13        | M      | 1½H                 |
-| War flail           |   0 | 3d6 K         |      13 | 32/11        | M      | —                   |
-| Lance               |   0 | 5d6 K         |      13 | 44/10        | L2     | Only on horseback   |
-| Quarterstaff        |  +1 | 4d6 N         |      10 | 35/11        | M      | 2H                  |
-| Whip                |   0 | 2d6 K         |       5 | 9            | M      | Reach: 6 meters; can Grab |
-| Electric whip       |   0 | 3d6 K, energy |       6 | 44/16        | M      | Reach: 6 meters; can Grab |
-| Energy saber        |  +1 | 5d6 K, energy |      10 | 49/15        | M      | —                   |
-| Shock prod          |   0 | 3d6 N, energy |       6 | 22/7         | M      | —                   |
-| Vibro-blade         |  +1 | 5d6 K, AP     |      11 | 42/15        | M      | —                   |
+| Battle axe | 0 | 6d6 K | 13 | 30/11 | M | 1½H |
+| Francisca | 0 | 5d6 K | 12 | 37/14 | M | Can be thrown |
+| Great axe | 0 | 7d6 K | 16 | 35/11 | M | 2H |
+| Hand axe or hatchet | 0 | 3d6 K | 6 | 22/8 | S | Can be thrown |
+| Small axe | 0 | 4d6 K | 8 | 20/8 | M | — |
+| Hammer | 0 | 3d6 K | 10 | 15/6 | M | — |
+| Small hammer | 0 | 2d6 K | 8 | 10/4 | M | — |
+| War hammer | -1 | 4d6 K | 13 | 20/7 | M | 1½H |
+| Mace | 0 | 4d6 K | 10 | 20/8 | M | — |
+| Great mace | 0 | 6d6 K | 15 | 30/9 | M | 2H |
+| Small mace | 0 | 3d6 K | 8 | 15/6 | M | — |
+| Maul | 0 | 5d6 K | 18 | 25/7 | M | 2H |
+| Pick | 0 | 3d6 K, AP | 11 | 22/9 | M | — |
+| Great pick | 0 | 5d6 K, AP | 14 | 37/12 | M | 2H |
+| Military pick | 0 | 4d6 K, AP | 13 | 30/11 | M | 1½H |
+| Small pick | 0 | 2d6 K, AP | 8 | 15/6 | M | — |
+| Baton or shillelagh | 0 | 3d6 N | 8 | 15/6 | M | — |
+| Club | 0 | 4d6 N | 10 | 20/8 | M | — |
+| Great club | 0 | 6d6 N | 15 | 30/9 | M | 2H |
+| War club | 0 | 5d6 N | 12 | 25/9 | M | 1½H |
+| Stick | 0 | 2d6 N | 5 | 10/4 | S | — |
+| Dagger or dirk | 0 | 2d6 K | 6 | 15/6 | S | Can be thrown |
+| Knife | 0 | 2d6 K | 4 | 15/6 | M | Can be thrown |
+| Stiletto | 0 | 2d6 K, AP | 5 | 20/8 | S | Can be thrown |
+| Bastard sword | 0 | 5d6 K | 13 | 25/9 | M | 1½H |
+| Broad or long sword | 0 | 4d6 K | 12 | 20/8 | M | — |
+| Great sword | +1 | 6d6 K | 17 | 35/11 | M | 2H |
+| Short sword | 0 | 3d6 K | 10 | 15/6 | M | — |
+| Javelin | 0 | 4d6 K | 8 | 35/13 | L | Can be thrown |
+| Pole arm | -1 | 6d6 K | 16 | 35/10 | L | 2H |
+| Long spear | -1 | 6d6 K | 13 | 40/13 | L2 | 2H |
+| Medium spear | 0 | 5d6 K | 10 | 42/16 | L | Can be thrown |
+| Short spear | 0 | 4d6 K | 8 | 35/13 | L | Can be thrown |
+| Flail | 0 | 3d6 K | 9 | 15/6 | M | — |
+| Battle flail | 0 | 6d6 K | 18 | 30/9 | M | 2H |
+| Bladed flail | 0 | 4d6 K | 13 | 20/8 | M | — |
+| Military flail | -1 | 5d6 K | 15 | 25/8 | M | 1½H |
+| War flail | 0 | 3d6 K | 13 | 15/6 | M | — |
+| Lance | 0 | 5d6 K | 13 | 35/11 | L2 | Only on horseback |
+| Quarterstaff | +1 | 4d6 N | 10 | 25/9 | M | 2H |
+| Whip | 0 | 2d6 K | 5 | 25/9 | M | Reach: 6 meters; can Grab |
+| Electric whip | 0 | 3d6 K, energy | 6 | 30/11 | M | Reach: 6 meters; can Grab |
+| Energy saber | +1 | 5d6 K, energy | 10 | 30/12 | M | — |
+| Shock prod | 0 | 3d6 N, energy | 6 | 15/6 | M | — |
+| Vibro-blade | +1 | 5d6 K, AP | 11 | 42/17 | M | — |
 
 ## Muscle-Powered Ranged Weapons
 
-| Weapon         | OCV | RMod | Damage | STR Min | Shots | Source A/R | Notes                        |
+| Weapon         | OCV | RMod | Damage | STR Min | Shots | A/R Cost | Notes                        |
 | -------------- | --: | ---: | ---------------- | ------: | ----- | ------------ | ---------------------------- |
-| Arbalest       |   0 |   +2 | 6d6 K            |      16 | 4 RC  | 30/8         | 2H, Conc, 2 Phases to reload |
-| Very light bow |   0 |    0 | 2d6 K            |       5 | 10 RC | 15/4         | 2H, Conc                     |
-| Light bow      |   0 |    0 | 3d6 K            |       8 | 10 RC | 19/4         | 2H, Conc                     |
-| Medium bow     |   0 |    0 | 4d6 K            |       9 | 10 RC | 25/6         | 2H, Conc                     |
-| Heavy bow      |   0 |    0 | 5d6 K            |      10 | 10 RC | 31/7         | 2H, Conc                     |
-| Light crossbow |   0 |   +1 | 4d6 K            |      12 | 10 RC | 28/6         | 2H, Conc, 1 Phase to reload  |
-| Heavy crossbow |   0 |   +1 | 5d6 K            |      14 | 10 RC | 34/7         | 2H, Conc, 1 Phase to reload  |
-| Light longbow  |   0 |   +1 | 4d6 K            |      10 | 10 RC | 28/6         | 2H, Conc, not from horseback |
-| Medium longbow |   0 |   +1 | 5d6 K            |      12 | 10 RC | 34/8         | 2H, Conc, not from horseback |
-| Heavy longbow  |   0 |   +1 | 6d6 K            |      15 | 10 RC | 40/9         | 2H, Conc, not from horseback |
-| Sling          |   0 |   -1 | 4d6 K            |       8 | 10 RC | 30/6         | 2H, Conc                     |
-| Staff sling    |   0 |    0 | 5d6 K            |      10 | 10 RC | 37/9         | 2H, Conc                     |
-| Throwing knife |   0 |    0 | 3d6 K            |       7 | 4 RC  | 15/4         | RBS                          |
+| Arbalest | 0 | +2 | 6d6 K | 16 | 4 RC | 36/8 | 2H, Conc, 2 Phases to reload |
+| Very light bow | 0 | 0 | 2d6 K | 5 | 10 RC | 10/3 | 2H, Conc |
+| Light bow | 0 | 0 | 3d6 K | 8 | 10 RC | 15/4 | 2H, Conc |
+| Medium bow | 0 | 0 | 4d6 K | 9 | 10 RC | 20/5 | 2H, Conc |
+| Heavy bow | 0 | 0 | 5d6 K | 10 | 10 RC | 25/6 | 2H, Conc |
+| Light crossbow | 0 | +1 | 4d6 K | 12 | 10 RC | 23/6 | 2H, Conc, 1 Phase to reload |
+| Heavy crossbow | 0 | +1 | 5d6 K | 14 | 10 RC | 28/7 | 2H, Conc, 1 Phase to reload |
+| Light longbow | 0 | +1 | 4d6 K | 10 | 10 RC | 23/6 | 2H, Conc, not from horseback |
+| Medium longbow | 0 | +1 | 5d6 K | 12 | 10 RC | 28/7 | 2H, Conc, not from horseback |
+| Heavy longbow | 0 | +1 | 6d6 K | 15 | 10 RC | 33/8 | 2H, Conc, not from horseback |
+| Sling | 0 | -1 | 4d6 K | 8 | 10 RC | 20/5 | 2H, Conc |
+| Staff sling | 0 | 0 | 5d6 K | 10 | 10 RC | 25/6 | 2H, Conc |
+| Throwing knife | 0 | 0 | 3d6 K | 7 | 4 RC | 15/4 | RBS |
 
 ## Firearms And Other Ranged Weapons
 
-| Weapon                          | OCV | RMod | Damage            | Shots | STR Min | Source A/R | Notes                                            |
+| Weapon                          | OCV | RMod | Damage            | Shots | STR Min | A/R Cost | Notes                                            |
 | ------------------------------- | --: | ---: | ----------------- | ----: | ------: | ------------ | ------------------------------------------------ |
 | **Revolvers**                   |     |      |                   |       |         |              |                                                  |
-| .38 Derringer                   |  -2 |   -2 | 3d6 K             |     2 |       4 | 15/3         | —                                                |
-| .38 S&W Model 10                |  +0 |   +0 | 3d6 K             |     6 |       7 | 15/3         | —                                                |
-| .357 Magnum Colt Python         |  +1 |   +0 | 5d6 K             |     6 |      10 | 30/8         | —                                                |
-| .41 Magnum S&W Model 57         |  +0 |   +0 | 5d6 K             |     6 |      10 | 25/6         | —                                                |
-| .44 Magnum Llama Super Comanche |  -1 |   +0 | 6d6 K             |     6 |      12 | 37/8         | —                                                |
-| .45 Colt Peacemaker             |  +0 |   +0 | 5d6 K             |     6 |      10 | 34/8         | —                                                |
+| .38 Derringer | -2 | -2 | 3d6 K | 2 | 4 | 15/3 | — |
+| .38 S&W Model 10 | +0 | +0 | 3d6 K | 6 | 7 | 15/4 | — |
+| .357 Magnum Colt Python | +1 | +0 | 5d6 K | 6 | 10 | 30/8 | — |
+| .41 Magnum S&W Model 57 | +0 | +0 | 5d6 K | 6 | 10 | 25/6 | — |
+| .44 Magnum Llama Super Comanche | -1 | +0 | 6d6 K | 6 | 12 | 30/7 | — |
+| .45 Colt Peacemaker | +0 | +0 | 5d6 K | 6 | 10 | 25/6 | — |
 | **Semiautomatic Pistols**       |     |      |                   |       |         |              |                                                  |
-| .22 LR High Standard Trophy     |  +1 |   +1 | 2d6 K             |    10 |       6 | 20/6         | —                                                |
-| .30 Luger P-08                  |  +1 |   +0 | 4d6 K             |    32 |       8 | 30/9         | —                                                |
-| .380 ACP Walther PPK/S          |  +1 |   -1 | 3d6 K             |     7 |       6 | 20/5         | —                                                |
-| 9mm Makarov PM                  |  +0 |   -1 | 4d6 K             |     8 |       6 | 20/4         | —                                                |
-| 9mm Browning Hi-Power           |  +0 |   +0 | 4d6 K             |    20 |       7 | 25/7         | —                                                |
-| .44 Automag                     |  +0 |   +0 | 6d6 K             |     7 |      14 | 37/9         | —                                                |
-| .45 ACP Colt M1911              |  +1 |   +0 | 5d6 K             |     7 |       9 | 39/10        | —                                                |
-| .50 AE Desert Eagle             |  +1 |   +0 | 7d6 K             |     9 |      13 | 49/14        | —                                                |
+| .22 LR High Standard Trophy | +1 | +1 | 2d6 K | 10 | 6 | 18/6 | — |
+| .30 Luger P-08 | +1 | +0 | 4d6 K | 32 | 8 | 25/9 | — |
+| .380 ACP Walther PPK/S | +1 | -1 | 3d6 K | 7 | 6 | 20/6 | — |
+| 9mm Makarov PM | +0 | -1 | 4d6 K | 8 | 6 | 20/5 | — |
+| 9mm Browning Hi-Power | +0 | +0 | 4d6 K | 20 | 7 | 20/6 | — |
+| .44 Automag | +0 | +0 | 6d6 K | 7 | 14 | 30/7 | — |
+| .45 ACP Colt M1911 | +1 | +0 | 5d6 K | 7 | 9 | 30/8 | — |
+| .50 AE Desert Eagle | +1 | +0 | 7d6 K | 9 | 13 | 40/11 | — |
 | **Submachine Guns**             |     |      |                   |       |         |              |                                                  |
-| .223 Bushmaster                 |  +1 |   +1 | 6d6 K             |    30 |      12 | 68/20        | AF5                                              |
-| .32 CZ Model 61 Skorpion        |  +1 |   -1 | 3d6 K             |    20 |       8 | 31/8         | AF5                                              |
-| 9mm Uzi                         |  +1 |   +0 | 4d6 K             |    40 |      12 | 45/13        | AF5                                              |
-| 9mm H&K MP5                     |  +1 |   +0 | 4d6 K             |    30 |      12 | 40/12        | AF5                                              |
-| .45 ACP Ingram MAC-10           |  +1 |   +0 | 5d6 K             |    32 |      12 | 59/17        | AF5                                              |
-| .45 ACP M3A1 Grease Gun         |  +0 |   +0 | 5d6 K             |    30 |      12 | 54/15        | AF5 only                                         |
-| .45 ACP Thompson M1928          |  +0 |   +0 | 5d6 K             |    50 |      14 | 61/17        | AF5                                              |
+| .223 Bushmaster | +1 | +1 | 6d6 K | 30 | 12 | 53/18 | AF5 |
+| .32 CZ Model 61 Skorpion | +1 | -1 | 3d6 K | 20 | 8 | 27/9 | AF5 |
+| 9mm Uzi | +1 | +0 | 4d6 K | 40 | 12 | 35/12 | AF5 |
+| 9mm H&K MP5 | +1 | +0 | 4d6 K | 30 | 12 | 35/12 | AF5 |
+| .45 ACP Ingram MAC-10 | +1 | +0 | 5d6 K | 32 | 12 | 42/14 | AF5 |
+| .45 ACP M3A1 Grease Gun | +0 | +0 | 5d6 K | 30 | 12 | 37/12 | AF5 only |
+| .45 ACP Thompson M1928 | +0 | +0 | 5d6 K | 50 | 14 | 37/12 | AF5 |
 | **Hunting And Sniper Rifles**   |     |      |                   |       |         |              |                                                  |
-| 7.62mm SVD Dragunov             |  +1 |   +2 | 7d6 K             |    10 |      15 | 67/19        | 2H                                               |
-| .30-06 Springfield M1903        |  +1 |   +1 | 7d6 K             |     5 |      13 | 52/12        | 2H                                               |
-| .30-06 M1 Garand                |  +0 |   +1 | 7d6 K             |     8 |      15 | 47/10        | 2H                                               |
-| .450 Magnum H&H African         |  +0 |   +2 | 8d6 K             |     2 |      16 | 56/11        | 2H                                               |
+| 7.62mm SVD Dragunov | +1 | +2 | 7d6 K | 10 | 15 | 46/12 | 2H |
+| .30-06 Springfield M1903 | +1 | +1 | 7d6 K | 5 | 13 | 43/10 | 2H |
+| .30-06 M1 Garand | +0 | +1 | 7d6 K | 8 | 15 | 38/8 | 2H |
+| .450 Magnum H&H African | +0 | +2 | 8d6 K | 2 | 16 | 46/9 | 2H |
 | **Assault Rifles**              |     |      |                   |       |         |              |                                                  |
-| .30 M2 Carbine                  |  +0 |   +1 | 5d6 K             |    30 |      14 | 47/12        | 2H, AF5                                          |
-| 5.56mm Colt M16/M16A1           |  +1 |   +1 | 6d6 K             |    30 |      13 | 71/19        | 2H, AF5                                          |
-| 5.45mm AK-74                    |  +1 |   +1 | 6d6 K             |    30 |      14 | 71/19        | 2H, AF5                                          |
-| 7.62mm AK-47/AKM                |  +1 |   +1 | 6d6 K             |    30 |      14 | 68/18        | 2H, AF5                                          |
-| 7.62mm FN-FAL                   |  +1 |   +2 | 7d6 K             |    20 |      16 | 98/27        | 2H, AF5                                          |
+| .30 M2 Carbine | +0 | +1 | 5d6 K | 30 | 14 | 40/12 | 2H, AF5 |
+| 5.56mm Colt M16/M16A1 | +1 | +1 | 6d6 K | 30 | 13 | 53/16 | 2H, AF5 |
+| 5.45mm AK-74 | +1 | +1 | 6d6 K | 30 | 14 | 53/16 | 2H, AF5 |
+| 7.62mm AK-47/AKM | +1 | +1 | 6d6 K | 30 | 14 | 53/16 | 2H, AF5 |
+| 7.62mm FN-FAL | +1 | +2 | 7d6 K | 20 | 16 | 63/17 | 2H, AF5 |
 | **Shotguns**                    |     |      |                   |       |         |              |                                                  |
-| .410 shot                       |  +0 |   +0 | 5d6 K             |     5 |       8 | 44/8         | 2H, AE1, LR 20 hexes, RR, RP                         |
-| .410 slug                       |  +0 |   +0 | 5d6 K             |     5 |       8 | 31/6         | 2H, LR 50 hexes                                      |
-| 12-gauge shot                   |  +0 |   +0 | 8d6 K             |     5 |      12 | 70/13        | 2H, AE1, LR 20 hexes, RR, RP                         |
-| 12-gauge slug                   |  +0 |   +0 | 8d6 K             |     5 |      12 | 50/10        | 2H, LR 50 hexes                                      |
+| .410 shot | +0 | +0 | 5d6 K | 5 | 8 | 50/9 | 2H, AE1, LR 20 hexes, RR, RP |
+| .410 slug | +0 | +0 | 5d6 K | 5 | 8 | 25/5 | 2H, LR 50 hexes |
+| 12-gauge shot | +0 | +0 | 8d6 K | 5 | 12 | 80/15 | 2H, AE1, LR 20 hexes, RR, RP |
+| 12-gauge slug | +0 | +0 | 8d6 K | 5 | 12 | 40/8 | 2H, LR 50 hexes |
 | **Heavy Weapons**               |     |      |                   |       |         |              |                                                  |
-| 7.62mm M60 LMG                  |  +1 |   +1 | 7d6 K             |   250 |      16 | 152/40       | AF10, Bulky                                      |
-| .50 M2HB HMG                    |  +1 |   +4 | 9d6 K             |   110 |      20 | 163/32       | AF10, Bulky, Crew 3                              |
-| M72A3 LAW rocket                |  +0 |   +1 | 20d6 K, EX, AP    |     1 |      12 | 228/26       | 2H, Extra Time: Extra Phase, SFW                 |
-| Wire-guided missile             |  +0 |   +0 | 24d6 K, EX, AP ×2 |     1 |      12 | 420/56       | Crew 4, Extra Time: 1 Turn, IMR ×5, NRM          |
-| 57mm M18 recoilless rifle       |  -1 |   +3 | 19d6 K, AP        |     1 |      15 | 181/29       | 2H, Crew 2                                       |
-| FIM-92A Stinger SAM             |  +2 |   +0 | 15d6 K, EX        |     1 |      12 | 197/23       | 2H, Crew 2, Extra Time: 1 Turn, IMR ×5, NRM, SFW |
+| 7.62mm M60 LMG | +1 | +1 | 7d6 K | 250 | 16 | 78/22 | AF10, Bulky |
+| .50 M2HB HMG | +1 | +4 | 9d6 K | 110 | 20 | 107/27 | AF10, Bulky, Crew 3 |
+| M72A3 LAW rocket | +0 | +1 | 20d6 K, EX, AP | 1 | 12 | 203/31 | 2H, Extra Time: Extra Phase, SFW |
+| Wire-guided missile | +0 | +0 | 24d6 K, EX, AP ×2 | 1 | 12 | 390/54 | Crew 4, Extra Time: 1 Turn, IMR ×5, NRM |
+| 57mm M18 recoilless rifle | -1 | +3 | 19d6 K, AP | 1 | 15 | 151/26 | 2H, Crew 2 |
+| FIM-92A Stinger SAM | +2 | +0 | 15d6 K, EX | 1 | 12 | 179/26 | 2H, Crew 2, Extra Time: 1 Turn, IMR ×5, NRM, SFW |
 | **Science-Fiction Pistols**     |     |      |                   |       |         |              |                                                  |
-| Blaster pistol                  |  +1 |   +0 | 9d6 N, energy     |     8 |      32 | 84/24        | —                                                |
-| Gyrojet pistol                  |  +2 |   -1 | 6d6 K             |     7 |      16 | 52/17        | —                                                |
-| Laser pistol                    |  +1 |   +0 | 6d6 K, AP, energy |     9 |      32 | 72/21        | —                                                |
-| Neutron pistol                  |  +1 |   +0 | 4d6 N, NND        |     7 |      32 | 50/15        | —                                                |
+| Blaster pistol | +1 | +0 | 9d6 N, energy | 8 | 32 | 50/12 | — |
+| Gyrojet pistol | +2 | -1 | 6d6 K | 7 | 16 | 40/12 | — |
+| Laser pistol | +1 | +0 | 6d6 K, AP, energy | 9 | 32 | 50/13 | — |
+| Neutron pistol | +1 | +0 | 4d6 N, NND | 7 | 32 | 45/11 | — |
 | **Science-Fiction Rifles**      |     |      |                   |       |         |              |                                                  |
-| Blaster auto rifle              |  +1 |   +2 | 12d6 N, energy    |    64 |      12 | 131/35       | AF5, 2H                                          |
-| Gyrojet auto rifle              |  +2 |   +1 | 9d6 K             |    32 |      10 | 80/23        | 2H                                               |
-| Laser auto rifle                |  +1 |   +2 | 9d6 K, AP, energy |    64 |      12 | 123/33       | AF5, 2H                                          |
-| Neutron auto rifle              |  +1 |   +2 | 5d6 N, NND        |    64 |      11 | 73/20        | 2H                                               |
+| Blaster auto rifle | +1 | +2 | 12d6 N, energy | 64 | 12 | 101/30 | AF5, 2H |
+| Gyrojet auto rifle | +2 | +1 | 9d6 K | 32 | 10 | 58/18 | 2H |
+| Laser auto rifle | +1 | +2 | 9d6 K, AP, energy | 64 | 12 | 101/30 | AF5, 2H |
+| Neutron auto rifle | +1 | +2 | 5d6 N, NND | 64 | 11 | 61/18 | 2H |
 | **Special Weapons**             |     |      |                   |       |         |              |                                                  |
-| Micro-rocket launcher           |   0 |    0 | 9d6 K             |     6 |       5 | 45/11        | —                                                |
-| Bolo gun                        |   0 |    0 | 6d6 Entangle      |     6 |      10 | 60/13        | 2H                                               |
-| Fragmentation grenade           |  +0 |   +0 | 6d6 K, EX         |     1 |       — | 45/10        | RBS                                              |
-| Concussion grenade              |  +0 |   +0 | 6d6 N, EX         |     1 |       — | 45/10        | RBS                                              |
+| Micro-rocket launcher | 0 | 0 | 9d6 K | 6 | 5 | 45/11 | — |
+| Bolo gun | 0 | 0 | 6d6 Entangle | 6 | 10 | 60/13 | 2H |
+| Fragmentation grenade | +0 | +0 | 6d6 K, EX | 1 | — | 45/9 | RBS |
+| Concussion grenade | +0 | +0 | 6d6 N, EX | 1 | — | 45/9 | RBS |
 
 Reloading an empty firearm normally takes one Phase unless its description says otherwise. A weapon marked **AF5 only** cannot fire single shots.
 
@@ -372,13 +387,13 @@ A campaign may instead use the following optional Hit Location procedure. After 
 
 Subtract the applicable Defense before applying the location's Stamina multiplier, then use normal rounding. For example, 7 damage through Defense inflicts 14 Stamina damage to the head or 4 to an arm. This optional multiplier modifies Stamina damage only; it does not modify fixed DCs or Durability damage. There is no separate STUN multiplier.
 
-Shields add their listed DCV bonus against frontal attacks. They may be used with Block as normal.
+Shields add their listed DCV bonus against frontal attacks. They may be used with Block as normal. Their A/R costs buy 5-point Combat Skill Levels assigned only to DCV against frontal attacks, with OAF (-1) and the listed STR Minimum. They provide no additional OCV or damage.
 
-| Shield | DCV | Mass | STR Min | A/R Point Cost |
+| Shield | DCV | Mass | STR Min | A/R Cost |
 | ------ | --: | ---: | ------: | -------------- |
-| Small  |  +1 |  2kg |       5 | 5/2            |
-| Normal |  +2 |  4kg |      13 | 10/4           |
-| Large  |  +3 |  7kg |      18 | 15/5           |
+| Small | +1 | 2kg | 5 | 5/2 |
+| Normal | +2 | 4kg | 13 | 10/4 |
+| Large | +3 | 7kg | 18 | 15/5 |
 
 # Falling And Collisions
 
@@ -1343,3 +1358,4 @@ All have one Phase each Segment. Perception, knowledge, and Mental Power rolls u
 **Limitations:** Animal Intelligence; Large, 4 m, with -2 DCV and +2 to Perception Rolls to notice it; very limited manipulation; Domesticated.
 
 Recalculate point totals if a campaign treats an animal as a paid Follower or other exact-cost resource.
+
