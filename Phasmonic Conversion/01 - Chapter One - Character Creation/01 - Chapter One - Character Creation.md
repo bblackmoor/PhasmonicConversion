@@ -265,7 +265,9 @@ Continue the progression by one point of roll for every additional five Characte
 
 ## Opposed And Complementary Skills
 
-In an opposed contest, the acting character rolls first. If they fail, the opposing character usually succeeds without a roll. Detection is an exception: failed Stealth or Sleight Of Hand does not automatically reveal the character or action. When noticing the attempt is uncertain, an observer must still succeed with an appropriate PER Roll. If they succeed, record the amount by which they made the roll. The opposing character must use the relevant Skill or an alternative expressly permitted by that Skill's rules, and succeed by at least the same amount. A permitted Familiarity or untrained roll follows the normal restrictions on untrained use. Stealth, Concealment, Shadowing, and similar Skills may be opposed by PER rather than by the same Skill; Trading expressly permits a Mind Roll when the opponent lacks Trading.
+In an opposed contest, the acting character rolls first. If the acting character fails, the opposing character usually succeeds without a roll. If the acting character succeeds, record the margin of success. The opposing character must use the relevant Skill or an alternative expressly permitted by that Skill's rules, and succeed by at least that margin. A permitted Familiarity or untrained roll follows the normal restrictions on untrained use. Stealth, Concealment, Shadowing, and similar Skills may be opposed by PER rather than by the same Skill; Trading expressly permits a Mind Roll when the opponent lacks Trading.
+
+Detection is an exception to automatic success after the acting character fails: failed Stealth or Sleight Of Hand does not automatically reveal the character or action. When noticing a failed attempt is uncertain, an observer must still succeed with an appropriate PER Roll. A successful attempt instead uses the normal opposed contest against the observer's permitted detection roll.
 
 For a Complementary Skill, roll the supporting Skill first. Success by 0-2 points grants +1 to the primary roll; success by 3-4 grants +2, success by 5-6 grants +3, and each additional two points of success adds another +1. A failed Complementary roll normally provides no modifier; the GM may impose a penalty when the failure actively makes the task worse. Another character may assist by making a suitable Complementary roll. A Familiarity may serve as a Complementary Skill. The GM may also permit an appropriate Characteristic Roll or PER Roll as a Complementary roll.
 
@@ -709,7 +711,7 @@ Performs palming, picking pockets, covert exchanges, and similar manual deceptio
 
 ### Stealth
 
-Moves or remains unnoticed during active or short-term concealment; use Concealment for hiding motionless for an extended period. Stealth normally opposes PER. Cover, lighting, sound, movement rate, Encumbrance, senses used, and observers' alertness modify the roll. Invisibility prevents perception by selected Senses; Stealth avoids notice through skill.
+Moves or remains unnoticed during active or short-term concealment; use Concealment for hiding motionless for an extended period. Stealth normally opposes PER. Cover, lighting, sound, movement rate, Encumbrance, senses used, and observers' alertness modify the roll. Stealth may accompany any movement mode; no movement mode is inherently stealthier merely because of its type. It may oppose any Sense, including Combat Sense or Danger Sense where appropriate, but the character must have a plausible way to conceal or disguise the stimulus that Sense detects. Ordinary quiet movement alone does not hide scent from a tracking animal. Invisibility prevents perception by selected Senses; Stealth avoids notice through skill.
 
 ### Streetwise
 
@@ -769,6 +771,8 @@ Basic Parachuting covers ordinary parachute jumps. Advanced Parachuting requires
 
 Buy hand-to-hand and ranged versions separately for 10 Character Points each. The Skill permits Sweep or Rapid Fire with two one-handed weapons, removes the off-hand penalty, removes the first -2 OCV multiple-attack penalty, and replaces halved DCV with -2 DCV. Further attacks take the normal cumulative penalty. It remains a Full Phase Action unless the character also has the applicable Rapid Attack. Strength adds normally to both eligible hand-to-hand attacks. The hand-to-hand and ranged versions cannot be combined to mix one hand-to-hand attack and one ranged attack in the same use. Using Autofire attacks requires Rapid Autofire. If an Autofire Skill is used, apply Two-Weapon Fighting's -2 DCV and then halve the result for the Autofire Skill; the Skill's halving is separate from the Rapid Fire or Sweep halving that Two-Weapon Fighting replaces. Additional limbs do not extend the exemption beyond the first two attacks; further attacks incur normal penalties. Two-Weapon Fighting grants attacks, not additional Phases.
 
+Unlike an ordinary Sweep or Rapid Fire that repeats one attack, Two-Weapon Fighting permits different eligible weapon attacks or Martial Maneuvers within the same sequence, such as a Defensive Strike with one blade and an Offensive Strike with the other. Each weapon must remain usable in one hand, and all attacks must belong to the purchased hand-to-hand or ranged version. Apply every selected attack's negative OCV modifier to all Attack Rolls in the sequence; a positive OCV modifier benefits only the attack that grants it. Use the lowest selected maneuver DCV modifier for the entire sequence, then apply Two-Weapon Fighting's -2 DCV and any separate Autofire Skill halving. Weapon, Range, target, and other situational modifiers still apply where relevant. Declare the attacks and targets first, and retain the normal rule that the first miss ends the sequence.
+
 ### Ventriloquism
 
 Makes the character's voice appear to originate elsewhere and conceals lip movement. It opposes Hearing PER and suffers -1 for every 2 meters between the character and the apparent source. Mimicry is required to reproduce another person's voice.
@@ -810,7 +814,7 @@ Builds, identifies, maintains, modifies, and repairs weapons generally. Weaponsm
 
 ## Skill Enhancers
 
-Each Skill Enhancer costs 3 Character Points, may be purchased once, and reduces the cost of each affected ability by 1 Character Point, to a minimum of 1. A Background Skill reduced to 1 point still receives an 11- roll.
+Each Skill Enhancer costs 3 Character Points, may be purchased once, and reduces the cost of each affected ability by 1 Character Point, to a minimum of 1. A Knowledge, Professional, or Science Skill whose normal 2-point 11- purchase is reduced to 1 point still receives that 11- roll. This does not give Languages or Transport Familiarities an 11- roll; use their own rules and Linguist's stated fluency benefit.
 
 | Skill Enhancer     | Affects                                                                |
 | ------------------ | ---------------------------------------------------------------------- |

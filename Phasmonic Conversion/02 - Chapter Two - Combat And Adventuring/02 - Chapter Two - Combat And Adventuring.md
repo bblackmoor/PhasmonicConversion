@@ -485,7 +485,7 @@ Against a non-area attack, success makes the attack miss; on failure the attacke
 
 ### Rapid Fire And Sweep
 
-Rapid Fire repeats one Ranged attack; Sweep repeats one hand-to-hand attack. Declare the number of attacks and all targets before rolling. The maneuver takes a Full Phase, halves DCV, and imposes -2 OCV for each attack after the first on every roll: two attacks are at -2, three at -4, and so on. Resolve the rolls in order. After the first miss, all remaining attacks automatically miss. Damage, Defense, Stunning, and Knockback are resolved separately for every hit.
+Rapid Fire repeats one Ranged attack; Sweep repeats one hand-to-hand attack. Two-Weapon Fighting permits the mixed weapon attacks and Martial Maneuvers expressly described in that Skill; use its rules for combining their OCV and DCV modifiers. Declare the number of attacks and all targets before rolling. The maneuver takes a Full Phase, halves DCV, and imposes -2 OCV for each attack after the first on every roll: two attacks are at -2, three at -4, and so on. Resolve the rolls in order. After the first miss, all remaining attacks automatically miss. Damage, Defense, Stunning, and Knockback are resolved separately for every hit.
 
 The attacks occur in the same Segment. Every Ranged target must be within the attacker's forward 180-degree field; every Sweep target must be within hand-to-hand reach. A character may stop voluntarily after a hit, but the declared penalties do not change. Haymaker cannot be combined with either maneuver.
 
@@ -719,7 +719,7 @@ The Grabber may release the target at any time. Becoming unconscious releases th
 
 ### Escaping A Grab
 
-Immediately after being Grabbed, the target may make one opposed Strength Roll using Casual Strength, which equals half their Strength. This attempt takes no time. On a win, the target escapes before the Squeeze or Throw; on a loss or tie, the Grab continues.
+Immediately after being Grabbed, the target may make one opposed Strength Roll using Casual Strength, which equals half their Strength. If the target knows Martial Escape, add its +15 Strength and any applicable purchased Martial Extra Damage Classes (+5 Strength each) before halving the total to find Casual Strength for this immediate escape; round once in the character's favor. These bonuses apply only to escaping. Contortionist and Movement Power escape bonuses do not apply to this immediate attempt. This attempt takes no time. On a win, the target escapes before the Squeeze or Throw; on a loss or tie, the Grab continues.
 
 On a later Phase, the target may attempt an opposed roll with full Strength. If the target wins by 5 or more, escaping takes no time and the full Phase remains. If the target wins by 1-4, the target escapes and retains one Half Phase Action. If the target loses or ties, the attempt uses the entire Phase. A character may instead attempt to free one limb with +5 Strength for that contest; success frees only that limb.
 
