@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-17T21:03:53-04:00
+modified: 2026-10-18
 ---
 
 # CHAPTER THREE: POWERS
@@ -1650,7 +1650,9 @@ The Power never causes Knockback or Knockdown. This Limitation may be applied on
 ## Increased STUN Multiplier
 
 > [!conversion]- Source-System Note
-> The Phasmonic Conversion does not roll a STUN Multiplier or maintain a separate STUN damage total. Remove this Advantage and recalculate the Power's Active and Real Costs. If the original concept is simply more effective at incapacitating without becoming lethal, buy additional Normal Damage dice or another approved effect that directly produces that result.
+> The Phasmonic Conversion does not roll a STUN Multiplier or maintain a separate STUN damage total. Convert each +1 Increased STUN Multiplier into 25% more base damage dice instead of discarding its benefit. First convert the attack to the Phasmonic damage scale, then multiply its base dice by **1 + ¼ per +1 Increased STUN Multiplier**. A former +1 gives ×1¼; +2 gives ×1½. Apply this conversion once, before Strength, Martial Maneuvers, Combat Skill Levels, or other added damage. Retain half dice and discard any smaller remaining fraction, as under Damage Classes: 6d6 with +1 becomes 7½d6; 7d6 with +1 becomes 8½d6.
+>
+> Keep the attack's damage type. The resulting dice determine Stamina damage, DC, structural effects, and the base damage-doubling limit normally. Price each full die at 5 Character Points and a half die at 3 points before applying the remaining Advantages and Limitations; do not also charge for Increased STUN Multiplier. Recalculate Active Points and Real Cost from the converted attack.
 
 ## Reduced Penetration
 
