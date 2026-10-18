@@ -1380,7 +1380,7 @@ Transfer can remove and grant no more than 6 Character Points per die at one tim
 
 **Type:** Standard/Attack  
 **Duration:** Instant  
-**Target:** Target's DCV  
+**Target:** Target's DCV or MCV, as listed below  
 **Range:** 5 hexes × Active Points  
 **Point Cost:** 5/10/15 Character Points per 1d6 for Cosmetic/Minor/Major Transform
 
@@ -1392,9 +1392,18 @@ Changes a target into another form or condition. Define the result and reversal 
 | Minor           |                 10 | Limited functional change or penalties no greater than -2; modest alteration of an object |
 | Major           |                 15 | Fundamental change of form, function, abilities, or condition                             |
 
-A physical Transform takes effect when the accumulated total equals twice the target's normal, unadjusted Toughness. A Mental Transform uses twice the target's normal Mind; a Spirit Transform uses twice the target's normal Presence. An object uses twice its normal Durability. Transform effect from different Powers does not combine.
+Use the following Attack Roll and completion threshold. The threshold uses the target's normal, unadjusted Characteristic or Durability.
 
-An incomplete Transform may cause perceptible cosmetic changes but has no mechanical effect. The reversal method is defined when the Transform is purchased. If the Transform heals normally, remove accumulated Transform effect equal to half the target's normal Toughness each month, using standard rounding and a minimum of 1.
+| Transform | Attack Roll | Completion Threshold |
+| --------- | ----------- | -------------------- |
+| Physical | OCV against DCV | Twice Toughness |
+| Mental | MCV against MCV | Twice Mind |
+| Spirit | MCV against MCV | Twice Presence |
+| Object | OCV against DCV | Twice Durability |
+
+Transform takes effect when the accumulated total reaches the completion threshold. Transform effect from different Powers does not combine.
+
+An incomplete Transform may cause perceptible cosmetic changes but has no mechanical effect. The reversal method is defined when the Transform is purchased. If the Transform heals normally, each month remove accumulated Transform effect equal to half the corresponding normal, unadjusted Characteristic or Durability: Toughness for a physical Transform, Mind for a Mental Transform, Presence for a Spirit Transform, or Durability for an object. Round this monthly recovery up, to a minimum of 1.
 
 Transform cannot be used on the character who possesses it, cannot kill or directly injure a target, and cannot give life to an inanimate object. One purchase affects only physical form, mind, or spirit. A physical Transform can change substance or bodily function but does not automatically change personality or memories. A Mental Transform can change memories, knowledge, or Psychological Limitations and uses an MCV Attack Roll. A Spirit Transform changes spiritual nature or personality as defined by the campaign. Affecting more than one trait requires separate Linked Transforms.
 
