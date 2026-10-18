@@ -50,7 +50,7 @@ Every damaging attack inflicts either Normal Damage or Killing Damage. Both use 
 
 Roll the damage dice and add the face values. Subtract the target's Defense, to a minimum of 0, and subtract the remaining damage from Stamina.
 
-One Damage Class equals 5 Active Points and ordinarily buys 1d6.
+Each 1d6 of damage supplies 1 Damage Class and normally costs 5 Character Points before modifiers. Advantages and Limitations change point cost, not DC.
 
 > [!conversion]- Source-System Note
 > Damage Class replaces BODY rolled when a standard rule uses BODY as a fixed measure of force, penetration, or structural effect.

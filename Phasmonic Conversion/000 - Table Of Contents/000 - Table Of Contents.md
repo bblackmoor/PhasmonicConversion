@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-17
+modified: 2026-10-17T21:03:53-04:00
 ---
 
 # Table Of Contents
@@ -491,8 +491,6 @@ modified: 2026-10-17
     - [[05 - Chapter Five - Changing The System#Altering Or Adding Characteristics|Altering Or Adding Characteristics]]
     - [[05 - Chapter Five - Changing The System#Creating New Skills|Creating New Skills]]
       - [[05 - Chapter Five - Changing The System#Leadership|Leadership]]
-    - [[05 - Chapter Five - Changing The System#Breaking Down Broad Skills|Breaking Down Broad Skills]]
-      - [[05 - Chapter Five - Changing The System#Systems Operation Categories|Systems Operation Categories]]
     - [[05 - Chapter Five - Changing The System#Skill Enhancers|Skill Enhancers]]
     - [[05 - Chapter Five - Changing The System#Creating New Perks|Creating New Perks]]
     - [[05 - Chapter Five - Changing The System#Creating New Talents|Creating New Talents]]

@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-17T18:41:11-04:00
+modified: 2026-10-17T21:03:53-04:00
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -594,11 +594,11 @@ Normal and Killing Damage are rolled in exactly the same way and are reduced by 
 
 ## Damage Classes
 
-On the ordinary Energy Blast, Hand-to-Hand Attack, and Strength damage scale, an unmodified attack costs 5 Character Points per 1d6, and each full die represents one **Damage Class (DC)**. Normal and Killing Damage use the same progression. With Advantages, distinguish the attack's damage dice from its DC for fixed effects.
+On the ordinary Energy Blast, Hand-to-Hand Attack, and Strength damage scale, an unmodified attack costs 5 Character Points per 1d6, and each full die represents one **Damage Class (DC)**. Normal and Killing Damage use the same progression. DC comes from the final damage dice; Advantages and Limitations do not increase or reduce it.
 
 - **Damage dice** are rolled and added to determine Stamina damage before Defense.
 - **DC for fixed effects** measures force, penetration, structural damage, Knockback, and similar effects without rolling damage again. It is not reduced merely because the Stamina damage roll is low.
-- **Total Active Points** include every purchased Advantage and remain the value used for campaign limits and Power construction. They need not equal the points used to calculate fixed-effect DC.
+- **Total Active Points** include every purchased Advantage and remain the value used for campaign limits and Power construction. They do not determine a damaging attack's DC. Limitations reduce Real Cost, not Active Points or DC.
 
 > [!conversion]- Source-System Note
 > Damage Class replaces BODY when a standard rule uses BODY rolled as a measure of an attack's force, penetration, or structural effect. Use the attack or effect's DC instead; do not roll or count BODY. BODY listed as an object's capacity becomes Durability.
@@ -613,17 +613,17 @@ Determine added damage as follows:
 
 > **Active Points per additional 1d6 = 5 × (1 + damage-affecting Advantages)**
 
-Damage-affecting Advantages, such as Armor Piercing or Penetrating, change the attack's effectiveness against its defenses. Include them when calculating the cost of added dice and DC for fixed effects. Advantages that change only area, targeting, or delivery, such as Area Of Effect, Autofire, Indirect, or increased Range, do not increase that DC.
+Damage-affecting Advantages, such as Armor Piercing or Penetrating, change the attack's effectiveness against its defenses. Include them when calculating the Active Point cost of added dice. Advantages that change only area, targeting, or delivery, such as Area Of Effect, Autofire, Indirect, or increased Range, do not increase that added-die cost. This pricing procedure determines how many dice a bonus adds; it does not add Advantages to the resulting DC.
 
-After determining the final damage dice, calculate DC for fixed effects from those dice and their damage-affecting Advantages:
+After determining the final damage dice, calculate DC for fixed effects:
 
-> **DC for fixed effects = damage dice × (1 + damage-affecting Advantages)**
+> **DC for fixed effects = final damage dice**
 
-For full dice on the ordinary 5-point-per-die scale, this equals the Active Points contributed by damage and damage-affecting Advantages divided by 5. A Power with a different base cost per die instead uses its applicable damage or effect Active Points divided by 5, unless its own entry gives a different rule. Keep a final half DC, but discard any remaining fraction smaller than half a DC. A Power or modifier may give a more specific rule for a particular fixed effect.
+Each full d6 supplies 1 DC and a half die supplies ½ DC. Advantages and Limitations do not change this value. For a non-damaging Power that needs a fixed-effect DC, use its base effect points before Advantages or Limitations divided by 5, unless its own entry gives a different rule. Keep a final half DC, but discard any remaining fraction smaller than half a DC. A Power or modifier may give a more specific procedure for a particular fixed effect without changing the attack's DC.
 
-For example, a 10d6 attack with Armor Piercing (+½) costs 75 Active Points and has 15 DC for fixed effects, but still rolls 10d6 Stamina damage. A 10d6 attack with Area Of Effect Cone (+1) costs 100 Active Points and has 10 DC for fixed effects; its area does not increase damage dice or that DC.
+For example, a 10d6 attack with Armor Piercing (+½) costs 75 Active Points and has 10 DC. A 10d6 attack with Area Of Effect Cone (+1) costs 100 Active Points and also has 10 DC. Neither Advantage changes the damage dice or DC.
 
-For an Advantaged hand-to-hand example, a base 4d6 Hand-to-Hand Attack with Armor Piercing (+½) costs 30 Active Points. Strength 15 contributes 3 DC, or 15 Active Points of added damage, buying 2d6 at 7½ Active Points per die. The result is 6d6 damage and 9 DC for fixed effects. Martial Strike's +2 DC instead adds 2d6 directly. Combining both bonuses produces 8d6 and 12 DC for fixed effects, reaching the base attack's doubling limit.
+For an Advantaged hand-to-hand example, a base 4d6 Hand-to-Hand Attack with Armor Piercing (+½) costs 30 Active Points. Strength 15 supplies 15 Active Points toward added damage, buying 2d6 at 7½ Active Points per die. The result is 6d6 damage and 6 DC for fixed effects. Martial Strike's +2 DC instead adds 2d6 directly. Combining both bonuses produces 8d6 and 8 DC for fixed effects, reaching the base attack's doubling limit.
 
 Half dice are retained. A purchased ½d6 costs 3 Active Points before Advantages. For damage dice, fixed-effect DC, and the doubling limit, count it as half a full die rather than increasing its effect to match its rounded purchase cost. Roll it separately, halve the face value, and round up. When added damage does not produce a whole number of dice after accounting for Advantages, retain a remaining half die but discard any smaller fraction. The Phasmonic Conversion does not use fractions smaller than half a damage die or half a DC.
 

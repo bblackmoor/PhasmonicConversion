@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-17T18:41:11-04:00
+modified: 2026-10-17T21:03:53-04:00
 ---
 
 # CHAPTER THREE: POWERS
@@ -635,7 +635,7 @@ Creates a defensive barrier 2 meters long and 2 meters high at range. A Force Wa
 
 An NND attack is a specific exception: the Wall blocks it only if the Wall satisfies the NND's defined defense. Otherwise the NND passes through without breaking the Wall. For other attacks, use the applicable Wall defense, including an AVLD attack's selected defense.
 
-An attack must breach the applicable Force Wall defense to reach anything behind it. Compare the attack's DC with that defense. For a Flash, Mental Power, Adjustment Power, or another attack that does not inflict Stamina damage, calculate its DC from the Active Points that produce the attack's effect, at 1 DC per 5 Active Points. Ignore non-effect Advantages for this calculation.
+An attack must breach the applicable Force Wall defense to reach anything behind it. Compare the attack's DC with that defense. For a Flash, Mental Power, Adjustment Power, or another attack that does not inflict Stamina damage, calculate its DC from its base effect points before Advantages or Limitations, at 1 DC per 5 points, unless the Power specifies otherwise. Neither Advantages nor Limitations enter this calculation.
 
 - If the DC is equal to or less than the applicable defense, the Wall blocks the entire attack and remains in place.
 - If the DC exceeds the applicable defense, the Wall breaks and the attack continues through it. Subtract the applicable Wall defense from the attack's Stamina damage or effect total, to a minimum of 0. The target may then apply their own appropriate defenses.

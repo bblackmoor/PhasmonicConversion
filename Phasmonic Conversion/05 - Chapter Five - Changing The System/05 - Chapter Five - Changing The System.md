@@ -1,6 +1,6 @@
 ---
 created: 2026-06-16T10:20:37-04:00
-modified: 2026-10-17T16:29:35-04:00
+modified: 2026-10-17T21:03:53-04:00
 ---
 
 # CHAPTER FIVE: CHANGING THE SYSTEM
@@ -22,7 +22,7 @@ Rules should make play enjoyable. Accuracy, detail, tactical choice, genre emula
 
 ## Phasmonic Conversion Metarules
 
-1. **Five Character Points normally buy 1d6 or 1 DC of direct effect.** More restricted effects may cost less and unusually versatile effects may cost more, but departures need a specific reason.
+1. **An attack normally costs 5 Character Points per 1d6 before modifiers. Each 1d6 supplies 1 Damage Class.** Advantages and Limitations change point cost, not DC. Other effects follow their own pricing; departures from established costs need a specific reason.
 2. **Every offensive effect needs a defense, resistance, avoidance method, or meaningful condition that prevents it.** The protection should usually cost less than the attack.
 3. **Prefer scalable effects to absolutes.** More points should normally improve the effect. Irresistible attacks and unconditional immunity should be exceptionally rare.
 4. **Price by practical usefulness.** Compare how an ability performs in the actual campaign, not merely how impressive its description sounds.
@@ -39,13 +39,13 @@ Changing a rule in the left column requires reviewing its relationships with eve
 | If You Change                                    | Review At Minimum                                                                                                               |
 | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
 | One Phase per Segment or side-based action order | Held Actions, Aborts, Recoveries, movement, ongoing effects, computers, vehicles, automatons, and Extra Time                    |
-| Damage or Damage Class                           | Normal and Killing Damage, Stamina, Stunning, Knockback, Pushing, Absorption, barriers, Durability, Entangle, and weapon tables |
+| Damage or Damage Class                           | Normal and Killing Damage, Stamina, Stunning, Knockback, Pushing, Absorption, barriers, Durability, Entangle, Hit Location multipliers, and weapon tables |
 | Toughness                                        | Toughness Rolls, base Defense, base Stamina, Stunning threshold, and quick-conversion formulas                                  |
 | Mind                                             | Mind Rolls, Perception, MCV, Mental Defense, Mental Skills, Mental Powers, computers, and quick conversion                      |
 | Dexterity                                        | OCV, DCV, Physical Skills, initiative rules, vehicle control, and quick conversion                                              |
-| Defense                                          | Armor, Force Field, Limited Defense, Armor Piercing, Hardened, Penetrating, objects, and vehicles                               |
+| Defense                                          | Armor, Force Field, Limited Defense, Armor Piercing, Hardened, Penetrating, Hit Location multipliers, objects, and vehicles                               |
 | Resource-free Power use                          | Resource modifiers, Pushing, fuel, Charges, continuing Powers, movement, and equipment costs                                    |
-| Stamina as the sole living damage track          | Healing, Adjustment Powers, unconsciousness, death, environmental harm, poison, and living automata                             |
+| Stamina as the sole living damage track          | Healing, Adjustment Powers, unconsciousness, death, environmental harm, poison, Hit Location multipliers, and living automata                             |
 
 # Toolkitting A Campaign
 
@@ -58,7 +58,7 @@ The GM selects the campaign's optional rules, genre assumptions, equipment, Powe
 | Genre and tone         | Is the game cinematic, realistic, horrific, comedic, heroic, or tragic? Which consequences should be emphasized?                       |
 | Character scale        | How many starting points and points from Disadvantages are available? Do Normal Characteristic Maxima apply?                           |
 | Effect ceilings        | What are the expected and maximum DC, OCV, DCV, MCV, Defense, Mental Defense, and Stamina values?                                      |
-| Optional rules         | Are Hit Locations, bleeding, impairing, wounding, detailed encumbrance, or other optional systems used? If so, how are they converted? |
+| Optional rules         | Are Chapter Four's Hit Locations and Stamina multipliers used? Are other optional systems, such as bleeding, impairing, wounding, or detailed encumbrance, used? Document their procedures and any required conversion before play. |
 | Allowed abilities      | Are time travel, precognition, resurrection, Desolidification, dimensional travel, or other campaign-changing effects restricted?      |
 | Equipment economy      | Is equipment bought with points, money, requisitions, or access? Which items require Familiarities?                                    |
 | Recovery and lethality | How available are Recoveries, Healing, resurrection, replacement characters, and long-term medical care?                               |
@@ -92,7 +92,7 @@ Compare a proposed character, spell, weapon, or vehicle with established campaig
 | Accuracy and defense | Can it hit appropriate opponents, and can they resist or avoid it?                                                         |
 | Action economy       | How many meaningful effects can it produce in one Phase, Segment, and Turn?                                                |
 | Range and area       | How many targets can it affect, from how far away, and with what positioning cost?                                         |
-| Duration             | Can an Instant effect produce a lasting result that should require Continuing Charges, Constant duration, or another cost? |
+| Duration             | Does the build distinguish activation from the duration of its results? Follow the Power's own rules for lasting results, maintenance, recovery, and ending conditions. Charge for extended duration only when it adds a benefit beyond those rules. |
 | Breadth              | Does one purchase replace several Skills, Powers, or characters?                                                           |
 | Counterplay          | Are the defenses and countermeasures common enough to appear in play?                                                      |
 | Team effect          | Does it make another character's specialty irrelevant?                                                                     |
@@ -137,32 +137,13 @@ Define what ordinary success accomplishes, what greater success adds, what failu
 
 Leadership directs and inspires an organized group during danger, battle, disaster, or another coordinated effort. It does not create loyalty, expertise, or obedience that the group does not possess.
 
-If the campaign uses a Morale score, a leader may roll once at the beginning of each Turn. For every 2 points by which the roll succeeds, the unit gains +1 Morale for that Turn. Success by half or more also grants the unit +1 OCV for that Turn. These bonuses do not stack from several leaders; use the best result.
+If the campaign uses a Morale score, a leader may rally the unit once per Turn by spending a Half Phase and rolling Leadership. Each full 2 points by which the roll succeeds grants +1 Morale until that Turn ends. A successful roll of half the modified target number or less also grants +1 OCV until that Turn ends; for Leadership 13-, this requires a roll of 6 or less. These bonuses do not stack from several leaders; use the best result.
 
-When the unit would lose Morale, a leader may spend a Half Phase and roll Leadership. Every 2 points of success prevents 1 point of that loss. A unit that cannot perceive or communicate with the leader receives no benefit.
+When the unit would lose Morale, a leader may spend a Half Phase and roll Leadership. Each full 2 points of success prevents 1 point of that loss. Using this ability outside the leader's regular Phase requires an appropriate Held Action. The unit must perceive and understand the leader to receive either this protection or the rally benefits.
 
 Apply -1 to -5 if the unit believes its side is losing, depending on severity. A visibly injured leader normally suffers -1 for each full 5 Stamina currently lost, though the GM may turn some or all of that penalty into a bonus when perseverance would be inspiring. Language barriers, disrupted communications, contradictory orders, and lack of authority may impose further penalties.
 
 Without a separate Morale system, use Leadership as a Complementary Skill for Presence Attacks, Teamwork, Tactics, resistance to fear, or group efforts when active direction matters.
-
-## Breaking Down Broad Skills
-
-When one Skill dominates a campaign, consider dividing it into categories. A typical category costs 2 points for an 11- or Characteristic-based roll, each additional category costs 2 points, and an individual subcategory costs 1 point. If the Skill is unusually important, the first category may cost 3 points. Improving all purchased categories costs 2 points per +1.
-
-### Systems Operation Categories
-
-In a technology-heavy campaign, Systems Operation may cost 3 points for the first Mind-based category, 2 points for each additional category, and 1 point for an individual subcategory.
-
-| Category               | Purchase                           | Representative Subcategories                                                                                           |
-| ---------------------- | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Communications Systems | May be purchased as a group        | Telephone; cellular and digital; radio; broadcast; satellite; communications jamming; faster-than-light communications |
-| Computer Systems       | May be purchased as a group        | Basic computers; networks; mainframes; cyberspace; military computers; starship computers                              |
-| Sensor Systems         | Subcategories purchased separately | Air-traffic control; medical sensors; metal detectors; radar; sonar; sensor jamming; faster-than-light sensors         |
-| Weapons Systems        | Subcategories purchased separately | Each advanced missile, torpedo, fire-control, or comparable weapons system appropriate to the campaign                 |
-
-Computer Programming provides ordinary familiarity with Computer Systems but does not replace Systems Operation when difficult operation under pressure is involved. It may act as a Complementary Skill.
-
-A campaign may also promote a specialty from Transport Familiarity, Weapon Familiarity, or Weaponsmith into a full Skill when it deserves more detail.
 
 ## Skill Enhancers
 
@@ -192,9 +173,9 @@ This optional Talent converts a restricted Power into a learned ability.
 **Time:** 1 minute  
 **Range:** No Range; the subject must see or hear the hypnotist's focus and instructions
 
-The hypnotist makes a Mind Roll after one uninterrupted minute of concentration. An unwilling, suspicious, or actively resisting subject opposes it with a Mind Roll; the GM may rule that some subjects cannot be hypnotized without first being calmed, restrained, or persuaded. Success places the subject in a focused trance suitable for guided recall, relaxation, post-hypnotic suggestion, or another effect the GM considers possible through hypnosis. It cannot reproduce the unrestricted effects of Mind Control.
+The hypnotist makes a Mind Roll after one uninterrupted minute of concentration. An unwilling, suspicious, or actively resisting subject opposes it with a Mind Roll; the GM may rule that some subjects cannot be hypnotized without first being calmed, restrained, or persuaded. Success places the subject in a focused trance suitable for guided recall, relaxation, post-hypnotic suggestion, or another effect the GM considers possible through hypnosis. It cannot reproduce the unrestricted effects of Mind Control, guarantee accurate recall, or reveal information the subject never knew.
 
-When exact Power effect is necessary, treat success as 7d6 Mind Control, +1d6 for every 2 points by which the Hypnosis Roll succeeds. Apply Mental Defense and the normal Mind Control effect thresholds. Breaking eye contact, removing the focus, or interrupting the induction before the minute ends spoils the attempt.
+The Hypnosis Roll determines whether the trance is established; it does not guarantee compliance with a suggestion. When a specific suggestion requires a Power effect, roll 7d6 Mind Control, plus 1d6 for every full 2 points by which the Hypnosis Roll succeeded. Subtract Mental Defense and apply the normal Mind Control effect thresholds and Breakout Rolls, even if the subject already opposed establishing the trance. Breaking eye contact, removing the focus, or interrupting the attempt to establish the trance before the minute ends spoils the attempt.
 
 ## Creating New Powers
 
@@ -206,7 +187,7 @@ Build Slipperiness with Change Environment.
 
 **Construction:** Change Environment, 2-meter radius, -3 to Dexterity Rolls made to remain standing, move safely, or retain a grip. The base cost is 11 Active Points: 5 points for the first step of effect and 3 points for each of the two additional penalty steps. Only Affects Characters Moving On Or Braced Against The Affected Surface is an appropriate Limitation.
 
-Place the area with an Attack Roll against the target hex. A character entering it, beginning a Phase there while moving, or attempting a forceful action there makes the relevant Dexterity Roll at -3. Failure makes the character Prone, causes a held object to be dropped, or produces the most directly threatened consequence. Greater speed or especially violent movement may impose an additional penalty. A character neither touching nor braced against an affected surface is unaffected.
+Place the area with an Attack Roll against the target hex. Make one Dexterity Roll at -3 when entering the affected surface, moving on it during a Phase, or attempting an action that threatens footing or grip. A single movement or action requires only one roll, even if it crosses several affected hexes. Standing still without attempting such an action requires no roll. Failure causes the directly threatened consequence: falling Prone, dropping an object, or losing a grip. It does not automatically cause all three or restrain the character like Entangle. Greater speed or especially violent movement may impose an additional penalty. A character neither touching nor braced against an affected surface is unaffected.
 
 The same construction can represent confusion that penalizes defined Mind Rolls or weakness that penalizes defined Strength Rolls, but it cannot impose unrestricted penalties on every use of a Characteristic without paying the appropriate Change Environment cost.
 
@@ -220,9 +201,13 @@ Campaigns that use venom frequently may replace those constructions with this op
 **Duration:** Instant delivery; delayed damage  
 **Range:** No Range
 
-Make an Attack Roll to inject, introduce, or otherwise deliver the venom. Ordinary skin contact is not enough unless the venom is defined as a contact agent. On a hit, roll 1d6 Killing Damage immediately, then another purchased die every 30 minutes until every die in the pool has been rolled. Roll and apply each die separately. The defined defense prevents the venom entirely; successful treatment stops future dice but does not reverse damage already suffered. Because this is an NND Killing effect, the GM must approve both the venom and its defense.
+Make an Attack Roll to inject, introduce, or otherwise deliver the venom. A successful roll delivers it only if the defined delivery method can reach the target. Ordinary skin contact is not enough unless the venom is defined as a contact agent. Injected venom requires a penetrating wound, an exposed injection site, or another established route past protective equipment. Its NND property bypasses Defense when resolving the poison's damage; it does not let a needle or fang penetrate armor. Venom linked to a bite or weapon takes effect only when that delivery attack inflicts Stamina damage, unless its build explicitly provides another delivery method.
 
-Each +¼ Advantage shortens the interval to the next listed duration: 20 minutes, 5 minutes, 1 minute, 1 Turn, and finally each Phase. Extra Time may delay the first die. A venom that Drains Strength, Dexterity, Toughness, Mind, Presence, or maximum Stamina instead of inflicting damage must be priced from the corresponding Adjustment Power and approved separately.
+Each delivered dose has one finite pool of purchased dice. Roll its first die immediately, then one additional die every 30 minutes until the pool is exhausted. Later dice require no further Attack Rolls or Actions from the attacker. Each die is a separate application of Killing Damage: ordinary Defense does not reduce it, the defined NND defense prevents it, and applicable Damage Reduction still applies. Successful treatment stops all remaining dice from that dose but does not restore Stamina already lost. Each venom's description must specify its treatment, required Skill Roll, and treatment time. Because this is an NND Killing effect, the GM must approve both the venom and its defense.
+
+For example, a 4d6 dose at the base interval applies 1d6 immediately, then 1d6 at 30, 60, and 90 minutes, unless treatment stops it.
+
+Each +¼ Advantage shortens the interval to the next listed duration: 20 minutes, 5 minutes, 1 minute, 1 Turn, and finally each Phase. This changes only the time between dice; it does not increase the pool or make the whole pool repeat. Extra Time may delay the first die. A venom that Drains Strength, Dexterity, Toughness, Mind, Presence, or maximum Stamina instead of inflicting damage must be priced from the corresponding Adjustment Power and approved separately.
 
 ## Creating New Power Advantages
 
@@ -232,7 +217,7 @@ New Advantages are riskier than new Powers because they can be applied to many e
 
 **Value:** +¼ Advantage
 
-Semi-Armor Piercing reduces applicable Defense by one-quarter or by 3 points, whichever reduction is smaller, before damage is applied. Round the reduction in the attacker's favor. Any applicable Hardened Defense negates Semi-Armor Piercing. It cannot be purchased more than once and cannot reduce a defense that the attack would not ordinarily affect.
+Semi-Armor Piercing reduces applicable Defense by one-quarter before damage is applied. Round the reduction up, with no 3-point cap: Defense 5 is reduced by 2 to 3, Defense 8 by 2 to 6, and Defense 20 by 5 to 15. Any applicable Hardened Defense negates Semi-Armor Piercing. It cannot be purchased more than once, combined with Armor Piercing on the same attack, or used to reduce a defense that the attack would not ordinarily affect. It changes the Defense applied to the attack, not the attack's DC.
 
 ## Changing Limitation Values
 
@@ -281,7 +266,8 @@ Core changes can affect rules elsewhere in the system. Introduce them as trials 
 > - Replace END and REC costs or recovery with concrete Phasmonic Conversion limits; never grant points for a restriction that no longer exists.
 > - Replace living BODY and STUN damage with Stamina, and rolled BODY magnitude with DC where the rule needs a fixed attack value.
 > - Replace object BODY with Durability.
-> - Replace CON with Toughness, INT and EGO with Mind, COM with Presence, and PD or ED with Defense unless a Limited Defense is specifically intended.
+> - Replace CON with Toughness, INT and EGO with Mind, and PD or ED with Defense unless a Limited Defense is specifically intended, using the established conversion procedures.
+> - Remove COM without substituting it for Presence. Retain the source character's PRE, and represent significant appearance-related effects with appropriate abilities or Disadvantages when needed.
 > - Recalculate OCV and DCV from Dexterity and MCV from Mind.
 > - Recalculate point costs when a removed Characteristic, Power, Advantage, or Limitation contributed to the original cost.
 > - Preserve exact measurements, named ranges, and established table values unless the conversion explicitly changes them.
