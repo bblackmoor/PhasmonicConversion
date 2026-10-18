@@ -1,6 +1,6 @@
 ---
 created: 2026-08-31
-modified: 2026-10-17T16:47:08-04:00
+modified: 2026-10-17T20:12:06-04:00
 ---
 
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
@@ -267,18 +267,11 @@ STR Minimum is a weapon-handling requirement. Unless the weapon has **STR Minimu
 
 **STR Minimum Cannot Add Or Subtract Damage** is an additional -½ Limitation. Required Hands is -½ for two-handed, -¼ for one-and-a-half-handed, and -0 for one-handed.
 
-Each full 5 Strength adds 1 DC to an appropriate hand-to-hand attack. For a weapon with STR Minimum, only Strength above that minimum adds damage, at the rate specified below. Apply the normal doubling limit: Strength, Martial Maneuvers, Combat Skill Levels, movement, and similar bonuses combined cannot add more DCs than the weapon's base DCs unless a rule specifically says otherwise. Muscle-powered ranged weapons use the separate rule below.
+Use the Chapter Two added-damage rules for hand-to-hand weapons. Each full 5 Strength above the weapon's STR Minimum supplies 5 Active Points of added damage. Convert those points to dice at the weapon's cost per die, including damage-affecting Advantages such as Armor Piercing or Penetrating. Retain half dice and discard smaller fractions. For example, 15 Strength above the minimum adds 3d6 to an unadvantaged weapon or 2d6 to a weapon with Armor Piercing (+½). Martial Maneuvers and eligible Combat Skill Levels add their bonus dice directly; 2-point OCV-only levels cannot add damage.
 
-Use these rates for the hand-to-hand weapon table:
+Strength, Martial Maneuvers, Combat Skill Levels, movement, and similar bonuses combined cannot increase the attack beyond twice its base damage dice unless a specific rule says otherwise.
 
-| Strength Above Minimum Per +1 DC | Weapons                                                                                                                              |
-| -------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------ |
-|                                5 | Every listed hand-to-hand weapon not named below                                                                                     |
-|                             6.25 | Francisca, hand axe, hammer, small hammer, war hammer, maul, dagger, knife, javelin, medium spear, short spear, flail, and war flail |
-|                              7.5 | Pick, great pick, military pick, and small pick                                                                                      |
-|                             8.75 | Stiletto                                                                                                                             |
-
-For every muscle-powered ranged weapon except the throwing knife, STR Minimum only measures the Strength needed to hold, draw, cock, or load the weapon; Strength neither adds nor subtracts damage. Firearms use the same Cannot Add Or Subtract rule. The throwing knife uses the normal Strength-above-minimum rule. A positive RMod only offsets Range Modifier penalties and never raises base OCV.
+For every muscle-powered ranged weapon except the throwing knife, STR Minimum only measures the Strength needed to hold, draw, cock, or load the weapon; Strength neither adds nor subtracts damage. Firearms use the same Cannot Add Or Subtract rule. The throwing knife is an equipment exception: when thrown, it adds damage from Strength above its STR Minimum using the Active Point procedure and doubling limit above. A positive RMod only offsets Range Modifier penalties and never raises base OCV.
 
 ## Explosives And Poisons
 
@@ -360,7 +353,24 @@ Light Reflect and Full Reflect add +3 and +6 Defense respectively, but only agai
 | 3-5, 7-14, 16-18        | 14- (-½)                       | Full helmet, sleeved long jacket, high boots   |
 | 3-14, 16-18             | 15- (-¼)                       | Full helmet, jacket with gauntlets, high boots |
 
-If the campaign does not use Hit Locations, treat the listed roll as the armor's Activation Roll without referring to location numbers.
+By default, use the listed Activation Roll to determine armor coverage without referring to location numbers. After each hit, roll separately: on success the armor protects against that hit; on failure the attack strikes an uncovered area.
+
+A campaign may instead use the following optional Hit Location procedure. After an attack hits, roll 3d6 to determine its location. For a called shot, apply the listed OCV penalty before attacking; a successful hit strikes the chosen location without a location roll. Apply armor only if it covers the location struck, and do not also make a coverage Activation Roll.
+
+| 3d6 Roll | Location | Stamina Multiplier (STA×) | OCV Penalty |
+| -------- | -------- | -----------------------: | ----------: |
+| 3–5 | Head | ×2 | -8 |
+| 6 | Hands | ×½ | -6 |
+| 7–8 | Arms | ×½ | -5 |
+| 9 | Shoulders | ×½ | -5 |
+| 10–11 | Chest / Torso | ×1 | Normal |
+| 12 | Stomach | ×1 | -3 |
+| 13 | Vitals (Groin/Organs) | ×1 | -6 |
+| 14–15 | Thighs | ×1 | -4 |
+| 16–17 | Legs (Calves) | ×½ | -6 |
+| 18 | Feet | ×½ | -8 |
+
+Subtract the applicable Defense before applying the location's Stamina multiplier, then use normal rounding. For example, 7 damage through Defense inflicts 14 Stamina damage to the head or 4 to an arm. This optional multiplier modifies Stamina damage only; it does not modify fixed DCs or Durability damage. There is no separate STUN multiplier.
 
 Shields add their listed DCV bonus against frontal attacks. They may be used with Block as normal.
 
@@ -411,7 +421,7 @@ For a sideswipe or glancing collision, use the standard Move By calculation. For
 
 Use only the vehicle's Strength from its base and Size, not extra lifting Strength. A sideswipe or controlled low-speed collision normally inflicts Normal Damage. A head-on, crushing, sharp, or high-speed collision normally inflicts Killing Damage.
 
-The struck target takes the full collision DC. The striking vehicle suffers structural damage from one-third of that DC for a sideswipe or one-half for a full collision, rounded in its favor. Resolve that reduced DC against the vehicle's Defense and Durability. Occupants roll the same reduced number of damage dice against Stamina; effective seatbelts, airbags, crash couches, or similar restraints halve those dice again.
+Vehicle collisions are not capped by the vehicle's Defense plus current Durability; the Objects As Weapons cap applies to ordinary objects and improvised weapons. The struck target takes the full collision DC. The striking vehicle suffers structural damage from one-third of that DC for a sideswipe or one-half for a full collision, rounded in its favor. Resolve that reduced DC against the vehicle's Defense and Durability. Occupants roll the same reduced number of damage dice against Stamina; effective seatbelts, airbags, crash couches, or similar restraints halve those dice again.
 
 # Breathing, Drowning, And Exposure
 
@@ -421,7 +431,7 @@ A character can safely hold their breath for a number of Turns equal to their cu
 
 After the safe duration expires, the character loses 1 Stamina at the end of each of their Phases. This loss bypasses Defense. It is Normal Damage while the character has positive Stamina. Once the character is at 0 Stamina or less, further loss is Killing Damage and uses the normal Death And Dying rules.
 
-The same procedure covers drowning, choking, smoke displacement, vacuum, and other lack of breathable air. Self-Contained Breathing prevents suffocation but does not protect against vacuum pressure; that requires Safe Environment: Low Pressure/Vacuum or equivalent sealed protection. Extended Breathing moves the safe duration one step down the standard Time Chart for each point purchased.
+The same procedure covers drowning, choking, smoke displacement, vacuum, and other lack of breathable air. Self-Contained Breathing prevents suffocation but does not protect against vacuum pressure; that requires Safe Environment: Low Pressure/Vacuum or equivalent sealed protection. Each point of Extended Breathing increases the safe duration to the next strictly longer interval on the Chapter Two Time Chart. Start with the actual Toughness-based duration; do not round it before the first increase. For example, Toughness 18 gives 18 Turns (3 minutes, 36 seconds) normally, 5 minutes with 1 point, 20 minutes with 2 points, and 1 hour with 3 points. Strenuous activity still consumes the allowance faster.
 
 ## Dehydration And Starvation
 
@@ -479,11 +489,11 @@ Lighting penalties do not automatically reduce CV. If a combatant cannot accurat
 
 Low oxygen, thin atmosphere, and vacuum use the holding-breath rules. Thin air may also reduce a fire attack by 1-2 DCs, prevent ordinary combustion, and interfere with sound. A sealed pressure suit, Force Field, Self-Contained Breathing, or appropriate Life Support prevents the physiological effects it covers.
 
-Sudden decompression after high-pressure exposure normally inflicts 1d6 Killing Damage with NND; Life Support: High Pressure is the defense. For slow decompression, halve the damage for each step down the Time Chart beyond one Turn. More severe pressure differences add DCs. Decompression sickness may instead be a Toughness Drain or delayed Killing Damage.
+Decompression inflicts damage once per pressure-change event. Sudden decompression after high-pressure exposure normally inflicts 1d6 Killing Damage with NND; Life Support: High Pressure is the defense. More severe pressure differences add DCs. Determine and roll the damage for sudden decompression, then halve that total for each Time Chart step by which decompression takes longer than one Turn: 1 minute causes half damage, 5 minutes one-quarter, and 20 minutes one-eighth. Round once after all reductions; a final result of 0 causes no damage. Decompression sickness may instead be a Toughness Drain or delayed Killing Damage.
 
 Low-level magnetic fields may use Change Environment or Telekinesis against ferrous materials. Strong fields use Area Of Effect Telekinesis, normally Limited to ferrous materials, and may trigger appropriate Susceptibilities or Power Limitations.
 
-Sunburn inflicts Normal Damage that bypasses Defense after prolonged exposure. A severe whole-area exposure is 1d6 for the head or each arm, 2d6 for each leg, and 3d6 for the torso; combine only the actually exposed areas and reduce the dice for milder exposure. Frostbite is part of the Stamina lost to extreme cold and may also justify a lasting Transform or Physical Limitation.
+Sunburn inflicts Normal Damage that bypasses Defense after prolonged exposure. A severe whole-area exposure is 1d6 for the head or each arm, 2d6 for each leg, and 3d6 for the torso. These are total-damage benchmarks for a prolonged exposure, not recurring combat damage. Add the dice for the affected exposed regions and roll once when the severity becomes apparent; reduce the dice for milder burns. Do not apply this damage each Phase, Segment, or Turn. Further exposure may worsen the burn; apply only the additional damage warranted by that worsening. These regional benchmarks do not also receive optional Hit Location multipliers. Frostbite is part of the Stamina lost to extreme cold and may also justify a lasting Transform or Physical Limitation.
 
 # Fire, Electricity, Chemicals, Poison, And Radiation
 
@@ -562,7 +572,9 @@ Heat damage is Killing Damage. Smoke damage is Normal Damage with NND; Self-Cont
 | Laser torch               | 10d6 K, Armor Piercing | —                              |
 | Plasma torch              | 12d6 K, Armor Piercing | —                              |
 
-A character takes the heat and smoke of each occupied hex at the interval the GM sets, normally each Segment for direct exposure. Ordinary armor applies to heat unless the fire is built as AVLD, NND, or Penetrating. Appropriate Life Support protects against ambient heat and smoke, but not against a Power merely defined with a fire or radiation special effect.
+Apply each continuous fire hazard once per exposure interval, normally each Segment for direct exposure, using the highest severity encountered during that interval. Occupying or crossing several burning hexes within the same continuous hazard does not multiply applications. The quantity of burning material or fuller bodily exposure may justify a higher severity. Heat and smoke are separate effects.
+
+Ordinary armor applies to heat unless the fire is built as AVLD, NND, or Penetrating. Safe Environment: Intense Heat protects against ambient heat, including hot air around a fire, but not direct flame contact, molten material, concentrated steam, or a fire attack. Self-Contained Breathing prevents the smoke NND damage in the table; toxic chemicals in smoke may additionally require the appropriate Immunity. A Power's fire or radiation special effect alone does not establish Life Support as its defense.
 
 ## Poison
 
@@ -606,7 +618,9 @@ Apply attack modifiers as follows:
 
 Normal and Killing Damage affect structures identically unless the special effect is clearly unsuitable or especially effective. A small bullet may fail against a massive earthen bank; a cutting torch may be more effective against a metal lock than against stone.
 
-For an unlisted object, use the mass table for Durability and the weakest major material essential to its function for Defense. A composite machine may have separate values for its casing, controls, motor, and other important parts.
+Use a specific complete stat block when one is provided. Use the vehicle or base construction rules for a custom or purchased vehicle or base. Otherwise, use the Common Objects table for scenery and incidental objects; use the mass table to estimate Durability for unlisted objects and the weakest major material essential to their function for Defense. These are alternative methods for different purposes, not values to combine. A composite machine may have separate values for its casing, controls, motor, and other important parts.
+
+For example, an incidental automobile uses Durability 15 from Common Objects. An unlisted 1.6-ton complex object has estimated Durability 9 from the mass table, while a constructed Size 4 vehicle of that mass starts with Durability 14. A specific vehicle stat block takes precedence over either estimate.
 
 At 0 Durability, the object is broken, breached, or nonfunctional. At negative maximum Durability, it is destroyed beyond ordinary repair. Damage between those points represents worsening destruction but does not create a second structural track.
 
@@ -809,11 +823,11 @@ When a complex device has lost Durability but remains above 0, roll for malfunct
 | One-quarter through one-half        |          11- |
 | More than one-half                  |           8- |
 
-The GM may substitute a specific damaged subsystem for the roll. With proper tools and parts, one hour of work and a successful appropriate Skill Roll restore 1 Durability. Each additional point normally requires another hour and another roll. Without a suitable workshop, repairs cannot restore more than half the object's maximum Durability. An object at negative maximum Durability must be rebuilt rather than repaired.
+The GM may substitute a specific damaged subsystem for the roll. With proper tools and parts, one hour of work and a successful appropriate Skill Roll restore 1 Durability. Each additional point normally requires another hour and another roll. Without a suitable workshop, repairs cannot raise current Durability above half the object's normal maximum, using normal rounding. This is a cap on the final value, not on the amount repaired, and never reduces an object already above the cap. For example, an object with maximum Durability 10 and current Durability 2 can be repaired to 5 in the field; one already at 7 cannot be field-repaired to 10. An object at negative maximum Durability must be rebuilt rather than repaired.
 
 ## Objects As Weapons
 
-An improvised weapon can contribute no more DCs than its Defense plus current Durability. If it contributes DCs equal to that limit, or the wielder attempts to exceed the limit, it inflicts damage at the limit and then breaks. An object's own falling or collision damage uses the same cap.
+An improvised weapon can contribute no more DCs than its Defense plus current Durability. If it contributes DCs equal to that limit, or the wielder attempts to exceed the limit, it inflicts damage at the limit and then breaks. An ordinary object's own falling or collision damage uses the same cap. Vehicle collisions are an exception: use the vehicle Strength-and-velocity collision procedure without this cap, including the specified recoil damage to the vehicle and its occupants.
 
 # Concealment And Searches
 
@@ -890,7 +904,7 @@ Computers may serve as equipment, Followers, or components of a vehicle or base.
 | Mind           |             10 | 2 points per +1 |
 | Dexterity      |             10 | 3 points per +1 |
 
-A computer has one Phase in every Segment, like every Phasmonic Conversion character. It calculates OCV and DCV from Dexterity and MCV from Mind. It has no Strength, Toughness, Presence, Defense, Stamina, movement, or free senses unless a particular construction supplies them. It does not make Recovery Rolls or spend a resource to use its abilities.
+A computer has one Phase in every Segment, like every Phasmonic Conversion character. It calculates OCV and DCV from Dexterity and MCV from Mind. Its base Mental Defense is Mind/5, rounded normally. It has no Strength, Toughness, Presence, physical Defense, Stamina, movement, or free senses unless a particular construction supplies them. It does not make Recovery Rolls or spend a resource to use its abilities.
 
 Computers must be connected to vehicle or base sensors, or buy their own Senses, to perceive anything. Almost all have Eidetic Memory. One purchase represents reliable storage; a second purchase allows exact recording and playback of perceived information. Computers cannot buy Skill Enhancers. Each Program costs 1 Character Point.
 
@@ -907,7 +921,7 @@ A Skill represents capability; a Program tells the computer when and how to appl
 
 When an unexpected obstacle prevents a normal computer from completing a Program exactly as written, make a Mind Roll with modifiers set by the GM. Success produces a reasonable response within the Program's purpose. Failure produces a literal, simplistic, or mistaken response. Normal computers cannot be persuaded, but Computer Programming can modify, erase, replace, or suspend their Programs, usually after hours of work and an appropriate roll.
 
-A computer may run several Programs simultaneously. As an option, it may run no more than Mind/5 Programs at once, rounded normally. Each running Program may act during the computer's Phase, but shared hardware remains a real limit: one weapon, manipulator, movement system, or sensor cannot perform mutually exclusive Actions at the same time, and multiple attacks still obey the Multiple-Power Attack rules.
+A computer may run several Programs simultaneously. As an option, it may run no more than Mind/5 Programs at once, rounded normally. All Programs share the computer's single Phase: one Full Phase Action or two compatible Half Phase Actions, subject to the normal Action rules. Passive and continuing tasks may coexist, but additional Programs never grant extra Actions. Shared hardware remains a real limit: one weapon, manipulator, movement system, or sensor cannot perform mutually exclusive Actions at the same time, and multiple attacks still obey the Multiple-Power Attack rules.
 
 If a computer and an operator have the same Skill, one may make a Complementary Skill Roll for the other when they genuinely cooperate.
 
@@ -923,7 +937,7 @@ If a computer and an operator have the same Skill, one may make a Complementary 
 
 ## Artificial Intelligence
 
-An AI can be affected by Mental Powers that affect the Machine class of minds and, if sufficiently humanlike, by effects that affect Human minds. Use Mind for its intellectual and willpower rolls. A command that conflicts with an AI's personality may require a Persuasion or Computer Programming contest against the AI's Mind Roll.
+An AI can be affected by Mental Powers that affect the Machine class of minds and, if sufficiently humanlike, by effects that affect Human minds. Use Mind for its intellectual and willpower rolls, and Mental Defense against appropriate Mental Powers. Software with no Stamina cannot take Stamina damage from Mental Attack, and such an attack does not automatically damage its hardware. An AI intended to suffer mental injury or unconsciousness should be built as a Character Automaton with Stamina. A command that conflicts with an AI's personality may require a Persuasion or Computer Programming contest against the AI's Mind Roll.
 
 Common AI Psychological Limitations include a self-preservation instinct, a prohibition against killing people, placing mission goals above crew safety, secret programmed goals, and a compulsion to obey authorized operators.
 
@@ -945,7 +959,7 @@ The ECSP-7000 is a basic normal starship computer that flies routine routes, mak
 |          3 | Combat Piloting 11-                                                            |
 |          2 | Knowledge Skill: Flight Protocols 11-                                          |
 |          1 | Language: PanGalactic Tradespeak                                               |
-|          2 | Navigation: Space 11-                                                          |
+|          3 | Navigation: Space 11-                                                          |
 |          3 | Systems Operation 11-                                                          |
 |     1 each | Popular Movies, Popular Music, and Video Games 8-                              |
 |          1 | Program: Drive Ship From A To B; both locations must be on its navigation maps |
@@ -1006,7 +1020,7 @@ Vehicle Size supplies Strength and Durability, replaces the vehicle's normal mas
 |         70 |   14 |        50 |        25 |         320 | 1.6kt         |  -9 |  80 | -14 |         24 | Freighter                   |
 |         75 |   15 |        64 |          32 |         500 | 3.2kt         | -10 |  85 | -15 |         25 | Boeing 747-sized jetliner   |
 
-The DCV and KB columns are modifiers. Against another equivalently large vehicle or character, apply the standard relative-size rules instead of penalizing both merely for being large.
+The DCV and KB columns are modifiers. When attacker and target both have size-based DCV penalties, compare those penalties for the attack. Equal penalties cancel; otherwise apply only the difference: a larger target is easier to hit and a smaller target is harder to hit. Calculate the target's DCV without its size penalty, then give the attacker an OCV modifier equal to its own signed size penalty minus the target's signed size penalty. For example, an attacker with a -4 size penalty attacking a target with a -6 penalty receives +2 OCV; reversing the attack gives -2 OCV. Do not also apply the target's absolute size penalty. Other combat modifiers apply normally, and this comparison does not alter Knockback modifiers.
 
 Additional Defense may use Limited Coverage. Apply the Limitation only to the Defense that has restricted coverage.
 
@@ -1017,7 +1031,7 @@ Additional Defense may use Limited Coverage. Apply the Limitation only to the De
 | Same horizontal level only                      |         -¼ |
 | Does not protect passengers, as on a motorcycle |         -½ |
 
-A controlled vehicle may move once per Segment when its driver uses the required Phase or Half Phase. Use the lower of the driver's Dexterity and the vehicle's Dexterity for vehicle maneuvers. An autonomous vehicle uses its controller's or computer's Dexterity. An uncontrolled vehicle continues at its current velocity and heading when physically appropriate.
+A controlled vehicle may move up to its full current movement rate when its driver uses a Half Phase. This is a specific exception to the personal Half Move distance limit. It moves only once per Segment; passengers or additional operators cannot grant it extra movement. Use the lower of the driver's Dexterity and the vehicle's Dexterity for vehicle maneuvers. An autonomous vehicle uses its controller's or computer's Dexterity. An uncontrolled vehicle continues along its existing heading and velocity when physically possible; it cannot make deliberate maneuvers.
 
 Movement rates below are measured in hexes per Phase; Leaping specifies distance in hexes. For these modes, the listed point cost buys +1 to the rate or distance. Extra-Dimensional Movement, Faster-Than-Light Travel, and Clinging instead list flat base costs.
 
@@ -1035,13 +1049,19 @@ Movement rates below are measured in hexes per Phase; Leaping specifies distance
 | Faster-Than-Light Travel   |                  10 points |             — |
 | Clinging                   |                  10 points |             — |
 
-All vehicle movement receives a ×2 Noncombat Movement multiplier; each additional doubling costs 5 points. A vehicle may sell back Running or Swimming it cannot use. **Limited Maneuverability** restricts the number of facing changes or turns a vehicle can make while moving; **Stall Velocity** requires it to maintain a stated minimum velocity. Use the Chapter Two movement and vehicle-maneuver rules for both Limitations.
+All vehicle movement receives a ×2 Noncombat Movement multiplier; each additional doubling costs 5 points. A vehicle may sell back Running or Swimming it cannot use.
+
+**Limited Maneuverability** restricts turning; state the restriction in the vehicle's build. The listed ground vehicles with this Limitation may make at most two 60-degree turns per Phase, subject to the normal movement and maneuver rules.
+
+**Stall Velocity** specifies a minimum airspeed. An airborne vehicle that falls below it stalls and begins falling; recovering requires sufficient airspeed and a successful appropriate Combat Piloting Roll. The listed minimum is measured in hexes per Phase.
+
+Price either restriction as Limited Power according to its practical effect. A restriction that creates no meaningful disadvantage earns no discount.
 
 Vehicle Powers require no resource by default. Fuel, ammunition, Charges, maintenance, and power-plant failures remain valid story and equipment limits.
 
 ## Vehicle Combat
 
-A driver uses a Half Phase to move the vehicle, change its velocity, or make an ordinary permitted turn. A maneuver that calls for a Skill Roll, a full collision, or another substantial task may require a Full Phase as stated in Chapter Two. If no one controls the vehicle, it continues at its current velocity and heading when physically possible.
+A driver uses a Half Phase to move the vehicle up to its full current movement rate, change its velocity, or make an ordinary permitted turn. The vehicle moves only once per Segment; passengers or additional operators cannot grant extra movement. A maneuver that calls for a Skill Roll, a full collision, or another substantial task may require a Full Phase as stated in Chapter Two. If no one controls the vehicle, it continues along its existing heading and velocity when physically possible and cannot make deliberate maneuvers.
 
 Use the lower of the driver's Dexterity and the vehicle's Dexterity to calculate the vehicle's OCV and DCV. Apply the vehicle's Size modifier, to a minimum final DCV of 0.
 
@@ -1115,7 +1135,7 @@ Common armaments include:
 - **SuperCobra:** cannon 12d6 Killing Autofire 10; anti-tank missiles 12d6 Killing Armor Piercing Explosion.
 - **Apache:** chain gun 14d6 Killing Autofire 10 Armor Piercing.
 
-Apply the installed weapon's listed Charges and Limited Arcs.
+These armaments provide damage and firing-rate benchmarks. Where ammunition capacity or firing arcs are omitted, define them before play. A vehicle purchased with Character Points must include those details in its weapon builds; omitted details grant no Limitation discount. Apply the Charges and Limited Arc Of Fire rules to the completed builds.
 
 ## Bases
 
@@ -1196,6 +1216,8 @@ Installed weapons may take **Limited Arc Of Fire**:
 | 180 degrees                |            -¼ |
 | Same horizontal level only | Additional -¼ |
 
+Define each arc relative to the vehicle's facing or the base weapon's mounting. A 180-degree arc covers a stated hemisphere, such as front or rear. A 60-degree arc covers one hex face. A fixed forward weapon uses the forward 60-degree arc (-½); bringing a target outside that arc into its field of fire requires turning the vehicle. Fixed Forward describes that restriction and gives no additional discount. A freely rotating turret receives no Limited Arc discount unless its rotation or elevation actually restricts its field of fire.
+
 Vehicles and bases may take suitable Disadvantages, including Dependent NPC, Distinctive Features, Hunted or Watched, Publicly Known, Unluck, and Vulnerability. The GM should reject disadvantages that do not create real complications.
 
 # Automatons
@@ -1225,7 +1247,7 @@ A Structural Automaton has Defense and Durability instead of Stamina and uses th
 - **45 points:** each time the automaton loses at least 1 Durability, it also loses one system chosen by the GM: its largest Power, a sense, a movement mode, 10 Strength, or 5 Dexterity.
 - **60 points:** the automaton loses no systems from structural damage until it reaches 0 Durability.
 
-At 0 Durability it is disabled. At negative maximum Durability it is destroyed. It cannot take Recoveries; it regains Durability only through repair. It cannot be Stunned, rendered unconscious, drowned, poisoned, or affected by hazards that require living physiology, but it remains vulnerable to suitable electrical, chemical, radiation, heat, and pressure effects.
+At 0 Durability it is disabled. At negative maximum Durability it is destroyed. It cannot take Recoveries; it regains Durability only through repair. For the 45-point form, restoring Durability does not restore disabled systems or lost Characteristics. Each disabled system or Characteristic reduction requires a separate appropriate repair with suitable tools and parts, one hour of work, and a successful appropriate Skill Roll. It cannot be Stunned, rendered unconscious, drowned, poisoned, or affected by hazards that require living physiology, but it remains vulnerable to suitable electrical, chemical, radiation, heat, and pressure effects.
 
 # Animals And Standard NPCs
 
