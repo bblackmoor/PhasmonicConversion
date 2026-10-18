@@ -1,6 +1,6 @@
 ---
 created: 2026-06-16T10:20:37-04:00
-modified: 2026-10-17T21:03:53-04:00
+modified: 2026-10-18
 ---
 
 # CHAPTER FIVE: CHANGING THE SYSTEM
@@ -137,7 +137,7 @@ Define what ordinary success accomplishes, what greater success adds, what failu
 
 Leadership directs and inspires an organized group during danger, battle, disaster, or another coordinated effort. It does not create loyalty, expertise, or obedience that the group does not possess.
 
-If the campaign uses a Morale score, a leader may rally the unit once per Turn by spending a Half Phase and rolling Leadership. Each full 2 points by which the roll succeeds grants +1 Morale until that Turn ends. A successful roll of half the modified target number or less also grants +1 OCV until that Turn ends; for Leadership 13-, this requires a roll of 6 or less. These bonuses do not stack from several leaders; use the best result.
+If the campaign uses a Morale score, a leader may rally the unit once per Turn by spending a Half Phase and rolling Leadership. Each full 2 points by which the roll succeeds grants +1 Morale until that Turn ends. Success by half, using half the modified target number rounded up, also grants +1 OCV until that Turn ends; for Leadership 13-, this requires a roll of 7 or less. These bonuses do not stack from several leaders; use the best result.
 
 When the unit would lose Morale, a leader may spend a Half Phase and roll Leadership. Each full 2 points of success prevents 1 point of that loss. Using this ability outside the leader's regular Phase requires an appropriate Held Action. The unit must perceive and understand the leader to receive either this protection or the rally benefits.
 
@@ -267,7 +267,7 @@ Core changes can affect rules elsewhere in the system. Introduce them as trials 
 > - Replace living BODY and STUN damage with Stamina, and rolled BODY magnitude with DC where the rule needs a fixed attack value.
 > - Replace object BODY with Durability.
 > - Replace CON with Toughness, INT and EGO with Mind, and PD or ED with Defense unless a Limited Defense is specifically intended, using the established conversion procedures.
-> - Remove COM without substituting it for Presence. Retain the source character's PRE, and represent significant appearance-related effects with appropriate abilities or Disadvantages when needed.
+> - Retain the source character's PRE, and represent significant appearance-related effects with appropriate abilities or Disadvantages when needed.
 > - Recalculate OCV and DCV from Dexterity and MCV from Mind.
 > - Recalculate point costs when a removed Characteristic, Power, Advantage, or Limitation contributed to the original cost.
 > - Preserve exact measurements, named ranges, and established table values unless the conversion explicitly changes them.

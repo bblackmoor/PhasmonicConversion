@@ -290,7 +290,7 @@ Against several targets, declare a continuous line of hexes and spend at least o
 
 A target partly behind an obstruction imposes -2 OCV when about half is exposed, or -4 when only the head and shoulders are exposed. Complete concealment prevents a direct attack unless another Targeting Sense can perceive the target; otherwise the attacker must target a guessed hex or use an appropriate area attack.
 
-A character unable to perceive an opponent with a Targeting Sense has half OCV and half DCV in hand-to-hand combat, or OCV 0 and half DCV at Range. A successful Half Phase PER Roll with an appropriate Nontargeting Sense changes the character to half OCV and -1 DCV against that opponent in hand-to-hand combat, or half OCV and normal DCV at Range. Failure leaves the original penalties in place. Combat Sense and other abilities may alter this rule.
+A character unable to perceive an opponent with a Targeting Sense has half OCV and half DCV in hand-to-hand combat, or OCV 0 and half DCV at Range. A successful Half Phase PER Roll with an appropriate Nontargeting Sense changes the character to half OCV and -1 DCV against that opponent in hand-to-hand combat, or half OCV and normal DCV at Range. Roll again each Phase in which the character relies on the Nontargeting Sense to locate that opponent. Success applies until the beginning of the character's next regular Phase; failure leaves the original penalties in place. Combat Sense and other abilities may alter this rule.
 
 A character is Surprised only by an attack they are not reasonably expecting. Their DCV is halved against that attack. Surprise never multiplies Stamina damage. A concealed or deceptive attack may instead earn a +1 to +3 OCV Surprise Move bonus when the GM judges the tactic genuinely unexpected.
 
@@ -439,11 +439,11 @@ The -5 DCV begins when declared and lasts until the beginning of the regular Pha
 
 ### Move By
 
-Plot the movement path and attack a target along it. Whether the attack hits or misses, complete the declared path unless another effect stops the movement. Damage is half the character's Strength dice plus 1d6 for every 5 hexes per Phase of relative velocity. Calculate the combined damage dice, then discard any fractional die. The attacker then suffers one-third of the Stamina damage rolled for the target, before either character's Defense; apply the attacker's Defense normally. A blocked Move By causes no self-damage.
+Plot the movement path and attack a target along it. Whether the attack hits or misses, complete the declared path unless another effect stops the movement. Damage is half the character's Strength dice plus 1d6 for every 5 hexes per Phase of relative velocity. Calculate the combined damage dice, then discard any fractional die. The attacker then suffers one-third of the Stamina damage rolled for the target, rounded up before either character's Defense; apply the attacker's Defense normally. A blocked Move By causes no self-damage.
 
 ### Move Through
 
-Move Through is a collision attack made after at least 1 hex of movement. Damage is the character's full Strength dice plus 1d6 for every 3 hexes per Phase of relative velocity. The OCV penalty uses the attacker's own velocity; the damage uses relative velocity. After a hit, the attacker suffers half the Stamina damage rolled for the target before Defense, or the full amount if the target suffers neither Knockdown nor Knockback. Apply the attacker's Defense normally. A blocked Move Through causes no self-damage.
+Move Through is a collision attack made after at least 1 hex of movement. Damage is the character's full Strength dice plus 1d6 for every 3 hexes per Phase of relative velocity. The OCV penalty uses the attacker's own velocity; the damage uses relative velocity. After a hit, the attacker suffers half the Stamina damage rolled for the target before Defense, rounded up, or the full amount if the target suffers neither Knockdown nor Knockback. Apply the attacker's Defense normally. A blocked Move Through causes no self-damage.
 
 For Move By and Move Through, discard any fractional die after calculating the combined Strength and movement dice. Apply standard rounding to a Move Through's OCV penalty.
 
@@ -491,7 +491,7 @@ The attacks occur in the same Segment. Every Ranged target must be within the at
 
 ### Roll With A Punch
 
-After a hand-to-hand Attack Roll hits but before damage is rolled, make a Block-like roll against the attacker's OCV at -2 OCV. On success, apply Defense normally, then halve the Stamina loss that remains, rounding in the defender's favor. Apply -1d6 to the ordinary 2d6 Knockback subtraction, together with any other distinct applicable Knockback dice adjustments. Failure has no additional effect. Roll With A Punch cannot follow a failed Block or Dodge.
+After a hand-to-hand Attack Roll hits but before damage is rolled, make a Block-like roll against the attacker's OCV at -2 OCV. On success, apply Defense normally, then halve the Stamina loss that remains, rounding the remaining Stamina damage up. Apply -1d6 to the ordinary 2d6 Knockback subtraction, together with any other distinct applicable Knockback dice adjustments. Failure has no additional effect. Roll With A Punch cannot follow a failed Block or Dodge.
 
 ### Snap Shot
 
@@ -507,7 +507,7 @@ Choose a connected line or set of lines of hexes and use an Autofire attack at -
 
 An Action with **Delayed Phase** takes effect after all ordinary Actions in the current Segment, before end-of-Segment effects. If several Delayed Phase Actions take effect together, resolve them in descending Dexterity order; tied characters make opposed Dexterity Rolls.
 
-An Action requiring an **Extra Segment** begins on the character's Phase and takes effect after all ordinary Actions in the following Segment. An Action requiring an **Extra Phase** uses the character's current Phase and their Phase in the following Segment, and takes effect when that second Phase occurs. Longer periods of Extra Time use their stated durations normally.
+An Action requiring an **Extra Segment** begins on the character's Phase and takes effect after all ordinary Actions in the following Segment. The delay does not consume the character's next Phase. They may act during that Phase, but an Action that interrupts the delayed use cancels it. An Action requiring an **Extra Phase** uses the character's current Phase and their Phase in the following Segment, and takes effect when that second Phase occurs. Longer periods of Extra Time use their stated durations normally.
 
 For Extra Time and other timing rules, one Turn means six complete Segments.
 
@@ -524,7 +524,7 @@ Using a Held Action does not begin a new Phase or extend such an effect. A Phase
 
 ## Constant Attacks
 
-A Constant attack inflicts its effect immediately when it first hits. Thereafter, it inflicts its effect again at the beginning of each of the attacker's regular Phases. Roll the effect separately each time, but do not make another Attack Roll.
+A Constant attack inflicts its effect immediately when it first hits. Thereafter, it inflicts its effect again at the beginning of each of the attacker's regular Phases. Roll the effect separately each time, but do not make another Attack Roll. Telekinesis is an exception: maintaining contact or a Grab does not automatically repeat damage, and further damaging uses require Half Phase Attack Actions under its own rules.
 
 Maintaining a Constant attack requires no Action or Stamina, but the attacker must retain Line Of Sight and satisfy the Power's other continuing requirements. It ends immediately if the attacker turns it off, loses Line Of Sight, or the Power otherwise turns off. It also ends immediately if the attacker becomes unconscious unless it is Persistent. Uncontrolled attacks and Continuing Charges follow their own stated maintenance and ending conditions. If the attacker becomes Stunned, a Nonpersistent Constant attack turns off at the end of the Segment as normal.
 
@@ -568,7 +568,7 @@ A Presence Attack takes no time, but an Action used to demonstrate violence, pow
 |                    Varies | Relevant Reputation Perk                                                      |
 |        +1d6 / +2d6 / +3d6 | Agrees with a Moderate / Strong / Total Psychological Limitation              |
 |                      +1d6 | Appropriate Social Skill Roll succeeds                                   |
-|                      +2d6 | Appropriate Social Skill Roll succeeds by half the target number or more |
+|                      +2d6 | Appropriate Social Skill Roll succeeds by half, rounding the threshold up |
 |                      +1d6 | Target is Surprised                                                           |
 |                      +1d6 | Exhibiting a Power or clearly superior technology                             |
 |        +1d6 / +2d6 / +3d6 | Violent / extremely violent / incredible action                               |
@@ -584,11 +584,11 @@ A Presence Attack takes no time, but an Action used to demonstrate violence, pow
 
 Every attack that inflicts Stamina damage deals either **Normal Damage** or **Killing Damage**. The damage type is chosen when the weapon is built or the Power is purchased, not each time the attack is used. If a weapon or Power has multiple attack modes, choose the damage type of each mode separately.
 
-Normal and Killing Damage use the same Defense. Normal Damage does not cause a character to begin dying. Killing Damage may do so when it reduces a character to 0 Stamina or less.
+Normal and Killing Damage use the same Defense. Normal Damage is nonlethal: it can reduce positive Stamina to 0, but cannot reduce Stamina below 0 or further reduce Stamina that is already 0 or less. It does not cause or stop dying. Killing Damage may cause dying when it reduces a character to 0 Stamina or less.
 
 ## Applying Damage
 
-Roll the attack's damage dice and add the face values shown on the dice. This total is the attack's Stamina damage. Subtract the target's Defense, to a minimum of 0, then subtract the remaining damage from the target's Stamina.
+Roll the attack's damage dice and add the face values shown on the dice. This total is the attack's Stamina damage. Subtract the target's Defense, to a minimum of 0, then subtract the remaining damage from the target's Stamina. When multipliers or reductions produce fractional Stamina damage, round the final damage up after completing the calculation. Dice pools and fixed-effect DC still discard fractional remainders.
 
 Normal and Killing Damage are rolled in exactly the same way and are reduced by the same Defense. There is no separate resistant defense.
 
@@ -751,7 +751,7 @@ See [[../04 - Chapter Four - Equipment And Environment/04 - Chapter Four - Equip
 
 ## Recovery
 
-A **Recovery Roll** is a Toughness Roll. A successful Recovery Roll restores 1 Stamina, to a maximum of the character's current maximum Stamina. If the character is dying, success also stabilizes them. Failure has no effect.
+A **Recovery Roll** is a Toughness Roll. A successful Recovery Roll restores 1 Stamina, to a maximum of the character's current maximum Stamina. If the character is dying, success also stabilizes them. Failure has no effect. A character unable to breathe receives no Recovery Rolls, whether voluntary, automatic during combat, or granted by rest outside combat, until able to breathe again. Appropriate Life Support satisfies this requirement.
 
 A conscious character may spend a Full Phase taking a Recovery. The character is at half DCV from the time the Recovery is declared until their next Phase. The Recovery Roll occurs at the end of the Segment, after all Actions and Constant attack effects have been resolved. A character cannot Hold or Abort to a Recovery.
 
@@ -764,11 +764,11 @@ During combat, an unconscious character makes one Recovery Roll at the end of ea
 1. Resolve scheduled Adjustment Power fade and return, including resulting changes to current and maximum Stamina. These adjustments cannot cause death or start or stop dying.
 2. Each dying character loses 1 Stamina. Check immediately against negative normal maximum Stamina. A character who reaches that threshold dies before Regeneration or an automatic Recovery Roll can help.
 3. Apply Regeneration and other healing scheduled for the end of the Turn. Healing that actually restores Stamina stabilizes a living, dying character even if current Stamina remains at 0 or below. If it raises Stamina above 0, the character regains consciousness and may act on their next Phase. Ordinary Regeneration cannot heal a dead character; returning from death requires the appropriate Resurrection construction.
-4. Each character who is still unconscious makes one automatic Recovery Roll. Success restores 1 Stamina and, if necessary, stabilizes them. A character brought to positive Stamina in step 3 is conscious and receives no automatic Recovery Roll.
+4. Each character who is still unconscious and able to breathe makes one automatic Recovery Roll. Success restores 1 Stamina and, if necessary, stabilizes them. A character brought to positive Stamina in step 3 is conscious and receives no automatic Recovery Roll.
 
 ### No End-Of-Turn Recovery
 
-There is no automatic Recovery for conscious characters at the end of a Turn. Unconscious characters, including those who are dying, receive the one automatic Recovery Roll described in the End-Of-Turn Sequence. Regeneration is a separate healing effect, not a Recovery Roll.
+There is no automatic Recovery for conscious characters at the end of a Turn. Unconscious characters, including those who are dying, receive the one automatic Recovery Roll described in the End-Of-Turn Sequence only while able to breathe. Regeneration is a separate healing effect, not a Recovery Roll.
 
 ### Assistance And Medical Care
 
@@ -780,9 +780,9 @@ A character with Paramedics may provide medical care during that minute. On a su
 
 ## Unconsciousness
 
-A character whose Stamina is reduced to 0 or less by Normal Damage is unconscious. If they were not already dying, they are stable and do not lose additional Stamina merely because they are unconscious. Normal Damage does not stabilize a character who is already dying.
+A character whose Stamina is reduced to 0 by Normal Damage is unconscious and stable. Normal Damage cannot reduce Stamina below 0, further reduce Stamina already at 0 or less, or stabilize a character who is already dying.
 
-During combat, an unconscious character automatically makes a Recovery Roll at the end of each Turn. If this restores their Stamina above 0, they regain consciousness and may act normally on their next Phase.
+During combat, an unconscious character who is able to breathe automatically makes a Recovery Roll at the end of each Turn. If this restores their Stamina above 0, they regain consciousness and may act normally on their next Phase.
 
 See **Assistance And Medical Care** for helping an unconscious character recover.
 

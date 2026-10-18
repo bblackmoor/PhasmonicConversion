@@ -28,7 +28,7 @@ Characters have five primary characteristics and two figured characteristics.
 >
 > - Constitution and the living-durability role of Body become Toughness.
 > - Intelligence and Ego become Mind.
-> - Presence and Comeliness become Presence.
+> - Presence is retained; appearance-related effects use appropriate abilities or Disadvantages.
 > - Injury formerly tracked through Body and Stun is tracked through Stamina.
 > - BODY rolled on attacks becomes the attack's fixed Damage Class.
 > - An object's BODY score becomes Durability.
@@ -48,22 +48,22 @@ Each side uses or forfeits all its characters' Phases before the next side acts.
 
 Every damaging attack inflicts either Normal Damage or Killing Damage. Both use the same dice, point costs, and Defense.
 
-Roll the damage dice and add the face values. Subtract the target's Defense, to a minimum of 0, and subtract the remaining damage from Stamina.
+Roll the damage dice and add the face values. Subtract the target's Defense, to a minimum of 0, and subtract the remaining damage from Stamina. Round final Stamina damage up after multipliers or reductions.
 
 Each 1d6 of damage supplies 1 Damage Class and normally costs 5 Character Points before modifiers. Advantages and Limitations change point cost, not DC. All dice pools and Damage Classes use whole numbers; discard fractional dice and DCs. Less than one full die contributes no die.
 
 > [!conversion]- Source-System Note
 > Damage Class replaces BODY rolled when a standard rule uses BODY as a fixed measure of force, penetration, or structural effect.
 
-Normal Damage causes unconsciousness at 0 Stamina but does not cause dying. Killing Damage may cause a character reduced to 0 Stamina or less to begin dying.
+Normal Damage is nonlethal: it can reduce positive Stamina to 0, but cannot reduce Stamina below 0 or further reduce Stamina already at 0 or less. It does not cause or stop dying. Killing Damage may cause a character reduced to 0 Stamina or less to begin dying.
 
 If one effect causes a character to lose more Stamina than their current Toughness after Defense, the character is Stunned. Recovering from being Stunned uses the character's next regular Phase but does not restore Stamina.
 
 # Recovery, Unconsciousness, And Death
 
-A Recovery Roll is a Toughness Roll. Success restores 1 Stamina and stabilizes a dying character. A conscious character may spend a Full Phase taking a Recovery. An unconscious character makes a Recovery Roll automatically at the end of each Turn.
+A Recovery Roll is a Toughness Roll. Success restores 1 Stamina and stabilizes a dying character. A conscious character may spend a Full Phase taking a Recovery. An unconscious character makes a Recovery Roll automatically at the end of each Turn. No Recovery Rolls are available while unable to breathe; appropriate Life Support satisfies this requirement.
 
-A character reduced to 0 Stamina or less by Normal Damage is unconscious but stable unless they were already dying.
+A character reduced to 0 Stamina by Normal Damage is unconscious and stable. Normal Damage does not stabilize an already dying character.
 
 A character reduced to 0 Stamina or less by Killing Damage is unconscious. Unless the damage kills them instantly, they make a Toughness Roll. Failure means they are dying; success means they are stable. A dying character loses 1 Stamina at the end of each Turn before making a Recovery Roll.
 

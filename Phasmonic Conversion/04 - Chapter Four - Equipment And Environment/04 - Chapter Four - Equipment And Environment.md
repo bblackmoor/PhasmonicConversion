@@ -385,7 +385,7 @@ A campaign may instead use the following optional Hit Location procedure. After 
 | 16–17 | Legs (Calves) | ×½ | -6 |
 | 18 | Feet | ×½ | -8 |
 
-Subtract the applicable Defense before applying the location's Stamina multiplier, then use normal rounding. For example, 7 damage through Defense inflicts 14 Stamina damage to the head or 4 to an arm. This optional multiplier modifies Stamina damage only; it does not modify fixed DCs or Durability damage. There is no separate STUN multiplier.
+Subtract the applicable Defense before applying the location's Stamina multiplier, then round the Stamina damage up. For example, 7 damage through Defense inflicts 14 Stamina damage to the head or 4 to an arm. This optional multiplier modifies Stamina damage only; it does not modify fixed DCs or Durability damage. There is no separate STUN multiplier.
 
 Shields add their listed DCV bonus against frontal attacks. They may be used with Block as normal. Their A/R costs buy 5-point Combat Skill Levels assigned only to DCV against frontal attacks, with OAF (-1) and the listed STR Minimum. They provide no additional OCV or damage.
 
@@ -432,7 +432,10 @@ A dropped object uses the same distance or velocity calculation as a falling cha
 
 For a sideswipe or glancing collision, use the standard Move By calculation. For a full collision, use the standard Move Through calculation. Express the result in DCs:
 
-> **Collision DC = full STR/5 + velocity/3**, with the same rounding used by the maneuver.
+> **Sideswipe or glancing collision (Move By): DC = (STR/5)/2 + velocity/5**  
+> **Full collision (Move Through): DC = STR/5 + velocity/3**
+
+Velocity is relative velocity in hexes per Phase. In these formulas, STR/5 means the character's whole Strength dice, one per full 5 Strength. Apply the formula's multiplier and movement bonus to those dice. Discard any fractional die or DC after calculating the combined total, as for the corresponding maneuver.
 
 Use only the vehicle's Strength from its base and Size, not extra lifting Strength. A sideswipe or controlled low-speed collision normally inflicts Normal Damage. A head-on, crushing, sharp, or high-speed collision normally inflicts Killing Damage.
 
@@ -442,7 +445,7 @@ Vehicle collisions are not capped by the vehicle's Defense plus current Durabili
 
 ## Holding Breath And Drowning
 
-A character can safely hold their breath for a number of Turns equal to their current Toughness. A Turn is six Segments, or about twelve seconds. The character cannot take a Recovery while not breathing. Each Phase spent on strenuous activity counts as two Segments against the safe duration.
+A character can safely hold their breath for a number of Turns equal to their current Toughness. A Turn is six Segments, or about twelve seconds. The character cannot take a Recovery or receive an automatic Recovery Roll while unable to breathe. Each Phase spent on strenuous activity counts as two Segments against the safe duration.
 
 After the safe duration expires, the character loses 1 Stamina at the end of each of their Phases. This loss bypasses Defense. It is Normal Damage while the character has positive Stamina. Once the character is at 0 Stamina or less, further loss is Killing Damage and uses the normal Death And Dying rules.
 
@@ -504,7 +507,7 @@ Lighting penalties do not automatically reduce CV. If a combatant cannot accurat
 
 Low oxygen, thin atmosphere, and vacuum use the holding-breath rules. Thin air may also reduce a fire attack by 1-2 DCs, prevent ordinary combustion, and interfere with sound. A sealed pressure suit, Force Field, Self-Contained Breathing, or appropriate Life Support prevents the physiological effects it covers.
 
-Decompression inflicts damage once per pressure-change event. Sudden decompression after high-pressure exposure normally inflicts 1d6 Killing Damage with NND; Life Support: High Pressure is the defense. More severe pressure differences add DCs. Determine and roll the damage for sudden decompression, then halve that total for each Time Chart step by which decompression takes longer than one Turn: 1 minute causes half damage, 5 minutes one-quarter, and 20 minutes one-eighth. Round once after all reductions; a final result of 0 causes no damage. Decompression sickness may instead be a Toughness Drain or delayed Killing Damage.
+Decompression inflicts damage once per pressure-change event. Sudden decompression after high-pressure exposure normally inflicts 1d6 Killing Damage with NND; Life Support: High Pressure is the defense. More severe pressure differences add DCs. Determine and roll the damage for sudden decompression, then halve that total for each Time Chart step by which decompression takes longer than one Turn: 1 minute causes half damage, 5 minutes one-quarter, and 20 minutes one-eighth. Round the final Stamina damage up once after all reductions. Decompression sickness may instead be a Toughness Drain or delayed Killing Damage.
 
 Low-level magnetic fields may use Change Environment or Telekinesis against ferrous materials. Strong fields use Area Of Effect Telekinesis, normally Limited to ferrous materials, and may trigger appropriate Susceptibilities or Power Limitations.
 
@@ -518,7 +521,7 @@ Decide whether a hazard acts once, once per Phase, or over a longer interval. Un
 
 | Hazard Description                                     | Recommended Construction                                 |
 | ------------------------------------------------------ | -------------------------------------------------------- |
-| Small shock, fatigue, or other harmless incapacitation | Normal Damage, explicitly unable to cause lasting injury |
+| Small shock, fatigue, or other harmless incapacitation | Normal Damage                                            |
 | Pressure point or concentrated nonlethal force         | Normal Damage, Armor Piercing                            |
 | Nonlethal gas                                          | Normal Damage, NND                                       |
 | Broad blunt or diffuse force                           | Normal Damage                                            |
@@ -528,14 +531,14 @@ Decide whether a hazard acts once, once per Phase, or over a longer interval. Un
 | Extremely sharp or hypervelocity object                | Killing Damage, Armor Piercing                           |
 | Intense radiation, poison, or lethal internal agent    | Killing Damage, NND or AVLD                              |
 
-The following ranges are benchmarks, not mandatory caps. The first Normal column represents effects deliberately restricted to incapacitation; the second may cause the consequences ordinarily associated with its special effect.
+The following ranges are benchmarks, not mandatory caps. Normal Damage is nonlethal; use Killing Damage for a hazard that can cause dying or death.
 
-| Lethality     | Nonlethal Normal | Ordinary Normal | Killing |
-| ------------- | ---------------: | --------------: | ------: |
-| Weak          |            1-4d6 |           1-3d6 |   1-2d6 |
-| Strong        |           5-10d6 |           4-7d6 |   2-5d6 |
-| Powerful      |          11-16d6 |          8-12d6 |   6-9d6 |
-| Very powerful |            17d6+ |           13d6+ |    9d6+ |
+| Severity      | Normal | Killing |
+| ------------- | -----: | ------: |
+| Weak          |  1-3d6 |   1-2d6 |
+| Strong        |  4-7d6 |   2-5d6 |
+| Powerful      | 8-12d6 |   6-9d6 |
+| Very powerful | 13d6+  |    9d6+ |
 
 ## Chemicals
 
@@ -1037,7 +1040,7 @@ Vehicle Size supplies Strength and Durability, replaces the vehicle's normal mas
 
 The DCV and KB columns are modifiers. When attacker and target both have size-based DCV penalties, compare those penalties for the attack. Equal penalties cancel; otherwise apply only the difference: a larger target is easier to hit and a smaller target is harder to hit. Calculate the target's DCV without its size penalty, then give the attacker an OCV modifier equal to its own signed size penalty minus the target's signed size penalty. For example, an attacker with a -4 size penalty attacking a target with a -6 penalty receives +2 OCV; reversing the attack gives -2 OCV. Do not also apply the target's absolute size penalty. Other combat modifiers apply normally, and this comparison does not alter Knockback modifiers.
 
-Additional Defense may use Limited Coverage. Apply the Limitation only to the Defense that has restricted coverage.
+Additional Defense, or Durability for a defined structural section, may use Limited Coverage. Apply the Limitation only to the ability or section that has restricted coverage.
 
 | Coverage                                        | Limitation |
 | ----------------------------------------------- | ---------: |
@@ -1202,7 +1205,7 @@ The dimensions may be divided among floors or separated installations so long as
 | In space          |                   +25 |
 | Another dimension |                   +30 |
 
-Each wall, roof, ceiling, floor, door, or other structural section has its own Durability pool. Defense protects each covered section. Partial Coverage applies normally to improved Defense or Durability in a smaller area.
+Each wall, roof, ceiling, floor, door, or other structural section has its own Durability pool. Defense protects each covered section. Limited Coverage applies normally to improved Defense or Durability in a smaller area.
 
 A base may connect to ordinary local utilities for free; isolated bases are assumed to have enough internal power for mundane functions. Charges, fuel, maintenance, and Limited Power may represent finite or vulnerable power supplies.
 
@@ -1215,8 +1218,8 @@ A base may connect to ordinary local utilities for free; isolated bases are assu
 | Personnel           | Buy workers, guards, crews, animals, and robots as Followers and add their cost afterward.                                                                                                                                   |
 | Carried vehicles    | Build each vehicle separately and add its cost afterward.                                                                                                                                                                    |
 | Labs                | Buy the relevant Skill for the lab. Its roll is a Complementary Skill Roll for a trained user; without a Characteristic, a lab begins at 9-. A lab normally requires at least one hex of floor area (approximately 4 m²).                                       |
-| Cells               | Buy additional Defense or Durability with Partial Coverage. Add suitable defenses against Teleportation, Desolidification, Mental Powers, Shrinking, or other expected escape methods.                                       |
-| Sensors             | Buy Senses or Clairsentience. Partial Coverage, Activation Roll, and Security Systems interactions may represent blind spots and vulnerabilities.                                                                            |
+| Cells               | Buy additional Defense or Durability with Limited Coverage. Add suitable defenses against Teleportation, Desolidification, Mental Powers, Shrinking, or other expected escape methods.                                       |
+| Sensors             | Buy Senses or Clairsentience. Use their normal perception arcs and obstructions, or appropriate Limited Power and Activation Roll Limitations, to represent blind spots; Security Systems may expose vulnerabilities. Limited Coverage's discounts for structural defenses do not apply to sensors.                                                                            |
 | Training facilities | Justify buying new Skills, Combat Skill Levels, Teamwork, Environmental Movement, or buying off suitable Limitations and Disadvantages with Experience Points and GM permission.                                             |
 | Equipment           | Buy installed equipment as Powers with Focus and other appropriate Limitations. Accessible equipment lies outside structural Defense; inaccessible equipment benefits from both its own Defense and the structure's Defense. |
 
@@ -1281,7 +1284,7 @@ At 0 Durability it is disabled. At negative maximum Durability it is destroyed. 
 > | Defense         | Average of PD and ED    |
 > | Stamina         | STUN                    |
 >
-> Remove COM, SPD, REC, and END. Recalculate OCV, DCV, MCV, rolls, and Character Point costs from the Phasmonic Conversion values. Convert Powers, Skills, Talents, and Disadvantages using Chapters One through Three. This quick method preserves an old supporting cast member's approximate role; important characters should be rebuilt.
+> Retain only the seven Phasmonic Characteristics; remove SPD, REC, and END. Recalculate OCV, DCV, MCV, rolls, and Character Point costs from the Phasmonic Conversion values. Convert Powers, Skills, Talents, and Disadvantages using Chapters One through Three. This quick method preserves an old supporting cast member's approximate role; important characters should be rebuilt.
 
 ## Standard Normal NPCs
 
@@ -1314,7 +1317,7 @@ All have one Phase each Segment. Perception, knowledge, and Mental Power rolls u
 | Lightsleep         | The standard Talent                                                                           |
 | Combat             | +1 with Hand-to-Hand Combat                                                                   |
 | Climbing           | 12-                                                                                           |
-| Concealment        | 10-, self only                                                                                |
+| Concealment        | 11-, self only                                                                                |
 
 **Limitations:** Animal Intelligence; hibernates in winter; -2 to Sight Perception Rolls; -2 to Hearing Perception Rolls; Leaping limited to 1; very limited manipulation.
 
@@ -1332,9 +1335,9 @@ All have one Phase each Segment. Perception, knowledge, and Mental Power rolls u
 | Cat's nose   | Tracking with normal Smell                                                        |
 | Combat       | +3 with Hand-to-Hand Combat                                                       |
 | Climbing     | 13-                                                                               |
-| Concealment  | 10-, self only; +4 in its home environment                                        |
+| Concealment  | 11-, self only; +4 in its home environment                                        |
 | Stealth      | 14-; +1 in its home environment                                                   |
-| Tactics      | 10-                                                                               |
+| Tactics      | 11-                                                                               |
 | Teamwork     | 13-                                                                               |
 
 **Limitations:** Animal Intelligence; very limited manipulation.

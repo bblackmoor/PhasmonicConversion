@@ -1,6 +1,6 @@
 ---
 current view: live
-modified: 2026-10-17T18:41:11-04:00
+modified: 2026-10-18
 created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
@@ -28,7 +28,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 27 | **Containment Field:** Defense +16, Hardened (+1/4), Nonpersistent (-1/4), Only In Heroic Identity (-1/4); 40 Active Points |
 | 50 | **Conversion Beam:** Energy Blast 10d6 Normal Damage |
 | 16 | **Neutrino Flight:** Flight 10 hexes, Only In Heroic Identity (-1/4) |
-| 32 | **Neutrino State:** Desolidification, Only In Heroic Identity (-1/4) |
+| 32 | **Neutrino State:** Desolidification, affected normally by energy fields, Only In Heroic Identity (-1/4) |
 | 14 | **Environmental Envelope:** Self-Contained Breathing; Safe Environments: vacuum, high radiation, intense cold, and intense heat; Only In Heroic Identity (-1/4) |
 | 3 | Sight Group Flash Defense 5, OIF (-1/2) |
 | 3 | Bureaucratics 13- |
@@ -113,13 +113,13 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 4 | Martial Dodge |
 | 3 | Martial Throw |
 | 10 | +2 with all hand-to-hand combat |
-| 3 | Acrobatics 14- |
-| 3 | Breakfall 14- |
-| 3 | Combat Driving 14- |
+| 3 | Acrobatics 15- |
+| 3 | Breakfall 15- |
+| 3 | Combat Driving 15- |
 | 3 | Paramedics 13- |
-| 3 | Stealth 14- |
+| 3 | Stealth 15- |
 | 3 | Tactics 13- |
-| 3 | Teamwork 14- |
+| 3 | Teamwork 15- |
 | 2 | Weapon Familiarity: Small Arms |
 | 2 | Spanish, fluent conversation |
 | 1 | Transport Familiarity: Skating |
@@ -453,7 +453,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | Cost | Ability |
 | ---: | --- |
 | 6 | **Ghostly Armor:** Defense +3 |
-| 40 | Desolidification |
+| 40 | Desolidification, affected normally by lead |
 | 11 | **Spectral Flight:** Flight 8 hexes, Only While Desolidified (-1/2) |
 | 21 | **Dead Physiology:** Self-Contained Breathing; Diminished Eating and Sleep: not at all; Longevity: Does Not Age |
 | 50 | **Ghostly Tricks:** Multipower, 50-point reserve |
@@ -587,7 +587,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | SS: Temporal Physics 15- |
 | 5 | Money: Well off |
 
-Only one fixed Future Gadgets slot can receive the reserve at a time. The Excursion Suit, scanner goggles, and Damage Reduction are outside the Multipower.
+Future Gadgets uses the normal Multipower allocation rules. Several fixed slots may operate simultaneously if their full Active Point allocations total no more than the 50-point reserve. The Excursion Suit, scanner goggles, and Damage Reduction are outside the Multipower.
 
 | Value | Disadvantage |
 | ---: | --- |

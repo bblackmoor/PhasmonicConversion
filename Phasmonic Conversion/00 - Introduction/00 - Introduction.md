@@ -21,7 +21,7 @@ THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for t
 > | --------- | -------- |
 > | Constitution and the living-durability role of Body | Toughness |
 > | Intelligence and Ego | Mind |
-> | Presence and Comeliness | Presence |
+> | Presence | Presence, unchanged |
 > | Physical Defense, Energy Defense, and resistant defense | Defense |
 > | Body and Stun damage tracks | Stamina |
 > | BODY rolled as an attack's fixed force or penetration | Damage Class |

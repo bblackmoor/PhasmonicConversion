@@ -73,7 +73,7 @@ Most ordinary Packages should cost about 3-10 Character Points before Disadvanta
 > - **Speed**, **Recovery**, and **Endurance** have been removed.
 > - **Constitution**, together with the living-durability role of **Body**, becomes **Toughness** (TGH).
 > - **Intelligence** and **Ego** are combined into **Mind** (MND).
-> - **Presence** and **Comeliness** are combined into **Presence** (PRE).
+> - **Presence** (PRE) is unchanged; appearance-related effects use appropriate abilities or Disadvantages.
 > - Injury formerly tracked through **Body** and **Stun** is tracked through **Stamina** (STA).
 > - **Body** rolled on attacks becomes **Damage Class** (DC), while an object's listed **Body** becomes **Durability**.
 > - **Physical Defense** and **Energy Defense** are combined into **Defense** (DEF).
@@ -95,7 +95,7 @@ Characters have five primary characteristics and two figured characteristics. Th
 
 ## Rounding
 
-Round calculated values to the nearest whole number. An exact half rounds in the character's favor. Round only after completing the calculation.
+Round calculated values to the nearest whole number unless a specific rule says otherwise. An exact half rounds in the character's favor. Round only after completing the calculation. Calculated Skill Roll target numbers and success-by-half thresholds round up in the character's favor. Stamina damage totals after multipliers or reductions round up.
 
 Dice pools and Damage Classes are exceptions: discard every fractional die or DC instead of rounding to the nearest whole number. Buy and roll only whole dice; a result below 1 die supplies no die.
 
@@ -178,7 +178,7 @@ Starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leapi
 
 ## Strength, Lifting, And Throwing
 
-The Strength Table gives the greatest mass a character can lift clear of the ground with both hands. Each +5 Strength approximately doubles the mass, and each -5 Strength approximately halves it. The listed masses are rounded benchmarks and take precedence at the Strength values shown.
+The Strength Table gives the greatest mass a character can lift clear of the ground with both hands. Each +5 Strength approximately doubles the mass, and each -5 Strength approximately halves it. The listed masses are rounded benchmarks and take precedence at the Strength values shown. For an intermediate Strength, use the mass at the closest listed Strength benchmark; if equally close, choose the greater lifting capacity.
 
 | STR | Maximum lift | STR | Maximum lift |
 | --: | -----------: | --: | -----------: |
@@ -225,12 +225,12 @@ The default Everyman Skills are Acting, Climbing, Concealment, Conversation, Ded
 
 A character may attempt an unfamiliar Characteristic-based Skill at 8- when common sense and basic ability could plausibly suffice. Background Skills require relevant knowledge and cannot ordinarily be attempted untrained. Combat Skills, Skill Enhancers, Languages, Martial Arts, Power, Rapid Attack, Skill Levels, Transport Familiarities, Two-Weapon Fighting, Weapon Familiarities, and any Skill whose description requires training provide no untrained use. Professional Skills involving licensed or technical practice also require training. The GM has final authority when a task is too specialized to attempt without training.
 
-**Success by N points** means the target number minus the 3d6 roll equals at least N. **Success by half** means the dice total is no more than half the final target number, rounded in the character's favor. These are different tests; use the one the rule specifies.
+**Success by N points** means the target number minus the 3d6 roll equals at least N. **Success by half** means the dice total is no more than half the final target number, rounded up in the character's favor. For a 13- target number, a roll of 7 or less succeeds by half. These are different tests; use the one the rule specifies.
 
 ## Skill Rolls And Costs
 
 > [!conversion]- Source-System Note
-> An INT-based Skill becomes Mind-based, a COM-based roll becomes a Presence Roll, and a CON Roll becomes a Toughness Roll.
+> An INT-based Skill becomes Mind-based, and a CON Roll becomes a Toughness Roll.
 
 Characteristic-based Skills use one of three rolls:
 
@@ -240,7 +240,7 @@ Characteristic-based Skills use one of three rolls:
 | Mental     | 9 + MND/5 |         3 |          2 |
 | Social     | 9 + PRE/5 |         3 |          2 |
 
-Apply the standard Phasmonic Conversion rounding rule. A Background Skill normally costs 2 Character Points for an 11- roll, +1 Character Point to base it on Mind, and +1 Character Point for each +1 to the roll. The individual Skill description overrides these defaults.
+Round a calculated Skill Roll target number up in the character's favor after completing the calculation. A Background Skill normally costs 2 Character Points for an 11- roll, +1 Character Point to base it on Mind, and +1 Character Point for each +1 to the roll. The individual Skill description overrides these defaults.
 
 A Familiarity costs 1 Character Point and provides an 8- roll with a Characteristic-based, Knowledge, Professional, or Science Skill. Familiarity cannot benefit from Skill Levels, though situational modifiers still apply. If the character later buys the full Skill, the Familiarity's point counts toward the cost.
 
@@ -248,24 +248,24 @@ A Mind-based Skill Roll, Mind Roll, PER Roll, and Mental Power roll may have the
 
 | Characteristic Value | Base Roll | General Proficiency    |
 | -------------------- | --------: | ---------------------- |
-| 2 or less            |        9- | Poor                   |
-| 3-7                  |       10- | Novice                 |
-| 8-12                 |       11- | Competent professional |
-| 13-17                |       12- | Skilled                |
-| 18-22                |       13- | Expert                 |
-| 23-27                |       14- | Master                 |
-| 28-32                |       15- | Exceptional master     |
-| 33-37                |       16- | Among the world's best |
-| 38-42                |       17- | Historic ability       |
-| 43-47                |       18- | Legendary ability      |
-| 48-52                |       19- | Superhuman mastery     |
-| 53-57                |       20- | Incomparable mastery   |
+| 0                    |        9- | Poor                   |
+| 1-5                  |       10- | Novice                 |
+| 6-10                 |       11- | Competent professional |
+| 11-15                |       12- | Skilled                |
+| 16-20                |       13- | Expert                 |
+| 21-25                |       14- | Master                 |
+| 26-30                |       15- | Exceptional master     |
+| 31-35                |       16- | Among the world's best |
+| 36-40                |       17- | Historic ability       |
+| 41-45                |       18- | Legendary ability      |
+| 46-50                |       19- | Superhuman mastery     |
+| 51-55                |       20- | Incomparable mastery   |
 
 Continue the progression by one point of roll for every additional five Characteristic points.
 
 ## Opposed And Complementary Skills
 
-In an opposed contest, the acting character rolls first. If they fail, the opposing character usually succeeds without a roll. If they succeed, record the amount by which they made the roll. The opposing character must possess the relevant Skill and succeed by at least the same amount. Stealth, Concealment, Shadowing, and similar Skills may be opposed by PER rather than by the same Skill.
+In an opposed contest, the acting character rolls first. If they fail, the opposing character usually succeeds without a roll. If they succeed, record the amount by which they made the roll. The opposing character must use the relevant Skill or an alternative expressly permitted by that Skill's rules, and succeed by at least the same amount. A permitted Familiarity or untrained roll follows the normal restrictions on untrained use. Stealth, Concealment, Shadowing, and similar Skills may be opposed by PER rather than by the same Skill; Trading expressly permits a Mind Roll when the opponent lacks Trading.
 
 For a Complementary Skill, roll the supporting Skill first. Success grants +1 to the primary roll, plus another +1 for every full two additional points by which the supporting roll succeeds. A failed Complementary roll normally provides no modifier; the GM may impose a penalty when the failure actively makes the task worse. Another character may assist by making a suitable Complementary roll.
 
@@ -1363,5 +1363,5 @@ Characters normally spend Experience Points between adventures. The GM may permi
 | Solved a substantial mystery                         | Optional +1 |
 | Resounding success                                   | Optional +1 |
 
-A one-session adventure is ordinarily worth about 2 Experience Points. Failure does not erase what characters learned, and the GM should not remove previously awarded Experience Points. In a Superheroic campaign, review improvements carefully against Active Point, Damage Class, defense, and niche-protection limits.
+A normal one-session game has a base award of 1 Experience Point; apply the table's additional awards when appropriate. Failure does not erase what characters learned, and the GM should not remove previously awarded Experience Points. In a Superheroic campaign, review improvements carefully against Active Point, Damage Class, defense, and niche-protection limits.
 
