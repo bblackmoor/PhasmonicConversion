@@ -1576,7 +1576,7 @@ An attack or other offensive Power that does not ordinarily cause Knockback may 
 
 Double the attack's DC before subtracting the 2d6 Knockback roll. This increases both the likelihood and distance of Knockback. Double Knockback may be purchased only once for a Power.
 
-At the GM's option, **One-And-A-Half Knockback** is a +½ Advantage and multiplies DC by 1½ before the Knockback roll. Apply standard rounding after multiplying.
+At the GM's option, **One-And-A-Half Knockback** is a +½ Advantage and multiplies DC by 1½ before the Knockback roll. Discard any fractional DC after multiplying.
 
 ## Continuous
 
