@@ -1040,7 +1040,15 @@ A successful roll lets the character locate and fight opponents in their own or 
 
 ### Danger Sense
 
-Danger Sense uses the character's Mind-based PER Roll. The basic 15-point form requires a Half Phase Action and warns of danger to the character in combat. A successful roll prevents Surprise and permits full DCV; success by half identifies the danger well enough to attack it at full OCV when otherwise possible. The basic form detects only dangers the character could perceive with their ordinary Senses. It stands outside all Sense Groups and remains usable when those Senses are blinded, inoperative, or suffering PER penalties; only Sense-Affecting Powers specifically purchased to affect Danger Sense can interfere with it. A normal PER Roll may serve as a Complementary Roll to Danger Sense. Its area coverage incurs no Range Modifier and needs no Telescopic or MegaScale.
+Danger Sense has its own roll, initially equal to the character's unmodified Mind-based PER Roll. Improve it through Danger Sense's own purchase rules. General Enhanced Perception and bonuses to ordinary Senses do not improve this roll.
+
+The basic 15-point form requires a Half Phase Action to check for danger. A successful check provides warning of qualifying threats until the beginning of the character's next regular Phase. During that interval, the character cannot be Surprised by a detected threat and does not lose DCV because that threat was unnoticed. Other DCV penalties still apply. Success by half identifies the danger sufficiently to attack it without the OCV penalty for being unable to perceive it, when an attack is otherwise possible.
+
+When purchased as a Sense for +2 Character Points, Danger Sense requires no Action. The GM calls for a roll when a qualifying danger threatens the character, including outside the character's Phase. A roll is still required; functioning continuously does not guarantee detection. Make no more than one roll for the same danger in a Phase. The benefits of success last until the beginning of the character's next regular Phase, when another roll may be required if the danger continues.
+
+A warning grants awareness, not an additional Action. The character may respond through their normal Actions, a Held Action, or a legal Abort.
+
+The basic form warns of danger to the character in combat and detects only dangers the character could perceive with their ordinary Senses. It stands outside all Sense Groups and remains usable when those Senses are blinded, inoperative, or suffering PER penalties; only Sense-Affecting Powers specifically purchased to affect Danger Sense can interfere with it. A normal PER Roll may serve as a Complementary Roll to Danger Sense. Its area coverage incurs no Range Modifier and needs no Telescopic or MegaScale.
 
 The character may buy one sensitivity upgrade (Out Of Combat or Any Danger) and one area upgrade; prices within each category are totals added to the base cost, not cumulative purchases. Any Danger includes out-of-combat detection. Intuitional Danger Sense cannot take Any Danger or cover more than the immediate vicinity.
 
