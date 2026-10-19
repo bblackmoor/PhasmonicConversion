@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-18
+modified: 2026-10-19
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -87,7 +87,7 @@ The GM assigns an unlisted Action the closest time shown below.
 | Make a Skill Roll                                | Variable           | Usually Half Phase in combat unless its description says otherwise                                      |
 | Open an ordinary door                            | Half Phase         | Casual Strength may open a trivial obstruction without stopping                                         |
 | Recover from being Stunned                       | Full Phase         | Uses the next regular Phase                                                                             |
-| Shift a Power Framework or reassign Skill Levels | Zero Phase         | Once per Segment for each allocation                                                                    |
+| Shift a Power Framework or reassign Skill Levels | Zero Phase         | Once per Segment for each allocation; applicable Combat Skill Levels may also be reassigned to DCV when Aborting |
 | Speak conversationally                           | Variable           | Brief communication usually accompanies another Action                                                  |
 | Deliver a short soliloquy                        | No Time            | Subject to dramatic sense                                                                               |
 | Start a vehicle                                  | Half Phase         | Complex machinery may take longer                                                                       |
@@ -211,7 +211,7 @@ The body of the table is the number the attacker must roll or less on 3d6. Value
 
 ## Range Modifier
 
-Ranged physical attacks suffer the following OCV penalty. Count the complete path of a bounced or indirect attack. Range Skill Levels offset this penalty but never add OCV after reducing it to 0.
+Ranged physical attacks suffer the following OCV penalty. Count the complete path of a bounced or indirect attack. Skill Levels vs. Range (Penalty Skill Levels against Range penalties) offset this penalty but never raise OCV above its unpenalized value. They are distinct from Combat Skill Levels covering ranged attacks, which use their normal costs and allocation rules.
 
 | Range (hexes) |  OCV Modifier |
 | --------------------- | ------------: |

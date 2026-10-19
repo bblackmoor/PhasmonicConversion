@@ -1,6 +1,6 @@
 ---
 created: 2026-08-31
-modified: 2026-10-18
+modified: 2026-10-19
 ---
 
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
@@ -69,7 +69,7 @@ At the GM's option, each additional 5 Character Points doubles the number of oth
 The listed costs use these constructions:
 
 - **Attack:** Hand-to-Hand Attack or Energy Blast at 5 points per listed die, or Entangle at 10 points per die. Use only whole dice. Apply the listed Advantages and Limitations at their Chapter Three values. All weapons have OAF (-1); Bulky adds -½ to that Focus. Apply STR Minimum and Required Hands where listed. Ranged weapons with a STR Minimum also have STR Minimum Cannot Add Or Subtract Damage (-½), except the throwing knife. Negative OCV and RMod entries remain fixed weapon penalties and receive no separate discount. No unlisted restriction contributes a discount.
-- **Accuracy:** Each +1 OCV is a 5-point Combat Skill Level covering the weapon's attacks. Each +1 RMod is a 3-point Penalty Skill Level against Range penalties with the weapon. These are separate components with the weapon's Focus and Required Hands Limitations; do not apply its damage Advantages, STR Minimum, or ammunition restrictions to them. The OCV levels included in a weapon cannot be reassigned to DCV or damage.
+- **Accuracy:** Each +1 OCV is a 5-point Combat Skill Level covering the weapon's attacks. Each +1 RMod is a 3-point Skill Level vs. Range (a Penalty Skill Level against Range penalties) restricted to the weapon. The 3-point form is required because this component receives Limitations; the cheaper 1½- and 2-point forms cannot receive them. These are separate components with the weapon's Focus and Required Hands Limitations; do not apply its damage Advantages, STR Minimum, or ammunition restrictions to them. The OCV levels included in a weapon cannot be reassigned to DCV or damage.
 - **Reach:** Buy Stretching at 5 points per 2 meters, with the weapon's Focus and Required Hands and Only To Extend Weapon Reach (-1). This permits attacks, Grabs, and Disarms that the weapon's shape allows, but provides no independent body extension, pulling movement, Noncombat extension, or Stretching damage bonus. L buys 2 meters, L2 buys 4 meters, and each whip buys its listed 6 meters.
 - **Thrown hand-to-hand weapons:** Can Be Thrown adds a Naked Ranged Advantage (+½) for that weapon's attack. Its Active Points are half the attack's base points. Calculate its cost as the weapon attack's Real Cost with Ranged minus its Real Cost without Ranged, then apply Range Based On Strength (-¼) to that difference and round. That restriction applies only to throwing; ordinary melee use remains available. The thrown weapon must be recovered before it can be used again. The separately listed throwing knife uses Energy Blast with Range Based On Strength (-¼), its listed Recoverable Charges, and its existing exception permitting Strength to add damage.
 - **Ammunition and loading:** Price the listed supply as Standard Charges for firearms and other ranged devices, or Recoverable Charges for muscle-powered ammunition. Each firearm's listed supply is one Clip; additional Clips must be priced separately using Chapter Three. Crossbows and the arbalest instead use one-shot Recoverable Clips, with the listed number of bolts as Clips; round an intermediate Clip count up to the next doubling. The normal Full Phase Clip change supplies a crossbow's listed reload; the arbalest's two-Full-Phase reload adds -¼. Bows and slings load as part of their attack and have no separate reload discount. Conc is Concentration at half DCV (-¼).
@@ -488,6 +488,8 @@ Appropriate clothing, shelter, and equipment shift the effective Temperature Lev
 | Wet clothing or immersion            | 1 step colder                                   |
 | Strong wind                          | 1-3 steps colder, depending on severity         |
 | Rest or reduced exertion             | 1 step cooler; helpful in heat, harmful in cold |
+
+For Survival's temperature protection, make one roll for the current conditions, normally lasting for the day. Success shifts the effective Temperature Level one step toward 0, or two steps on success by half; apply only the better result. Other characters may assist with Complementary Skills. Repeated attempts do not stack protection or permit rerolling a failure without the improved circumstances required by Chapter One. Reassess the protection and make a new roll when conditions materially change, such as a major change in weather, terrain, available shelter, or equipment.
 
 Protection is cumulative only when the combination is credible. No ordinary clothing can make an unsurvivable environment safe; use Life Support for that.
 

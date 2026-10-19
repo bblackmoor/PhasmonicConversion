@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-18
+modified: 2026-10-19
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
@@ -215,7 +215,7 @@ A character reduced to 0 Stamina or less by an Adjustment Power becomes unconsci
 
 # Skills
 
-A Skill Roll succeeds on 3d6 if the total is equal to or less than the modified target number. Routine tasks performed without pressure do not normally require a roll. A roll is appropriate when the task is difficult, dangerous, opposed, time-sensitive, or dramatically important. Unless a description says otherwise, using a Skill is a Half Phase Action.
+A Skill Roll succeeds on 3d6 if the total is equal to or less than the modified target number. Routine tasks performed without pressure do not normally require a roll. A roll is appropriate when the task is difficult, dangerous, opposed, time-sensitive, or dramatically important. Unless a description says otherwise, an immediate use of a Skill during an action scene is a Half Phase Action. Research, fabrication, preparation, and other extended tasks instead take a minimum time established by the GM for the task, tools, and circumstances. Apply the time modifiers below from the task's established minimum.
 
 ## Baseline Competence And Untrained Use
 
@@ -267,7 +267,7 @@ Continue the progression by one point of roll for every additional five Characte
 
 In an opposed contest, the acting character rolls first. If the acting character fails, the opposing character usually succeeds without a roll. If the acting character succeeds, record the margin of success. The opposing character must use the relevant Skill or an alternative expressly permitted by that Skill's rules, and succeed by at least that margin. A permitted Familiarity or untrained roll follows the normal restrictions on untrained use. Stealth, Concealment, Shadowing, and similar Skills may be opposed by PER rather than by the same Skill; Trading expressly permits a Mind Roll when the opponent lacks Trading.
 
-Detection is an exception to automatic success after the acting character fails: failed Stealth or Sleight Of Hand does not automatically reveal the character or action. When noticing a failed attempt is uncertain, an observer must still succeed with an appropriate PER Roll. A successful attempt instead uses the normal opposed contest against the observer's permitted detection roll.
+Detection is an exception to automatic success after the acting character fails. A failed attempt to hide or deceive, including Stealth, Sleight Of Hand, Concealment, or Shadowing, does not automatically reveal the character, object, or action when observation remains uncertain. An observer must still succeed with an appropriate detection roll, normally PER unless the Skill specifies otherwise. A successful attempt instead uses the normal opposed contest against the observer's permitted detection roll. Forgery retains its specific rules for detecting successful and unsuccessful forgeries.
 
 For a Complementary Skill, roll the supporting Skill first. Success by 0-2 points grants +1 to the primary roll; success by 3-4 grants +2, success by 5-6 grants +3, and each additional two points of success adds another +1. A failed Complementary roll normally provides no modifier; the GM may impose a penalty when the failure actively makes the task worse. Another character may assist by making a suitable Complementary roll. A Familiarity may serve as a Complementary Skill. The GM may also permit an appropriate Characteristic Roll or PER Roll as a Complementary roll.
 
@@ -642,7 +642,9 @@ Provides emergency diagnosis, first aid, and stabilization. A successful roll pr
 
 ### Penalty Skill Levels
 
-Penalty Skill Levels offset one specified kind of negative OCV modifier, such as Range or Hit Location penalties. They cannot raise OCV above its unpenalized value, add damage, increase DCV, cancel an unfamiliar-weapon penalty, or cancel a maneuver's inherent OCV penalty.
+Penalty Skill Levels offset one specified kind of negative OCV modifier. Throughout these rules, **Skill Levels vs. Range** is shorthand for Penalty Skill Levels against Range penalties; **Skill Levels vs. Hit Location** and similar names identify the other penalty being offset. They cannot raise OCV above its unpenalized value, add damage, increase DCV, cancel an unfamiliar-weapon penalty, or cancel a maneuver's inherent OCV penalty.
+
+Skill Levels vs. Range are distinct from Combat Skill Levels with ranged attacks. A Combat Skill Level covering all ranged combat costs 5 Character Points per level and may improve OCV or DCV, or contribute to damage under the Combat Skill Level rules. A Skill Level vs. Range only offsets Range penalties and costs 1½, 2, or 3 points according to the attack coverage below. Only the 3-point form may receive Limitations, even when its use is restricted to one weapon.
 
 | Cost Per +1 | Application                                                       |
 | ----------: | ----------------------------------------------------------------- |
@@ -718,7 +720,7 @@ Finds people, goods, rumors, and unwritten rules in criminal or informal communi
 
 Finds food, water, shelter, and safe routes, recognizes dangerous plants and animals, and avoids ordinary environmental dangers. Survival is one complete Skill covering environments generally, with penalties for unfamiliar or unusually hostile conditions; no separate environment purchases are required. It does not provide Tracking or Weapon Familiarity.
 
-When inadequately equipped or supplied, make a Survival Roll each day to obtain necessities. Particularly harsh or dangerous conditions may require more frequent rolls. Survival does not negate Chapter Four hazards, but may avoid exposure or provide useful bonuses.
+When inadequately equipped or supplied, make a Survival Roll each day to obtain necessities. Particularly harsh or dangerous conditions may require more frequent rolls. Survival does not negate Chapter Four hazards, but may avoid exposure or provide useful bonuses. Its temperature protection uses one roll for the current conditions, normally lasting for the day; see Chapter Four's Temperature rules for assistance, changed conditions, and limits on repeated attempts.
 
 ### Systems Operation
 
@@ -905,7 +907,7 @@ A Favor normally costs 1 Character Point and represents one significant service 
 
 ## Follower
 
-Build a Follower as a character, subject to the GM's review. The purchaser normally pays 1 Character Point per 5 points in the Follower, excluding points supplied by Disadvantages and including earned Experience Points. Round the final purchase cost up, to a minimum of 1 point. If the Follower's total points are below the campaign's starting Base Points, use its total points instead.
+Build a Follower as a character, subject to the GM's review. The purchaser normally pays 1 Character Point per 5 points in the Follower, excluding points supplied by Disadvantages. Include Experience Points already earned when the Follower is first purchased; later Experience earned independently by that Follower does not increase the purchaser's cost. Round the final purchase cost up, to a minimum of 1 point. If the Follower's total points are below the campaign's starting Base Points, use its total points instead.
 
 The 1-for-5 rate applies up to the purchaser's total Character Points, including the points spent on the Follower. Compare the Follower's total, including Disadvantages, with that threshold; points above it cost 1-for-1 rather than 1-for-5 and require special GM permission. Do not charge again for points already covered by the lower rate, or grant a refund if the purchaser later reaches the Follower's total.
 
@@ -913,7 +915,7 @@ Each +5 Character Points doubles the number of Followers. They may differ, provi
 
 A Follower cannot purchase Followers of their own without special GM permission. The same NPC cannot be both a Follower and a Contact or Dependent NPC without such permission. Disadvantages that merely benefit the purchaser, such as an obligation to obey them, award no points.
 
-Followers earn Experience Points for adventures in which they participate with the purchaser, normally fewer than a player character earns. They do not earn points through offstage solo adventures. Spending the purchaser's Experience Points to improve a Follower requires special GM permission.
+Followers earn Experience Points for adventures in which they participate with the purchaser, normally fewer than a player character earns. They do not earn points through offstage solo adventures. Experience earned independently by a Follower may improve that Follower without any additional payment by the purchaser, even if the improvement takes the Follower above the purchaser's total Character Points. The purchase-cost thresholds above apply when buying the Follower or purchasing improvements for it, not to its independently earned advancement. Spending the purchaser's Experience Points to improve a Follower requires special GM permission.
 
 If a Follower is permanently lost through ordinary play, the GM should normally permit replacement, recovery, or reassignment of the invested points when the fiction allows.
 
@@ -1036,7 +1038,9 @@ Each purchase adds +3 unified Defense. This Defense is Hardened and combines wit
 
 **Cost:** 15 Character Points for 9 + MND/5; +1 to the roll per +1 Character Point; +2 Character Points to function as a Sense
 
-A successful roll lets the character locate and fight opponents in their own or an adjacent hex without the OCV or DCV penalty for lacking a Targeting Sense. Roll each Phase as a Half Phase Action. If bought as a Sense, the roll is still required each Phase but takes no time and requires no Action. A successful roll's benefit lasts until the beginning of the character's next regular Phase. It does not work at range or extend through Reach or Stretching. A failed roll leaves the ordinary perception penalties in place. Combat Sense stands outside all Sense Groups; only Sense-Affecting Powers specifically purchased to affect it can interfere with it.
+A successful roll lets the character locate and fight opponents in their own or an adjacent hex without the OCV or DCV penalty for lacking a Targeting Sense. The basic form requires a Half Phase Action to check each Phase while relying on it. A successful roll's benefit lasts until the beginning of the character's next regular Phase. It does not work at range or extend through Reach or Stretching. A failed roll leaves the ordinary perception penalties in place. Combat Sense stands outside all Sense Groups; only Sense-Affecting Powers specifically purchased to affect it can interfere with it.
+
+When bought as a Sense for +2 Character Points, Combat Sense requires no Action. The GM calls for a roll when it is first needed, including outside the character's Phase or when an opponent first enters its range. Success lasts until the beginning of the character's next regular Phase; roll again then if still relying on it. Make no more than one roll in a Phase. After a failed roll, the character must wait until the beginning of their next regular Phase to try again. A successful roll covers eligible opponents in range during its duration. Combat Sense grants awareness, not an additional Action; the character responds through normal Actions, a Held Action, or a legal Abort.
 
 ### Danger Sense
 
