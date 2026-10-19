@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-18
+modified: 2026-10-19
 ---
 
 # CHAPTER THREE: POWERS
@@ -437,7 +437,7 @@ Enhanced Senses add new ways to perceive or improve existing Senses. They are Pe
 
 ### Detect And Purchased Senses
 
-A basic Detect takes a Half Phase, functions in a 120-degree arc, and has No Range. A successful PER Roll reveals whether the defined subject is present and its general intensity. Discriminatory or Analyze provides more exact information. Adding **Sense** makes the Detect continuous and removes the Half Phase requirement.
+A basic Detect takes a Half Phase, functions in a 120-degree arc, and has No Range. A successful PER Roll reveals whether the defined subject is present and its general intensity. Discriminatory or Analyze provides more exact information. Adding **Sense** makes the Detect continuous and removes the Half Phase activation requirement. Continuous awareness and PER Rolls requested by the GM take no time. A PER Roll made when the player chooses to search, examine, or listen normally takes a Half Phase Action, as under Chapter One's ordinary perception rules.
 
 | Detect Subject                          | Point Cost |
 | --------------------------------------- | ---------: |
@@ -1000,7 +1000,7 @@ Mental Illusions creates a sensory experience directly in one target's mind. Mak
 |                         +10 | Illusory attacks can inflict Normal Stamina damage                  |
 |                         +20 | Illusory attacks can inflict Killing Damage                         |
 
-An injurious illusion attacks only during the creator's Phases and only after the target fails the first Breakout Roll. Its maximum damage Active Points equal the lower of the Mental Illusions' Active Points or the achieved effect; use an Energy Blast or Hand-to-Hand Attack of an appropriate special effect and apply the corresponding Defense. Illusory attacks cause no Knockback and cannot possess Advantages.
+An injurious illusion attacks only during the creator's Phases and only after the target fails the first Breakout Roll. After the first damaging attack, inflicting further damage requires a Half Phase Action during each of the creator's Phases. Its maximum damage Active Points equal the lower of the Mental Illusions' Active Points or the achieved effect; use an Energy Blast or Hand-to-Hand Attack of an appropriate special effect and apply the corresponding Defense. Illusory attacks cause no Knockback and cannot possess Advantages.
 
 ## Mind Control
 
@@ -1249,7 +1249,7 @@ Summon creates or calls one approved class of being. The summoned being is a com
 
 Using Summon is a Full Phase Action. The being appears in the nearest open space large enough to contain it and spends its first available Full Phase orienting; before then it cannot act or Abort. A summoned being is independent, arrives with its own knowledge and motives, and may leave by any means it possesses.
 
-Unless made Amicable, the being initially regards the summoner neutrally. To command it, make an opposed Mind Roll, with the summoner at -1 per 10 Active Points in Summon. If the summoner wins, the being performs a number of tasks equal to Mind/5, using standard rounding. Each later contest gives the being a cumulative +1. If the being ever wins, the summoner loses control permanently. In combat, one Phase of fighting is usually one task; for routine labor, a day may be one task. Summon cannot substitute for another Power, create free lasting wealth, or call a particular unwilling person without GM permission and the required Advantage.
+Unless made Amicable, the being initially regards the summoner neutrally. To command it, make opposed Mind Rolls. The summoner suffers -1 for every full 10 Active Points in Summon. If the summoner wins, the being performs a number of tasks equal to the summoner's Mind/5, using standard rounding. Each later contest gives the being a cumulative +1. If the being ever wins, the summoner loses control permanently. In combat, one Phase of fighting is usually one task; for routine labor, a day may be one task. Summon cannot substitute for another Power, create free lasting wealth, or call a particular unwilling person without GM permission and the required Advantage.
 
 **Expanded Class** broadens the beings available: a Very Limited Group is +¼, a Limited Group is +½, and any type of being is +1. Every selected being must still fit the purchased point limit.
 
@@ -1329,7 +1329,7 @@ Telepathy reads or transmits thoughts. Make an MCV Attack Roll, declare the desi
 | Mind +20                    | Search memories                                               |
 | Mind +30                    | Reach subconscious thoughts and impulses                      |
 
-Each Phase after contact is established, the telepath may seek one fact or ask one question appropriate to the achieved depth. Telepathy cannot alter memories, compel conduct, or change Psychological Limitations; use Mind Control or Transform for those effects. The target normally senses the contact. Making Telepathy undetectable requires +20 effect.
+Each Phase after contact is established, the telepath may spend a Half Phase Action to seek one fact or ask one question appropriate to the achieved depth. Telepathy cannot alter memories, compel conduct, or change Psychological Limitations; use Mind Control or Transform for those effects. The target normally senses the contact. Making Telepathy undetectable requires +20 effect.
 
 ## Teleportation
 
@@ -1430,7 +1430,7 @@ Power Advantages increase a Power's Active Points. Power Limitations reduce its 
 > **Active Points = (base cost + Adders) x (1 + total Advantages)**  
 > **Real Cost = Active Points / (1 + total Limitations)**
 
-Round each final cost in the character's favor. Calculate Advantages and Limitations separately; never cancel one against the other. A Power's Active Points measure its strength for campaign limits, Dispel, Adjustment Powers, and similar rules. Its Real Cost is the number of Character Points paid.
+Round each final cost in the character's favor. A purchased Power has a minimum Real Cost of 1 Character Point. Calculate Advantages and Limitations separately; never cancel one against the other. A Power's Active Points measure its strength for campaign limits, Dispel, Adjustment Powers, and similar rules. Its Real Cost is the number of Character Points paid.
 
 An Advantage is normally mandatory whenever the Power is used. The GM may permit a lesser purchased effect when the special effect makes that reasonable, but doing so never reduces cost. A Limitation is worth points only when it materially restricts the Power in the actual campaign. The same circumstance cannot receive Limitation value twice under different names.
 
@@ -1576,7 +1576,7 @@ Repeated successful uses may add their effect totals against the same target. Th
 
 **Value:** +¼
 
-The character prepares a Power in advance and later activates it as a Zero Phase Action. Preparing it takes the Power's normal activation time and requires all normal rolls and conditions. A character may have one Delayed Effect prepared at a time; each additional +¼ doubles that number. The prepared effect counts against any applicable Framework allocation until activated or abandoned. Delayed Effect does not delay the effect after activation; use Time Delay for that.
+The character prepares a Power in advance and later activates it as a Zero Phase Action. Preparation satisfies the Power's normal preparation time and requirements, such as Gestures, Incantations, and Concentration. When releasing the stored Power, choose its target and make any required Attack, Skill, Activation, and effect rolls. Releasing an attack remains an Attack Action and ends the character's Phase. A character may have one Delayed Effect prepared at a time; each additional +¼ doubles that number. The prepared effect counts against any applicable Framework allocation until activated or abandoned. Delayed Effect does not delay the effect after activation; use Time Delay for that.
 
 ## Difficult To Dispel
 
@@ -1651,7 +1651,7 @@ An Inherent Power is a natural and inseparable condition of the character or obj
 
 **Value:** +½ Advantage; each additional +¼ slows falloff by one step
 
-Explosion is an Area Of Effect centered on a target hex. It inflicts full effect in the center and loses 1 DC for every hex from the center. Each additional +¼ changes the falloff to 1 DC per 2 hexes, then per 4 hexes, and so on. For a non-damaging Power, subtract 5 Active Points of effect per falloff interval. **Hole In The Middle** is a -¼ reduction to the Advantage and leaves the center hex unaffected.
+Explosion is an Area Of Effect centered on a target hex. It inflicts full effect in the center and loses 1 DC for every hex from the center. Each additional +¼ changes the falloff to 1 DC per 2 hexes, then per 4 hexes, and so on. For a non-damaging Power, subtract 5 base effect points before Advantages or Limitations per falloff interval, then calculate the remaining whole dice at the Power's normal cost. Discard fractional dice. **Hole In The Middle** is a -¼ reduction to the Advantage and leaves the center hex unaffected.
 
 ## Indirect
 
@@ -1780,7 +1780,7 @@ The Power is thrown. Determine maximum Range from the user's Strength and the ob
 
 **Value:** -¼ Limitation
 
-The Power loses 1 DC, or 5 Active Points of a non-damaging effect, for each full Range Modifier increment from the user. Record any different falloff when the Power is purchased.
+The Power loses 1 DC, or 5 base effect points before Advantages or Limitations for a non-damaging effect, for each full Range Modifier increment from the user. For a non-damaging effect, calculate the remaining whole dice at the Power's normal cost and discard fractional dice. Record any different falloff when the Power is purchased.
 
 ### Subject To Range Modifier
 
@@ -2100,19 +2100,23 @@ The Power creates or depends on a physical manifestation that opponents can perc
 
 **Value:** -½ for one Skill Roll; -¾ for two independent required rolls
 
-Choose an appropriate 3/2 Characteristic-based Skill when the Power is purchased. Using the Power requires that roll at -1 per 10 Active Points. Failure wastes the Action and any expendable Charge but does not activate the Power. The Skill cannot be a free Characteristic Roll unless the Limitation is reduced by at least ¼. Additional restrictions on retries, failure, or time may alter the value with GM approval.
+Choose an appropriate 3/2 Characteristic-based Skill when the Power is purchased. Using the Power requires that roll at -1 for every full 10 Active Points. Failure wastes the Action and any expendable Charge but does not activate the Power. The Skill cannot be a free Characteristic Roll unless the Limitation is reduced by at least ¼. Additional restrictions on retries, failure, or time may alter the value with GM approval.
 
 ## Requires Multiple Users
 
-|         Value | Required Users | Penalty For Fewer Users |
-| ------------: | -------------: | ----------------------: |
-|            -¼ |              2 |                      -3 |
-|            -½ |            3-4 |                      -6 |
-|            -¾ |            5-8 |                      -9 |
-|            -1 |           9-16 |    Cannot operate alone |
-| Each doubling |  Additional -¼ | As determined by the GM |
+|         Value | Required Users | Penalty For A Single User |
+| ------------: | -------------: | ------------------------: |
+|            -¼ |              2 |                        -3 |
+|            -½ |            3-4 |                        -6 |
+|            -¾ |            5-8 |                        -9 |
+|            -1 |           9-16 |       Full group required |
+| Each doubling |  Additional -¼ |       Full group required |
 
-Every required participant must spend the Power's activation Action, remain able to cooperate, and satisfy any Gestures, Incantations, Focus, or Skill requirements assigned to them.
+Define the exact required number of users when the Power is purchased. Designate a chief operator; use that character's OCV, MCV, and required activation or Skill Rolls. Apply the listed single-user penalty to the chief operator's required rolls when operating alone. Each additional participant reduces that penalty by 1, to a minimum penalty of -1 while fewer than the required number participate. A complete group has no penalty. For example, four users operating a Power that requires eight reduce the single-user penalty from -9 to -6.
+
+A Power that requires no roll needs its full group. Entries marked Full group required cannot operate with fewer users unless a specific partial-group procedure is defined and approved when the Power is purchased.
+
+Every participant must spend the Power's activation Action, remain able to cooperate, and satisfy any Gestures, Incantations, Focus, or Skill requirements assigned to them. Only the chief operator makes required activation and Skill Rolls; participation alone grants no Complementary Skill bonus.
 
 ## Restrainable
 
@@ -2162,7 +2166,7 @@ An Advantage on one slot is calculated on that slot's entire Active Point value,
 
 ### Multipower
 
-No slot may have more Active Points than the unmodified reserve. A **Fixed slot** costs one-tenth of its Real Cost and always occupies reserve points equal to its full Active Points, even when used below full strength. A **Flexible slot** costs one-fifth of its Real Cost and may receive any allocation up to its Active Points; its usable effect is limited to the points currently allocated. Reallocating reserve points is a Zero Phase Action, but cannot be done more than once in a Phase without GM permission. Constant Powers end if their allocation is removed.
+No slot may have more Active Points than the unmodified reserve. A **Fixed slot** costs one-tenth of its Real Cost and always occupies reserve points equal to its full Active Points, even when used below full strength. A **Flexible slot** costs one-fifth of its Real Cost and may receive any allocation up to its Active Points; its usable effect is limited to the points currently allocated. Each Fixed or Flexible slot costs at least 1 Character Point after calculating and rounding its slot cost. Reallocating reserve points is a Zero Phase Action, but cannot be done more than once in a Phase without GM permission. Constant Powers end if their allocation is removed.
 
 Advantages and Limitations on the entire Multipower modify the reserve and must logically affect every slot. A Modifier on one Power modifies that slot only. Charges bought on the reserve are shared across the Framework; Charges bought on a slot apply only to that slot.
 
@@ -2170,5 +2174,5 @@ Advantages and Limitations on the entire Multipower modify the reserve and must 
 
 A VPP has a Pool and a Control Cost. The Pool's Character Points are never modified. Advantages and Limitations on the Framework apply to the Control Cost. At any moment, the combined Real Cost of Powers in the Pool cannot exceed the Pool, and no one Power may have more Active Points than the Pool.
 
-Changing Powers outside combat takes between 1 Turn and 1 Minute and requires no roll. To change them in combat, use an appropriate Power Skill as a Full Phase Action at -1 per 10 Active Points being created or reconfigured. The Skill costs 3 Character Points for a 9 + Mind/5 roll and +1 per additional 2 Character Points. Failure wastes the Action and leaves the prior allocation in place. Constant Powers end when their Pool points are reassigned unless an approved construction makes their effects independent. The GM approves every configuration for concept, legality, and balance.
+Changing Powers outside combat takes between 1 Turn and 1 Minute and requires no roll. To change them in combat, use an appropriate Power Skill as a Full Phase Action at -1 for every full 10 Active Points being created or reconfigured. The Skill costs 3 Character Points for a 9 + Mind/5 roll and +1 per additional 2 Character Points. Failure wastes the Action and leaves the prior allocation in place. Constant Powers end when their Pool points are reassigned unless an approved construction makes their effects independent. The GM approves every configuration for concept, legality, and balance.
 
