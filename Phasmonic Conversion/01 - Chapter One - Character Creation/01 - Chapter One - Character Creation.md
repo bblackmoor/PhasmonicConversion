@@ -142,7 +142,7 @@ Apply the standard rounding rule. Sense-specific modifiers, Enhanced Perception,
 
 Unless a character has a Physical Limitation or other rule saying otherwise, they possess Normal Sight, Normal Hearing, Normal Smell, Normal Taste, and Normal Touch. Sight is a Targeting Sense and perceives through a 120-degree forward arc. Hearing and Smell are Nontargeting Senses with 360-degree perception. Taste and Touch are Nontargeting Senses with No Range; Touch has 360-degree perception over the character's body, while Taste applies only to substances in contact with the mouth. Opaque obstructions block Sight, and other barriers may block a Sense according to their nature.
 
-Ordinary perception requires no Action when something is obvious. Actively searching a location, trying to identify a faint stimulus, or making a requested PER Roll is normally a Half Phase Action. Taking a Full Phase to examine the same subject grants +1. Ranged PER Rolls use the Range Modifier from Chapter Two, measured from the observer to the thing perceived. Darkness, cover, intervening noise, distraction, and the properties of the Sense may impose further modifiers.
+Ordinary perception requires no Action when something is obvious. A PER Roll made when the player chooses to search, examine, or listen normally takes a Half Phase Action. A PER Roll requested by the GM takes no time; it does not consume an Action. Taking a Full Phase to examine the same subject grants +1. Ranged PER Rolls use the Range Modifier from Chapter Two, measured from the observer to the thing perceived. Darkness, cover, intervening noise, distraction, and the properties of the Sense may impose further modifiers.
 
 Enhanced Senses in Chapter Three defines Targeting, Discriminatory, Analyze, Tracking, Sense, and the standard Sense Groups. Ordinary Senses have only the capabilities stated above. A character does not receive Mental Awareness merely for possessing Mental Powers; it must be purchased as an Enhanced Sense.
 
@@ -462,7 +462,7 @@ Combat Skill Levels apply to the attacks or combat group chosen when purchased. 
 |           8 | All combat; OCV or DCV                                                         |
 |          10 | Overall Level; may also be used as a noncombat Skill Level                     |
 
-A Level assigned to DCV protects against the same type of combat it covers: hand-to-hand or ranged. A 5-point Level may instead be purchased solely for +1 DCV against all physical attacks. Physical Combat Levels do not improve Mental Combat. Buy Mental Combat Levels expressly: 2 points for offensive MCV with one Mental attack, 3 points for a tight related group, or 5 points for offensive or defensive MCV with all Mental Combat. An 8-point All Combat Level covers physical and Mental Combat. A bonus to offensive MCV applies only to the attacker's MCV in a Mental Attack Roll; a bonus to defensive MCV applies only to the target's MCV when resisting a Mental Attack Roll. Neither changes the underlying MCV or benefits both uses at once. An eligible Level may be reassigned between those uses normally.
+A Level assigned to DCV protects against the same type of combat it covers: hand-to-hand or ranged. A 5-point Level may instead be purchased solely for +1 DCV against all physical attacks. Physical Combat Levels do not improve Mental Combat. Buy Mental Combat Levels expressly: 2 points for offensive MCV with one Mental attack, 3 points for offensive MCV with a tight related group of Mental attacks, or 5 points for offensive or defensive MCV with all Mental Combat. An 8-point All Combat Level covers physical and Mental Combat. A bonus to offensive MCV applies only to the attacker's MCV in a Mental Attack Roll; a bonus to defensive MCV applies only to the target's MCV when resisting a Mental Attack Roll. Neither changes the underlying MCV or benefits both uses at once. An eligible Level may be reassigned between those uses normally.
 
 Combat Skill Levels with Limitations must be based on Levels costing at least 5 points before Limitations. Such Levels improve only OCV, or offensive MCV when bought for Mental Combat, unless the GM expressly permits another use.
 
@@ -858,7 +858,7 @@ A Computer Link provides legitimate remote or direct access to one computer syst
 
 ## Contact
 
-A Contact is a person or organization that may provide information, introductions, resources, or limited assistance. Roll the Contact's frequency when the character attempts to locate or reach the Contact. Once reached, make a second Contact Roll to determine whether the Contact provides the requested assistance, applying the help modifiers below. The GM may waive a roll for routine help or refuse an impossible request. Define each Contact and obtain the GM's approval when purchasing it. Using the same NPC as a Contact and a Follower or Dependent NPC requires special GM permission.
+A Contact is a person or organization that may provide information, introductions, resources, or limited assistance. Make a Contact Roll when the character attempts to locate or reach the Contact, applying the finding modifiers below. Once reached, make a second Contact Roll to determine whether the Contact provides the requested assistance, applying the help modifiers below. Both checks use the purchased Contact target number; each +1 bought to the Contact Roll improves both checks. The GM may waive a roll for routine help or refuse an impossible request. Define each Contact and obtain the GM's approval when purchasing it. Using the same NPC as a Contact and a Follower or Dependent NPC requires special GM permission.
 
 |    Point Cost | Contact Feature                      |
 | ------------: | ------------------------------------ |
@@ -1008,7 +1008,7 @@ General Enhanced Perception and other bonuses to all Senses normally do not impr
 | Resistance             |         1+ | +1 per point to resist interrogation or questioning                     |
 | Simulate Death         |        3/1 | Enters a deathlike trance                                               |
 | Speed Reading          |         4+ | Reads ten times as fast; each +2 points multiplies speed by another ten |
-| Universal Translator   |       20/1 | Interprets unfamiliar communication with a Mind Roll                    |
+| Universal Translator   |       20/1 | Interprets unfamiliar communication with its own Mind-based roll                    |
 
 ## Talent Descriptions
 
@@ -1077,7 +1077,9 @@ The character precisely recalls sensory information deliberately studied or memo
 
 ### Environmental Movement
 
-Buy this separately for each environment. It removes specified OCV, DCV, movement, Damage Class, and Skill penalties caused solely by that environment; it does not prevent direct environmental damage or remove a condition that physically makes an Action impossible.
+Buy this Talent separately for each environment. Each purchase specifies which OCV, DCV, movement, Damage Class, and Skill penalties it removes. It removes only penalties caused by the purchased environment; it does not prevent direct environmental damage or make an otherwise impossible Action possible.
+
+Use the example costs below. Where a cost range is given, the GM sets the price according to the breadth and severity of the penalties removed. Record the purchase's specific benefits with the Talent.
 
 | Example                        | Point Cost |
 | ------------------------------ | ---------: |
@@ -1110,15 +1112,17 @@ Each Character Point adds +1 to Mind Rolls to resist interrogation or questionin
 
 ### Simulate Death
 
-**Cost:** 3 Character Points; +1 to the activation roll per +1 Character Point
+**Cost:** 3 Character Points for a Mind-based Simulate Death Roll; +1 to that roll per +1 Character Point
 
-Preparing to enter the trance takes 5 minutes. The character chooses its duration or waking condition, then makes a Mind Roll. Reduce the roll by -1 for each step up the Time Chart when entering more quickly.
+The Simulate Death Roll initially equals the character's unmodified Mind Roll. Purchased bonuses improve only the Simulate Death Roll, not ordinary Mind Rolls.
+
+Preparing to enter the trance takes 5 minutes. The character chooses its duration or waking condition, then makes a Simulate Death Roll. Reduce the roll by -1 for each step up the Time Chart when entering more quickly.
 
 While simulating death, the character's Nonpersistent Powers turn off. The character cannot act, make PER Rolls, or perceive their surroundings, and gains no Life Support unless purchased separately. Only the chosen duration or waking condition ends the trance. The character's metabolic rate falls to one-tenth normal. A Paramedics Roll at -5 or a normal Forensic Medicine Roll given sufficient time detects the trance.
 
 On an ordinary failure, the character does not enter the trance. If the roll fails badly or is an 18, the character enters an uncontrolled trance and makes a Toughness Roll. Success extends the trance by 1d6 hours. Failure reduces current Stamina to 0 if it is higher and resolves [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Death And Dying|Death And Dying]] as though Killing Damage had reduced the character to 0 Stamina.
 
-The character may also use deliberate metabolic control to fool a polygraph while remaining awake and able to answer questions. Make a Simulate Death activation roll with a +2 bonus; success defeats the polygraph regardless of the operator's Skill. This use does not enter the deathlike trance or prevent questioning; failure simply fails to fool the polygraph.
+The character may also use deliberate metabolic control to fool a polygraph while remaining awake and able to answer questions. Make a Simulate Death Roll with a +2 bonus; success defeats the polygraph regardless of the operator's Skill. This use does not enter the deathlike trance or prevent questioning; failure simply fails to fool the polygraph.
 
 ### Speed Reading
 
@@ -1126,9 +1130,11 @@ For 4 Character Points the character reads ten times as quickly. Each additional
 
 ### Universal Translator
 
-**Cost:** 20 Character Points for a Mind Roll; +1 to the roll per +1 Character Point
+**Cost:** 20 Character Points for a Mind-based Universal Translator Roll; +1 to that roll per +1 Character Point
 
-On a successful Mind Roll, the character understands an unfamiliar deliberate communication and can make a crude response if physically capable. Apply -1 to -3 for radically unfamiliar forms and +1 to +3 for forms related to known languages. Extra time provides normal Skill bonuses.
+The Universal Translator Roll initially equals the character's unmodified Mind Roll. Purchased bonuses improve only the Universal Translator Roll, not ordinary Mind Rolls.
+
+On a successful Universal Translator Roll, the character understands an unfamiliar deliberate communication and can make a crude response if physically capable. Apply -1 to -3 for radically unfamiliar forms and +1 to +3 for forms related to known languages. Extra time provides normal Skill bonuses.
 
 Universal Translator does not decode encryption, provide cultural context, read emotions or lies, interpret mathematics as language, communicate with nonsapient animals, or grant permanent knowledge of the language. One communication is a letter, an email, or a brief conversation. When a roll is needed, making it is a Half Phase Action; reading, listening, speaking, or composing a response still takes its normal time. One successful roll covers that communication, rather than requiring another roll for each sentence. The character retains an obvious accent when speaking. Limitations may restrict it to a family of languages, planet, culture, or medium.
 
