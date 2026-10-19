@@ -841,6 +841,9 @@ When a complex device has lost Durability but remains above 0, roll for malfunct
 | One-quarter through one-half        |          11- |
 | More than one-half                  |           8- |
 
+> [!conversion]- Source-System Note
+> Treat a standard reference to repairing BODY on an object, vehicle, or device as repairing the same amount of Durability.
+
 The GM may substitute a specific damaged subsystem for the roll. With proper tools and parts, one hour of work and a successful appropriate Skill Roll restore 1 Durability. Each additional point normally requires another hour and another roll. Without a suitable workshop, repairs cannot raise current Durability above half the object's normal maximum, using normal rounding. This is a cap on the final value, not on the amount repaired, and never reduces an object already above the cap. For example, an object with maximum Durability 10 and current Durability 2 can be repaired to 5 in the field; one already at 7 cannot be field-repaired to 10. An object at negative maximum Durability must be rebuilt rather than repaired.
 
 ## Objects As Weapons
@@ -977,7 +980,7 @@ The ECSP-7000 is a basic normal starship computer that flies routine routes, mak
 |          3 | Combat Piloting 11-                                                            |
 |          2 | Knowledge Skill: Flight Protocols 11-                                          |
 |          1 | Language: PanGalactic Tradespeak                                               |
-|          3 | Navigation: Space 11-                                                          |
+|          3 | Navigation 11-                                                          |
 |          3 | Systems Operation 11-                                                          |
 |     1 each | Popular Movies, Popular Music, and Video Games 8-                              |
 |          1 | Program: Drive Ship From A To B; both locations must be on its navigation maps |

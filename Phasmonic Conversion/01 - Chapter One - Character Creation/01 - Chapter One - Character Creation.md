@@ -275,7 +275,7 @@ After a failed Skill Roll, the character ordinarily cannot repeat exactly the sa
 
 ## Time And Skill Modifiers
 
-Taking one step more time than the minimum grants +1 to the roll per step. Performing the task one step faster imposes -3 per step. The GM may limit the bonus when extra time cannot materially improve the task.
+Taking one step more time than the minimum grants +1 to the roll per step. For this purpose, a Half Phase is one step below a Full Phase: a task normally requiring a Half Phase gains +1 when performed as a Full Phase, +2 when performed over a Turn, and so on. Performing the task one step faster imposes -3 per step, including reducing a Full Phase task to a Half Phase. The GM may limit the bonus when extra time cannot materially improve the task.
 
 | Time Chart Step | Duration                              |
 | --------------: | ------------------------------------- |
@@ -378,7 +378,7 @@ In the Point Cost column, "3/2" means 3 Character Points for the base roll and 2
 | Trading               | Social     |                   9 + PRE/5 |              3/2 |
 | Transport Familiarity | Background |                           — |           1 or 2 |
 | Two-Weapon Fighting   | Combat     |                           — |      10 per form |
-| Ventriloquism         | Mental     |                   9 + MND/5 |             3 /2 |
+| Ventriloquism         | Mental     |                   9 + MND/5 |              3/2 |
 | Weapon Familiarity    | Combat     |                           — |           1 or 2 |
 | Weaponsmith           | Mental     |                   9 + MND/5 |              3/2 |
 
@@ -504,7 +504,7 @@ Draws useful conclusions from known facts. Deduction can point out connections o
 
 ### Defense Maneuver
 
-The levels must be purchased in order. Activating levels I-III is a Half Phase Action. Level IV functions continuously and requires no activation Action. These benefits do not remove penalties for being unable to perceive an attacker with a Targeting Sense.
+The levels must be purchased in order. Activating levels I-III is a Half Phase Action. Their benefits last until the beginning of the character's next regular Phase; retaining them requires activation again on that Phase. Level IV functions continuously and requires no activation Action. These benefits do not remove penalties for being unable to perceive an attacker with a Targeting Sense.
 
 | Total Cost | Benefit                                                                                          |
 | ---------: | ------------------------------------------------------------------------------------------------ |
@@ -519,7 +519,7 @@ Builds, places, identifies, disarms, and safely handles explosives. The roll acc
 
 ### Disguise
 
-Changes apparent identity through clothing, cosmetics, prosthetics, and manner. Disguise opposes PER, Criminology, or a relevant familiarity with the person portrayed. Acting is Complementary for behavior and voice; Mimicry is needed for an exact voice.
+Changes apparent identity through clothing, cosmetics, prosthetics, and manner. Disguise opposes a PER or Criminology Roll, modified by the observer's familiarity with the person portrayed. Acting is Complementary for behavior and voice; Mimicry is needed for an exact voice.
 
 ### Electronics
 
@@ -624,7 +624,7 @@ Builds, diagnoses, modifies, and repairs mechanical devices and machinery. Elect
 
 ### Mimicry
 
-Imitates voices and other reproducible sounds. It normally opposes a Hearing PER Roll or familiarity with the original. Mimicry reproduces sound; Acting supplies convincing word choice and behavior, while Languages supply comprehension.
+Imitates voices and other reproducible sounds. It normally opposes a Hearing PER Roll, modified by the listener's familiarity with the original voice or sound. Mimicry reproduces sound; Acting supplies convincing word choice and behavior, while Languages supply comprehension.
 
 ### Navigation
 
@@ -638,10 +638,7 @@ A successful Oratory Roll adds +1d6 to a Presence Attack against three or more p
 
 ### Paramedics
 
-> [!conversion]- Source-System Note
-> Treat a standard reference to repairing BODY on an object, vehicle, or device as repairing the same amount of Durability.
-
-Provides emergency diagnosis, first aid, and stabilization.  A successful roll provides the benefit described under [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Assistance And Medical Care|Assistance And Medical Care]]; it does not directly restore Stamina.
+Provides emergency diagnosis, first aid, and stabilization. A successful roll provides the benefit described under [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Assistance And Medical Care|Assistance And Medical Care]]; it does not directly restore Stamina.
 
 ### Penalty Skill Levels
 
@@ -703,7 +700,7 @@ Skill Levels add +1 to one eligible roll at a time and may be reassigned as a Ze
 |          8 | All noncombat Skills                                                                                                 |
 |         10 | Overall Level: any Skill, Characteristic, PER, Contact, or other approved roll; may function as a Combat Skill Level |
 
-Except for Overall Levels, ordinary Skill Levels do not apply to Combat Skills. A Skill Level must cost at least 3 points before any Limitations are applied.
+Except for Overall Levels, ordinary Skill Levels do not apply to Combat Skills. Only Skill Levels with a base cost of at least 3 points may receive Limitations.
 
 ### Sleight Of Hand
 
@@ -841,7 +838,7 @@ Perks represent useful access, authority, relationships, resources, and social a
 | Favor           |             1+ | A person or organization owes one significant favor                   |
 | Follower        | 1 per 5 points | A loyal supporting character                                          |
 | Fringe Benefit  |         Varies | Membership, license, rank, legal authority, or privilege              |
-| Money           |           0-15 | Wealth and dependable income above or below the campaign norm         |
+| Money           |      -10 to 15 | Wealth and dependable income above or below the campaign norm         |
 | Reputation      |         Varies | A beneficial reputation among a defined population                    |
 | Vehicle Or Base | 1 per 5 points | A special vehicle or facility built under Chapter Four                |
 
@@ -920,6 +917,8 @@ Followers earn Experience Points for adventures in which they participate with t
 
 If a Follower is permanently lost through ordinary play, the GM should normally permit replacement, recovery, or reassignment of the invested points when the fiction allows.
 
+**Cost examples:** In a campaign with 175 starting Base Points, a 250-point purchaser pays 35 points for a Follower built on 175 points plus 75 points from Disadvantages: 175/5 = 35. A 100-point Follower built on 75 points plus 25 points from Disadvantages costs 20 instead, because its total is below the campaign's starting Base Points: 100/5 = 20. With special GM permission, a 300-point Follower built on 225 points plus 75 points from Disadvantages exceeds that purchaser's total by 50 points. Charge those 50 points at 1-for-1 and the remaining 175 chargeable points at 1-for-5: 50 + 175/5 = 85. The purchaser's 250-point total in these examples includes the points spent on the Follower.
+
 ## Fringe Benefit
 
 Fringe Benefits grant recognized status, membership, licenses, privileges, or legal authority. The GM sets their value according to their usefulness in the campaign.
@@ -975,6 +974,8 @@ Build a Vehicle or Base with the Chapter Four rules. The purchaser normally pays
 The 1-for-5 rate applies up to the purchaser's total Character Points, including the purchase itself. Compare the Vehicle's or Base's total, including Disadvantages, with that threshold; points above it cost 1-for-1 rather than 1-for-5 and require GM permission. Do not charge again for points already covered by the lower rate. For a shared purchase, use the highest total among the contributing characters and divide the purchase cost as they agree.
 
 Each +5 Character Points doubles the number purchased. Additional examples may differ, provided each is built on no more than the purchased point total. Buy vehicle and base doublings separately; a vehicle doubling cannot supply a base, or vice versa.
+
+**Cost examples:** A 250-point purchaser pays 35 points for a Vehicle or Base built on 175 construction points plus 75 points from Disadvantages: 175/5 = 35. With GM permission, a 300-point Vehicle or Base built on 250 construction points plus 50 points from Disadvantages exceeds that purchaser's total by 50 points. Charge those 50 points at 1-for-1 and the remaining 200 chargeable points at 1-for-5: 50 + 200/5 = 90. The purchaser's 250-point total includes the purchase itself. If characters with totals of 250 and 200 share that purchase, use the 250-point threshold and divide the resulting 90-point cost as they agree.
 
 # Talents
 
@@ -1035,7 +1036,7 @@ Each purchase adds +3 unified Defense. This Defense is Hardened and combines wit
 
 **Cost:** 15 Character Points for 9 + MND/5; +1 to the roll per +1 Character Point; +2 Character Points to function as a Sense
 
-A successful roll lets the character locate and fight opponents in their own or an adjacent hex without the OCV or DCV penalty for lacking a Targeting Sense. Roll each Phase as a Half Phase Action unless bought as a Sense. It does not work at range or extend through Reach or Stretching. A failed roll leaves the ordinary perception penalties in place. Combat Sense stands outside all Sense Groups; only Sense-Affecting Powers specifically purchased to affect it can interfere with it.
+A successful roll lets the character locate and fight opponents in their own or an adjacent hex without the OCV or DCV penalty for lacking a Targeting Sense. Roll each Phase as a Half Phase Action. If bought as a Sense, the roll is still required each Phase but takes no time and requires no Action. A successful roll's benefit lasts until the beginning of the character's next regular Phase. It does not work at range or extend through Reach or Stretching. A failed roll leaves the ordinary perception penalties in place. Combat Sense stands outside all Sense Groups; only Sense-Affecting Powers specifically purchased to affect it can interfere with it.
 
 ### Danger Sense
 
@@ -1117,7 +1118,7 @@ For 4 Character Points the character reads ten times as quickly. Each additional
 
 On a successful Mind Roll, the character understands an unfamiliar deliberate communication and can make a crude response if physically capable. Apply -1 to -3 for radically unfamiliar forms and +1 to +3 for forms related to known languages. Extra time provides normal Skill bonuses.
 
-Universal Translator does not decode encryption, provide cultural context, read emotions or lies, interpret mathematics as language, communicate with nonsapient animals, or grant permanent knowledge of the language. The character must roll for each communication and retains an obvious accent. Limitations may restrict it to a family of languages, planet, culture, or medium.
+Universal Translator does not decode encryption, provide cultural context, read emotions or lies, interpret mathematics as language, communicate with nonsapient animals, or grant permanent knowledge of the language. One communication is a letter, an email, or a brief conversation. When a roll is needed, making it is a Half Phase Action; reading, listening, speaking, or composing a response still takes its normal time. One successful roll covers that communication, rather than requiring another roll for each sentence. The character retains an obvious accent when speaking. Limitations may restrict it to a family of languages, planet, culture, or medium.
 
 # Disadvantages
 

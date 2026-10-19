@@ -328,7 +328,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 2 | Weapon Familiarity: Small Arms |
 | 2 | Spanish, fluent conversation |
 | 3 | Forensic Medicine 13- |
-| 3 | Survival: Urban 13- |
+| 3 | Survival 13- |
 | 3 | Tracking 13- |
 | 3 | Fringe Benefit: National police powers |
 
@@ -396,7 +396,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 13 (3) | 18 (24) | 18 (24) | 25 (30) | 15 (5) | 6 (4) | 35 (-1) | **89** |
+| 13 (3) | 18 (24) | 18 (24) | 25 (30) | 15 (5) | 6 (4) | 34 (-2) | **88** |
 
 **Combat:** OCV 6, DCV 6, MCV 8, PER 14-. Defense 19 in the Exploration Armor. Conversion Cannon is 10 DC.
 
@@ -417,11 +417,11 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | Electronics 14- |
 | 3 | Inventor 14- |
 | 3 | Mechanics 14- |
-| 3 | Navigation: Space 14- |
+| 3 | Navigation 14- |
 | 3 | Paramedics 14- |
 | 3 | Security Systems 14- |
 | 3 | Systems Operation 14- |
-| 2 | Weaponsmith: Energy 14- |
+| 3 | Weaponsmith 14- |
 | 3 | Scientist |
 | 2 | SS: Astronomy 14- |
 | 2 | SS: Biology 14- |
@@ -438,7 +438,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Overconfident, Common, Moderate |
 | 15 | Social Limitation: Public identity, Frequently, Major |
 
-**Point summary:** Characteristics 89 + Powers 107 + Skills 44 + Talents 10 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 88 + Powers 107 + Skills 45 + Talents 10 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Nightfall
 
