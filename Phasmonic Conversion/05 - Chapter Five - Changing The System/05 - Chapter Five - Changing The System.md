@@ -1,6 +1,6 @@
 ---
 created: 2026-06-16T10:20:37-04:00
-modified: 2026-10-18
+modified: 2026-10-20
 ---
 
 # CHAPTER FIVE: CHANGING THE SYSTEM
@@ -135,15 +135,13 @@ Define what ordinary success accomplishes, what greater success adds, what failu
 **Point Cost:** 3 Character Points; +1 to the roll for +2 points  
 **Time:** As described below
 
-Leadership directs and inspires an organized group during danger, battle, disaster, or another coordinated effort. It does not create loyalty, expertise, or obedience that the group does not possess.
+Leadership allows a character to lead and inspire troops in battle. Anyone may try to provide leadership and inspiration; this Skill represents particular talent or training. This example assumes the campaign has a separate Morale system for units.
 
-If the campaign uses a Morale score, a leader may rally the unit once per Turn by spending a Half Phase and rolling Leadership. Each full 2 points by which the roll succeeds grants +1 Morale until that Turn ends. Success by half, using half the modified target number rounded up, also grants +1 OCV until that Turn ends; for Leadership 13-, this requires a roll of 7 or less. These bonuses do not stack from several leaders; use the best result.
+At the beginning of each Turn, a leader may make one Leadership Roll to inspire the unit. Each full 2 points by which the roll succeeds grants +1 Morale for that Turn. Success by half, using half the modified target number rounded up, also grants +1 OCV for that Turn; for Leadership 13-, this requires a roll of 7 or less.
 
-When the unit would lose Morale, a leader may spend a Half Phase and roll Leadership. Each full 2 points of success prevents 1 point of that loss. Using this ability outside the leader's regular Phase requires an appropriate Held Action. The unit must perceive and understand the leader to receive either this protection or the rally benefits.
+Whenever the unit loses one or more points of Morale, whatever the cause, the leader may attempt to counteract the loss with a Leadership Roll. This takes a Half Phase. Each full 2 points by which the roll succeeds prevents 1 point of that Morale loss.
 
-Apply -1 to -5 if the unit believes its side is losing, depending on severity. A visibly injured leader normally suffers -1 for each full 5 Stamina currently lost, though the GM may turn some or all of that penalty into a bonus when perseverance would be inspiring. Language barriers, disrupted communications, contradictory orders, and lack of authority may impose further penalties.
-
-Without a separate Morale system, use Leadership as a Complementary Skill for Presence Attacks, Teamwork, Tactics, resistance to fear, or group efforts when active direction matters.
+Apply -1 to -5 if the unit knows or believes its side is losing, depending on severity. A visibly injured leader suffers -1 for each full 2 Stamina currently lost. The GM may turn this injury penalty into a bonus when continuing to lead despite the injury would be inspiring.
 
 ## Skill Enhancers
 
