@@ -5,7 +5,7 @@ created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
 
-These characters demonstrate complete Phasmonic builds with 250 Character Points available. Any unspent points are recorded in the character's point summary. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
+These characters demonstrate complete 250-point Phasmonic builds. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
 
 Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, and Everyman Skills. Unless an entry says otherwise, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Listed Leaping is horizontal distance with a running start of at least 1 hex. Standing horizontal and running upward Leaps cover half that distance; standing upward Leaps cover one-quarter. Apply the relevant multipliers before rounding once.
 
@@ -396,7 +396,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 13 (3) | 18 (24) | 18 (24) | 25 (30) | 15 (5) | 6 (4) | 34 (-2) | **88** |
+| 13 (3) | 18 (24) | 18 (24) | 25 (30) | 15 (5) | 6 (4) | 35 (-1) | **89** |
 
 **Combat:** OCV 6, DCV 6, MCV 8, PER 14-. Defense 19 in the Exploration Armor. Conversion Cannon is 10 DC.
 
@@ -438,7 +438,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Overconfident, Common, Moderate |
 | 15 | Social Limitation: Public identity, Frequently, Major |
 
-**Point summary:** Characteristics 88 + Powers 106 + Skills 45 + Talents 10 = **249 Character Points spent**. Unspent: **1**. Total available: **250**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 89 + Powers 106 + Skills 45 + Talents 10 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
 
 ## Nightfall
 
