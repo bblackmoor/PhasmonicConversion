@@ -1,6 +1,6 @@
 ---
 created: 2026-08-31
-modified: 2026-10-19
+modified: 2026-10-20
 ---
 
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
@@ -64,7 +64,7 @@ At the GM's option, each additional 5 Character Points doubles the number of oth
 
 ### Weapon Point Costs
 
-**A/R Cost** gives the complete item's Phasmonic **Active Points / Real Cost**, including its attack, accuracy, and reach components. Calculate and round each component separately, then add the results. Keep fractions until each final cost is calculated; round to the nearest whole point, with an exact half rounded down. A purchased component costs at least 1 Character Point. For campaign attack limits, use the attack component's Active Points rather than the total item value.
+**A/R Cost** gives the complete item's Phasmonic **Active Points / Real Cost**, including its attack, accuracy, and reach components. Calculate each component separately: round its Active Points to the nearest whole point, with an exact half rounded down, then calculate and round its Real Cost from those rounded Active Points. Add the completed components' Active Points and Real Costs to obtain the item's totals. A purchased component costs at least 1 Character Point. For campaign attack limits, use the attack component's Active Points rather than the total item value.
 
 The listed costs use these constructions:
 
@@ -159,7 +159,7 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 | Stick | 0 | 2d6 N | 5 | 10/4 | S | — |
 | Dagger or dirk | 0 | 2d6 K | 6 | 15/6 | S | Can be thrown |
 | Knife | 0 | 2d6 K | 4 | 15/6 | M | Can be thrown |
-| Stiletto | 0 | 2d6 K, AP | 5 | 20/8 | S | Can be thrown |
+| Stiletto | 0 | 2d6 K, AP | 5 | 20/9 | S | Can be thrown |
 | Bastard sword | 0 | 5d6 K | 13 | 25/9 | M | 1½H |
 | Broad or long sword | 0 | 4d6 K | 12 | 20/8 | M | — |
 | Great sword | +1 | 6d6 K | 17 | 35/11 | M | 2H |
@@ -249,7 +249,7 @@ The neutron pistol and neutron auto rifle are NND attacks. Their defense is full
 | .50 M2HB HMG | +1 | +4 | 11d6 K | 110 | 20 | 127/31 | AF10, Bulky, Crew 3 |
 | M72A3 LAW rocket | +0 | +1 | 25d6 K, EX, AP | 1 | 12 | 253/38 | 2H, Extra Time: Extra Phase, SFW |
 | Wire-guided missile | +0 | +0 | 30d6 K, EX, AP ×2 | 1 | 12 | 487/67 | Crew 4, Extra Time: 1 Turn, IMR ×5, NRM |
-| 57mm M18 recoilless rifle | -1 | +3 | 23d6 K, AP | 1 | 15 | 181/31 | 2H, Crew 2 |
+| 57mm M18 recoilless rifle | -1 | +3 | 23d6 K, AP | 1 | 15 | 181/30 | 2H, Crew 2 |
 | FIM-92A Stinger SAM | +2 | +0 | 18d6 K, EX | 1 | 12 | 212/31 | 2H, Crew 2, Extra Time: 1 Turn, IMR ×5, NRM, SFW |
 | **Science-Fiction Pistols**     |     |      |                   |       |         |              |                                                  |
 | Blaster pistol | +1 | +0 | 9d6 N, energy | 8 | 32 | 50/12 | — |
@@ -519,7 +519,7 @@ Sunburn inflicts Normal Damage that bypasses Defense after prolonged exposure. A
 
 ## General Hazard Rule
 
-Decide whether a hazard acts once, once per Phase, or over a longer interval. Unless a particular hazard says otherwise, a hazard that acts once per Phase does so at the beginning of each exposed character's regular Phase. State how the hazard ends and what defense applies. A hazard capable of killing uses Killing Damage; a merely exhausting or incapacitating hazard uses Normal Damage. Damage over time is rolled separately at each interval.
+Decide whether a hazard acts once, once per Phase or Segment, or over a longer interval. Unless a particular hazard says otherwise, direct contact or initial exposure causes one immediate application. A continuing hazard described as acting once per Phase or each Segment then applies at the beginning of each exposed character's regular Phase in later Segments. Do not apply that same continuous hazard again in the Segment of its initial application, or multiply applications for leaving and reentering it during one Segment. A stated delay or longer exposure interval replaces this immediate-contact timing. State how the hazard ends and what defense applies. A hazard capable of killing uses Killing Damage; a merely exhausting or incapacitating hazard uses Normal Damage. Damage over time is rolled separately at each interval, except that Gradual Effect divides one finite pool among its intervals.
 
 | Hazard Description                                     | Recommended Construction                                 |
 | ------------------------------------------------------ | -------------------------------------------------------- |
@@ -598,13 +598,13 @@ Ordinary armor applies to heat unless the fire is built as AVLD, NND, or Penetra
 
 ## Poison
 
-Ingested, inhaled, injected, and contact poisons define their own delivery condition and defense. Damaging poison is usually Killing Damage with NND or AVLD; nonlethal poison is Normal Damage or Drain. Roll once per listed interval until the duration ends or treatment succeeds. Appropriate immunity, Life Support, antidote, or medical treatment may be the defense.
+Ingested, inhaled, injected, and contact poisons define their own delivery condition and defense. Damaging poison is usually Killing Damage with NND or AVLD; nonlethal poison is Normal Damage or Drain. Specify whether one delivered dose applies its listed effect once, divides one finite effect pool among intervals with Gradual Effect, or repeats a defined effect at stated intervals. For a repeating poison, define both the interval and the duration or ending condition before play. Gradual Effect never repeats the entire purchased pool at each interval. Appropriate immunity, Life Support, antidote, or medical treatment may be the defense; successful treatment stops the remaining poison effect but does not restore Stamina already lost.
 
 | Example Poison      | Effect                                                                                                                                                 |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Curare blade poison | 12d6 Killing Damage, NND; appropriate Immunity is the defense; the blade attack must first inflict at least 1 Stamina after Defense                    |
-| Cyanide gas         | 15d6 Killing Damage, NND, 14-meter-radius Area Of Effect; appropriate Immunity is the defense; ineffective in strong wind or rain                           |
-| Strychnine          | 15d6 Killing Damage, NND, Invisible cause, Gradual Effect; appropriate Immunity is the defense; symptoms and final interval vary from minutes to hours |
+| Curare blade poison | One delivered dose inflicts 12d6 Killing Damage, NND, once; appropriate Immunity is the defense; the blade attack must first inflict at least 1 Stamina after Defense |
+| Cyanide gas         | One exposure inflicts 15d6 Killing Damage, NND, once in a 14-meter-radius Area Of Effect; appropriate Immunity is the defense; ineffective in strong wind or rain. Define an interval and ending condition before play if continued exposure repeats the effect. |
+| Strychnine          | One delivered dose has a finite total pool of 15d6 Killing Damage, NND, Invisible cause, Gradual Effect; appropriate Immunity is the defense. Define its delivery intervals and total duration before play, normally minutes to hours; divide the 15d6 among those intervals. |
 
 These examples are intentionally extreme genre benchmarks. A realistic campaign should reduce the dice or divide the total into repeated smaller applications so diagnosis and treatment can matter.
 
@@ -1006,7 +1006,7 @@ Movement Skill Levels cost 2 Character Points each for one defined mode of movem
 - Ignore one -1 penalty caused by a difficult turn, landing, surface, or maneuver.
 - Reduce a movement mode's Turn Mode by 1 hex, to a minimum of 0.
 
-Movement Skill Levels never increase OCV, DCV, velocity, or hexes moved. Levels installed in a vehicle apply only while operating it and use the lower of the operator's and vehicle's applicable limits.
+Movement Skill Levels never increase OCV, DCV, velocity, or hexes moved. Levels installed in a vehicle apply only while operating it. Vehicle maneuver rolls and Combat Values still use the lower of the operator's and vehicle's Dexterity under the vehicle rules; there is no separate operator-versus-vehicle limit on Movement Skill Levels.
 
 # Vehicles And Bases
 
@@ -1261,7 +1261,7 @@ An automaton has one Phase in every Segment and uses its own Dexterity for OCV a
 
 A character automaton has the seven Phasmonic Conversion Characteristics and uses Defense and Stamina normally. This is appropriate for robots, undead, artificial people, and other beings that can be worn down, knocked unconscious, or repaired like living characters. Buy appropriate Life Support and limitations for the form.
 
-An unintelligent automaton normally has Mind 0, cannot make Mind-based rolls, and follows its programs. Whether Mental Powers can affect it depends on whether the effect can target machine, undead, or other appropriate minds. Sentient automatons buy Mind normally and do not receive blanket immunity merely for being artificial.
+An unintelligent automaton normally has Mind 0, cannot make Mind-based rolls, and follows its programs. Whether Mental Powers can affect it depends on whether the effect can target its class of mind. Assign artificial and undead minds to Human, Animal, Machine, or Alien according to how the mind works, not merely the body's nature; another class requires an explicit campaign rule. Sentient automatons buy Mind normally and do not receive blanket immunity merely for being artificial.
 
 ## Structural Automaton
 

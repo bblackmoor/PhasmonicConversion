@@ -1,6 +1,6 @@
 ---
 created: 2026-08-29
-modified: 2026-10-19
+modified: 2026-10-20
 ---
 
 # CHAPTER THREE: POWERS
@@ -209,7 +209,7 @@ To build Absorption that also protects the character, purchase the appropriate d
 
 Using Aid is a Half Phase Attack Action. No Attack Roll is needed for a completely willing recipient; otherwise roll against the target's DCV. Roll the Aid dice and add the face values. The total is Character Points temporarily added to one existing Characteristic or Power defined when Aid is purchased. Convert points to the affected ability at its normal base cost. Aid cannot grant an ability the target does not possess. Use Transform to alter a target so it possesses a new ability, or buy the ability with Usable On Others when the user grants their own Power to another character.
 
-The maximum amount added at one time is 6 Character Points per die of Aid. Added points fade at 5 Character Points per Turn, beginning one Turn after the last Aid. Repeated uses add together only until the maximum is reached. Power Defense does not resist willing Aid. Aid to Stamina uses [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Adjusting Stamina Directly|Adjusting Stamina Directly]].
+The maximum amount added at one time is 6 Character Points per die of Aid. Added points fade at 5 Character Points per Turn, beginning one Turn after the last Aid. Repeated uses add together only until the maximum is reached. Power Defense does not resist willing Aid unless the recipient chooses to apply it. Aid to Stamina uses [[../01 - Chapter One - Character Creation/01 - Chapter One - Character Creation#Adjusting Stamina Directly|Adjusting Stamina Directly]].
 
 ## Armor
 
@@ -1430,7 +1430,7 @@ Power Advantages increase a Power's Active Points. Power Limitations reduce its 
 > **Active Points = (base cost + Adders) x (1 + total Advantages)**  
 > **Real Cost = Active Points / (1 + total Limitations)**
 
-Round each final cost in the character's favor. A purchased Power has a minimum Real Cost of 1 Character Point. Calculate Advantages and Limitations separately; never cancel one against the other. A Power's Active Points measure its strength for campaign limits, Dispel, Adjustment Powers, and similar rules. Its Real Cost is the number of Character Points paid.
+Round at each separate point-cost stage to the nearest whole point, with an exact half rounded down: calculate and round Active Points, use those rounded Active Points to calculate and round Real Cost, then calculate and round any Framework slot cost from that Real Cost. A purchased Power has a minimum Real Cost of 1 Character Point. Calculate Advantages and Limitations separately; never cancel one against the other. A Power's Active Points measure its strength for campaign limits, Dispel, Adjustment Powers, and similar rules. Its Real Cost is the number of Character Points paid.
 
 An Advantage is normally mandatory whenever the Power is used. The GM may permit a lesser purchased effect when the special effect makes that reasonable, but doing so never reduces cost. A Limitation is worth points only when it materially restricts the Power in the actual campaign. The same circumstance cannot receive Limitation value twice under different names.
 

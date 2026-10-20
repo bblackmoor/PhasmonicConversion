@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-19
+modified: 2026-10-20
 ---
 
 # CHAPTER ONE: CHARACTER CREATION
@@ -95,7 +95,7 @@ Characters have five primary characteristics and two figured characteristics. Th
 
 ## Rounding
 
-Round calculated values to the nearest whole number unless a specific rule says otherwise. An exact half rounds in the character's favor. Round only after completing the calculation. Calculated Skill Roll target numbers and success-by-half thresholds round up in the character's favor. Stamina damage totals after multipliers or reductions round up.
+Round calculated values to the nearest whole number unless a specific rule says otherwise. An exact half rounds in the character's favor. Round only after completing the calculation, except when calculating Character Point costs: round at each separate stage, first Active Points, then Real Cost, then any Framework slot cost. For these point-cost calculations, an exact half rounds down. Calculated Skill Roll target numbers and success-by-half thresholds round up in the character's favor. Stamina damage totals after multipliers or reductions round up.
 
 Dice pools and Damage Classes are exceptions: discard every fractional die or DC instead of rounding to the nearest whole number. Buy and roll only whole dice; a result below 1 die supplies no die.
 
@@ -191,7 +191,7 @@ The Strength Table gives the greatest mass a character can lift clear of the gro
 
 Beyond the table, continue doubling from the last listed benchmark for every +5 Strength. A character can normally carry half their maximum lift without a roll. Lifting the maximum is a Full Phase Action and may require a Strength Roll under pressure. Lifting with one hand treats Strength as 5 lower. Dragging a suitable object treats Strength as 5 higher, subject to the surface and the object's shape.
 
-**Casual Strength** is half the character's Strength, rounded in the character's favor. It represents force applied without devoting an Action, such as resisting incidental movement or handling an object comfortably. Using full Strength requires an appropriate Action.
+**Casual Strength** is half the character's Strength, rounded in the character's favor. Incidental resistance and reactions whose rules expressly take no time require no Action and may occur outside the character's Phase. Deliberately using Casual Strength to manipulate an object is a Zero Phase Action, normally once per Phase; it grants no extra attack and does not replace an Action with its own stated time. Using full Strength requires an appropriate Action.
 
 To throw an object, find the Strength required to lift it and subtract that value from the thrower's Strength. A standing throw travels 2 meters for every full 5 points of remaining Strength, with a minimum distance of 2 meters if the object can be lifted. A running throw travels twice as far; a prone throw travels half as far. When rounding a prone throw's distance, calculate it in hexes (2 meters per hex), round in the thrower's favor, then convert the result to meters. An unbalanced or unaerodynamic object halves the final distance. A throw at a target is an Attack Action and uses the normal Range Modifier.
 
@@ -1453,7 +1453,7 @@ Unluck creates complications; it does not simply subtract from every roll or nul
 
 Vulnerability multiplies the attack's rolled Stamina damage by 1½ or 2 before applying Defense. A character cannot buy more than one Vulnerability against the same attack form. The attack remains Normal or Killing Damage as defined.
 
-Vulnerability does not alter the attack's DC, Knockback, or Active Points. Against a non-damaging attack, multiply the rolled effect total instead.
+Vulnerability does not alter the attack's DC, Knockback, or Active Points. Against a non-damaging attack, multiply the rolled or fixed effect before applying the relevant defense. For Flash, multiply the number of Flash dice used to determine duration before subtracting Flash Defense. For Entangle, multiply its current Durability solely when resolving the vulnerable character's attempts to break free; do not increase its Defense or its Durability against an ally's attempts to free that character.
 
 Against a structure, multiply the attack's fixed DC before applying structural Defense.
 

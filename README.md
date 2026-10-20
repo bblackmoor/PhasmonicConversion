@@ -86,6 +86,7 @@ Unliving structures use Defense and Durability. Subtract Defense from an attack'
 
 # Files
 
+- [Review follow-up](REVIEW_NOTES.md) records pending source-comparison work outside the rules chapters.
 - `Phasmonic Conversion/` contains the current conversion rules.
 - `Phasmonic Conversion/000 - Table Of Contents/` contains the complete table of contents, including individual Skills, Talents, combat maneuvers, and Powers.
 - `Phasmonic Conversion/Appendix A - Phasmonic Character Sheet/` contains a printable, system-specific character record.

@@ -1,6 +1,6 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-19
+modified: 2026-10-20
 ---
 
 # CHAPTER TWO: COMBAT AND ADVENTURING
@@ -184,7 +184,7 @@ Roll 3d6. A physical attack hits when the result is no greater than:
 
 A roll of 3 always hits and a roll of 18 always misses. Equivalently, an Attack Roll hits a DCV equal to **11 + OCV - the 3d6 roll**. Apply Combat Skill Levels, weapon and Maneuver modifiers, Combat Modifiers, and the Range Modifier before any rule that halves a Combat Value. OCV may fall below 0; DCV cannot.
 
-A modifier that lasts through a character's next Phase ends when that next regular Phase begins, as described under **Effects Lasting Until The Next Phase**.
+A modifier described as lasting until a character's next Phase ends at the beginning of that character's next regular Phase, before they act, as described under **Effects Lasting Until The Next Phase**.
 
 ### Attack Roll Quick-Reference Table
 
@@ -532,9 +532,11 @@ One purchase of a Constant attack can maintain only one use at a time. Using it 
 
 ## Pushing
 
-A character may Push Strength or a Power by up to 10 Active Points. The character loses 1 Stamina per 5 Active Points added, to a maximum of 2 Stamina. This loss bypasses Defense.
+A character may Push Strength or a Power by up to 10 Active Points. The character spends 1 Stamina per 5 Active Points added, to a maximum of 2 Stamina. This is a direct expenditure, not damage; no defense or Damage Reduction applies.
 
 A Push of 1-5 Active Points costs 1 Stamina. A Push of 6-10 Active Points costs 2 Stamina.
+
+The character must have enough current Stamina to pay the expenditure and cannot spend below 0. They may spend their last Stamina: resolve the Pushed Action first, then the character becomes unconscious at 0 Stamina. The expenditure does not start or stop dying; a stable character remains stable.
 
 # Presence Attacks
 

@@ -1,11 +1,11 @@
 ---
 current view: live
-modified: 2026-10-18
+modified: 2026-10-20
 created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
 
-These characters demonstrate complete 250-point Phasmonic builds. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
+These characters demonstrate complete Phasmonic builds with 250 Character Points available. Any unspent points are recorded in the character's point summary. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
 
 Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, and Everyman Skills. Unless an entry says otherwise, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Listed Leaping is horizontal distance with a running start of at least 1 hex. Standing horizontal and running upward Leaps cover half that distance; standing upward Leaps cover one-quarter. Apply the relevant multipliers before rounding once.
 
@@ -259,7 +259,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 24 | **Flame Flight:** Flight 12 hexes |
 | 21 | **Flame Shield:** Defense +13, Nonpersistent (-1/4) |
 | 15 | **Feed On Fire:** Absorption 3d6 to Firebolt |
-| 30 | **Burning Aura:** Hand-to-Hand Attack +3d6 Killing Damage, Continuous (+1), Damage Shield (+1/2), Linked to Flame Shield (-1/4); 38 Active Points |
+| 30 | **Burning Aura:** Hand-to-Hand Attack +3d6 Killing Damage, Continuous (+1), Damage Shield (+1/2), Linked to Flame Shield (-1/4); 37 Active Points |
 | 3 | **Blazing Presence:** Presence +5, Linked to Burning Aura (-1/2) |
 | 3 | Scientist |
 | 2 | SS: Political Science 12- |
@@ -403,7 +403,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | Cost | Ability |
 | ---: | --- |
 | 17 | **Exploration Armor:** Defense +13, OIF (-1/2) |
-| 42 | **Conversion Cannon:** Energy Blast 10d6 Killing Damage, Indirect (fixed origin, fires only away from the user; +1/4), OIF (-1/2); 63 Active Points |
+| 41 | **Conversion Cannon:** Energy Blast 10d6 Killing Damage, Indirect (fixed origin, fires only away from the user; +1/4), OIF (-1/2); 62 Active Points |
 | 13 | **Suit Mapper:** Spatial Awareness, OIF (-1/2), Limited Range 40 meters (-1/4) |
 | 15 | Mental Defense +18, Hardened (+1/4), OIF (-1/2) |
 | 12 | Self-Contained Breathing; Safe Environments: vacuum, high radiation, intense cold, and intense heat; OIF (-1/2) |
@@ -438,7 +438,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Overconfident, Common, Moderate |
 | 15 | Social Limitation: Public identity, Frequently, Major |
 
-**Point summary:** Characteristics 88 + Powers 107 + Skills 45 + Talents 10 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 88 + Powers 106 + Skills 45 + Talents 10 = **249 Character Points spent**. Unspent: **1**. Total available: **250**. Disadvantages: 75. Base Points: **175**.
 
 ## Nightfall
 
