@@ -1000,14 +1000,16 @@ An attack that causes Knockback to the rider, a Stunned result to the mount, a c
 
 ## Movement Skill Levels
 
-Movement Skill Levels cost 2 Character Points each for one defined mode of movement or 3 Character Points each for all of a related vehicle's movement modes. Before a movement or vehicle-control roll, assign each applicable level to one of these uses until the character's next Phase:
+Movement Skill Levels improve control of a defined mode of movement. They cost 2 Character Points per level for one mode, or 3 points per level for all modes of one character or vehicle. Levels purchased for a vehicle apply only while a character is operating it.
 
-- +1 to a Riding, Combat Driving, Combat Piloting, Acrobatics, or Breakfall Roll involving that movement.
-- Ignore one -1 penalty caused by a difficult turn, landing, surface, or maneuver.
-- Reduce a movement mode's Turn Mode by 1 hex, to a minimum of 0.
+For each level, the character may:
 
-Movement Skill Levels never increase OCV, DCV, velocity, or hexes moved. Levels installed in a vehicle apply only while operating it. Vehicle maneuver rolls and Combat Values still use the lower of the operator's and vehicle's Dexterity under the vehicle rules; there is no separate operator-versus-vehicle limit on Movement Skill Levels.
+- Reduce the mode's Turn Mode by 1 hex, to a minimum of 0.
+- Gain +1 to a roll required to land in or otherwise move to a particular hex using that mode.
+- At the GM's option, increase acceleration or deceleration with a character's movement mode (not a vehicle's) by 1 hex per hex traveled per level applied. The total acceleration or deceleration in one Phase remains limited to the mode's normal Combat rate.
+- At the GM's option, gain +1 DCV when Dodging or using a Combat or Martial Maneuver that provides a DCV bonus while moving with that mode.
 
+Movement Skill Levels do not increase a mode's maximum movement rate or the distance it can cover in a Phase.
 # Vehicles And Bases
 
 ## Vehicle Characteristics
