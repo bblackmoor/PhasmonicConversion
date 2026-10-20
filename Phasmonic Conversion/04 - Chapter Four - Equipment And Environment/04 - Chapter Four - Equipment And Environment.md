@@ -112,7 +112,7 @@ A 1½H weapon normally uses two hands. Used one-handed, increase its STR Minimum
 
 For **Crew N**, at least N cooperating users must devote the Actions required by Requires Multiple Users. At least half the crew must possess the required Weapon Familiarity or all attacks suffer the -3 unfamiliar-weapon penalty.
 
-Unless a weapon entry states a Limited Range, its maximum Range is 25 hexes per die of listed damage. Apply IMR, RBS, and other listed range rules afterward. This weapon-specific range uses listed attack dice, not the total item cost, and receives no additional Limited Range discount.
+Unless a ranged weapon entry states a Limited Range, its maximum Range is 25 hexes per die of listed damage. Apply IMR, RBS, and other listed range rules afterward. This weapon-specific range uses listed attack dice, not the total item cost, and receives no additional Limited Range discount.
 
 The neutron pistol and neutron auto rifle are NND attacks. Their defense is full Life Support against radiation or a sealed barrier specifically rated against neutron radiation; ordinary Defense does not apply.
 
@@ -296,12 +296,12 @@ The table below lists explosive damage. Apply each explosive's falloff, Charges,
 | -------------------------- | ----------------- | ------------------------------- |
 | Fragmentation grenade      | 6d6 K, Explosion  | Thrown; Range Based On Strength |
 | Concussion grenade         | 6d6 N, Explosion  | Thrown; Range Based On Strength |
-| Dynamite, 1 stick          | 5d6 N, Explosion  | —                               |
-| Dynamite, 2 sticks         | 6d6 N, Explosion  | —                               |
-| Dynamite, 4 sticks         | 8d6 N, Explosion  | —                               |
-| Nitroglycerine, 1 liter    | 12d6 N, Explosion | —                               |
-| Gas tank, 48 liters        | 15d6 N, Explosion | —                               |
-| Plastic explosive, 1 block | 15d6 N, Explosion | —                               |
+| Dynamite, 1 stick          | 5d6 K, Explosion  | —                               |
+| Dynamite, 2 sticks         | 6d6 K, Explosion  | —                               |
+| Dynamite, 4 sticks         | 8d6 K, Explosion  | —                               |
+| Nitroglycerine, 1 liter    | 12d6 K, Explosion | —                               |
+| Gas tank, 48 liters        | 15d6 K, Explosion | —                               |
+| Plastic explosive, 1 block | 15d6 K, Explosion | —                               |
 | Mortar round               | 12d6 K, Explosion | —                               |
 | Howitzer round             | 15d6 K, Explosion | Loses 1 DC per 2 hexes          |
 | Heavy bomb                 | 18d6 K, Explosion | Loses 1 DC per 3 hexes          |
@@ -340,6 +340,8 @@ Light Reflect and Full Reflect add +3 and +6 Defense respectively, but only agai
 | Normal listed mass |            -1 |
 | Double listed mass |           -1½ |
 | Real Armor         | Additional -¼ |
+
+The Armor Mass Limitation is additional to Focus, coverage Activation Rolls, and Real Armor when those restrictions apply. For example, full-coverage chain armor provides 6 Defense (12 Active Points), has a normal listed mass of 20 kilograms (-1), and uses OIF (-½) and Real Armor (-¼). Its Real Cost is 12 / (1 + 1 + ½ + ¼) = 12 / 2¾, rounded to 4 Character Points, for an A/R Cost of **12/4**. Full coverage requires no coverage Activation Roll.
 
 ### Armor Weight In Kilograms
 
