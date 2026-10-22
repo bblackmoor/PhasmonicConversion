@@ -1411,6 +1411,8 @@ Continuing incendiary Charges last one Turn and require a stated extinguishing c
 
 #### Restraints And Incapacitating Weapons
 
+**Takes No Damage From Attacks:** The restraint does not intercept attacks aimed at the restrained character. Resolve those attacks against the character normally, without damaging the restraint. Direct attacks against a physical restraint may damage it normally.
+
 | Device | Effect |
 | --- | --- |
 | Underbarrel blinding laser | Sight Flash 4d6; 12 Charges |
@@ -1427,6 +1429,8 @@ Continuing incendiary Charges last one Turn and require a stated extinguishing c
 | Sticky foam | Entangle 3d6, 3 Defense, fixed 4-meter-radius area; cannot form barriers; 10-meter Range; 16 Charges; special solvent removes it |
 | Ranged taser | 8d6 N NND, 8-meter Range; insulating protection is the defense; one Recoverable Charge |
 | Contact taser | Same effect at No Range; 12 Charges |
+
+Handcuffs have 6 Defense and 3 Durability. They restrain the hands rather than preventing walking. The wearer may attempt to break free using the normal Entangle procedure, or escape through appropriate Lockpicking or Contortionist use.
 
 The sonic cannon's three settings share a 100-Charge supply. A successful sensory attack uses the current Flash rules, including Delayed Recovery where purchased. A restraint does not automatically prevent breathing unless its placement actually blocks the target's air supply; use this chapter's breathing rules in that case.
 
@@ -2432,17 +2436,21 @@ These effects describe exposure after delivery, not an independent launcher. Use
 | Inhalation anthrax | Drain TGH 3d6 after a variable multi-day onset, delivered over six hours; remove the source's separate END Drain; later 6d6 K progressive injury over six hours; drained points return at 5 per week |
 | CN / CS | Sight Flash 12d6, Continuous, Delayed Recovery; 48-meter-radius cloud |
 | ES incapacitating gas | Drain TGH 4d6 and STR 3d6; Continuous, NND, 34-meter-radius cloud; 5 points return per six hours; remove END Drain |
-| Sneezing powder | Entangle 5d6 with 5 Durability and no Defense; Takes No Damage From Attacks; RBS; one Charge; ineffective in wind or rain |
+| Sneezing powder | Entangle 5d6 with 5 Durability and no Defense; Takes No Damage From Attacks; recover using Toughness instead of Strength as described below; RBS; one Charge; ineffective in wind or rain |
 | Vomiting gas | Drain TGH 3d6 plus Entangle 6d6, 6 Defense, representing incapacitation; 22-meter-radius cloud; NND against the appropriate Life Support; restraint ends after leaving the cloud and recovering one Drain increment |
 | LSD / BZ | Drain MND 2d6 plus Mental Illusions 8d6, resisted through Toughness as a physiological effect; 20-meter-radius cloud; the user cannot control the hallucinations |
 | Phosgene | 18d6 K, NND, Continuous; 1,152-meter-radius cloud |
 | Mustard gas | Drain DEX and TGH 2d6 simultaneously, returning at 5 points per three months; separate 15d6 K inhalation effect and Major Transform 5d6 blindness; 960-meter-radius cloud |
 | Lewisite | Mustard profile with an 18d6 K inhalation effect |
 | Cyanide | The gas-shell profile above |
-| Nerve gas | 24d6 K NND, Continuous; 1,536-meter-radius cloud; gradual delivery over sixteen minutes |
+| Nerve gas | One finite 24d6 K NND dose with Gradual Effect, delivered as twenty-four 1d6 portions at forty-second intervals; 1,536-meter-radius cloud; no Continuous modifier on the damage |
 | Botulin agent | 12d6 K NND, Continuous; 768-meter-radius cloud; one-to-two-hour onset and four-hour delivery |
 
+Sneezing powder creates physiological incapacitation rather than a physical restraint. Attacks cannot damage or remove it. Use the normal Entangle break-free procedure, substituting Toughness for Strength: each full 5 Toughness supplies 1 DC against its remaining Durability, with no Defense. Appropriate immunity prevents the effect.
+
 Chemical cloud examples use one Continuing Charge lasting three Turns, dispersed by strong wind or rain. The effect's mechanical duration is distinct from lingering contamination, which the GM assesses from the setting and the hazard. Do not charge an already exposed victim a second complete dose merely because one Gradual Effect is still resolving.
+
+For nerve gas, the Continuing Charge maintains the delivery cloud, not a repeating damage attack. An unprotected exposure delivers one finite 24d6 dose. Apply its first 1d6 portion forty seconds after exposure and one further 1d6 portion every forty seconds, completing the dose after sixteen minutes. Continued exposure to, or reentry into, the same cloud does not start additional pools. Leaving or dispersing the cloud prevents further exposure but does not remove an already delivered dose. Appropriate treatment may stop the remaining portions under the poison rules. A separately delivered dose is a separate use; resolve it separately unless its construction says otherwise.
 
 ## Nuclear Effects
 
@@ -2872,11 +2880,17 @@ A conventional network uses Computer Programming and related Skill Contests. A c
 
 An avatar retains the user's Phasmonic Characteristics except Strength, which starts at 0 in the virtual environment. Physical Powers and Skills do not automatically become virtual utilities. Retain Computer Programming and buy other cyberspace abilities as appropriate. Normal movement is Flight 6 virtual hexes per Phase; travel between unobstructed destinations may be resolved in one Phase narratively. A human user can operate a number of utilities equal to the lower of their Mind/5 and the computer's Mind/5, rounded under the normal rule. An AI's innate abilities do not use that external utility limit.
 
+A human avatar has a virtual Stamina total, initially equal to the user's current Stamina when the avatar first enters cyberspace. Track virtual damage separately from bodily injury. Virtual Defense applies normally. At 0 virtual Stamina or less, the avatar cannot act and the user is disconnected. Virtual damage cannot injure or kill the physical user unless the attack and interface expressly provide that capability.
+
+Virtual Stamina uses the ordinary Recovery rules and the avatar's Toughness. Disconnecting or reconnecting does not restore it.
+
+An AI built as a character uses its purchased Defense and Stamina. Ordinary software with no Stamina cannot suffer Normal or Killing Damage; disable its abilities with an appropriate Dispel or another specifically defined software attack. Attacking the computer's physical hardware instead uses Defense and Durability.
+
 | Utility | Converted Effect |
 | --- | --- |
 | Avatar defense | +10 Defense; remove separate Damage Resistance |
 | Connection jammer | Source Drain SPD has no effect because SPD is removed; a campaign wishing to slow avatar movement must purchase a defined movement-affecting utility separately |
-| Cyberattack | 8d6 N |
+| Cyberattack | 8d6 N against virtual Stamina, or the Stamina of an AI built as a character; does not damage ordinary software with no Stamina |
 | Light deadly security | 6d6 K, No Range; may injure a connected human through the defined interface |
 | Heavy deadly security | 12d6 K, No Range |
 | Cutting-edge deadly security | 9d6 K NND, No Range; an appropriate protective program supplies the defense |
@@ -3292,4 +3306,5 @@ All have one Phase each Segment. Perception, knowledge, and Mental Power rolls u
 **Limitations:** Animal Intelligence; Large, 4 m, with -2 DCV and +2 to Perception Rolls to notice it; very limited manipulation; Domesticated.
 
 Recalculate point totals if a campaign treats an animal as a paid Follower or other exact-cost resource.
+
 
