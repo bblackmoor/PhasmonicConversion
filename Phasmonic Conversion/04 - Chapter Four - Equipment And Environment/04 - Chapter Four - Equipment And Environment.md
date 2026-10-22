@@ -227,7 +227,9 @@ For example, a battle axe has a 30-point attack with OAF (-1), STR Minimum 13 (-
 | Conc         | Concentration: half DCV while using the weapon                       |
 | Crew         | Minimum crew; uses Requires Multiple Users                           |
 | E            | Energy special effect; not a separate defense category               |
-| ET           | Extra Time                                                           |
+| ET | Extra Time; ET(FP) is a Full Phase, ET(EP) is an Extra Phase consuming the current and next Phase, and ET(1T) is one Turn (12 seconds) |
+| NR | No Range |
+| MGL | Mounted grenade launcher; requires its mount and has Bulky Focus |
 | EX           | Explosion                                                            |
 | IMR          | Increased Maximum Range; following number is the multiplier          |
 | K            | Killing Damage                                                       |
@@ -243,7 +245,7 @@ For example, a battle axe has a 30-point attack with OAF (-1), STR Minimum 13 (-
 | RR           | Reduced By Range                                                     |
 | SFW          | Shoulder-fired weapon; requires the corresponding Weapon Familiarity |
 
-Weapon Length is **S** for short, **M** for medium, **L** for long, and **L2** for very long. The optional firearm malfunction rules use the table below; use the parenthetical ranges for unreliable weapons.
+Weapon Length is **S** for short, **M** for medium, **L** for long, and **L2** for very long. The optional firearm malfunction rules appear under [[#Firearm Malfunctions]]; use the parenthetical ranges there for unreliable weapons.
 
 An L weapon has 2 meters of reach; an L2 weapon has 4 meters. Either may make hand-to-hand attacks through that reach without a Range Modifier. At the GM's option, an opponent who begins adjacent to the wielder and inside the effective head or point of an L or L2 weapon gives the wielder -2 OCV until the wielder steps back, changes grip, or uses another weapon. S and M are descriptive and have no automatic reach modifier.
 
@@ -621,7 +623,7 @@ A **chain sword** has two connected blades. A detachable version may use a separ
 
 **Bunot-page (stingray poison)** has a 1d6 K spine attack. Its venom is a separate Linked 3d6 K NND effect, defended by the appropriate Life Support immunity, with two Charges and the requirement that the spine first inflict Stamina damage. **Cestus spikes** add a separate 1d6 K Linked effect to a Punch, without added Strength. They do not convert the whole Punch into Killing Damage.
 
-**Strangling garrotte** uses a 2d6 N NND attack, Continuous, after a successful Grab of the neck; rigid neck protection or anatomy that cannot be strangled supplies the defense. **Wire garrotte** instead inflicts 2d6 K, Continuous, after the same Grab. Both require two hands and STR Minimum 5. A maintained attack still requires the normal Attack Action to inflict further damage; it grants no free attacks between Phases.
+**Strangling garrotte** uses a 2d6 N NND attack, Continuous, after a successful Grab of the neck; rigid neck protection or anatomy that cannot be strangled supplies the defense. **Wire garrotte** instead inflicts 2d6 K, Continuous, after the same Grab. Both require two hands and STR Minimum 5. After the initial successful attack, each garrotte uses normal Constant attack timing: apply its damage immediately and again at the beginning of each of the attacker's regular Phases, without another Attack Roll or Attack Action. The effect requires the neck Grab to remain in place and ends if that Grab is released or broken, or if another normal Constant attack ending condition applies.
 
 ### Martial Arts Ranged Weapons
 
@@ -756,7 +758,7 @@ The damage table includes the former Increased STUN Multiplier converted into ad
 | Tumbler | 2d6 K | 3d6 K | 4d6 K | 5d6 K | 6d6 K | 7d6 K | 7d6 K | 8d6 K | Separate +3d6 K on 11- after penetration |
 
 
-**CBB** means Cannot Be Bounced (-¼); **Not Through Barriers** means that the round has no effect after penetrating an intervening barrier (-¼). **Piercing 1** is a source-system optional modifier, not a separate Phasmonic Power: use the round's AP capability unless the campaign has expressly adopted another penetration rule. **Semi-AP** uses AP with a reduced effect defined as treating the target's Defense as three-quarters of its value, for +¼. This is an equipment-specific variant of the normal AP Advantage.
+**CBB** means Cannot Be Bounced (-¼); **Not Through Barriers** means that the round has no effect after penetrating an intervening barrier (-¼). **Piercing 1** is a source-system optional modifier, not a separate Phasmonic Power: use the round's AP capability unless the campaign has expressly adopted another penetration rule. **Semi-AP** is Chapter Five's [[../05 - Chapter Five - Changing The System/05 - Chapter Five - Changing The System#Semi-Armor Piercing|Semi-Armor Piercing]] Advantage (+¼). Reduce applicable Defense by one-quarter, rounding the reduction up, with no 3-point cap. Any applicable Hardened negates Semi-AP. It cannot be purchased more than once or combined with AP on the same attack. For example, Defense 5 is reduced by 2 to 3. This changes the Defense applied, not the attack's DC.
 
 #### Ammunition Effects
 
@@ -793,7 +795,7 @@ The damage table includes the former Increased STUN Multiplier converted into ad
 | Poisoned | Separate poison effect, Linked and requiring the bullet to inflict Stamina damage |
 | Reversed ogive | Increased listed damage and AP |
 | Rubber | Normal Damage; does not retain a separate Killing effect |
-| Semi-AP | Three-quarters Defense, as defined above |
+| Semi-AP | Use Chapter Five's Semi-Armor Piercing, including its rounding and Hardened rules |
 | Silent | Change Environment around the weapon: -3 Hearing PER and -1 Sight PER to perceive its firing; only affects the weapon's own discharge |
 | Spent uranium | Listed damage and AP |
 | Subsonic | Reduced listed damage; removes the supersonic crack but does not itself silence the firing mechanism |
@@ -925,7 +927,7 @@ A choke changes spread and effective Range rather than granting damage for free.
 | H&K P7K3 | .380 | +1 | +0 | 4d6 K | 13 | 9 | +2 | 0.75 | 25/8 | PR |
 | H&K P7M13 | 9x19mm | +1 | +0 | 5d6 K | 13 | 9 | +2 | 0.80 | 30/9 | PR |
 | H&K P9/P9S | 9x19mm | +1 | -1 | 5d6 K | 9 | 9 | +2 | 0.88 | 30/9 | PR |
-| H&K P-11 | 7.62x36mm Fle | +0 | +0 | 5d6 K | 5 | 8 | +2 | 1.20 | 50/11 | AP, IMR2, IPE, LR 30 m, Sil(-3), Watertight; 30 m above water, 15 m underwater; factory reload |
+| H&K P-11 | 7.62x36mm Fle | +0 | +0 | 5d6 K | 5 | 8 | +2 | 1.20 | 50/11 | AP, IMR2, IPE (no spent casings or rifling marks), LR 30 m, Sil(-3), Watertight; 30 m above water, 15 m underwater; factory reload |
 | H&K USP Compact | .45 | +1 | +0 | 7d6 K | 8 | 10 | +2 | 0.79 | 40/11 | PR |
 | High Standard Trophy | .22 LR | +1 | +1 | 2d6 K | 10 | 6 | +2 | 1.25 | 18/6 | — |
 | Jericho 941 | .41 | +1 | +1 | 5d6 K | 11 | 10 | +2 | 1.00 | 33/10 | — |
@@ -934,7 +936,7 @@ A choke changes spread and effective Range rather than granting damage for free.
 | L.A.R. Grizzly 10mm | 10mm | +1 | +0 | 6d6 K | 7 | 12 | +3 | 1.49 | 35/9 | — |
 | Lorcin L-25 | .25 ACP | +0 | +0 | 3d6 K | 7 | 8 | +2 | 0.41 | 15/4 | — |
 | Luger P-08 | .30 | +1 | +0 | 4d6 K | 32 | 8 | +2 | 0.87 | 25/9 | — |
-| MBA Gyrojet Pistol | 13x36mm Gy | +2 | +1 | 5d6 K | 6 | 5 | +2 | 0.50 | 50/15 | IMR2, IPE |
+| MBA Gyrojet Pistol | 13x36mm Gy | +2 | +1 | 5d6 K | 6 | 5 | +2 | 0.50 | 50/15 | IMR2, IPE (no spent casings) |
 | Makarov P6 | 9x18mm R | +0 | +0 | 4d6 K | 8 | 10 | +3 | 0.70 | 20/5 | Sil (-2) |
 | Makarov PM | 9x18mm R | +0 | -1 | 4d6 K | 8 | 6 | +1 | 0.68 | 20/5 | — |
 | Norinco Model 77B | 9x19mm | +0 | +0 | 4d6 K | 9 | 9 | +2 | 1.00 | 20/5 | — |
@@ -1053,7 +1055,7 @@ A choke changes spread and effective Range rather than granting damage for free.
 | M-1 Garand | .30-06 | +0 | +1 | 8d6 K | 8 | 15 | +7 | 4.40 | 43/9 | 2H |
 | M21 Sniper | 7.62x51mm N | +1 | +2 | 8d6 K | 20 | 15 | +6 | 5.04 | 51/14 | 2H |
 | M40A3 | 7.62x51mm N | +1 | +2 | 8d6 K | 5 | 15 | +6 | 4.10 | 51/12 | 2H |
-| MBA Gyrojet Carbine | 13mm Gy | +1 | +2 | 5d6 K | 6 | 8 | +4 | 2.50 | 48/12 | 2H, IMR2, IPE |
+| MBA Gyrojet Carbine | 13mm Gy | +1 | +2 | 5d6 K | 6 | 8 | +4 | 2.50 | 48/12 | 2H, IMR2, IPE (no spent casings) |
 | McMillan M-87 | .50 B | +1 | +3 | 11d6 K | 5 | 17 | +8 | 9.52 | 69/17 | 2H |
 | McMillan M-89 | .308 | +1 | +3 | 8d6 K | 20 | 13 | +6 | 7.00 | 54/17 | 2H, Sil (-5) |
 | McMillan M-93 | 12.7x99mm | +1 | +3 | 11d6 K | 20 | 15 | +8 | 9.52 | 69/20 | 2H, RC2 |
@@ -1066,7 +1068,7 @@ A choke changes spread and effective Range rather than granting damage for free.
 | SKS Carbine | 7.62x54mm R | +1 | +2 | 8d6 K | 10 | 10 | +7 | 3.90 | 51/13 | 2H |
 | Springfield M1903 | .30-06 | +1 | +1 | 8d6 K | 5 | 13 | +5 | 3.94 | 48/11 | 2H |
 | Springfield SAR-8 | .308 Win | +1 | +0 | 8d6 K | 20 | 14 | +5 | 4.00 | 45/13 | 2H |
-| Steyr AMR IWS 2000 | 15.2mm Fle | +1 | +3 | 13d6 K | 5 | 20 | +8 | 18.00 | 144/31 | 2H, AP, IMR2, IPE, RC1 |
+| Steyr AMR IWS 2000 | 15.2mm Fle | +1 | +3 | 13d6 K | 5 | 20 | +8 | 18.00 | 144/31 | 2H, AP, IMR2, IPE (no rifling marks), RC1 |
 | Steyr SSG-69/69 PII | 7.62x51mm N | +1 | +3 | 8d6 K | 10 | 15 | +6 | 4.37 | 54/15 | 2H |
 | SVD Dragunov | 7.62x54mm R | +1 | +2 | 8d6 K | 10 | 15 | +8 | 4.30 | 51/13 | 2H, FS |
 | Technika Destroyer | 14.5x114mm R | +1 | +2 | 12d6 K | 5 | 16 | +8 | 26.00 | 71/16 | 2H |
@@ -1101,14 +1103,14 @@ A choke changes spread and effective Range rather than granting damage for free.
 | H&K G36 | 5.56x45mm N | +1 | +1 | 7d6 K | 30 | 15 | +5 | 3.43 | 60/17 | 2H, AF5, FS |
 | M-2 Carbine | .30 | +0 | +1 | 5d6 K | 30 | 14 | +6 | 2.36 | 40/12 | 2H, AF5 |
 | M-14/M-14A1 | 7.62x51mm N | +1 | +2 | 8d6 K | 20 | 12 | +7 | 4.12 | 71/20 | 2H, AF5 |
-| M-19 SPIW | Fle | +1 | +0 | 5d6 K | 50 | 11 | +5 | 2.68 | 67/20 | 2H, AF5, AP, IMR2, IPE, NP |
+| M-19 SPIW | Fle | +1 | +0 | 5d6 K | 50 | 11 | +5 | 2.68 | 67/20 | 2H, AF5, AP, IMR2, IPE (no rifling marks), NP |
 | OICW (M29) | 5.56x45mm N | +3 | +11 | 7d6 K | 30 | 15 | +6 | 5.50 | 100/33 | 2H, AF5, FS, NP |
 | Ruger AC556F | 5.56x45mm N | +1 | +1 | 7d6 K | 30 | 12 | +5 | 3.15 | 60/18 | 2H, AF5, FS |
 | SATS-G3 | 7.62x51mm N | +1 | +1 | 8d6 K | 20 | 15 | +6 | 3.63 | 68/18 | 2H, AF5 |
 | SIG 550/551 | 5.56x45mm N | +1 | +1 | 7d6 K | 30 | 13 | +6 | 4.10 | 60/18 | 2H, AF5, FS, clear magazine |
 | SR88A | 5.56x45mm N | +1 | +1 | 7d6 K | 30 | 13 | +5 | 3.66 | 60/18 | 2H, AF5, FS |
 | Stoner M22 or M23 | 5.56x45mm N | +1 | +1 | 7d6 K | 30 | 12 | +5 | 3.70 | 60/18 | 2H, AF5 |
-| Steyr ACR | Fle | +1 | +2 | 5d6 K | 30 | 12 | +5 | 3.23 | 73/22 | 2H, AF5, AP, IMR2, IPE, NP |
+| Steyr ACR | Fle | +1 | +2 | 5d6 K | 30 | 12 | +5 | 3.23 | 73/22 | 2H, AF5, AP, IMR2, IPE (no rifling marks), NP |
 | Steyr AUG | 5.56x45mm N | +1 | +2 | 7d6 K | 30 | 12 | +5 | 3.60 | 63/19 | 2H, AF5, FS |
 | Valmet 90 | 7.62x51mm N | +1 | +1 | 8d6 K | 20 | 14 | +5 | 3.90 | 68/19 | 2H, AF5, FS |
 | Vektor CR-21 | 5.56x45mm N | +3 | +11 | 7d6 K | 30 | 12 | +5 | 3.80 | 100/34 | 2H, AF5, FS, Coll |
@@ -1193,7 +1195,7 @@ A choke changes spread and effective Range rather than granting damage for free.
 | Arwen 37 | 37mm | +1 | +1 | 8d6 N | 5 | 10 | +6 | 3.10 | 48/12 | LR 60 m |
 | BG15 | 40mm | +0 | +0 | 110 STR for launching only | 1 | 8 | +6 | 0.90 | 110/13 | MR 30 m, underslung |
 | H&K 69A1/79 | 40mm | +0 | +0 | 110 STR for launching only | 1 | 8 | +6 | 1.80 | 110/13 | MR 14 m |
-| Mk 19 Model 3 | 40mm | +1 | +1 | 10d6 K EX | 100 | 13 | +8 | 32.90 | 158/46 | AF5, MGL |
+| Mk 19 Model 3 | 40mm | +1 | +1 | 10d6 K EX | 100 | 13 | +8 | 32.90 | 158/46 | AF5, MGL; Bulky |
 | M79 | 40mm | +0 | +1 | 100 STR for launching only | 1 | 8 | +5 | 2.70 | 103/13 | MR 20 m |
 | M203/PIM203 | 40mm | +0 | +1 | 110 STR for launching only | 1 | 8 | +6 | 1.40 | 113/14 | MR 30 m, underslung |
 | MM-1 | 40mm | +0 | +0 | 8d6 N EX | 12 | 10 | +6 | 6.00 | 60/15 | MR 12 m |
@@ -1225,19 +1227,19 @@ A choke changes spread and effective Range rather than granting damage for free.
 
 | Weapon | Caliber / Gauge | OCV | RMod | Effect | Shots | STR Min | PER Mod | Mass | Weapon A/R | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Armbrust 300 | 67mm | +0 | +0 | 25d6 K | 1 | 12 | +6 | 6.30 | 344/35 | 2H, AE2, AP, ET(1T), IPE, SFW; disposable |
-| ASP 30mm | 30mm | +1 | +1 | 12d6 K | 100 | 14 | +8 | 47.6 | 128/31 | 2H, AF5, AP, Crew2 |
-| FIM-92A Stinger SAM | — | +2 | +0 | 18d6 K EX | 1 | 12 | +6 | 15.7 | 257/28 | 2H, Crew2, ET(1T), IMR5, NRM, SFW |
-| Kovrov RPG-7V | 85mm | +0 | +0 | 27d6 K EX | 1 | 12 | +6 | 9.25 | 202/27 | 2H, ET(EP), MR 10 m, SFW |
-| M18 Recoilless Rifle | 57mm | -1 | +3 | 23d6 K | 1 | 15 | +8 | 21.0 | 181/28 | 2H, AP, Crew2; 3d6 K backblast in 8 m cone |
-| M47 Dragon | 140mm | -1 | +0 | 33d6 K | 1 | 12 | +5 | 17.0 | 247/30 | 2H, AP, Crew2, ET(1T), MR 70 m, SFW |
-| M67 Recoilless Rifle | 90mm | +0 | +1 | 27d6 K | 1 | 15 | +7 | 15.9 | 205/30 | AP, Crew2; 3d6 K backblast in 8 m cone |
+| Armbrust 300 | 67mm | +0 | +0 | 25d6 K | 1 | 12 | +6 | 6.30 | 344/35 | 2H, AE2, AP, ET(1T), IPE (smoke, flash, and firing report concealed; launcher remains perceptible), SFW; disposable; Bulky |
+| ASP 30mm | 30mm | +1 | +1 | 12d6 K | 100 | 14 | +8 | 47.6 | 128/31 | 2H, AF5, AP, Crew2; Bulky |
+| FIM-92A Stinger SAM | — | +2 | +0 | 18d6 K EX | 1 | 12 | +6 | 15.7 | 257/28 | 2H, Crew2, ET(1T), IMR5, NRM, SFW; Bulky |
+| Kovrov RPG-7V | 85mm | +0 | +0 | 27d6 K EX | 1 | 12 | +6 | 9.25 | 202/27 | 2H, ET(EP), MR 10 m, SFW; Bulky |
+| M18 Recoilless Rifle | 57mm | -1 | +3 | 23d6 K | 1 | 15 | +8 | 21.0 | 181/28 | 2H, AP, Crew2; 3d6 K backblast in 8 m cone; Bulky |
+| M47 Dragon | 140mm | -1 | +0 | 33d6 K | 1 | 12 | +5 | 17.0 | 247/30 | 2H, AP, Crew2, ET(1T), MR 70 m, SFW; Bulky |
+| M67 Recoilless Rifle | 90mm | +0 | +1 | 27d6 K | 1 | 15 | +7 | 15.9 | 205/30 | AP, Crew2; 3d6 K backblast in 8 m cone; Bulky |
 | M72A3 LAW Rocket | 66mm | +0 | +1 | 25d6 K EX | 1 | 12 | +5 | 2.13 | 253/38 | 2H, AP, ET(EP), SFW |
-| M202A1 Flash | 66mm | +0 | +0 | 25d6 K EX | 4 | 13 | +6 | 12.1 | 187/28 | 2H, ET(1T), SFW; linked incendiary effect |
-| MDHC Mk 153 SMAW | 83mm | +0 | +0 | 27d6 K EX | 1 | 12 | +6 | 16.6 | 270/34 | 2H, AP, Crew2, ET(1T), SFW |
-| Metal Storm Cannon | 7.62mm | +1 | +1 | 8d6 K | 540 | 12 | +10 | 50.0 | 148/32 | AF40, AP, Crew5, NP |
-| SA-7B Grail | 70mm | +1 | +0 | 26d6 K EX | 1 | 12 | +6 | 4.71 | 297/31 | ET(1T), IMR2, MR 500 m, NRM, SFW |
-| Wire Guided Missile | — | +0 | +0 | 30d6 K EX | 1 | 12 | +6 | 64.0 | 562/68 | AP (x2), Crew4, ET(1T), IMR5, NRM |
+| M202A1 Flash | 66mm | +0 | +0 | 25d6 K EX | 4 | 13 | +6 | 12.1 | 187/28 | 2H, ET(1T), SFW; linked incendiary effect; Bulky |
+| MDHC Mk 153 SMAW | 83mm | +0 | +0 | 27d6 K EX | 1 | 12 | +6 | 16.6 | 270/34 | 2H, AP, Crew2, ET(1T), SFW; Bulky |
+| Metal Storm Cannon | 7.62mm | +1 | +1 | 8d6 K | 540 | 12 | +10 | 50.0 | 148/32 | AF40, AP, Crew5, NP; Bulky |
+| SA-7B Grail | 70mm | +1 | +0 | 26d6 K EX | 1 | 12 | +6 | 4.71 | 297/31 | ET(1T), IMR2, MR 500 m, NRM, SFW; Bulky |
+| Wire Guided Missile | — | +0 | +0 | 30d6 K EX | 1 | 12 | +6 | 64.0 | 562/68 | AP (x2), Crew4, ET(1T), IMR5, NRM; Bulky |
 
 
 > [!example]- Optional Construction: Disposable LAW
@@ -1493,7 +1495,7 @@ The table lists base damage, supply, and defining properties. Apply the stated S
 | Sustained-beam laser rifle | 6d6 K | 30 one-Turn Continuing Charges | 14 | Continuous, 200-meter Range, 2H; smoke or steam blocks beam |
 | X-ray laser rifle | 9d6 K | 10 shots | 14 | AP, Penetrating, IMR2, 2H |
 | Electron rifle | Alternate 6d6 N or 3d6 N NND stun | 20 Boostable Charges | 14 | 2H; +1 OCV pilot beam; ineffective in vacuum, water, strong magnetic fields, or against enclosing metal |
-| Electron pistol | Electron-rifle modes with a pistol's handling and purchased supply | As purchased | As purchased | Remove 2H only if the pistol construction permits it |
+| Electron pistol | Alternate 6d6 N or 3d6 N NND stun | 16 Boostable Charges shared by both modes | 10 | One-handed; +1 OCV pilot beam; ineffective in vacuum, water, strong magnetic fields, or against enclosing metal |
 | Early ion gun | 10d6 N | 12 shots | 15 | 2H, Bulky Fragile |
 | Ion rifle | 10d6 N | 15 shots | 12 | AF3, 2H |
 | Ion pistol | 8d6 N | 12 shots | 9 | AF2, 100-meter Range |
@@ -1501,7 +1503,7 @@ The table lists base damage, supply, and defining properties. Apply the stated S
 | Accelerator pack | 7d6 N | 20 shots | 14 | AP, +1 OCV, 2H, Bulky; ineffective in vacuum or water |
 | Proton rifle | 7d6 N | 30 shots | 12 | AP, +1 OCV, 2H; ineffective in vacuum or water |
 | Particle blaster | 6d6 N | 10 shots | 10 | AP, +1 OCV; ineffective in vacuum or water |
-| Early plasma gun | 10d6 N EX | 12 shots | 15 | 60-meter Range, 2H, Bulky Fragile, 15- Jammed; failure may cause a 5d6 N Explosion |
+| Early plasma gun | 10d6 N EX | 12 shots | 15 | 60-meter Range, 2H, Bulky Fragile, 15- Activation, Jammed; each failed Activation causes a 5d6 N Explosion centered on the gun |
 | Single-shot plasma gun | 15d6 N EX | 1 shot | 14 | 100-meter Range, 2H |
 | Plasma rifle | 10d6 N EX | 20 shots | 12 | 60-meter Range, 2H |
 | Plasma battle rifle | 12d6 N EX | 100 shots | 13 | AF5, 80-meter Range, 2H, Bulky; a non-Bulky version is a separate construction |
@@ -1521,7 +1523,7 @@ For NND electron stun effects, define the defense as appropriate electrically in
 
 **Basic** and **expert-system targeting computers** add +2 and +4 OCV respectively, with OAF Fragile. Homing ammunition's NRM, Indirect, and accuracy are separately priced abilities; they do not remove total cover unless its Indirect path actually permits reaching the target.
 
-The source permits ion and particle weapons to be purchased as Killing Damage at the same DC. Choose the damage type for the actual item; its price per die is unchanged. An attack listed N in this appendix remains nonlethal under the Stamina rules.
+The source permits ion and particle weapons to be purchased as Killing Damage at the same DC. Choose the damage type for the actual item; its price per die is unchanged. An attack listed N in this chapter remains nonlethal under the Stamina rules.
 
 #### Multi-Purpose Energy Weapon
 
@@ -1562,10 +1564,10 @@ These basic constructions are alternatives to the advanced models above. A basic
 
 | Weapon | OCV | RMod | Damage | Shots | STR Min | A/R Cost | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Basic blaster pistol | +1 | +0 | 9d6 N, energy | 8 | 32 | 50/12 | — |
-| Basic gyrojet pistol | +2 | -1 | 7d6 K | 7 | 16 | 45/13 | — |
-| Basic laser pistol | +1 | +0 | 6d6 K, AP, energy | 9 | 32 | 50/13 | — |
-| Basic neutron pistol | +1 | +0 | 4d6 N, NND | 7 | 32 | 45/11 | — |
+| Basic blaster pistol | +1 | +0 | 9d6 N, energy | 32 | 8 | 50/17 | — |
+| Basic gyrojet pistol | +2 | -1 | 7d6 K | 16 | 7 | 45/15 | — |
+| Basic laser pistol | +1 | +0 | 6d6 K, AP, energy | 32 | 9 | 50/17 | — |
+| Basic neutron pistol | +1 | +0 | 4d6 N, NND | 32 | 7 | 45/15 | — |
 | Basic blaster auto rifle | +1 | +2 | 12d6 N, energy | 64 | 12 | 101/30 | AF5, 2H |
 | Basic gyrojet auto rifle | +2 | +1 | 11d6 K | 32 | 10 | 68/21 | 2H |
 | Basic laser auto rifle | +1 | +2 | 9d6 K, AP, energy | 64 | 12 | 101/30 | AF5, 2H |
@@ -1909,7 +1911,7 @@ Protection only against a particular special effect uses Limited Defense. An ene
 
 The **superconducting surface** option provides 75% Damage Reduction only against energy special effects. Buy unified Damage Reduction with the corresponding Limited Defense restriction and the armor's actual coverage and Focus. It does not automatically confer immunity to heat attacks.
 
-Powered-battlesuit options are a 6d6 K laser with increased Range and 32 shots; an 8d6 K AF5 rocket gun with Explosion falling by 1 DC per 4 meters; an 18d6 K heavy missile with the same falloff and two Charges; and a 12d6 N AF5 plasma Explosion with 100 shots and 80-meter Range. Use the actual single supply assigned to a weapon: the source's rocket option lists inconsistent ammunition counts, so a particular suit must record which supply was purchased rather than applying both.
+Powered-battlesuit options are a 6d6 K laser with increased Range and 32 shots; an 8d6 K AF5 rocket gun with Explosion falling by 1 DC per 4 meters; an 18d6 K heavy missile with the same falloff and two Charges; and a 12d6 N AF5 plasma Explosion with 100 shots and 80-meter Range. The rocket gun uses one shared supply of 30 Standard Charges. An eight-shot variant may instead be purchased with 8 Standard Charges; it is a separate construction with the appropriate Charges Limitation, not a second supply or additional discount on the thirty-shot version.
 
 ## Shields
 
@@ -2046,7 +2048,7 @@ A **multi-bracer** has alternate Swinging 12 hexes, 8d6 K blaster, 4d6 N NND gas
 | Mini-recorder | Eidetic Memory, sound only |
 | Nightsight monocular | Infrared Perception and +6 against Sight Range penalties |
 | Painkillers | 25% Damage Reduction; two one-hour Continuing Charges; no separate resistant-defense purchase |
-| Paint tag | Cosmetic Transform 4d6, Partial Transform, paints the target red; washing with vinegar reverses it; RBS; four Charges |
+| Paint tag | Cosmetic Transform 4d6, paints the target red; washing with vinegar reverses it; RBS; four Charges |
 | Parabolic mini-microphone | +6 against Hearing Range penalties |
 | Rebreather | Expanded Breathing underwater; one one-hour Fuel Charge |
 | Security analyzer | +2 Security Systems |
@@ -3290,3 +3292,4 @@ All have one Phase each Segment. Perception, knowledge, and Mental Power rolls u
 **Limitations:** Animal Intelligence; Large, 4 m, with -2 DCV and +2 to Perception Rolls to notice it; very limited manipulation; Domesticated.
 
 Recalculate point totals if a campaign treats an animal as a paid Follower or other exact-cost resource.
+
