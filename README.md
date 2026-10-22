@@ -91,4 +91,4 @@ Unliving structures use Defense and Durability. Subtract Defense from an attack'
 - `Phasmonic Conversion/000 - Table Of Contents/` contains the complete table of contents, including individual Skills, Talents, combat maneuvers, and Powers.
 - `Phasmonic Conversion/Appendix A - Phasmonic Character Sheet/` contains a printable, system-specific character record.
 - `Phasmonic Conversion/Appendix B - Hero System 5e/` contains the unchanged standard reference text. Its original terminology remains intact.
-
+- [`Appendix C: Equipment Guide`](Phasmonic%20Conversion/Appendix%20C%20-%20Equipment%20Guide/Appendix%20C%20-%20Equipment%20Guide.md) converts fantasy, martial arts, modern, and science fiction equipment through the active rules.

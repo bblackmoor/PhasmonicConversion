@@ -1,6 +1,6 @@
 ---
 current view: live
-modified: 2026-10-16T17:51:26-04:00
+modified: 2026-10-22
 created: 2026-06-07T20:40:06-04:00
 ---
 # THE PHASMONIC CONVERSION
@@ -18,5 +18,7 @@ THE PHASMONIC CONVERSION (pronounced _faz-MON-ik_) is a set of house rules for t
 - **[05 - Chapter Five - Changing The System](./05%20-%20Chapter%20Five%20-%20Changing%20The%20System/05%20-%20Chapter%20Five%20-%20Changing%20The%20System.md)**
 - **[Appendix A - Phasmonic Character Sheet](./Appendix%20A%20-%20Phasmonic%20Character%20Sheet/Appendix%20A%20-%20Phasmonic%20Character%20Sheet.md)**
 - **[Appendix B - Hero System 5e](./Appendix%20B%20-%20Hero%20System%205e/Appendix%20B%20-%20Hero%20System%205e.md)**
+- **[Appendix C - Equipment Guide](./Appendix%20C%20-%20Equipment%20Guide/Appendix%20C%20-%20Equipment%20Guide.md)**
 
 %% End Waypoint %%
+
