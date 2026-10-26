@@ -1,0 +1,52 @@
+<TEMPLATE version="2.0" extends="builtIn.Main.hdt">
+	<MAINAPP>
+		<NCM XMLID="NCM" DISPLAY="Normal Characteristic Maxima" BASECOST="0">
+			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+			<OPTION XMLID="NCM" DISPLAY=" No Age Restriction " BASECOST="0"/>
+			<OPTION XMLID="NCM40" DISPLAY="40+ Years Old" ALIAS="Age:  40+" BASECOST="5"/>
+			<OPTION XMLID="NCM60" DISPLAY="60+ Years Old" ALIAS="Age:  60+" BASECOST="10"/>
+			<OPTION XMLID="NCM10" DISPLAY="10- Years Old" ALIAS="Age:  10-" BASECOST="15"/>
+			<OPTION XMLID="NCM10NICE" DISPLAY="10- Years Old (Base not affected)" ALIAS="Age:  10-" 
+				BASECOST="15"/>
+		</NCM>
+	</MAINAPP>
+	<CHARACTERISTICS>
+	</CHARACTERISTICS>
+	<SKILLS>
+	</SKILLS>
+	<SKILL_ENHANCERS>
+	</SKILL_ENHANCERS>
+	<MARTIAL_ARTS>
+	</MARTIAL_ARTS>
+	<PERKS>
+	</PERKS>
+	<TALENTS>
+	</TALENTS>
+	<POWERS>
+	</POWERS>
+	<MODIFIERS>
+		<MODIFIER XMLID="MASS" DISPLAY="Mass" BASECOST="0" ISLIMITATION="Yes" SHOWOPTIONONLY="Yes">
+			<TYPE>DEFENSE</TYPE>
+			<OPTION XMLID="NONE" DISPLAY="No Mass" BASECOST="0"/>
+			<OPTION XMLID="HALF" DISPLAY="Half Mass" BASECOST="-.5"/>
+			<OPTION XMLID="NORMAL" DISPLAY="Normal Mass" BASECOST="-1"/>
+			<OPTION XMLID="DOUBLE" DISPLAY="Double Listed Mass" BASECOST="-1.5"/>
+			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+			<DEFINITION>(Hero System 5th Edition Rule Book, page 334) Mass represents the fact that 
+				the armor is heavy, which factors into Encumbrance and may even slow the character 
+				down enough to affect his DCV or movement. </DEFINITION>
+		</MODIFIER>
+		<MODIFIER XMLID="STRMINIMUM" DISPLAY="STR Minimum" BASECOST="-.25" EXCLUSIVE="Yes">
+			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+			<TYPE>ATTACK</TYPE>
+			<OPTION XMLID="1-5" DISPLAY="1-5" BASECOST="-.25"/>
+			<OPTION XMLID="6-14" DISPLAY="6-14" BASECOST="-.5"/>
+			<OPTION XMLID="15-17" DISPLAY="15-17" BASECOST="-.75"/>
+			<OPTION XMLID="OVER17" DISPLAY="18 and higher" BASECOST="-1"/>
+			<ADDER XMLID="CANNOTADD" DISPLAY="STR Min. Cannot Add/Subtract Damage" BASECOST="-.5" 
+				EXCLUSIVE="Yes"/>
+		</MODIFIER>
+	</MODIFIERS>
+	<DISADVANTAGES>
+	</DISADVANTAGES>
+</TEMPLATE>

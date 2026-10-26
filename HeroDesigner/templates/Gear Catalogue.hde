@@ -1,0 +1,103 @@
+<!--TEMPLATE_NAME-->6E - Feralucce: Gear Catalog<!--/TEMPLATE_NAME--><!--TEMPLATE_DESCRIPTION-->
+<p>
+This is a simple gear catalog for making gear options in your campaign. 
+<p>All you need to do is type up each piece of gear as a power in your character. When you export them, it will be exported as a list with all data. 
+<P>To make your catalog complete, simply put the type of gear it is in the Name field. (Pistols, Rifles, Defensive, adventuring)
+<!--/TEMPLATE_DESCRIPTION--><!--FILE_EXTENSION-->html<!--/FILE_EXTENSION--><!--FILE_EXTENSION-->htm<!--/FILE_EXTENSION--><html>
+<HEAD><link href='http://fonts.googleapis.com/css?family=Chelsea+Market' rel='stylesheet' type='text/css'>
+<TITLE><!--CHARACTER_NAME--></TITLE>
+<STYLE TYPE="text/css">
+BODY {
+	font-family: sans-serif;
+	font-size: 10pt;
+	color: #000000;
+	background-color: #FFFFFF;}
+
+TD {
+	font-size: 10pt;
+}
+
+TABLE.small {
+	font-size: 8pt;
+}
+
+TABLE.tiny {
+	font-size: 5pt;
+}
+
+TABLE.content {
+	font-size: 9pt;
+}
+
+TD.header {
+	font-size: 12pt;
+	color: #ffcc00;
+	background-color: #0051A1;
+	border: solid #003264 2px;
+	border-radius: 1em;
+}
+
+TD.content {
+	font-size: 10pt;
+}
+TD.small {
+	font-size: 9pt;
+}
+	
+TD.smallFilled {
+	font-size: 9pt;	
+	background: #E8E8F1;
+	border-radius: 0.75em;
+}
+
+TD.tiny {
+	font-size: 8pt;
+}
+
+SPAN.small {
+	font-size: 9pt;
+	margin-left: 30px;
+}
+</STYLE>
+</HEAD>
+<BODY><table style="width: 8.25in; background-color: #F9F9FF; border-radius: 1em;">
+	<tr>
+		<td width="100%" valign="top">
+			<table cellpadding=1>
+				<tr>
+					<td  class="content" style="font-size: 9pt" width="100%">
+					<span style="font-size: 14pt;"><b></b></span><br>
+											
+					</td>
+					<td align="right">
+						<img width="Auto" height="75" src="herologo.png">
+					</td>
+				</tr>
+			</tr>
+	</table>
+	<table border=0 cellpadding=0 cellspacing=5px width="100%">
+				<!--IFPOWERS-->
+				<tr>
+					<td align="left" class="header" colspan=3>&nbsp; <b><!--CHARACTER_NAME--></b></td>
+				</tr>
+				<tr>
+					<td align="center" class="smallFilled" nowrap><b>&nbsp; Cost &nbsp; </b></td>
+					<td align="left" class="smallFilled"><b>&nbsp; Description</b></td>
+					<td align="center" class="smallFilled" nowrap><b>&nbsp; END &nbsp; </b></td>
+				</tr>
+				<!--POWERS-->
+				<!--COMPOUND_POWER_SEPARATOR--> </br><b>PLUS</br></b> <!--/COMPOUND_POWER_SEPARATOR-->
+				<tr>
+				<td align="center" valign="top" class="small"><span style="color: #0066cc;" nowrap><b><!--POWER_COST--></b></span></td>
+					<td align="left" class="small"><!--IFLIST--><div style="margin-left: 15px;"><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><!--IFNAME--><span style="color: #0066cc;"><b><!--NAME-->:</b></span><!--/IFNAME--><br> <!--POWER_TEXT--><!--IFNOTES--><div style="margin-left:30px; color: #e26e06; font-size: 7pt;"><b>Notes: </b><i><!--POWER_NOTES--></i></div><!--/IFNOTES--></div></td>
+					<td align="center"  valign="top" class="small" nowrap><b><!--POWER_END--></b></td>
+				</tr>
+				<!--/POWERS-->
+				<!--/IFPOWERS-->
+			</table>
+
+</body>
+</html>
+
+
+

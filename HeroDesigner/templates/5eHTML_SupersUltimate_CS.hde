@@ -1,0 +1,853 @@
+<!--TEMPLATE_NAME-->5E HTML Superhero Character Sheet<!--/TEMPLATE_NAME--><!--TEMPLATE_DESCRIPTION-->
+<p>This template (created in February 2014, by lou_tennant (aka David Dobson)) is based on the 6E Ultimate CS (uploaded by Hyper-man, originated by desaturated - which was based on a file by Dan Simon). 
+<br><br>This character sheet looks very different from the plain black and white sheets. I have adjusted the colours and elements of the layout - including reducing it from four sections to two sections.
+<br>I have removed and simplified certain areas to focus on a Superheroic/Champions style of game. So things like Hit Locations and the Combat Maneuvers charts have been removed.
+<br><br>Whilst I have made changes, using the 4-colour comics for inspiration, it still maintains a clear connection to the original styling/layout of the 6E Ultimate CS (uploaded by Hyper-man, originated by desaturated - which was based on a file by Dan Simon), on which it is based.
+<br><br>It features:
+<br><br>Collates combat information including Attack Powers, Defense Powers, Equipment and Martial Maneuvers. Along with useful combat stats, combat values, and combat modifiers.
+<br><br>The layouts for Powers, Equipment, Talents, Martial Arts, Skills, Perks, and Disadvantages (was Complications in 6E Ultimate CS) have been amended, to provide a two-column section in places to aid with usability.
+<br><br>AS per 6E Ultimate CS; notes are included, and it will respect any formating you've done to your powers or abilities. Numbered list titles and numbering, etc.
+<br><br>Skills, abilities rolls, and Endurance costs clearly visible along the left hand side. Point costs on the right.
+<br><br>The character image is on the 1st page with characteristics. The recommended picture size: 288px wide. The image should be anywhere from 352px to 442px tall.
+<br><br>The version (timestamp) of the character is included in the footer of each section to help with multiple copies.
+</p>
+<p>IT DOES NOT currently include the Hero Game logo (I am working on making space) as the previous location I felt could be better used in the reworked layout. Once it has been included The file &quot; herologo.png &quot; needs to be included in same directory as the export file.</p>
+
+<!--/TEMPLATE_DESCRIPTION--><!--FILE_EXTENSION-->html<!--/FILE_EXTENSION--><!--FILE_EXTENSION-->htm<!--/FILE_EXTENSION--><html>
+<HEAD><link href='http://fonts.googleapis.com/css?family=Chelsea+Market' rel='stylesheet' type='text/css'>
+<TITLE><!--CHARACTER_NAME--></TITLE>
+<STYLE TYPE="text/css">
+BODY {
+	font-family: 'Chelsea Market', sans-serif;
+	font-size: 9pt;
+	color: #034a85;
+	background-color: #FFFFFF;}
+
+TD {
+	font-size: 9pt;
+}
+
+TABLE.small {
+	font-size: 7pt;
+}
+
+TABLE.tiny {
+	font-size: 5pt;
+}
+
+TABLE.content {
+	font-size: 9pt;
+}
+
+TD.header {
+	font-size: 10pt;
+	color: #034a85;
+	background-color: #6699FF;
+	border: solid #0000CC 2px;	border-radius: 1em;
+}
+
+TD.content {
+	font-size: 9pt;
+}
+TD.small {
+	font-size: 7pt;
+}
+TD.smallFilled {
+	font-size: 7pt;	background: #E8E8F1;	border-radius: 0.75em;
+}
+TD.tiny {
+	font-size: 5pt;
+}
+
+SPAN.small {
+	font-size: 7pt;
+	margin-left: 30px;
+}
+</STYLE>
+</HEAD>
+<BODY><table style="width: 190mm; height: 260mm; border: solid #0000CC 2px; background-color: white; border-radius: 1em;">
+	<tr>
+		<td width="100%" valign="top">
+			<table cellpadding=5>
+				<tr>
+					<td>
+						<img src="Hero5thcolour.jpg" width="150px">
+					</td>
+					<td  class="content" style="font-size: 10pt" width="100%">
+						Character Name: <span style="font-size: 14pt;"><b><i><!--CHARACTER_NAME--></i></b></span><br>
+						Campaign: <b><i><!--CAMPAIGN_NAME--></i></b><br>
+						AKA: <i><!--ALTERNATE_IDS--></i><br>
+						Genre: <i><!--GENRE--></i>
+					</td>
+					<td align="right">
+						<table border=0 cellpadding=0 cellspacing=0 width="180px">
+							<tr>
+								<td align="center" class="header" colspan=2><b>INFORMATION</b></td>
+							</tr>
+							<tr>
+								<td nowrap><b>Height:&nbsp</b></td>
+								<td align="right" nowrap><!--HEIGHT_ENGLISH--> / <!--HEIGHT--></td>
+							</tr>
+							<tr>
+								<td nowrap><b>Weight:&nbsp</b></td>
+								<td align="right" nowrap><!--WEIGHT_ENGLISH--> / <!--WEIGHT--></td>
+						  	</tr>
+			   				<tr>
+								<td nowrap><b>Hair Colour:&nbsp</b></td>
+								<td align="right"><!--HAIR_COLOR--></td>
+							</tr>
+							<tr>
+								<td nowrap><b>Eye Colour:&nbsp</b></td>
+								<td align="right" nowrap><!--EYE_COLOR--></td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<table cellspacing=5px width="100%">
+				<tr>
+					<td class="header">&nbsp<b>CHARACTERISTICS</b></td>
+					<td class="header" align="center"><b>CHARACTER IMAGE</b></td>
+				</tr>
+				<tr>
+					<td class="content" width="100%" valign="top">
+						<table cellspacing=0>
+							<tr>
+								<td align="center" style="background: #E8E8F1; border-radius: 0.5em;"><b>Val</b></td>
+								<td align="left" style="background: #E8E8F1; border-radius: 0.5em;"><b>Char</b></td>
+								<td align="center" style="background: #E8E8F1; border-radius: 0.5em;"><b>Base</b></td>
+								<td align="center" style="background: #E8E8F1; border-radius: 0.5em;"><b>Cost</b></td>
+								<td align="center" style="background: #E8E8F1; border-radius: 0.5em;"><b>Roll</b></td>
+								<td align="center" width="100%" style="background: #E8E8F1; border-radius: 0.5em;"><b>Summary</b></td>
+							</tr>
+							<!--STR-->
+							<tr>
+								<td align="center"><b><!--STR_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--STR_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">STR</td>
+								<td align="center"><!--STR_BASE--></td>
+								<td align="center"><!--STR_COST--></td>
+								<td align="center" nowrap><font color="#006b00";><!--PRIMARY_ROLL-->-</font><!--IF_SECONDARY-->/<font color="#e26e06";><!--SECONDARY_ROLL-->-</font><!--/IF_SECONDARY--></td>
+								<td align="center">Lift: <span style="background: #E8E8F1; border-radius: 1em;">&nbsp<!--STR_LIFT-->&nbsp</span></td>
+							</tr>
+							<!--/STR-->
+							<!--DEX-->
+							<tr>
+								<td align="center"><b><!--DEX_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--DEX_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">DEX</td>
+								<td align="center"><!--DEX_BASE--></td>
+								<td align="center"><!--DEX_COST--></td>
+								<td align="center" nowrap><font color="#006b00";><!--PRIMARY_ROLL-->-</font><!--IF_SECONDARY-->/<font color="#e26e06";><!--SECONDARY_ROLL-->-</font><!--/IF_SECONDARY--></td>
+								<td align="center" class="content">Initiative: <span style="background: #E8E8F1; border-radius: 1em;">&nbsp<!--INITIATIVE-->&nbsp</span></td>
+							</tr>
+							<!--/DEX-->
+							<!--CON-->
+							<tr>
+								<td align="center"><b><!--CON_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--CON_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">CON</td>
+								<td align="center"><!--CON_BASE--></td>
+								<td align="center"><!--CON_COST--></td>
+								<td align="center" nowrap><font color="#006b00";><!--PRIMARY_ROLL-->-</font><!--IF_SECONDARY-->/<font color="#e26e06";><!--SECONDARY_ROLL-->-</font><!--/IF_SECONDARY--></td>
+								<td align="center" class="content">Stun Threshold: <span style="background: #E8E8F1; border-radius: 1em;">&nbsp<!--TOTAL-->&nbsp</span></td>
+							</tr>
+							<!--/CON-->
+							<!--BODY-->
+							<tr>
+								<td align="center"><b><!--BODY_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--BODY_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">BODY</td>
+								<td align="center"><!--BODY_BASE--></td>
+								<td align="center"><!--BODY_COST--></td>
+								<td align="center"></td>
+								<td align="center"></td>
+							</tr>
+							<!--/BODY-->
+							<!--INT-->
+							<tr>
+								<td align="center"><b><!--INT_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--INT_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">INT</td>
+								<td align="center"><!--INT_BASE--></td>
+								<td align="center"><!--INT_COST--></td>
+								<td align="center" nowrap><font color="#006b00";><!--PRIMARY_ROLL-->-</font><!--IF_SECONDARY-->/<font color="#e26e06";><!--SECONDARY_ROLL-->-</font><!--/IF_SECONDARY--></td>
+								<td align="center" class="content">Perception Roll: <span style="background: #E8E8F1; border-radius: 1em;">&nbsp<!--PER_ROLL-->&nbsp</span></td>
+							</tr>
+							<!--/INT-->
+							<!--EGO-->
+							<tr>
+								<td align="center"><b><!--EGO_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--EGO_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">EGO</td>
+								<td align="center"><!--EGO_BASE--></td>
+								<td align="center"><!--EGO_COST--></td>
+								<td align="center" nowrap><font color="#006b00";><!--PRIMARY_ROLL-->-</font><!--IF_SECONDARY-->/<font color="#e26e06";><!--SECONDARY_ROLL-->-</font><!--/IF_SECONDARY--></td>
+								<td align="center"></td>
+							</tr>
+							<!--/EGO-->
+							<!--PRE-->
+							<tr>
+								<td align="center"><b><!--PRE_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--PRE_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">PRE</td>
+								<td align="center"><!--PRE_BASE--></td>
+								<td align="center"><!--PRE_COST--></td>
+								<td align="center" nowrap><font color="#006b00";><!--PRIMARY_ROLL-->-</font><!--IF_SECONDARY-->/<font color="#e26e06";><!--SECONDARY_ROLL-->-</font><!--/IF_SECONDARY--></td>
+								<td align="center" class="content">PRE Attack: <span style="background: #E8E8F1; border-radius: 1em;">&nbsp<!--PRE_DICE-->&nbsp</span></td>
+							</tr>
+							<!--/PRE-->
+							<!--COM-->
+							<tr>
+								<td align="center"><b><!--COM_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--COM_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">COM</td>
+								<td align="center"><!--COM_BASE--></td>
+								<td align="center"><!--COM_COST--></td>
+								<td align="center"></td>
+								<td align="center"></td>
+							</tr>
+							<!--/COM-->
+							<!--PD-->
+							<tr>
+								<td align="center"><b><!--PD_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--PD_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">PD</td>
+								<td align="center"><!--PD_BASE--></td>
+								<td align="center"><!--PD_COST--></td>
+								<td align="center"></td>
+								<td align="center" class="content"><!--PD--><span style="background: #E8E8F1; border-radius: 1em;">&nbsp <!--PD_NONRESISTANT_TOTAL--> PD&nbsp&#8226&nbsp<!--PD_RESISTANT_TOTAL--> Res. PD &nbsp</span><!--/PD--></td>
+							</tr>
+							<!--/PD-->
+							<!--ED-->
+							<tr>
+								<td align="center"><b><!--ED_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--ED_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">ED</td>
+								<td align="center"><!--ED_BASE--></td>
+								<td align="center"><!--ED_COST--></td>
+								<td align="center"></td>
+								<td align="center" class="content"><!--ED--><span style="background: #E8E8F1; border-radius: 1em;">&nbsp <!--ED_NONRESISTANT_TOTAL--> ED&nbsp&#8226&nbsp<!--ED_RESISTANT_TOTAL--> Res. ED &nbsp</span><!--/ED--></td>
+							</tr>
+							<!--/ED-->
+							<!--SPD-->
+							<tr>
+								<td align="center"><b><!--SPD_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--SPD_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">SPD</td>
+								<td align="center"><!--SPD_BASE--></td>
+								<td align="center"><!--SPD_COST--></td>
+								<td align="center"></td>
+								<td align="center" style="color: #FFFFFF; font-size: 8pt; background: #99CCFF; border-radius: 1em;"><!--SPD_NOTES--></td>
+							</tr>
+							<!--/SPD-->
+							<!--REC-->
+							<tr>
+								<td align="center"><b><!--REC_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--REC_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">REC</td>
+								<td align="center"><!--REC_BASE--></td>
+								<td align="center"><!--REC_COST--></td>
+								<td align="center"></td>
+								<td align="center"></td>
+							</tr>
+							<!--/REC-->
+							<!--END-->
+							<tr>
+								<td align="center"><b><!--END_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--END_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">END</td>
+								<td align="center"><!--END_BASE--></td>
+								<td align="center"><!--END_COST--></td>
+								<td align="center"></td>
+								<td align="center"></td>
+							</tr>
+							<!--/END-->
+							<!--STUN-->
+							<tr>
+								<td align="center"><b><!--STUN_PRIMARY--></b><!--IF_SECONDARY-->/<font color="#e26e06";><!--STUN_SECONDARY--></font><!--/IF_SECONDARY--></td>
+								<td align="left">STUN</td>
+								<td align="center"><!--STUN_BASE--></td>
+								<td align="center"><!--STUN_COST--></td>
+								<td align="center"></td>
+								<td align="center"></td>
+							</tr>
+							<!--/STUN-->
+							<!--RUNNING-->
+							<tr>
+								<td align="center"><b><!--RUNNING_TOTAL--></b></td>
+								<td align="left" class="small">Run</td>
+								<td align="center"><!--RUNNING_BASE--></td>
+								<td align="center"><!--RUNNING_COST--></td>
+								<td align="center"></td>
+								<td align="center"></td>
+							</tr>
+							<!--/RUNNING-->
+							<!--SWIMMING-->
+							<tr>
+								<td align="center"><b><!--SWIMMING_TOTAL--></b></td>
+								<td align="left" class="small">Swim</td>
+								<td align="center"><!--SWIMMING_BASE--></td>
+								<td align="center"><!--SWIMMING_COST--></td>
+								<td align="center"></td>
+								<td align="center"></td>
+							</tr>
+							<!--/SWIMMING-->
+							<!--LEAPING-->
+							<tr>
+								<td align="center"><b><!--LEAPING_TOTAL--></b></td>
+								<td align="left" class="small">Leap</td>
+								<td align="center"><!--LEAPING_BASE--></td>
+								<td align="center"><!--LEAPING_COST--></td>
+							</tr>
+							<!--/LEAPING-->
+							<tr>
+								<td></td>
+								<td></td>
+								<td align="center" style="background: #E8E8F1; border-radius: 0.5em;"><b>Total</b></td>
+								<td align="center" style="background: #E8E8F1; border-radius: 0.5em;"><b><!--CHARACTERISTIC_POINTS--></b></td>
+							</tr>
+						</table>
+					</td>
+					<td>
+						<table style="width: 298px">
+							<tr>
+								<td align="right">
+									<!--IF_IMAGE--><!--IMAGE--><img src="<!--IMAGE_RELATIVE_URL-->" ><!--/IMAGE--><!--/IF_IMAGE-->
+							  	</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+	<tr>
+		<td width="100%" valign="top" >
+			<table>
+				<tr>
+					<td valign="top" align="left">
+						<table width="200px">
+							<tr>
+								<td class="header" align="center" colspan="6"><b>COMBAT VALUES</b></td>
+							</tr>
+							<tr>
+								<td align="right" width="16%" nowrap><b>OCV:</b></td>
+								<td align="left" nowrap><b><!--OCV--></b></td>
+								<td align="right" width="16%" nowrap><b>DCV:</b></td>
+								<td align="left" nowrap><b><!--DCV--></b></td>
+								<td align="right" width="16%" nowrap><b>ECV:</b></td>
+								<td align="left" nowrap><b><!--ECV--></b></td>
+							</tr>
+							<tr>
+								<td colspan="6">
+									<table border=0 cellpadding=0 cellspacing=2 width="100%" class="small">
+										<tr>
+											<td class="smallFilled" align="center"><b>&nbsp Type</b></td>
+											<td class="smallFilled" align="center"><b>Base/Total</b></td>
+										</tr>
+										<!--STR-->
+										<tr>
+											<td class="small" align="center">&nbspHand-To-Hand Damage</td>
+											<td class="small" align="center"><!--STR_DICE--></td>
+										</tr>
+										<!--/STR-->
+										<tr>
+											<td class="smallFilled" align="center">&nbspMental Defense</td>
+											<td class="smallFilled" align="center"><!--MENTAL_DEFENSE_TOTAL--></td>
+										</tr>
+										<tr>
+											<td class="small" align="center">&nbspPower Defense</td>
+											<td class="small" align="center"><!--POWER_DEFENSE_TOTAL--></td>
+										</tr>
+									</table>								
+								</td>
+							</tr>
+							<!--IFCOMBAT_LEVELS-->
+							<tr>
+								<td align="center" colspan=6 style="background: #E8E8F1; border-radius: 1em;"><b>Combat Skill Levels</b></td>
+							</tr>
+							<tr>
+								<td align="center" colspan=6 class="small">
+								<!--COMBAT_LEVELS-->
+								<!--COMBAT_LEVEL_TEXT-->
+								<!--/COMBAT_LEVELS-->
+								</td>
+							</tr>
+							<!--/IFCOMBAT_LEVELS-->
+						</table>
+						<br>
+						<table width="200px">
+							<tr>
+								<td class="header" align="center"><b>MOVEMENT</b></td>
+							</tr>
+							<tr>
+								<td class="small" valign="top">
+									<table border=0 cellpadding=0 cellspacing=2 width="100%" class="small">
+										<tr>
+											<td class="small"><b>Type</b></td>
+											<td class="small" align="right"><b>Top Speed &nbsp</b></td>
+										</tr>
+										<!--RUNNING-->
+										<tr>
+											<td class="small">Run</td>
+											<td class="small" align="right"><!--RUNNING_TOTAL--> [<!--IF_RUNNING--><i><!--RUNNING_TOTAL_NONCOMBAT--><!--/IF_RUNNING--> NC</i>]</td>
+										</tr>
+										<!--/RUNNING-->
+										<!--SWIMMING-->
+										<tr>
+											<td class="small">Swim</td>
+											<td class="small" align="right"><!--SWIMMING_TOTAL--> [<!--IF_SWIMMING--><i><!--SWIMMING_TOTAL_NONCOMBAT--><!--/IF_SWIMMING--> NC</i>]</td>
+										</tr>
+										<!--/SWIMMING-->
+										<!--LEAPING-->
+										<tr>
+											<td class="small">H. Leap</td>
+											<td class="small" align="right"><!--LEAPING_HORIZONTAL_TOTAL--> [<!--IF_LEAPING--><i><!--LEAPING_TOTAL_NONCOMBAT--><!--/IF_LEAPING--> NC</i>]</td>
+										</tr>
+										<tr>
+											<td class="small">V. Leap</td>
+											<td class="small" align="right"><!--LEAPING_VERTICAL_TOTAL--> [<!--IF_LEAPING--><i><!--math-->.5*<!--LEAPING_TOTAL_NONCOMBAT--><!--/math-->m<!--/IF_LEAPING--> NC</i>]</td>
+										</tr>
+										<!--/LEAPING-->
+										<!--IF_FLIGHT-->
+										<tr>
+											<td class="small">Flight</td>
+											<td class="small" align="right"><!--FLIGHT_TOTAL--> [<i><!--FLIGHT_TOTAL_NONCOMBAT--> NC</i>]</td>
+										</tr>
+										<!--/IF_FLIGHT-->
+										<!--IF_GLIDING-->
+										<tr>
+											<td class="small">Gliding</td>
+											<td class="small" align="right"><!--GLIDING_TOTAL--> [<i><!--GLIDING_TOTAL_NONCOMBAT--> NC</i>]</td>
+										</tr>
+										<!--/IF_GLIDING-->
+										<!--IF_SWINGING-->
+										<tr>
+											<td class="small">Swinging</td>
+											<td class="small" align="right"><!--SWINGING_TOTAL--> [<i><!--SWINGING_TOTAL_NONCOMBAT--> NC</i>]</td>
+										</tr>
+										<!--/IF_SWINGING-->
+										<!--IF_TELEPORTATION-->
+										<tr>
+											<td class="small">Teleport</td>
+											<td class="small" align="right"><!--TELEPORTATION_TOTAL--> [<i><!--TELEPORTATION_TOTAL_NONCOMBAT--> NC</i>]</td>
+										</tr>
+										<!--/IF_TELEPORTATION-->
+										<!--IF_TUNNELING-->
+										<tr>
+											<td class="small">Tunneling</td>
+											<td class="small" align="right"><!--TUNNELING_TOTAL--> [<i><!--TUNNELING_TOTAL_NONCOMBAT--> NC</i>]</td>
+										</tr>
+										<!--/IF_TUNNELING-->
+									</table>
+								</td>
+							</tr>
+						</table>
+						<br>
+						<table width="200px">
+							<tr>
+								<td class="header" align="center"><b>EXPERIENCE POINTS</b></td>
+							</tr>
+							<tr>
+								<td>
+									<table border=0 cellpadding=0 cellspacing=1 width="100%" class="small">
+										<tr>
+											<td class="small">Base Points:</td>
+											<td align="right" class="small"><!--BASE_POINTS--></td>
+										</tr>
+										<tr>
+											<td class="small">Disadvantage Points:</td>
+											<td align="right" class="small"><!--DISAD_POINTS--></td>
+										</tr>
+										<tr>
+											<td class="small">EP Earned:</td>
+											<td align="right" class="small"><!--EARNED_EXP--></td>
+										</tr>
+										<tr>
+											<td class="small">EP Spent:</td>
+											<td align="right" class="small"><!--SPENT_EXP--></td>
+										</tr>
+										<tr>
+											<td colspan=2><hr align="center" style="color: #f78e1e" width="75%" noshade /></td>
+										</tr>
+										<tr>
+											<td class="small">Characteristic Points:</td>
+											<td align="right" class="small"><!--CHARACTERISTIC_POINTS--></td>
+										</tr>
+										<tr>
+											<td class="small">Power Points:</td>
+											<td align="right" class="small"><!--POWER_POINTS--></td>
+										</tr>
+										<tr>
+											<td class="small">Talent Points:</td>
+											<td align="right" class="small"><!--TALENT_POINTS--></td>
+										</tr>										<tr>
+											<td class="small">Martial Art Points:</td>
+											<td align="right" class="small"><!--MARTIAL_ART_POINTS--></td>
+										</tr>
+										<tr>
+											<td class="small">Skill Points:</td>
+											<td align="right" class="small"><!--SKILL_POINTS--></td>
+										</tr>
+										<tr>
+											<td class="small">Perk Points:</td>
+											<td align="right" class="small"><!--PERK_POINTS--></td>
+										</tr>
+										<tr>
+											<td colspan=2><hr align="center" style="color: #f78e1e" width="75%" noshade /></td>
+										</tr>
+										<tr>
+											<td class="small"><b>Total Points:</b></td>
+											<td align="right" class="small"><b><!--TOTAL_POINTS--></b></td>
+										</tr>
+										<tr>
+											<td class="smallFilled"><b>Unspent Points:</b></td>
+											<td align="right" class="smallFilled"><b><!--TOTAL_UNSPENT--></b></td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+						</table>
+					</td>
+					<td align="right" valign="top" width="100%" nowrap>
+						<table border=0 cellpadding=0 cellspacing=5px width="100%">
+							<!--IFDISADS-->
+							<tr>
+								<td align="left" class="header" colspan=3>&nbsp <b>DISADVANTAGES</b></td>
+							</tr>
+							<tr>
+								<td align="left" width="100%" colspan=2  class="smallFilled"><b>&nbsp Description</b></td>
+								<td align="center"  class="smallFilled" nowrap><b>&nbspPoints&nbsp</b></td>
+							</tr>
+							<!--DISADS-->
+							<tr>
+								<td align="left" colspan=2  class="small" style="padding-left: 15px"><!--IFLIST--><span style="padding-left: 10px;"><!--LISTPREFIX--><!--/IFLIST--><!--DISAD_TEXT--><!--IFNOTES--><div style="margin-left: 30px; color: #e26e06; font-size: 7pt;"><b>Notes:</b> <i><!--DISAD_NOTES--></i></div><!--/IFNOTES--></span></td>					<td align="center"  class="small" nowrap><b><!--DISAD_COST--></b></td>
+							</tr>
+							<!--/DISADS-->
+							<tr>
+								<td align="right" width="100%" colspan=2 style="background: #E8E8F1; border-radius: 1em;"><b>Total Disadvantages Points &nbsp</b></td>					<td align="center" style="background: #E8E8F1; border-radius: 1em;" nowrap><b><!--DISAD_POINTS--></b></td>
+							</tr>
+							<!--/IFDISADS-->
+						</table>
+						<br>
+						<!--IFPOWERS-->
+						<table border=0 cellpadding=1 cellspacing=1 width="100%">
+							<tr>
+							<!--IF_ATTACK-->
+								<td width="50%" valign="top">
+									<table border=0 cellpadding=1 cellspacing=1 width="100%">
+										<thead>
+											<tr>
+												<td class="header" align="center" colspan="4"><b>ATTACK</b></td>
+											</tr>
+											<tr>
+												<td class="smallFilled" width="40%"><b>&nbsp Name</b></td>
+												<td class="smallFilled" width="50%"><b>&nbsp Effect</b></td>
+												<td class="smallFilled" nowrap><b>Range</b></td>
+												<td class="smallFilled" align="center" width="100%" nowrap><b>END</b></td>
+											</tr>
+										</thead>
+										<tbody>
+											<!--POWERS-->
+											<!--IF_ATTACK-->
+											<tr>
+												<td class="small" width="40%"><!--IFNAME--><span style="color: #006B00"><b><!--NAME--></b></span><!--/IFNAME--></td>
+												<td class="small" width="50%"><!--POWER_DMG-->&nbsp<!--DISPLAY--></td>
+												<td class="small" nowrap><!--POWER_RANGE--></td>
+												<td class="small" align="center" width="100%" nowrap><!--POWER_END--></td>
+											</tr>
+											<!--/IF_ATTACK-->
+											<!--/POWERS-->
+										</tbody>
+									</table>
+								</td>
+							<!--/IF_ATTACK-->
+							<!--IF_DEFENSE-->
+								<td width="50%" valign="top">
+									<table border=0 cellpadding=1 cellspacing=1 width="100%">
+										<thead>
+											<tr>
+												<td class="header" align="center" colspan="4"><b>DEFENCE</b></td>
+											</tr>
+											<tr>
+												<td class="smallFilled" width="40%"><b>&nbsp Name</b></td>
+												<td class="smallFilled" width="50%"><b>&nbsp Effect</b></td>
+												<td class="smallFilled" nowrap><b>Range</b></td>
+												<td class="smallFilled" align="center" width="100%" nowrap><b>END</b></td>
+											</tr>
+										</thead>
+										<tbody>
+											<!--POWERS-->
+											<!--IF_DEFENSE-->
+											<tr>
+												<td class="small" width="40%" nowrap><!--IFNAME--><span style="color: #006B00;"><b><!--NAME--></b></span><!--/IFNAME--></td>
+												<td class="small" width="50%"><!--POWER_DEFENSE-->&nbsp<!--DISPLAY--></td>
+												<td class="small" nowrap><!--POWER_RANGE--></td>
+												<td class="small" align="center" width="100%" nowrap><!--POWER_END--></td>
+											</tr>
+											<!--/IF_DEFENSE-->
+											<!--/POWERS-->
+										</tbody>
+									</table>
+								</td>
+							<!--/IF_DEFENSE-->
+							</tr>
+						</table>
+						<br>
+						<!--/IFPOWERS-->
+						<table border=0 cellpadding=0 cellspacing=2 width="100%" class="small">
+							<tr>
+								<td align="left" class="header" colspan=7>&nbsp <b>RANGE MODS</b></td>
+							</tr>
+							<tr>
+								<td class="smallFilled"><b>&nbspRange</b></td>
+								<td class="smallFilled" align="center">0-8m</td>
+								<td class="smallFilled" align="center">9-16m</td>
+								<td class="smallFilled" align="center">17-32m</td>
+								<td class="smallFilled" align="center">33-64m</td>
+								<td class="smallFilled" align="center">65-125m</td>
+								<td class="smallFilled" align="center">129-250m</td>
+							</tr>
+							<tr>
+								<td class="small"><b>&nbspRMOD</b></td>
+								<td class="small" align="center">0</td>
+								<td class="small" align="center">-2</td>
+								<td class="small" align="center">-4</td>
+								<td class="small" align="center">-6</td>
+								<td class="small" align="center">-8</td>
+								<td class="small" align="center">-10</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+	<tr>
+		<td nowrap class="small">
+			<div style="text-align: right"><i><b>Version:</b> <!--TIMESTAMP--></i>&nbsp&nbsp</div>
+		</td>
+	</tr>
+</table>
+<br style="page-break-after: always;">
+<table style="width: 190mm; height: 260mm; border: solid #0000CC 2px; background-color: white; border-radius: 1em;">
+	<tr>
+		<td width="100%" valign="top">
+			<table cellpadding=5px>
+				<tr>
+					<td style="font-size: 12pt;"><b><i><!--CHARACTER_NAME--></i></b></td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+	<tr>
+		<td colspan=3 width="100%" valign="top">
+			<table border=0 cellpadding=0 cellspacing=5px width="100%">
+				<!--IFPOWERS-->
+				<tr>
+					<td align="left" class="header" colspan=3>&nbsp <b>POWERS</b></td>
+				</tr>
+				<tr>
+					<td align="center" class="smallFilled" nowrap><b>&nbsp END &nbsp;</b></td>
+					<td align="left" class="smallFilled"><b>&nbsp Description</b></td>					<td align="center" class="smallFilled" nowrap><b>&nbsp Cost &nbsp;</b></td>
+				</tr>
+				<!--POWERS-->
+				<!--COMPOUND_POWER_SEPARATOR--> <b>PLUS</b> <!--/COMPOUND_POWER_SEPARATOR-->
+				<tr>					<td align="center" class="small"><span style="color: #006B00;" nowrap><b><!--POWER_END--></b></span></td>
+					<td align="left" class="small"><!--IFLIST--><div style="margin-left: 15px;"><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><!--IFNAME--><span style="color: #006B00;"><b><!--NAME-->:</b></span><!--/IFNAME-->&nbsp<!--POWER_TEXT--><!--IFNOTES--><div style="margin-left:30px; color: #e26e06; font-size: 7pt;"><b>Notes: </b><i><!--POWER_NOTES--></i></div><!--/IFNOTES--></div></td>
+	            <td align="center" class="small" nowrap><b><!--POWER_COST--></b></td>
+				</tr>
+				<!--/POWERS-->
+				<tr>
+					<td align="right" colspan=2 style="background: #E8E8F1; border-radius: 1em;"><b>Total Powers Cost &nbsp</b></td>					<td align="center" style="background: #E8E8F1; border-radius: 1em;" nowrap><b><!--POWER_POINTS--></b></td>
+				</tr>
+				<!--/IFPOWERS-->
+			</table>
+		</td>
+	</tr>
+	<tr>
+		<!--IFSKILLS-->
+		<td>
+			<table border=0 cellpadding=0 cellspacing=5px width="100%">
+	  			<tr>
+					<td align="left" colspan=3 style="padding: 0px;" class="header">&nbsp; <b>SKILLS</b></td>
+	  			</tr>
+				<tr>
+					<td align="center" class="smallFilled" nowrap><b>&nbsp Roll &nbsp</b></td>
+					<td align="left" width="100%" class="smallFilled"><b>&nbsp Description</b></td>					<td align="center" class="smallFilled" nowrap><b>&nbsp Cost &nbsp;</b></td>
+				</tr>
+				<!--SKILLS-->
+				<tr>					<td align="center"  class="small" nowrap style="color: #006B00;"><b><!--SKILL_ROLL--></b></td>
+					<td align="left"  class="small" width="100%"><!--is_list_item--><div style="margin-left: 15px;"><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IS_LIST_ITEM--><!--IFNAME--><b><span style="color: #006B00;"><!--NAME--></b></span>:&nbsp;<!--/IFNAME--><!--SKILL_TEXT_NO_ROLL--><!--IFNOTES--><div style="margin-left: 30px; color: #e26e06; font-size: 7pt;"><b>Notes:</b> <i><!--SKILL_NOTES--></i></div><!--/IFNOTES--></div></span></td>					<td align="center"  class="small" nowrap><b><!--SKILL_COST--></b></td>
+	            </tr>
+				<!--/SKILLS-->
+				<tr>
+					<td align="right" colspan=2  style="background: #E8E8F1; border-radius: 1em;"><b>Total Skills Cost &nbsp</b></td>					<td align="center"  style="background: #E8E8F1; border-radius: 1em;" nowrap><b><!--SKILL_POINTS--></b></td>
+				</tr>
+			</table>
+		</td>
+		<!--/IFSKILLS-->
+		<td valign="top">
+			<table border=0 cellpadding=0 cellspacing=5px width="300px">
+			<!--IFPERKS-->
+				<tr>
+					<td align="left" colspan=3 style="padding: 0px;" class="header">&nbsp <b>PERKS</b></td>
+				</tr>
+				<tr>
+					<td align="left" colspan=2 width="100%" class="smallFilled"><b>&nbsp Description</b></td>
+					<td align="center" class="smallFilled" nowrap><b>&nbspCost&nbsp;</b></td>
+				</tr>
+				<!--PERKS-->
+				<tr>
+					<td align="left" colspan=2 class="small" width="100%" style="padding-left: 15px"><!--IFLIST--><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><!--IFNAME--><span style="color: #006B00;"><b><!--NAME-->:</b></span><!--/IFNAME-->&nbsp<!--PERK_TEXT--><!--IFNOTES--><div style="margin-left: 30px; color: #e26e06; font-size: 7pt;"><b>Notes:</b> <i><!--PERK_NOTES--></i></div><!--/IFNOTES--></span></td>
+					<td align="center"  class="small" nowrap><b><!--PERK_COST--></b></td>
+				</tr>
+			<!--/PERKS-->
+			<tr>
+				<td align="right" width="100%"  colspan=2 style="background: #E8E8F1; border-radius: 1em;"><b>Total Perks Cost &nbsp</b></td>
+				<td align="center"  style="background: #E8E8F1; border-radius: 1em;" nowrap><b><!--PERK_POINTS--></b></td>
+			</tr>
+			<!--/IFPERKS-->
+			<!--IFTALENTS-->
+			<tr>
+				<td align="left" colspan=3 style="padding: 0px;" class="header">&nbsp <b>TALENTS</b></td>
+			</tr>
+			<tr>
+				<td align="left" colspan=2 width="100%" class="smallFilled"><b>&nbsp Description</b></td>
+				<td align="center" class="smallFilled" nowrap><b>&nbsp Cost&nbsp;</b></td>
+			</tr>
+			<!--TALENTS-->
+			<tr>
+				<td align="left" colspan=2  class="small" style="padding-left: 15px"><!--IFLIST--><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><!--IFNAME--><span style="color: #006B00;"><b><!--NAME-->:</b></span><!--/IFNAME-->&nbsp<!--TALENT_TEXT--><!--IFNOTES--><div style="margin-left: 30px; color: #e26e06; font-size: 7pt;"><b>Notes:</b> <i><!--TALENT_NOTES--></i></div><!--/IFNOTES--></span></td>
+				<td align="center"  class="small" nowrap><b><!--TALENT_COST--></b></td>
+			</tr>
+			<!--/TALENTS-->
+			<tr>
+				<td align="right" colspan=2  style="background: #E8E8F1; border-radius: 1em;"><b>Total Talents Cost &nbsp</b></td>
+				<td align="center"  style="background: #E8E8F1; border-radius: 1em;" nowrap><b><!--TALENT_POINTS--></b></td>
+			</tr>
+			<!--/IFTALENTS-->
+			<!--IFMARTIAL_ARTS-->
+			<tr>
+				<td class="header" align="left" colspan=3 width="100%">&nbsp <b>MARTIAL ARTS</b></td>
+			</tr>
+			<tr>
+				<td align="left" colspan=2 width="100%"  class="smallFilled"><b>&nbsp Desription</b></td>
+				<td align="center"  class="smallFilled" nowrap><b>&nbsp Cost &nbsp</b></td>
+			</tr>
+			<!--MARTIAL_ARTS-->
+			<tr>
+				<td align="left" colspan=2  width="100%" class="small" style="padding-left: 15px"><!--IFLIST--><div style="margin-left: 15px;"><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><span style="color: #006B00;"><b><!--ALIAS-->:</b></span><!--IF_MANEUVER-->&nbsp<!--MANEUVER_PHASE--> Phase,&nbsp<!--MANEUVER_OCV--> OCV,&nbsp<!--MANEUVER_DCV--> DCV,&nbsp<!--MANEUVER_EFFECT--><!--/IF_MANEUVER--><!--IFNOTES--><div style="margin-left: 30px; color: #e26e06; font-size: 7pt;"><b>Notes:</b> <i><!--MA_NOTES--></i></div><!--/IFNOTES--></span></div></td>
+				<td align="center"  class="small"><b><!--MA_COST--></b></td>
+			</tr>
+			<!--/MARTIAL_ARTS-->
+			<tr>
+				<td align="right" colspan=2  style="background: #E8E8F1; border-radius: 1em;"><b>Total Martial Arts Cost &nbsp</b></td>
+				<td align="center"  style="background: #E8E8F1; border-radius: 1em;" nowrap><b><!--MARTIAL_ART_POINTS--></b></td>
+			</tr>
+			<!--/IFMARTIAL_ARTS-->
+			</table>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<table border=0 cellpadding=0 cellspacing=0 width="100%">
+				<tr>
+					<td align="center" class="header" colspan=4><b>BACKGROUND</b></td>
+				</tr>
+				<tr>
+					<td>
+						<table cellpadding=4px cellspacing=2px width="100%" height="100%" style="background: #E8E8F1; border-radius: 1em;">
+						<tr>
+						  	<td class="small"><!--BACKGROUND--><!--/BACKGROUND--></td>
+					  	</tr>
+					  	</table>
+					</td>
+				</tr>
+				<!--IF_APPEARANCE-->
+				<tr>
+					<td>
+						<table cellpadding=4px cellspacing=2px width="100%" height="100%" style="background: #E8E8F1; border-radius: 1em;">
+						<tr>
+						  	<td class="small"><b>Appearance </b>:&nbsp<!--APPEARANCE--></td>
+					  	</tr>
+					  	</table>
+					</td>
+				</tr>
+				<!--/IF_APPEARANCE-->
+				<!--IF_PERSONALITY-->
+				<tr>
+					<td>
+						<table cellpadding=4px cellspacing=2px width="100%" height="100%" style="background: #E8E8F1; border-radius: 1em;">
+						<tr>
+						  	<td class="small"><b>Personality/Motivation </b>:&nbsp<!--PERSONALITY--></td>
+					  	</tr>
+					  	</table>
+					</td>
+				</tr>
+				<!--/IF_PERSONALITY-->
+				<!--IF_QUOTE-->
+				<tr>
+					<td>
+						<table cellpadding=4px cellspacing=2px width="100%" height="100%" style="background: #E8E8F1; border-radius: 1em;">
+						<tr>
+						  	<td class="small"><b>Quote(s)</b>:&nbsp<!--QUOTE--></td>
+					  	</tr>
+					  	</table>
+					</td>
+				</tr>
+				<!--/IF_QUOTE-->
+				<!--IF_TACTICS-->
+				<tr>
+					<td>
+						<table cellpadding=4px cellspacing=2px width="100%" height="100%" style="background: #E8E8F1; border-radius: 1em;">
+						<tr>
+						  	<td class="small"><b>Tactics </b>:&nbsp<!--TACTICS--></td>
+					  	</tr>
+					  	</table>
+					</td>
+				</tr>
+				<!--/IF_TACTICS-->
+				<!--IF_CAMPAIGN_USE-->
+				<tr>
+					<td>
+						<table cellpadding=4px cellspacing=2px width="100%" height="100%" style="background: #E8E8F1; border-radius: 1em;">
+						<tr>
+						  	<td class="small"><b>Campaign Use </b>:&nbsp<!--CAMPAIGN_USE--></td>
+					  	</tr>
+					  	</table>
+					</td>
+				</tr>
+				<!--/IF_CAMPAIGN_USE-->
+			</table>
+		</td>
+		<!--IFEQUIPMENT-->
+		<td valign="top">
+			<table border=0 cellpadding=0 cellspacing=0 width="100%">
+				<tr>
+					<td class="header" align="center"><b>EQUIPMENT</b></td>
+				</tr>
+			</table>
+			<table>
+			<thead>
+				<tr>
+					<td class="smallFilled" width="40%" nowrap><b>&nbspItem</b></td>
+					<td class="smallFilled" width="50%"><b>&nbspStats</b></td>
+					<td class="smallFilled" nowrap><b>Range</b></td>
+					<td class="smallFilled" align="center" width="100%" nowrap><b>END</b></td>
+				</tr>
+			</thead>
+			<tbody>
+			<!--EQUIPMENT-->
+				<tr>
+					<td class="small" width="40%" nowrap><!--IFNAME--><span style="color: #006B00"><b><!--NAME--></b></span><!--/IFNAME--></td>
+					<td class="small" width="50%"><!--EQUIPMENT_DMG--><!--EQUIPMENT_DEFENSE-->&nbsp<!--DISPLAY--></td>
+					<td class="small" nowrap><!--EQUIPMENT_RANGE--></td>
+					<td class="small" align="center" width="100%" nowrap><!--EQUIPMENT_END--></td>
+				</tr>				
+			<!--/EQUIPMENT-->
+			</tbody>
+			</table>
+		</td>
+		<!--/IFEQUIPMENT-->
+	</tr>
+	<tr>
+		<td nowrap class="small" colspan="2">
+			<div style="text-align: right"><i><b>Version:</b> <!--TIMESTAMP--></i>&nbsp&nbsp</div>
+		</td>
+	</tr>
+</table>
+</body>
+</html>

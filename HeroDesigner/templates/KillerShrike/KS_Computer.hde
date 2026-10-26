@@ -1,0 +1,214 @@
+<!--TEMPLATE_NAME-->HTML - Computer/AI<!--/TEMPLATE_NAME--><!--TEMPLATE_DESCRIPTION-->
+This template will produce an HTML file for use with Computers and AIs. 
+<p>--Modified from the Default Computer Character Sheet by Killer Shrike (killershrike@killershrike.com) July 2006
+<p>If the character has an image associated with it and you want to have that image included in the HTML output, you will need to save that image into the same directory as the HTML file when you export (the export wizard will prompt you to save the image).<!--/TEMPLATE_DESCRIPTION--><!--FILE_EXTENSION-->html<!--/FILE_EXTENSION--><!--FILE_EXTENSION-->htm<!--/FILE_EXTENSION--><HTML>
+<HEAD>
+<TITLE><!--CHARACTER_NAME--></TITLE>
+<STYLE TYPE="text/css">
+BODY {
+	font-family: Times New Roman, serif;
+	font-size: 12pt;
+	color: black;
+	background-color: white;
+}
+
+TD {
+	font-size: 12pt;
+}
+
+TABLE.small {
+	font-size: 8pt;
+}
+TABLE.content {
+	font-size: 12pt;
+}
+
+TD.header {
+	font-size: 12pt;
+	font-weight: bold;
+	color: black;
+	background-color: white;
+}
+
+TD.content {
+	font-size: 12pt;
+}
+TD.small {
+	font-size: 8pt;
+}
+SPAN.small {
+	font-size: 8pt;
+}
+</STYLE>
+</HEAD>
+<BODY>
+<table border=0 cellpadding=0 cellspacing=5 width=100% valign="top" style="border: solid black 1px;">
+	<tr>
+		<td class="lined" colspan="5" width="100%">
+			<table width="100%" style="border-collapse:collapse;">
+				<tr>
+					<td class="lined" align="left" valign="top" class="rowheader" width="50%">
+						&nbsp;<b><!--CHARACTER_NAME--></b>
+					</td>
+					<td class="lined" valign="top" class="rowheader" style="text-align:right;font-size: 14pt;" width="50%">
+						<b><!--PLAYER_NAME--></b>&nbsp;
+					</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+<tr>
+	<td class="lined" valign="top">
+		<table border=0 cellpadding=0 cellspacing=3 >
+			<tr>
+				<td class="lined" colspan=3 class="header">
+					CHARACTERISTICS
+				</td>
+			</tr>
+			<tr>
+				<td class="lined" align="center" valign="top"><b>Val</b></td>
+				<td class="lined" align="left" valign="top"><b>Char</b></td>
+				<td class="lined" align="center" valign="top"><b>Base</b></td>
+				<td class="lined" align="center" valign="top"><b>Points</b></td>
+				<td class="lined" align="center" valign="top"><b>Total</b></td>
+				<td class="lined" align="center" valign="top"><b>Roll</b></td>
+				<td class="lined" align="left" valign="top"><b>Notes</b></td>
+			</tr>
+			<!--INT-->
+			<tr>
+				<td class="lined" align="center" valign="top"><!--INT_VAL--></td>
+				<td class="lined" align="left" valign="top">INT</td>
+				<td class="lined" align="center" valign="top"><!--INT_BASE--></td>
+				<td class="lined" align="center" valign="top"><!--INT_COST--></td>
+				<td class="lined" align="center" valign="top"><!--INT_TOTAL--></td>
+				<td class="lined" align="center" valign="top"><!--INT_ROLL--></td>
+				<td class="lined" align="left" valign="top"><!--INT_NOTES--></td>
+			</tr>
+			<!--/INT-->
+			<!--EGO-->
+			<tr>
+				<td class="lined" align="center" valign="top"><!--EGO_VAL--></td>
+				<td class="lined" align="left" valign="top">EGO</td>
+				<td class="lined" align="center" valign="top"><!--EGO_BASE--></td>
+				<td class="lined" align="center" valign="top"><!--EGO_COST--></td>
+				<td class="lined" align="center" valign="top"><!--EGO_TOTAL--></td>
+				<td class="lined" align="center" valign="top"><!--EGO_ROLL--></td>
+				<td class="lined" align="left" valign="top"><!--EGO_NOTES--></td>
+			</tr>
+			<!--/EGO-->
+			<!--DEX-->
+			<tr>
+				<td class="lined" align="center" valign="top"><!--DEX_VAL--></td>
+				<td class="lined" align="left" valign="top">DEX</td>
+				<td class="lined" align="center" valign="top"><!--DEX_BASE--></td>
+				<td class="lined" align="center" valign="top"><!--DEX_COST--></td>
+				<td class="lined" align="center" valign="top"><!--DEX_TOTAL--></td>
+				<td class="lined" align="center" valign="top"><!--DEX_ROLL--></td>
+				<td class="lined" align="left" valign="top"><!--DEX_NOTES--></td>
+			</tr>
+			<!--/DEX-->
+			<!--SPD-->
+			<tr>
+				<td class="lined" align="center" valign="top"><!--SPD_VAL--></td>
+				<td class="lined" align="left" valign="top">SPD</td>
+				<td class="lined" align="center" valign="top"><!--SPD_BASE--></td>
+				<td class="lined" align="center" valign="top"><!--SPD_COST--></td>
+				<td class="lined" align="center" valign="top"><!--SPD_TOTAL--></td>
+				<td class="lined" align="center" valign="top"></td>
+				<td class="lined" align="left" valign="top"><!--SPD_NOTES--></td>
+			</tr>
+			<!--/SPD-->
+		</table>
+	</td>
+	<td class="lined" valign="top" align="left"><!--IMAGE--><img align="left" src="<!--IMAGE_RELATIVE_URL-->" height=300><!--/IMAGE--></td>
+	</tr>
+	<tr>
+	<td class="lined" colspan="2" valign="top">
+		<table border=0 cellpadding=0 cellspacing=5 width=100%>
+<!--IFPOWERS-->
+	<tr><td><b>Cost</b></td><td class="lined" width="100%"><b>Powers</b></td><td><b>END</b></td></tr>
+	<!--POWERS-->
+	<!--COMPOUND_POWER_SEPARATOR--> <b>plus</b> <!--/COMPOUND_POWER_SEPARATOR-->
+			<tr>
+				<td class="lined" align="left" valign="top"><!--POWER_COST--></td>
+				<td class="lined" align="left" valign="top"><!--IFLIST--><div style="margin-left: 15px;"><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><!--IFNAME--><i><!--NAME-->: </i><!--/IFNAME--><!--POWER_TEXT--><!--IFNOTES--><div style="margin-left: 30px; font-size: 8pt;"><b>Notes: </b><!--POWER_NOTES--></div><!--/IFNOTES--><!--IFLIST--></span></div><!--/IFLIST--></td><td class="lined" align="left" valign="top"><!--POWER_END--></font></td>
+			</tr>
+	<!--/POWERS-->
+<!--/IFPOWERS-->
+<!--IFMARTIAL_ARTS-->
+	<tr><td><b>Cost</b></td><td><b>Martial Art</b></td><td>&nbsp;</td></tr>
+	<!--MARTIAL_ARTS-->
+			<tr>
+				<td class="lined" align="left" valign="top"><!--MA_COST--></td>
+				<td class="lined" align="left" colspan="2" valign="top" width="100%"><!--IFLIST--><div style="margin-left: 15px;"><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><!--MA_TEXT--><!--IFNOTES--><div style="margin-left: 30px; font-size: 8pt;"><b>Notes: </b><!--MA_NOTES--></div><!--/IFNOTES--><!--IFLIST--></span></div><!--/IFLIST--></td>
+			</tr>
+	<!--/MARTIAL_ARTS-->
+<!--/IFMARTIAL_ARTS-->
+<!--IFEQUIPMENT-->
+	<tr><td><b>&nbsp;</b></td><td><b>Equipment</b></td><td>&nbsp;</td></tr>
+	<!--EQUIPMENT-->
+	<!--COMPOUND_POWER_SEPARATOR--> <b>plus</b> <!--/COMPOUND_POWER_SEPARATOR-->
+			<tr>
+				<td class="lined" align="left" valign="top"></td>
+				<td class="lined" align="left" valign="top"><!--IFLIST--><div style="margin-left: 15px;"><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><!--IFNAME--><i><!--NAME-->: </i><!--/IFNAME--><!--EQUIPMENT_TEXT--><!--IFNOTES--><div style="margin-left: 30px; font-size: 8pt;"><b>Notes: </b><!--EQUIPMENT_NOTES--></div><!--/IFNOTES--><!--IFLIST--></span></div><!--/IFLIST--></td><td class="lined" align="left" valign="top"><!--EQUIPMENT_END--></font></td>
+			</tr>
+	<!--/EQUIPMENT-->
+<!--/IFEQUIPMENT-->
+<!--IFPERKS-->
+	<tr><td><b>Cost</b></td><td><b>Perks</b></td><td>&nbsp;</td></tr>
+	<!--PERKS-->
+			<tr>
+				<td class="lined" align="left" valign="top"><!--PERK_COST--></td>
+				<td class="lined" align="left" valign="top"><!--IFLIST--><div style="margin-left: 15px;"><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><!--PERK_TEXT--><!--IFNOTES--><div style="margin-left: 30px; font-size: 8pt;"><b>Notes: </b><!--PERK_NOTES--></div><!--/IFNOTES--><!--IFLIST--></span></div><!--/IFLIST--></td><td>&nbsp;</td></tr>
+	<!--/PERKS-->
+<!--/IFPERKS-->
+<!--IFTALENTS-->
+	<tr><td><b>Cost</b></td><td><b>Programs & Abilities</b></td><td>&nbsp;</td></tr>
+	<!--TALENTS-->
+			<tr>
+				<td class="lined" align="left" valign="top"><!--TALENT_COST--></td>
+				<td class="lined" align="left" valign="top"><!--IFLIST--><div style="margin-left: 15px;"><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><!--TALENT_TEXT--><!--IFNOTES--><div style="margin-left: 30px; font-size: 8pt;"><b>Notes: </b><!--TALENT_NOTES--></div><!--/IFNOTES--><!--IFLIST--></span></div><!--/IFLIST--></td><td>&nbsp;</td></tr>
+	<!--/TALENTS-->
+<!--/IFTALENTS-->
+<!--IFSKILLS-->
+	<tr><td><b>Cost</b></td><td><b>Skills</b></td><td>&nbsp;</td></tr>
+	<!--SKILLS-->
+			<tr>
+				<td class="lined" align="left" valign="top"><!--SKILL_COST--></td>
+				<td class="lined" align="left" valign="top"><!--IFLIST--><div style="margin-left: 15px;"><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><!--SKILL_TEXT--><!--IFNOTES--><div style="margin-left: 30px; font-size: 8pt;"><b>Notes: </b><!--SKILL_NOTES--></div><!--/IFNOTES--><!--IFLIST--></span></div><!--/IFLIST--></td><td>&nbsp;</td></tr>
+	<!--/SKILLS-->
+<!--/IFSKILLS-->
+		</table>
+	</td>
+	</tr>
+	<tr>
+		<td class="lined" colspan="3"><b>Total Ability Cost: <!--SKILL_PERK_TALENT_MARTIAL_ART_POWER_POINTS--></b></td>
+	</tr>
+	<tr>
+		<td class="lined" colspan="3"><b>Total Cost: <!--TOTAL_POINTS--></b></td>
+	</tr>
+<!--IFDISADS-->
+	<tr>
+		<td class="lined" colspan="3" align="left" valign="top">
+			<table border=0 cellpadding=0 cellspacing=5 width="100%">
+				<tr>
+					<td><b><!--BASE_POINTS-->+</b></td>
+					<td class="lined" width="100%"><b>Disadvantages</b></td>
+				</tr>
+	<!--DISADS-->
+				<tr>
+					<td class="lined" align="left" valign="top"><!--DISAD_COST--></td>
+					<td class="lined" align="left" colspan=2 valign="top"><!--IFLIST--><div style="margin-left: 15px;"><!--LISTPREFIX--><span style="padding-left: 10px;"><!--/IFLIST--><!--DISAD_TEXT--><!--IFNOTES--><div style="margin-left: 30px; font-size: 8pt;"><b>Notes: </b><!--DISAD_NOTES--></div><!--/IFNOTES--><!--IFLIST--></span></div><!--/IFLIST--></td>
+				</tr>
+	<!--/DISADS-->
+			</table>
+		</td>
+	</tr>
+	<tr>
+		<td class="lined" colspan="3"><b>Total Disadvantages Points: <!--DISAD_POINTS--></b></td>
+	</tr>
+	<!--/IFDISADS-->
+</table>
+</body>
+</html>
