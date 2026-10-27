@@ -1,7 +1,7 @@
-<TEMPLATE version="2.0" extends="builtIn.Main.hdt">
-	<MAINAPP>
+<TEMPLATE version="2.0" extends="Phasmonic-Base.hdt">
+	<MAINAPP NCM_COST_MULTIPLIER="2">
 		<NCM XMLID="NCM" DISPLAY="Normal Characteristic Maxima" BASECOST="0">
-			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+			<SOURCE>The Phasmonic Conversion</SOURCE>
 			<OPTION XMLID="NCM" DISPLAY=" No Age Restriction " BASECOST="0"/>
 			<OPTION XMLID="NCM40" DISPLAY="40+ Years Old" ALIAS="Age:  40+" BASECOST="5"/>
 			<OPTION XMLID="NCM60" DISPLAY="60+ Years Old" ALIAS="Age:  60+" BASECOST="10"/>

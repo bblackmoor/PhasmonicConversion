@@ -86,9 +86,11 @@ Unliving structures use Defense and Durability. Subtract Defense from an attack'
 
 # Files
 
+- [HeroDesigner support](HeroDesigner/README.md) documents the shared Phasmonic rules template, campaign variants, validation, and remaining conversion work.
 - [Review follow-up](REVIEW_NOTES.md) records pending source-comparison work outside the rules chapters.
 - `Phasmonic Conversion/` contains the current conversion rules.
 - `Phasmonic Conversion/000 - Table Of Contents/` contains the complete table of contents, including individual Skills, Talents, combat maneuvers, and Powers.
 - `Phasmonic Conversion/Appendix A - Phasmonic Character Sheet/` contains a printable, system-specific character record.
 - `Phasmonic Conversion/Appendix B - Hero System 5e/` contains the unchanged standard reference text. Its original terminology remains intact.
+
 
