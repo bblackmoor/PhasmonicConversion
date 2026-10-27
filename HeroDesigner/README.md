@@ -89,6 +89,18 @@ Do not treat a matching XML attribute as evidence that these calculations work.
 
 ## Remaining work
 
+The first converted character is [Xerxes](characters/Xerxes-Phasmonic.hdc),
+preserving the uploaded character rather than the book's different sample.
+[Its conversion audit](characters/Xerxes-Conversion.md) lists every cost,
+conversion decision, installation instructions, and outstanding application checks.
+Run `python3 HeroDesigner/audit_xerxes.py` for its independent source audit.
+`convert_xerxes.py` reproduces this specific conversion from the retained source.
+
+The Mental Attack, Energy Blast, Telekinesis, Flight, Telepathy, Mind Control,
+and Transform template entries now use no END and offer whole dice only.
+Mental Attack retains its EGOATTACK identifier for compatibility. Other catalog
+entries and broader engine behavior still need review.
+
 - Run the application checks above and record the HeroDesigner build and results.
 - Remove fractional-die and pip options throughout the rules catalog.
 - Convert Lightning Reflexes, Healing, and Regeneration to the current rules.
