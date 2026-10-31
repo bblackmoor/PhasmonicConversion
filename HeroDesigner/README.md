@@ -89,7 +89,7 @@ Do not treat a matching XML attribute as evidence that these calculations work.
 
 ## Remaining work
 
-The first converted character is [Xerxes](characters/Xerxes-Phasmonic.hdc),
+The original converted character is [Xerxes](characters/Xerxes-Phasmonic.hdc),
 preserving the uploaded character rather than the book's different sample.
 [Its conversion audit](characters/Xerxes-Conversion.md) lists every cost,
 conversion decision, installation instructions, and outstanding application checks.
@@ -102,9 +102,39 @@ Mental Attack retains its EGOATTACK identifier for compatibility. Other catalog
 entries and broader engine behavior still need review.
 
 - Run the application checks above and record the HeroDesigner build and results.
-- Remove fractional-die and pip options throughout the rules catalog.
-- Convert Lightning Reflexes, Healing, and Regeneration to the current rules.
+- Complete removal of fractional-die and pip options throughout the unused catalog.
+- Convert Lightning Reflexes and review the remaining Healing/Regeneration options.
 - Review all Skills, Talents, Powers, Modifiers, and Disadvantages against the
   active chapters; shared inheritance does not complete their conversion.
 - Create sample `.hdc` characters through HeroDesigner for regression checks.
 - Build a Phasmonic HTML export sheet using Appendix A as its content guide.
+
+## Seven-character test batch
+
+All seven uploaded characters now have Phasmonic HDC files in `characters/`.
+Read [Batch-Conversion.md](characters/Batch-Conversion.md) for installation,
+expected characteristic values, conversion choices and application checks.
+[Batch-Costs.md](characters/Batch-Costs.md) itemizes all seven characters.
+
+`convert_batch.py` reproduces Grimknight, Manticore, Nemesis, Pulse, SAT-YR9,
+and Widow from their retained sources. `audit_batch.py` validates their identity,
+biography, Disadvantages, configuration, object references, used definitions,
+individual costs and Framework limits. It also rechecks Xerxes. It does not run
+HeroDesigner or prove that its hard-coded routines support the conversion.
+
+```sh
+python3 HeroDesigner/convert_batch.py
+python3 HeroDesigner/audit_batch.py
+python3 HeroDesigner/validate_templates.py
+```
+
+The batch updates the template support these characters use, including Healing,
+fixed Entangle values, whole-die Hand-to-Hand Attack, unified Survival, used
+Charges counts, sense adders and Killing Strike. Combat Luck in the saved files
+is represented as conditional Hardened custom Defense to avoid additions to
+removed PD/ED. `update_batch_template.py` records the bounded catalog edits;
+the checked-in template already includes them. The whole catalog remains a work
+in progress, and application loading, totals and round-trip saving still need
+testing. Widow has no source Disadvantages and remains 77 points over her earned
+budget; no new Disadvantages or power reductions have been invented.
+
