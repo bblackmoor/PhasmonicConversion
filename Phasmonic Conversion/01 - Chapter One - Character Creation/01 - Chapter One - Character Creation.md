@@ -1,8 +1,7 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-20
+modified: 2026-11-10T07:59:01-05:00
 ---
-
 # CHAPTER ONE: CHARACTER CREATION
 
 # Character Creation Basics
@@ -73,7 +72,8 @@ Most ordinary Packages should cost about 3-10 Character Points before Disadvanta
 > - **Speed**, **Recovery**, and **Endurance** have been removed.
 > - **Constitution**, together with the living-durability role of **Body**, becomes **Toughness** (TGH).
 > - **Intelligence** and **Ego** are combined into **Mind** (MND).
-> - **Presence** (PRE) is unchanged; appearance-related effects use appropriate abilities or Disadvantages.
+> - **Presence** (PRE) is unchanged.
+> - **Comeliness** has been removed; appearance-related effects use appropriate abilities or Disadvantages.
 > - Injury formerly tracked through **Body** and **Stun** is tracked through **Stamina** (STA).
 > - **Body** rolled on attacks becomes **Damage Class** (DC), while an object's listed **Body** becomes **Durability**.
 > - **Physical Defense** and **Energy Defense** are combined into **Defense** (DEF).
@@ -95,7 +95,7 @@ Characters have five primary characteristics and two figured characteristics. Th
 
 ## Rounding
 
-Round calculated values to the nearest whole number unless a specific rule says otherwise. An exact half rounds in the character's favor. Round only after completing the calculation, except when calculating Character Point costs: round at each separate stage, first Active Points, then Real Cost, then any Framework slot cost. For these point-cost calculations, an exact half rounds down. Calculated Skill Roll target numbers and success-by-half thresholds round up in the character's favor. Stamina damage totals after multipliers or reductions round up.
+Round calculated values to the nearest whole number unless a specific rule says otherwise. An exact half rounds in the character's favor. Round only after completing the calculation, except when calculating Character Point costs: round at each separate stage, first Active Points, then Real Cost, then any Framework slot cost. For these point-cost calculations, an exact half rounds down. Calculated Skill Roll target numbers and success-by-half thresholds round up in the character's favor. Stamina damage is rounded after multipliers or reductions are applied.
 
 Dice pools and Damage Classes are exceptions: discard every fractional die or DC instead of rounding to the nearest whole number. Buy and roll only whole dice; a result below 1 die supplies no die.
 

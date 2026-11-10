@@ -3,7 +3,7 @@ created: 2026-06-16T02:02:03-04:00
 modified: 2026-06-17T00:38:16-04:00
 ---
 
-[Gaming](../../Gaming.md) | [Phasmonic Conversion (362212)](Phasmonic%20Conversion%20(362212).md) | [Appendix B - Hero System 5e](Appendix%20B%20-%20Hero%20System%205e.md)
+[Gaming](../../Gaming.md) | [Phasmonic Conversion (362212)](Phasmonic%20Conversion%20(362212).md) | [Appendix C - Hero System 5e](Gaming/Phasmonic%20Conversion/Appendix%20C%20-%20Hero%20System%205e/Appendix%20C%20-%20Hero%20System%205e.md)
 
 # CHAPTER EIGHT: CONCLUDING NOTES
 

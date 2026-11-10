@@ -1,8 +1,7 @@
 ---
 created: 2026-06-16T10:20:37-04:00
-modified: 2026-10-20
+modified: 2026-11-10T07:59:17-05:00
 ---
-
 # CHAPTER FIVE: CHANGING THE SYSTEM
 
 # Rationale

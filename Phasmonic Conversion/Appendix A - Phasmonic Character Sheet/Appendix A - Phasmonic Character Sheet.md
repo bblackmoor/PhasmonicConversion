@@ -1,8 +1,7 @@
 ---
 created: 2026-09-03
-modified: 2026-10-17
+modified: 2026-11-10T07:59:20-05:00
 ---
-
 # APPENDIX A: PHASMONIC CHARACTER SHEET
 
 ## Character

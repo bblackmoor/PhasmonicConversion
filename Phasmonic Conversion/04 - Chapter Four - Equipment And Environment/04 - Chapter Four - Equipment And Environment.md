@@ -1,8 +1,7 @@
 ---
 created: 2026-08-31
-modified: 2026-10-22
+modified: 2026-11-10T07:59:15-05:00
 ---
-
 # CHAPTER FOUR: EQUIPMENT AND ENVIRONMENT
 
 This chapter covers equipment, environmental hazards, objects, computers, vehicles, bases, automatons, animals, and ordinary NPCs. Its equipment catalogs include fantasy, martial arts, modern, and science fiction examples.

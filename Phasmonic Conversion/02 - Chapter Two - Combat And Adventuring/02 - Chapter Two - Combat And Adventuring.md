@@ -1,8 +1,7 @@
 ---
 created: 2026-06-07T20:40:06-04:00
-modified: 2026-10-20
+modified: 2026-11-10T07:59:08-05:00
 ---
-
 # CHAPTER TWO: COMBAT AND ADVENTURING
 
 # Combat

@@ -1,8 +1,7 @@
 ---
 created: 2026-08-29
-modified: 2026-10-20
+modified: 2026-11-10T07:59:11-05:00
 ---
-
 # CHAPTER THREE: POWERS
 
 This chapter describes Powers and Power Modifiers available in the Phasmonic Conversion. Each Power entry gives its base cost and rules.
