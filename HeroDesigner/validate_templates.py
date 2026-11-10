@@ -8,7 +8,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATES = ROOT / "HeroDesigner" / "templates"
 CHAPTER = ROOT / "Phasmonic Conversion" / "01 - Chapter One - Character Creation" / "01 - Chapter One - Character Creation.md"
-IDS = {"STR": "STR", "DEX": "DEX", "TGH": "CON", "MND": "EGO", "PRE": "PRE", "DEF": "DEF", "STA": "STUN"}
+IDS = {"STR": "STR", "DEX": "DEX", "TGH": "CON", "MND": "EGO", "PRE": "PRE", "DEF": "PD", "STA": "STUN"}
 
 
 def check(condition, message):
@@ -96,7 +96,7 @@ def validate():
             check(item.get(attribute) == expected, f"Age maximum differs: {row[0]} {attribute}")
 
     for tag, attributes in {
-        "CON": {"DEFINCREASE": "1", "DEFINCREASELEVELS": "5", "STUNINCREASE": "2", "STUNINCREASELEVELS": "1"},
+        "CON": {"PDINCREASE": "1", "PDINCREASELEVELS": "5", "STUNINCREASE": "2", "STUNINCREASELEVELS": "1"},
         "DEX": {"OCVINCREASE": "1", "OCVINCREASELEVELS": "3", "DCVINCREASE": "1", "DCVINCREASELEVELS": "3"},
         "EGO": {"PERINCREASE": "1", "PERINCREASELEVELS": "5", "ECVINCREASE": "1", "ECVINCREASELEVELS": "3"},
         "STR": {"LEAPINGINCREASE": "1", "LEAPINGINCREASELEVELS": "5"},
@@ -105,7 +105,7 @@ def validate():
             check(definitions.find(tag).get(attribute) == expected, f"Missing derivation attribute: {tag} {attribute}")
 
     removed = {x.text.strip() for x in definitions.findall("REMOVE")}
-    check(removed == {"BODY", "INT", "COM", "PD", "ED", "SPD", "REC", "END"}, "Obsolete characteristic removals differ")
+    check(removed == {"BODY", "INT", "COM", "ED", "SPD", "REC", "END"}, "Obsolete characteristic removals differ")
     for name in ("Heroic", "Superheroic"):
         lineage = chain(f"Phasmonic-{name}.hdt")
         check([x[0] for x in lineage] == ["Phasmonic-Base.hdt", f"Phasmonic-{name}.hdt"], f"Wrong inheritance chain: {name}")
@@ -129,4 +129,5 @@ if __name__ == "__main__":
     except (ValueError, ET.ParseError, OSError, IndexError) as error:
         print(f"FAIL: {error}", file=sys.stderr)
         sys.exit(1)
+
 

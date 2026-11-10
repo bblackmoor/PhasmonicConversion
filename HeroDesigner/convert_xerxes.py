@@ -1,3 +1,5 @@
+# Historical migration utility. Current Standard Superhero examples are maintained
+# in characters/ and validated by audit_examples.py; this utility must not replace them.
 """Convert the supplied fifth-edition Xerxes, preserving the uploaded character.
 
 This is a reviewed, character-specific conversion, not a general HDC converter.
@@ -118,4 +120,7 @@ if __name__ == "__main__":
     parser.add_argument("source", type=Path)
     parser.add_argument("destination", type=Path)
     arguments = parser.parse_args()
+    if arguments.destination.resolve() == (Path(__file__).resolve().parent / 'characters/Xerxes-Phasmonic.hdc').resolve():
+        parser.error('Choose a legacy output path; the current 250-point example must not be overwritten by the historical migration.')
     convert(arguments.source, arguments.destination)
+

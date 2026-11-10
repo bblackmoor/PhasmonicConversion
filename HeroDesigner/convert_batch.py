@@ -1,4 +1,7 @@
-"""Reviewed conversion of the six supplied HERO 5e characters.
+"""Historical conversion of six supplied HERO 5e characters.
+
+This is the pre-rebalancing migration, not the current Standard Superhero build.
+Outputs go to legacy-conversions/ and must not replace the current examples.
 
 This is deliberately bounded to these sources, not a general HDC converter.
 Run from any directory; outputs live in characters/. Application testing is pending.
@@ -202,6 +205,7 @@ def convert(source, dest):
 if __name__ == '__main__':
     for name in NAMES:
         source = HERE / 'characters/source' / (name + ('.hdc' if name == 'SAT-YR9' else ' (bblackmoor).hdc'))
-        convert(source,HERE / 'characters' / (name + '-Phasmonic.hdc'))
+        convert(source,HERE / 'characters/legacy-conversions' / (name + '-Phasmonic.hdc'))
         print('Converted',name)
+
 

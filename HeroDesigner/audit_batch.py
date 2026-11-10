@@ -1,8 +1,9 @@
 """Bounded template-backed source audit; does not run HeroDesigner.
 
-Fails on unknown definitions/options, obsolete mechanics, invalid framework
-capacity, duplicate IDs, changed biography/budget/disadvantages, or lost abilities.
-Produces itemized tables and explicit budget differences for all seven files.
+Checks current Standard Superhero builds against the shared template: known
+definitions/options, supported Defense identifiers, valid Framework capacity,
+unique IDs, 250 points spent, 75 actual Disadvantages, and zero experience.
+No original-source files are required; this is not a biography comparison.
 """
 from collections import Counter
 from fractions import Fraction as F
@@ -40,7 +41,7 @@ def attrs(d,s):
         if choices:a.update(choices[0].attrib)
     choice=d.find('CHARACTERISTIC_CHOICE')
     if choice is not None:
-        matches=[x for x in choice if x.get('CHARACTERISTIC')==s.get('CHARACTERISTIC')]
+        matches=[x for x in choice if x.get('CHARACTERISTIC')=={'MND':'EGO','TGH':'CON','DEF':'PD'}.get(s.get('CHARACTERISTIC'),s.get('CHARACTERISTIC'))]
         check(len(matches)==1,f'Unknown Skill characteristic: {xid(s)} {s.get("CHARACTERISTIC")}')
         a.update(matches[0].attrib)
     return a
@@ -84,7 +85,7 @@ def modifier(s,d):
     return amount
 
 def find_def(s):
-    section={'DEF':'CHARACTERISTICS','SKILL':'SKILLS','TALENT':'TALENTS','PERK':'PERKS'}.get(s.tag,'POWERS')
+    section={'PD':'CHARACTERISTICS','SKILL':'SKILLS','TALENT':'TALENTS','PERK':'PERKS'}.get(s.tag,'POWERS')
     return definition(RULES.find(section),xid(s))
 
 def base(s,d):
@@ -108,7 +109,7 @@ def power_cost(s,common=None):
     common=dict(common or {})
     common.update({xid(m):m for m in s.findall('MODIFIER')})
     if xid(s)=='COMPOUNDPOWER':
-        rows=[power_cost(c,common) for c in s if c.tag in {'POWER','DEF','SKILL','TALENT'}]
+        rows=[power_cost(c,common) for c in s if c.tag in {'POWER','PD','SKILL','TALENT'}]
         return (sum(x[0] for x in rows),sum(x[1] for x in rows))
     if s.tag in {'MULTIPOWER','ELEMENTAL_CONTROL','LIST'}:
         d=RULES.find('POWERS')
@@ -138,7 +139,7 @@ def simple(s,section):
     return rnd(base(s,d))
 
 def label(s):
-    if s.tag in {'POWER','DEF'}:
+    if s.tag in {'POWER','PD'}:
         return (s.get('NAME') or s.get('ALIAS') or xid(s)).replace('|','/')
     return (s.get('NAME') or s.get('INPUT') or s.get('ALIAS') or xid(s)).replace('|','/')
 
@@ -147,33 +148,17 @@ def semantic(n):
 
 def audit(path):
     r=E.parse(path).getroot();name=path.stem.removesuffix('-Phasmonic')
-    check(r.get('TEMPLATE')=='Phasmonic-Superheroic.hdt','Wrong template')
-    ids=Counter(x.get('ID') for x in r.iter() if x.get('ID'))
+    embedded=r.find('TEMPLATE')
+    check(r.get('TEMPLATE')=='Phasmonic-Superheroic.hdt' or (embedded is not None and embedded.get('id','').endswith('Phasmonic-Superheroic.hdt')), 'Wrong template')
+    entries=[x for section in r if section.tag!='TEMPLATE' for x in section.iter()]
+    ids=Counter(x.get('ID') for x in entries if x.get('ID'))
     check(all(n==1 for n in ids.values()),'Duplicate IDs')
-    for n in r.iter():
+    for n in entries:
         check(not n.get('PARENTID') or n.get('PARENTID') in ids,'Dangling parent')
         check(n.get('CHARACTERISTIC') not in {'INT','PD','ED','BODY','SPD','END','REC','COM'},'Obsolete characteristic reference')
         check(xid(n) not in {'ARMOR','FORCEFIELD','RKA','HKA','ENDURANCERESERVE','ENDURANCERESERVEREC'},'Obsolete power '+xid(n))
-    expected={'STR','DEX','CON','EGO','PRE','DEF','STUN','RUNNING','SWIMMING','LEAPING'}
+    expected={'STR','DEX','CON','EGO','PRE','PD','STUN','RUNNING','SWIMMING','LEAPING'}
     check({n.tag for n in r.find('CHARACTERISTICS')}==expected,'Characteristic set mismatch')
-    if name!='Xerxes':
-        src=HERE/'characters/source'/(name+('.hdc' if name=='SAT-YR9' else ' (bblackmoor).hdc'))
-        o=E.parse(src).getroot()
-        check(r.find('CHARACTER_INFO').attrib==o.find('CHARACTER_INFO').attrib,'Identity changed')
-        for x in o.find('CHARACTER_INFO'):
-            if x.tag!='NOTES5':check(semantic(x)==semantic(r.find('CHARACTER_INFO/'+x.tag)),'Biography changed: '+x.tag)
-        for sec in ['DISADVANTAGES','BASIC_CONFIGURATION']:
-            check(semantic(o.find(sec))==semantic(r.find(sec)),sec+' changed')
-        for sec in ['SKILLS','PERKS','MARTIALARTS']:
-            check([n.get('ID') for n in o.find(sec)]==[n.get('ID') for n in r.find(sec)],'An entry was lost: '+sec)
-        # All original ability IDs survive except explicitly merged/removed mechanics.
-        removed=set()
-        if name=='Grimknight':removed={'1552776287918'}
-        if name=='Manticore':removed={'1563635993722','1563636054136'}
-        for sec in ['POWERS','TALENTS']:
-            for n in o.find(sec).iter():
-                if n.tag in {'POWER','LIST','MULTIPOWER','ELEMENTAL_CONTROL','TALENT','SKILL'}:
-                    check(n.get('ID') in ids or n.get('ID') in removed,'Lost ability ID '+str(n.get('ID')))
     rows=[];totals={}
     for sec in ['CHARACTERISTICS','SKILLS','PERKS','TALENTS','MARTIALARTS','DISADVANTAGES']:
         total=0
@@ -209,6 +194,14 @@ def audit(path):
     totals['POWERS']=total
     spent=sum(v for k,v in totals.items() if k!='DISADVANTAGES')
     config=r.find('BASIC_CONFIGURATION')
+    check(config.get('BASE_POINTS')=='175' and config.get('DISAD_POINTS')=='75', 'Not Standard Superheroic: '+name)
+    check(config.get('EXPERIENCE')=='0', 'Experience must be zero: '+name)
+    check(spent==250, f'{name}: {spent} spent instead of 250')
+    check(totals['DISADVANTAGES']==75, 'Actual Disadvantages must total 75: '+name)
+    categories=Counter()
+    for item in r.find('DISADVANTAGES'):
+        categories[xid(item)]+=simple(item,'DISADVANTAGES')
+    check(all(points<=50 for points in categories.values()), 'Disadvantage category exceeds 50: '+name)
     earned=totals['DISADVANTAGES']
     limit=int(config.get('DISAD_POINTS'))
     available=int(config.get('BASE_POINTS'))+min(earned,limit)+int(config.get('EXPERIENCE','0'))
@@ -218,11 +211,10 @@ def audit(path):
 
 if __name__=='__main__':
     data=[audit(p) for p in sorted((HERE/'characters').glob('*-Phasmonic.hdc'))]
-    expected={'Grimknight':371,'Manticore':295,'Nemesis':303,'Pulse':277,
-              'SAT-YR9':232,'Widow':327,'Xerxes':311}
+    expected={name:250 for name in ('Grimknight','Manticore','Nemesis','Pulse','SAT-YR9','Widow','Xerxes')}
     check({d['name']:d['spent'] for d in data}==expected,'Reviewed totals changed; investigate before packaging')
     (HERE/'characters/Batch-Costs.json').write_text(json.dumps(data,indent=2)+'\n')
-    lines=['# Batch cost audit','', 'Source-level audit using the packaged template. HeroDesigner calculations are not application-tested. Costs round at Active Points, Real Cost and Framework slot stages, exact halves down. Available points use base + earned Disadvantages up to the configured limit + experience; an unfilled Disadvantage allowance is not earned points. Original budgets are preserved; surplus points are unspent and deficits are reported, not silently rebalanced.','']
+    lines=['# Batch cost audit','', 'Source-level audit using the packaged template. HeroDesigner calculations are not application-tested. Costs round at Active Points, Real Cost and Framework slot stages, exact halves down. Available points use base + earned Disadvantages up to the configured limit + experience; an unfilled Disadvantage allowance is not earned points. Every current example is a Standard Superhero: 175 base + 75 actual Disadvantages, 250 spent, 0 experience and 0 unspent points.','']
     for d in data:
         lines += ['## '+d['name'],'',f"Spent **{d['spent']}**; available **{d['available']}**; remaining **{d['remaining']}**. Disadvantages: {d['disadvantages']}.",'','| Section | Total |','| --- | ---: |']
         lines += [f'| {k} | {v} |' for k,v in d['totals'].items()]
@@ -230,4 +222,5 @@ if __name__=='__main__':
         lines += [f'| {a} | {b} | {c} | {e} | {f} |' for a,b,c,e,f in d['rows']]
         lines += ['','Full Real is before the Framework discount. Compound Power Active/Real values are sums of component values. Characteristic rows show purchased changes, not free derived bases.','']
     (HERE/'characters/Batch-Costs.md').write_text('\n'.join(lines))
+
 

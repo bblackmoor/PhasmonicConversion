@@ -1,17 +1,17 @@
 ---
 current view: live
-modified: 2026-10-20
+modified: 2026-11-10
 created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
 
-These characters demonstrate Phasmonic builds using a standard 250-point budget. Frank Jameson and Xerxes Chuan currently exceed that budget after the Damage Reduction cost correction, as noted in their point summaries. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
+These characters demonstrate complete Standard Superheroic Phasmonic builds using a 250-point budget. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
 
 Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, and Everyman Skills. Unless an entry says otherwise, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Listed Leaping is horizontal distance with a running start of at least 1 hex. Standing horizontal and running upward Leaps cover half that distance; standing upward Leaps cover one-quarter. Apply the relevant multipliers before rounding once.
 
 The Containment Field, Sonic Field, Flame Shield, and Ascension Field are Constant Force Fields built as Defense with Nonpersistent (-1/4). They turn off at the end of the Segment in which their user becomes Stunned or unconscious and must be reactivated normally. Their Defense adds to the character's other applicable Defense while active.
 
-These sample characters use the standard Phasmonic starting value: **175 Base Points plus 75 points of Disadvantages, for 250 Total Character Points**.
+These sample characters use the standard Phasmonic starting value: **175 Base Points plus 75 points of Disadvantages, for 250 Total Character Points**. All 250 points are spent at character creation. Experience earned, spent, and unspent is zero.
 
 ## Avalon
 
@@ -49,7 +49,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 15 | Social Limitation: Secret identity, Frequently, Major |
 | 5 | Distinctive Features: Neutrino energy signature, not concealable, detectable only with specialized senses |
 
-**Point summary:** Characteristics 89 + Powers 142 + Skills 19 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 89 + Powers 142 + Skills 19 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## Banshe
 
@@ -88,7 +88,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 5 | Reputation: Destructive and confrontational performer, 8- |
 | 10 | Unluck 2d6 |
 
-**Point summary:** Characteristics 79 + Powers 139 + Skills 29 + Talents 3 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 79 + Powers 139 + Skills 29 + Talents 3 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## Blueshift
 
@@ -133,7 +133,7 @@ These sample characters use the standard Phasmonic starting value: **175 Base Po
 | 15 | Extreme Reputation: Former terrorist, 11- |
 | 10 | Vulnerability: x1 1/2 damage from poisons and disease attacks, Common |
 
-**Point summary:** Characteristics 113 + Powers 87 + Skills 47 + Perks 3 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 113 + Powers 87 + Skills 47 + Perks 3 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## Doctor Neutron
 
@@ -190,7 +190,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 15 | Social Limitation: Public identity, Frequently, Major |
 | 10 | Vulnerability: x1 1/2 damage from cold attacks, Common |
 
-**Point summary:** Characteristics 90 + Powers 83 + Skills 52 + Perks 14 + Talents 11 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 90 + Powers 83 + Skills 52 + Perks 14 + Talents 11 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## Doctor Redgrave
 
@@ -241,7 +241,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Overconfident, Common, Moderate |
 
 
-**Point summary:** Characteristics 88 + Powers 105 + Skills 42 + Talents 15 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 88 + Powers 105 + Skills 42 + Talents 15 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## Fiera
 
@@ -289,7 +289,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 **Absorption Backlash:** Feed On Fire has a maximum of 18 absorbed Character Points. Whenever its current absorbed total rises from below 18 to that maximum, Fiera immediately takes 2d6 Normal Damage without Defense. An eligible attack received while the total remains at 18 does not trigger another backlash; the total must first fall below 18 and then rise to the maximum again. This is an instant-exposure Susceptibility: Uncommon (5) plus 2d6 damage (+5), for 10 Disadvantage Points.
 
-**Point summary:** Characteristics 75 + Powers 143 + Skills 24 + Perks 8 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 75 + Powers 143 + Skills 24 + Perks 8 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## Frank Jameson
 
@@ -303,7 +303,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | Cost | Ability |
 | ---: | --- |
-| 60 | Damage Reduction 50% |
+| 30 | Damage Reduction 25% |
 | 8 | **Kevlar:** Defense +6, OIF (-1/2) |
 | 15 | **Heavy Pistol:** Energy Blast 6d6 Killing Damage, OAF (-1) |
 | 25 | **Shotgun:** Energy Blast 10d6 Normal Damage, OAF (-1) |
@@ -342,7 +342,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Hates dogs, Uncommon, Strong |
 | 10 | Reputation: Makes people uneasy, 11- |
 
-**Point summary:** Characteristics 91 + Powers 108 + Skills 71 + Perks 3 + Talents 7 = **280 Total Character Points**. Disadvantages: 75. Base Points: **175**. **30 points over the standard 250-point budget; requires rebalancing.**
+**Point summary:** Characteristics 91 + Powers 78 + Skills 71 + Perks 3 + Talents 7 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## Heretic
 
@@ -388,7 +388,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 15 | Social Limitation: Public identity, Frequently, Major |
 | 5 | Vulnerability: x1 1/2 damage from biological attacks, Uncommon |
 
-**Point summary:** Characteristics 89 + Powers 129 + Skills 30 + Perks 2 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 89 + Powers 129 + Skills 30 + Perks 2 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## The Master
 
@@ -438,7 +438,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Overconfident, Common, Moderate |
 | 15 | Social Limitation: Public identity, Frequently, Major |
 
-**Point summary:** Characteristics 89 + Powers 106 + Skills 45 + Talents 10 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 89 + Powers 106 + Skills 45 + Talents 10 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## Nightfall
 
@@ -482,7 +482,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 15 | Psychological Limitation: Must use her return to do good, Common, Strong |
 | 10 | Vulnerability: x2 damage from holy and unholy attacks, Uncommon |
 
-**Point summary:** Characteristics 60 + Powers 168 + Skills 22 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 60 + Powers 168 + Skills 22 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## Talon
 
@@ -535,7 +535,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Fear of dying, Uncommon, Strong |
 
 
-**Point summary:** Characteristics 103 + Powers 68 + Skills 73 + Talents 6 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 103 + Powers 68 + Skills 73 + Talents 6 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## Xerxes Chuan
 
@@ -564,7 +564,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | **Scanner Goggles:** Sight Group Flash Defense 5, OIF (-1/2) |
 | 3 | **Scanner Goggles:** Hearing Group Flash Defense 5, OIF (-1/2) |
 | 3 | **Scanner Goggles:** Ultraviolet Perception, OIF (-1/2) |
-| 30 | Damage Reduction 25% |
+| 15 | **Nanobiotic Projector:** Damage Reduction 25%, OAF (-1); 30 Active Points |
 | 3 | Absolute Range Sense |
 | 3 | Absolute Time Sense |
 | 3 | Bump Of Direction |
@@ -587,7 +587,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | SS: Temporal Physics 15- |
 | 5 | Money: Well off |
 
-Future Gadgets uses the normal Multipower allocation rules. Several fixed slots may operate simultaneously if their full Active Point allocations total no more than the 50-point reserve. The Excursion Suit, scanner goggles, and Damage Reduction are outside the Multipower.
+Future Gadgets uses the normal Multipower allocation rules. Several fixed slots may operate simultaneously if their full Active Point allocations total no more than the 50-point reserve. The Excursion Suit, scanner goggles, and Nanobiotic Projector are outside the Multipower. The projector must be carried and operated openly; removing it removes its Damage Reduction.
 
 | Value | Disadvantage |
 | ---: | --- |
@@ -598,5 +598,6 @@ Future Gadgets uses the normal Multipower allocation rules. Several fixed slots 
 | 10 | Psychological Limitation: Code Against Killing, Common, Moderate |
 | 5 | Vulnerability: x1 1/2 damage from chemical attacks, Uncommon |
 
-**Point summary:** Characteristics 93 + Powers 101 + Skills 45 + Perks 5 + Talents 21 = **265 Total Character Points**. Disadvantages: 75. Base Points: **175**. **15 points over the standard 250-point budget; requires rebalancing.**
+**Point summary:** Characteristics 93 + Powers 86 + Skills 45 + Perks 5 + Talents 21 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
+
 
