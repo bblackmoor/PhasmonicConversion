@@ -142,8 +142,9 @@ def convert(source, dest):
         keep = reductions[0]
         keep.set('OPTION','LVL50NORMAL'); keep.set('OPTIONID','LVL50NORMAL')
         keep.set('OPTION_ALIAS','Damage Reduction, 50%')
+        keep.set('BASECOST','60.0')
         keep.set('INPUT','Stamina damage')
-        note(keep, 'One unified 50% reduction replaces both Physical and Energy purchases. Apply once after Defense; retain the ferrous-material exception and OIF. Phasmonic also applies it to NND/AVLD Stamina damage after their defenses.')
+        note(keep, 'One unified 50% reduction replaces both Physical and Energy purchases, for 60 Active Points and 34 Real Points after the existing -3/4 Limitations. Apply once after Defense; retain the ferrous-material exception and OIF. Phasmonic also applies it to NND/AVLD Stamina damage after their defenses.')
         powers.remove(reductions[1])
     if name == 'Manticore':
         powers.remove(next(x for x in powers if x.get('XMLID') == 'ENDURANCERESERVE'))
@@ -203,3 +204,4 @@ if __name__ == '__main__':
         source = HERE / 'characters/source' / (name + ('.hdc' if name == 'SAT-YR9' else ' (bblackmoor).hdc'))
         convert(source,HERE / 'characters' / (name + '-Phasmonic.hdc'))
         print('Converted',name)
+

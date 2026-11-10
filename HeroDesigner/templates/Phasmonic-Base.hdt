@@ -15017,19 +15017,19 @@
 			EXCLUSIVE="No">
 			<TYPE>STANDARD</TYPE>
 			<TYPE>DEFENSE</TYPE>
-			<OPTION XMLID="LVL25NORMAL" DISPLAY="Damage Reduction, 25%" BASECOST="15">
+			<OPTION XMLID="LVL25NORMAL" DISPLAY="Damage Reduction, 25%" BASECOST="30">
 				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
 			</OPTION>
 			<OPTION XMLID="LVL25MENTAL" DISPLAY="Mental Damage Reduction, 25%" BASECOST="15" >
 				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
 			</OPTION>
-			<OPTION XMLID="LVL50NORMAL" DISPLAY="Damage Reduction, 50%" BASECOST="30">
+			<OPTION XMLID="LVL50NORMAL" DISPLAY="Damage Reduction, 50%" BASECOST="60">
 				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
 			</OPTION>
 			<OPTION XMLID="LVL50MENTAL" DISPLAY="Mental Damage Reduction, 50%" BASECOST="30" >
 				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
 			</OPTION>
-			<OPTION XMLID="LVL75NORMAL" DISPLAY="Damage Reduction, 75%" BASECOST="60">
+			<OPTION XMLID="LVL75NORMAL" DISPLAY="Damage Reduction, 75%" BASECOST="120">
 				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
 			</OPTION>
 			<OPTION XMLID="LVL75MENTAL" DISPLAY="Mental Damage Reduction, 75%" BASECOST="60">
@@ -15041,7 +15041,7 @@
 			<DEFINITION>(Hero System Fifth Edition Rule Book, page 95; Revised, page 143-144) A character with Damage 
 				Reduction is tougher than normal characters; only part of any damage which gets 
 				through his defenses is applied to his STAM. Characters purchase Damage 
-				Reduction separately for each type of attack (Physical or Mental) 
+				Reduction for physical and energy attacks together (30/60/120 points), or separately for Mental attacks (15/30/60 points)
 				as a percentage (it removes 25%, 50%, or 75% of the damage taken).</DEFINITION>
 			<MODIFIER XMLID="SETEFFECT" DISPLAY="Set Effect" BASECOST="-.25" MINCOST="-1" 
 				MAXCOST="-.25" FIXEDVALUE="No">

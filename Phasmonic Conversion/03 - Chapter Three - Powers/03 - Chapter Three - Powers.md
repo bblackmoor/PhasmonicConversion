@@ -91,7 +91,7 @@ A specific Advantage or Constant construction may prevent deterioration if the G
 | Characteristics                 | Standard                 | Characteristic cost                                                             |
 | Clairsentience                  | Sensory                  | 20 Character Points for one Sense Group; +10 per additional Group               |
 | Clinging                        | Standard                 | 10 Character Points at normal Strength; +3 Clinging Strength per +1 Point       |
-| Damage Reduction                | Defense                  | 15/30/60 Character Points for 25%/50%/75%                                       |
+| Damage Reduction                | Defense                  | 30/60/120 Character Points for 25%/50%/75%                                       |
 | Defense                         | Defense                  | 2 Character Points per +1 Defense                                               |
 | Darkness                        | Attack/Sense-Affecting   | 10 Points per Targeting Group or 5 per Nontargeting Group within a 2-meter-radius area      |
 | Density Increase                | Physical Alteration      | 5 Character Points per level                                                    |
@@ -287,9 +287,9 @@ Clinging lets the character remain attached to a surface and move across walls o
 **Duration:** Persistent  
 **Target:** Self Only  
 **Range:** Self  
-**Point Cost:** 15/30/60 Character Points for 25%/50%/75%
+**Point Cost:** 30/60/120 Character Points for 25%/50%/75%
 
-Damage Reduction applies after Defense and other fixed reductions. Reduce the remaining Stamina damage by 25%, 50%, or 75%, rounding the final Stamina damage retained up. Damage Reduction applies to both Normal and Killing Damage unless Limited by special effect. It also applies to Stamina damage from NND and AVLD: first resolve any NND immunity or AVLD's selected fixed defense, then reduce the Stamina damage that remains. Multiple purchases do not add their percentages; apply each sequentially. Damage Reduction does not reduce Adjustment effects, Transform, Flash, Knockback distance, or other effects that are not Stamina damage.
+Damage Reduction covers both physical and energy attacks for a single purchase. Its cost includes both former defense categories. Damage Reduction applies after Defense and other fixed reductions. Reduce the remaining Stamina damage by 25%, 50%, or 75%, rounding the final Stamina damage retained up. Damage Reduction applies to both Normal and Killing Damage unless Limited by special effect. It also applies to Stamina damage from NND and AVLD: first resolve any NND immunity or AVLD's selected fixed defense, then reduce the Stamina damage that remains. Multiple purchases do not add their percentages; apply each sequentially. Damage Reduction does not reduce Adjustment effects, Transform, Flash, Knockback distance, or other effects that are not Stamina damage.
 
 ## Defense
 

@@ -218,7 +218,7 @@ def audit(path):
 
 if __name__=='__main__':
     data=[audit(p) for p in sorted((HERE/'characters').glob('*-Phasmonic.hdc'))]
-    expected={'Grimknight':354,'Manticore':295,'Nemesis':303,'Pulse':277,
+    expected={'Grimknight':371,'Manticore':295,'Nemesis':303,'Pulse':277,
               'SAT-YR9':232,'Widow':327,'Xerxes':311}
     check({d['name']:d['spent'] for d in data}==expected,'Reviewed totals changed; investigate before packaging')
     (HERE/'characters/Batch-Costs.json').write_text(json.dumps(data,indent=2)+'\n')
@@ -230,3 +230,4 @@ if __name__=='__main__':
         lines += [f'| {a} | {b} | {c} | {e} | {f} |' for a,b,c,e,f in d['rows']]
         lines += ['','Full Real is before the Framework discount. Compound Power Active/Real values are sums of component values. Characteristic rows show purchased changes, not free derived bases.','']
     (HERE/'characters/Batch-Costs.md').write_text('\n'.join(lines))
+

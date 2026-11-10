@@ -41,6 +41,26 @@ def validate():
     characteristics = chapter.split("## Rounding", 1)[0]
     age = chapter.split("## Age\n", 1)[1].split("## Dependence", 1)[0]
     base = ET.parse(TEMPLATES / "Phasmonic-Base.hdt").getroot()
+    powers_chapter = next((ROOT / "Phasmonic Conversion").glob("03*/*.md")).read_text(encoding="utf-8")
+    reduction_section = powers_chapter.split("## Damage Reduction\n", 1)[1].split("## Defense\n", 1)[0]
+    check("**Point Cost:** 30/60/120 Character Points for 25%/50%/75%" in reduction_section,
+          "Damage Reduction chapter costs differ")
+    for level, physical, mental in ((25, 30, 15), (50, 60, 30), (75, 120, 60)):
+        for suffix, expected in (("NORMAL", physical), ("MENTAL", mental)):
+            option_id = f"LVL{level}{suffix}"
+            option = base.find(f"POWERS/DAMAGEREDUCTION/OPTION[@XMLID='{option_id}']")
+            check(option is not None and option.get("BASECOST") == str(expected),
+                  f"Damage Reduction price differs: {option_id}")
+            for path in (ROOT / "HeroDesigner/characters").glob("*-Phasmonic.hdc"):
+                saved = ET.parse(path).getroot()
+                for embedded in saved.iter("DAMAGEREDUCTION"):
+                    option = embedded.find(f"OPTION[@XMLID='{option_id}']")
+                    check(option is not None and option.get("BASECOST") == str(expected),
+                          f"Stale embedded Damage Reduction price: {path.name} {option_id}")
+                for purchase in saved.findall(".//POWER[@XMLID='DAMAGEREDUCTION']"):
+                    if purchase.get("OPTIONID") == option_id:
+                        check(float(purchase.get("BASECOST")) == expected,
+                              f"Stale saved Damage Reduction price: {path.name}")
     definitions = base.find("CHARACTERISTICS")
     check(definitions is not None, "Missing shared characteristics")
     check(base.find("MAINAPP").get("NCM_COST_MULTIPLIER") == "2", "Maxima must double costs")
@@ -99,6 +119,7 @@ def validate():
             actual_options = {x.get("XMLID"): x.get("BASECOST") for x in wrapper.findall("MAINAPP/NCM/OPTION")}
             check(expected_options == actual_options, "Heroic age options diverge from shared rules")
     print("PASS: XML, inheritance, Chapter One characteristic prices, normal/age maxima, and derivation attributes.")
+    print("PASS: Damage Reduction costs in Chapter Three, shared rules, embedded templates, and saved purchases.")
     print("HeroDesigner application loading and calculations remain untested.")
 
 
@@ -108,3 +129,4 @@ if __name__ == "__main__":
     except (ValueError, ET.ParseError, OSError, IndexError) as error:
         print(f"FAIL: {error}", file=sys.stderr)
         sys.exit(1)
+

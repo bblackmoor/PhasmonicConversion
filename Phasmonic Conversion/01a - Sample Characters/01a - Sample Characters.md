@@ -5,7 +5,7 @@ created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
 
-These characters demonstrate complete 250-point Phasmonic builds. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
+These characters demonstrate Phasmonic builds using a standard 250-point budget. Frank Jameson and Xerxes Chuan currently exceed that budget after the Damage Reduction cost correction, as noted in their point summaries. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
 
 Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, and Everyman Skills. Unless an entry says otherwise, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Listed Leaping is horizontal distance with a running start of at least 1 hex. Standing horizontal and running upward Leaps cover half that distance; standing upward Leaps cover one-quarter. Apply the relevant multipliers before rounding once.
 
@@ -303,7 +303,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 
 | Cost | Ability |
 | ---: | --- |
-| 30 | Damage Reduction 50% |
+| 60 | Damage Reduction 50% |
 | 8 | **Kevlar:** Defense +6, OIF (-1/2) |
 | 15 | **Heavy Pistol:** Energy Blast 6d6 Killing Damage, OAF (-1) |
 | 25 | **Shotgun:** Energy Blast 10d6 Normal Damage, OAF (-1) |
@@ -342,7 +342,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 10 | Psychological Limitation: Hates dogs, Uncommon, Strong |
 | 10 | Reputation: Makes people uneasy, 11- |
 
-**Point summary:** Characteristics 91 + Powers 78 + Skills 71 + Perks 3 + Talents 7 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 91 + Powers 108 + Skills 71 + Perks 3 + Talents 7 = **280 Total Character Points**. Disadvantages: 75. Base Points: **175**. **30 points over the standard 250-point budget; requires rebalancing.**
 
 ## Heretic
 
@@ -564,7 +564,7 @@ Only one fixed Starjade Ring slot can receive the reserve at a time. Starjade Ar
 | 3 | **Scanner Goggles:** Sight Group Flash Defense 5, OIF (-1/2) |
 | 3 | **Scanner Goggles:** Hearing Group Flash Defense 5, OIF (-1/2) |
 | 3 | **Scanner Goggles:** Ultraviolet Perception, OIF (-1/2) |
-| 15 | Damage Reduction 25% |
+| 30 | Damage Reduction 25% |
 | 3 | Absolute Range Sense |
 | 3 | Absolute Time Sense |
 | 3 | Bump Of Direction |
@@ -598,4 +598,5 @@ Future Gadgets uses the normal Multipower allocation rules. Several fixed slots 
 | 10 | Psychological Limitation: Code Against Killing, Common, Moderate |
 | 5 | Vulnerability: x1 1/2 damage from chemical attacks, Uncommon |
 
-**Point summary:** Characteristics 93 + Powers 86 + Skills 45 + Perks 5 + Talents 21 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**.
+**Point summary:** Characteristics 93 + Powers 101 + Skills 45 + Perks 5 + Talents 21 = **265 Total Character Points**. Disadvantages: 75. Base Points: **175**. **15 points over the standard 250-point budget; requires rebalancing.**
+

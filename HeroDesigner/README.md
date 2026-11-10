@@ -28,6 +28,13 @@ switching their rules template.
 The `.hdt.bak` file is an older reference copy, not an active template. The `.hde`
 files are reference export formats, not completed Phasmonic character sheets.
 
+Unified physical/energy Damage Reduction costs 30/60/120 points for 25%/50%/75%.
+Both campaign wrappers inherit these costs from the shared base. Mental Damage
+Reduction remains a separate purchase at 15/30/60 points. Grimknight's saved
+purchase and embedded template use the corrected unified costs: his 50% Mantle
+Of Arawn has 60 Active Points and costs 34 points after its existing -3/4
+Limitations. His other purchases and budget are unchanged.
+
 ## Characteristic mapping
 
 Keep the existing HeroDesigner identifiers for compatibility with saved characters
@@ -60,6 +67,14 @@ The script checks XML, the local inheritance graph, maxima configuration, charac
 normal/age maxima against the current Chapter One tables, removed characteristics,
 and retained derivation attributes. It does not execute HeroDesigner's loader,
 inheritance merger, or calculation engine. Application testing is still pending.
+It also checks Damage Reduction costs against Chapter Three and checks embedded
+templates and saved purchases for obsolete prices.
+
+The full character audits currently cannot complete from this checkout: the
+retained `characters/source/` inputs are absent, and the application-saved
+Grimknight uses an embedded template rather than the root `TEMPLATE` attribute
+expected by `audit_batch.py`. These are separate from the Damage Reduction
+price checks above.
 
 The supplied `HDDocs.pdf`, Character Templates chapter (printed pages 44-51),
 documents the extension hierarchy, level cost/value attributes, figured
@@ -137,4 +152,5 @@ the checked-in template already includes them. The whole catalog remains a work
 in progress, and application loading, totals and round-trip saving still need
 testing. Widow has no source Disadvantages and remains 77 points over her earned
 budget; no new Disadvantages or power reductions have been invented.
+
 
