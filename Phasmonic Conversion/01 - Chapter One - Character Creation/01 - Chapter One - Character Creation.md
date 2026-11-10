@@ -14,16 +14,16 @@ Character Points buy Characteristics, Skills, Perks, Talents, Powers, and equipm
 
 These values are starting guidelines. The GM may choose any total appropriate to the campaign. Unless the GM establishes a different campaign value, a standard Phasmonic Conversion character begins with **175 Base Points** and may receive up to **75 additional Character Points from Disadvantages**, for a maximum starting total of **250 Character Points**.
 
-| Character Type           | Base Points | Maximum Disadvantage Points | Maximum From One Disadvantage Type | Total |
-| ------------------------ | ----------: | --------------------------: | ---------------------------------: | ----: |
-| Incompetent Normal       |         -25 |                          25 |                                 25 |     0 |
-| Skilled Normal           |          25 |                          25 |                                 25 |    50 |
-| Competent Normal         |          75 |                          25 |                                 25 |   100 |
-| Standard Heroic          |         100 |                          50 |                                 50 |   150 |
-| Powerful Heroic          |         150 |                          50 |                                 50 |   200 |
-| Standard Superheroic     |         175 |                          75 |                                 50 |   250 |
-| High-Powered Superheroic |         300 |                         150 |                                 50 |   450 |
-| Cosmically Powerful      |         500 |                         200 |                                 50 |   700 |
+| Character Type       | Base Points | Maximum Disadvantage Points | Maximum From One Disadvantage Type | Total |
+| -------------------- | ----------: | --------------------------: | ---------------------------------: | ----: |
+| Incompetent Normal   |         -25 |                          25 |                                 25 |     0 |
+| Skilled Normal       |          25 |                          25 |                                 25 |    50 |
+| Competent Normal     |          75 |                          25 |                                 25 |   100 |
+| Standard Heroic      |         100 |                          50 |                                 50 |   150 |
+| Powerful Heroic      |         150 |                          50 |                                 50 |   200 |
+| Standard Superheroic |         175 |                          75 |                                 50 |   250 |
+| Powerful Superheroic |         300 |                         150 |                                 50 |   450 |
+| Cosmically Powerful  |         500 |                         200 |                                 50 |   700 |
 
 The point total alone does not determine whether a campaign is Heroic or Superheroic. The distinction concerns how characters obtain equipment and how freely they may buy extraordinary abilities.
 
