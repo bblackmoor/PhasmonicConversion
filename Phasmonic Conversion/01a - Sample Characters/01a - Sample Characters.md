@@ -5,7 +5,7 @@ created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
 
-These characters demonstrate complete Standard Superheroic Phasmonic builds using a 250-point budget. Each concentrates on the abilities that define the character in play, with primary combat options kept within a 10-14 Damage Class range.
+These characters demonstrate complete Standard Superheroic Phasmonic builds using a 250-point budget. Each concentrates on the abilities that define the character in play. The original twelve examples keep their primary combat options within a 10-14 Damage Class range. The seven additional examples retain their distinct Hero Designer builds. Xerxes Chuan uses future gadgets; Xerxes (Psionic) is a separate character build.
 
 Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, and Everyman Skills. Unless an entry says otherwise, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Listed Leaping is horizontal distance with a running start of at least 1 hex. Standing horizontal and running upward Leaps cover half that distance; standing upward Leaps cover one-quarter. Apply the relevant multipliers before rounding once.
 
@@ -600,4 +600,425 @@ Future Gadgets uses the normal Multipower allocation rules. Several fixed slots 
 
 **Point summary:** Characteristics 93 + Powers 86 + Skills 45 + Perks 5 + Talents 21 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
+<!-- BEGIN HERO DESIGNER EXAMPLES -->
 
+## Grimknight
+
+**Concept:** A New York prosecutor and heir to a faerie bloodline whose supernatural strength and mantle support his work as a vigilante.
+
+| STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 50 (40) | 18 (24) | 15 (15) | 13 (6) | 15 (5) | 7 (8) | 35 (5) | **103** |
+
+**Combat:** OCV 6, DCV 6, MCV 4, PER 12-. Strength 50 delivers 10d6 Normal Damage. Natural Defense 7; the mantle reduces remaining damage by 25%, except against ferrous material.
+
+| Cost | Ability |
+| ---: | --- |
+| 5 | Nightvision |
+| 5 | Power Defense 5 |
+| 17 | **Mantle Of Arawn:** Damage Reduction, 25%; Power loses about a fourth of its effectiveness: Not vs. ferrous material (-1/4), OIF (-1/2) |
+| 7 | **Mantle Of Arawn:** Flight 5 hexes; OIF (-1/2) |
+| 1 | Fixed Teleportation Location: Roof of New York County Supreme Court |
+| 1 | Fixed Teleportation Location: Roof of Griffith Observatory, Los Angeles |
+| 27 | **Mantle Of Arawn:** Multipower, 40-point reserve; OIF (-1/2) |
+| 3 | Fixed slot: Desolidification, affected normally by Magic; OIF (-1/2) |
+| 3 | Fixed slot: Teleportation 16 hexes; OIF (-1/2), Safe Blind Teleport (+1/4) |
+| 2 | Fixed slot: Teleportation 5 hexes; OIF (-1/2), Armor Piercing (+2 1/2), Safe Blind Teleport (+1/4) |
+| 3 | Fixed slot: Teleportation 1 hex; No Relative Velocity, x8 Increased Mass, Position Shift; OIF (-1/2), Safe Blind Teleport (+1/4) |
+| 3 | Fixed slot: Teleportation 3 hexes; x8 Noncombat, Position Shift, No Relative Velocity; OIF (-1/2), Safe Blind Teleport (+1/4) |
+| 2 | Fixed slot: Teleportation 1 hex; No Relative Velocity, Position Shift, x1 Increased Mass; OIF (-1/2), Safe Blind Teleport (+1/4), MegaScale (+1); 1 hex = 1 km |
+| 6 | **Mundane equipment:** Multipower, 12-point reserve; OAF (-1) |
+| 1 | Fixed slot: **Camera:** Compound Power: Infrared Perception; Telescopic (+2); Eidetic Memory; OAF (-1) |
+| 1 | Fixed slot: **First aid kit:** Healing 1d6 Stamina; OAF (-1), Charges: 32 |
+| 1 | Fixed slot: **Flashlight:** Change Environment: flashlight illumination; OAF (-1) |
+| 1 | Fixed slot: **Mini-SCUBA:** Life Support; Self-Contained Breathing; OAF (-1), Charges: 8: Ends if the breathing apparatus is removed; Continuing: 5 Minutes |
+| 1 | Fixed slot: High Range Radio Perception; OAF (-1) |
+| 1 | Fixed slot: **Smoke grenade:** Darkness, 1-hex radius, Sight Group; OAF (-1), Charges: 12: Ends if dispersed by strong wind; Continuing: 1 Minute |
+| 3 | Bureaucratics 12- |
+| 3 | Concealment 12- |
+| 3 | Conversation 12- |
+| 3 | Criminology 12- |
+| 3 | Deduction 12- |
+| 3 | Interrogation 12- |
+| 3 | KS: New York 12- |
+| 1 | Language: Spanish, basic conversation |
+| 3 | Lockpicking 13- |
+| 3 | PS: District Attorney 12- |
+| 3 | Security Systems 12- |
+| 3 | Shadowing 12- |
+| 3 | Stealth 13- |
+| 3 | Streetwise 12- |
+| 6 | +2 with any three maneuvers or a tight group of attacks: Strike, Grab, Dodge |
+| 3 | Bump Of Direction |
+| 1 | Reputation: Ruthless vigilante; How Widely Known: A medium-sized group, How Well Known: 11- |
+| 6 | Computer Link: Access to FBI and Justice Department files |
+
+Fixed Multipower slots require their full Active Point allocation. Several may operate together only when their total allocations fit the reserve. Modifiers inherited from a Framework or equipment list are included in each entry above.
+
+| Value | Disadvantage |
+| ---: | --- |
+| 10 | Hunted: Evil organization; 8- (Occasionally), Capabilities: As Powerful, Motivation: Harshly Punish |
+| 15 | Hunted: Organized crime; 8- (Occasionally), Capabilities: As Powerful, Motivation: Harshly Punish, Extensive Non-Combat Influence |
+| 20 | Psychological Limitation: Protective of innocents; Very Common, Strong |
+| 15 | Social Limitation: Secret identity; Frequently (11-), Major |
+| 15 | Dependent NPC: Julie Scanlon, daughter of Senator Mary Scanlon and Michael "Boss" Scanlon; 11- (Occasionally), Usefulness: Normal, Useful Noncombat Position or Skills, Unaware of character's adventuring career/Secret ID |
+
+**Point summary:** Characteristics 103 + Powers 91 + Skills 46 + Perks 7 + Talents 3 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
+
+## Manticore
+
+**Concept:** An internationally famous performer and celebrity scientist who takes a heavily armed jet wing and armored suit into battle.
+
+| STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 13 (3) | 18 (24) | 15 (15) | 18 (16) | 17 (7) | 3 (0) | 30 (0) | **65** |
+
+**Combat:** OCV 6, DCV 6, MCV 6, PER 13-. Defense 23 in the armor. Laser machineguns inflict 12d6 Normal Damage; Flight is 20 hexes per Phase.
+
+| Cost | Ability |
+| ---: | --- |
+| 30 | **Jet Wing:** Multipower, 60-point reserve; OAF: Jet wing (-1) |
+| 3 | Fixed slot: **Grappling cable:** Telekinesis 40 STR; OAF: Jet wing (-1), Affects Whole Object (-1/4) |
+| 3 | Fixed slot: **Laser machineguns:** Energy Blast 12d6 Normal Damage; OAF: Jet wing (-1) |
+| 3 | Fixed slot: **Mini-rockets -- fire suppression foam:** Suppress 5d6; OAF: Jet wing (-1), Variable Effect: One Power At A Time (+1/4), Charges: 8: Ends if the foam is washed away or dispersed; Continuing: 5 Minutes, Area Of Effect: Radius (+1) |
+| 3 | Fixed slot: **Mini-rockets -- restraining foam:** Entangle: 6 Durability and 6 Defense (fixed); OAF: Jet wing (-1), Charges: 32 |
+| 2 | Fixed slot: **Remote override:** Mind Control 12d6; OAF: Jet wing (-1), Normal Range (-1/4), Limited Class Of Minds: [Subset of a class] (-1/2) |
+| 13 | **Manticore armor and jet wing:** Elemental Control, 20-point base; OIF (-1/2) |
+| 25 | Elemental Control slot: Life Support; Immunity: All terrestrial poisons and chemical warfare agents, Immunity: All terrestrial diseases and biowarfare agents, Safe in High Pressure, Safe in High Radiation, Safe in Intense Cold, Safe in Intense Heat, Safe in Low Pressure/Vacuum, Self-Contained Breathing; OIF: Manticore armor (-1/2), Usable On Others: Usable Simultaneously (+1/2) |
+| 10 | Elemental Control slot: Flight 20 hexes; OAF: Jet wing (-1) |
+| 10 | Radar; OIF: Manticore armor (-1/2) |
+| 7 | Radio Perception/Transmission; OIF: Manticore armor (-1/2) |
+| 13 | Elemental Control slot: Defense +20; OIF: Manticore armor (-1/2) |
+| 3 | Acrobatics 13- |
+| 3 | Acting 13- |
+| 3 | Breakfall 13- |
+| 3 | Bureaucratics 13- |
+| 3 | Computer Programming 13- |
+| 3 | Conversation 13- |
+| 3 | Deduction 13- |
+| 3 | Electronics 13- |
+| 3 | High Society 13- |
+| 3 | Inventor 13- |
+| 3 | Persuasion 13- |
+| 3 | PS: International pop star and celebrity scientist 13- |
+| 3 | Science Skill: Chemistry 13- |
+| 3 | Science Skill: Nanotechnology 13- |
+| 3 | Science Skill: Physics 13- |
+| 3 | Science Skill: Robotics 13- |
+| 3 | Lightning Calculator |
+| 3 | Perfect Pitch |
+| 9 | Reputation: Actor, singer, Olympic athlete, and celebrity super-scientist; How Widely Known: A large group, How Well Known: 14- |
+
+Fixed Multipower slots require their full Active Point allocation. Several may operate together only when their total allocations fit the reserve. Modifiers inherited from a Framework or equipment list are included in each entry above.
+
+Elemental Control shares a special effect and uses its normal cost rules; its slots do not allocate a Multipower reserve. Defense bought outside the Framework remains available independently.
+
+| Value | Disadvantage |
+| ---: | --- |
+| 20 | Hunted: The Warstar Empire; 8- (Occasionally), Capabilities: More Powerful, Motivation: Harshly Punish, PC has a Public ID or is otherwise very easy to find |
+| 10 | Psychological Limitation: Thrill seeker; Common, Moderate |
+| 10 | Psychological Limitation: Loves attention; Common, Moderate |
+| 20 | Psychological Limitation: Cares about people and wants to help; Very Common, Strong |
+| 15 | Social Limitation: Public identity as internationally famous actress, singer, athlete, and celebrity scientist; Very Frequently (14-), Minor |
+
+**Point summary:** Characteristics 65 + Powers 122 + Skills 48 + Perks 9 + Talents 6 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
+
+## Nemesis
+
+**Concept:** A burned spy and private investigator whose psychic abilities make him an effective, reluctant defender of people in trouble.
+
+| STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 12 (2) | 18 (24) | 15 (15) | 18 (16) | 13 (3) | 3 (0) | 30 (0) | **60** |
+
+**Combat:** OCV 6, DCV 6, MCV 6, PER 13-. Defense 12 when Combat Luck applies. Mental Attack rolls 6d6 against Mental Defense. Brain Aneurysm is a Killing NND with its listed defense.
+
+| Cost | Ability |
+| ---: | --- |
+| 5 | Mental Defense +5 |
+| 60 | Multipower, 60-point reserve |
+| 4 | Fixed slot: **Brain Aneurysm:** Energy Blast 3d6 Killing Damage; No Normal Defense: No vascular system or no brain (+1), Invisible Power Effects: Fully Invisible (+1) |
+| 6 | Fixed slot: Clairsentience: Hearing Group; Targeting, Sight Group, Smell/Taste Group, Touch Group |
+| 6 | Fixed slot: Clairsentience: Sight Group; Hearing Group, Precognition, Smell/Taste Group |
+| 6 | Fixed slot: Mental Attack 6d6 Normal Damage |
+| 6 | Fixed slot: Mind Control 12d6 |
+| 6 | Fixed slot: Telekinesis 20 STR; Invisible Power Effects: Fully Invisible (+1) |
+| 1 | Fixed slot: **Telekinetic Flight:** Flight 7 hexes |
+| 4 | Fixed slot: **Telekinetic knife:** Hand-To-Hand Attack +4d6 Killing Damage; Hand-To-Hand Attack, Invisible Power Effects: Fully Invisible (+1) |
+| 6 | Fixed slot: Telepathy 12d6 |
+| 3 | Infrared Perception; OIF (-1/2) |
+| 5 | Radio Perception; OIF (-1/2) |
+| 18 | Defense +9; Hardened (+1/4), Combat Luck restrictions: Not asleep, unconscious, Stunned, accepting an attack, or knowingly injuring oneself; PER Roll may be required when Surprised (-1/4) |
+| 3 | Bribery 12- |
+| 3 | Bugging 13- |
+| 3 | Bureaucratics 12- |
+| 3 | Concealment 13- |
+| 3 | Conversation 12- |
+| 3 | Criminology 13- |
+| 3 | Deduction 13- |
+| 3 | Demolitions 13- |
+| 3 | KS: Police Procedures 13- |
+| 3 | Lockpicking 13- |
+| 3 | Security Systems 13- |
+| 3 | Shadowing 13- |
+| 3 | Stealth 13- |
+| 3 | Streetwise 12- |
+| 10 | +1 Overall |
+| 2 | Fringe Benefit; Private Investigator License |
+
+Fixed Multipower slots require their full Active Point allocation. Several may operate together only when their total allocations fit the reserve. Modifiers inherited from a Framework or equipment list are included in each entry above.
+
+| Value | Disadvantage |
+| ---: | --- |
+| 20 | Dependent NPC: Donna the receptionist; 11- (Occasionally), Usefulness: Incompetent (-20 points or lower) |
+| 10 | Hunted: Disgruntled former clients; 8- (Occasionally), Capabilities: Less Powerful, Motivation: Harshly Punish, PC has a Public ID or is otherwise very easy to find |
+| 10 | Psychological Limitation: Drinks too much; Common, Moderate |
+| 15 | Psychological Limitation: Pissed off by bullies, injustice, and assholes in general; Common, Strong |
+| 5 | Reputation: Disliked by police for meddling in their cases; Frequently (11-), Known Only To A Small Group |
+| 15 | Social Limitation: Secret identity as "burned" spy; Frequently (11-), Major |
+
+**Point summary:** Characteristics 60 + Powers 136 + Skills 52 + Perks 2 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
+
+## Pulse
+
+**Concept:** A cynical young DJ whose electrokinesis produces lightning, interference, electrostatic flight, and protection against electrical attacks.
+
+| STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 13 (3) | 18 (24) | 18 (24) | 15 (10) | 15 (5) | 7 (6) | 37 (1) | **73** |
+
+**Combat:** OCV 6, DCV 6, MCV 5, PER 12-. Defense 7 normally, 20 with Electrostatic Sphere, and 40 against electricity while both defensive Powers apply. Lightning Strike rolls 12d6 Normal Damage.
+
+| Cost | Ability |
+| ---: | --- |
+| 5 | Sight Group Flash Defense 5 |
+| 5 | Mental Defense +5 |
+| 48 | **Electrokinesis:** Multipower, 60-point reserve; Not under water (-1/4) |
+| 2 | Fixed slot: **Electrical Interference:** Darkness, 8-hex radius, Radio Group; Not under water (-1/4), No Range (-1/2) |
+| 3 | Fixed slot: **Electrostatic Levitation (Personal):** Flight 18 hexes; Not under water (-1/4) |
+| 2 | Fixed slot: **Electrostatic Levitation (Objects):** Telekinesis 32 STR; Affects Porous; Conductive or magnetic material only (-1), No Range (-1/2) |
+| 3 | Fixed slot: **EMP:** Dispel 4d6; Not under water (-1/4), Expanded Effect: All Powers Simultaneously (+2), Area Of Effect: Radius (+2); x16 Radius, No Range (-1/2) |
+| 5 | Fixed slot: **Lightning Bolt:** Compound Power: Energy Blast 10d6 Normal Damage; Flash 2 Segments against Sight Group; Not under water (-1/4) |
+| 5 | Fixed slot: **Lightning Storm:** Energy Blast 6d6 Normal Damage; Not under water (-1/4), Area Of Effect: Radius (+1) |
+| 5 | Fixed slot: **Lightning Strike:** Energy Blast 12d6 Normal Damage; Not under water (-1/4) |
+| 5 | Fixed slot: **Overload:** Dispel 16d6; Not under water (-1/4), Expanded Effect: One At A Time (+1/4) |
+| 5 | Fixed slot: **Taser:** Energy Blast 6d6 Normal Damage; Not under water (-1/4), No Normal Defense: Insulated clothing or has electrical powers (+1) |
+| 20 | Defense +20; Only Works Against Electricity (-1) |
+| 21 | **Electrostatic Sphere:** Defense +13; Nonpersistent (-1/4) |
+| 3 | Acting 12- |
+| 3 | Combat Driving 13- |
+| 12 | +4 with any three maneuvers or a tight group of attacks: Electrical Attacks |
+| 3 | Electronics 12- |
+| 3 | KS: Music 12- |
+| 3 | PS: DJ 12- |
+| 3 | Security Systems 12- |
+| 3 | Stealth 13- |
+| 3 | Streetwise 12- |
+| 3 | Survival 12- |
+| 3 | Systems Operation 12- |
+| 1 | Reputation: DJ and musician; How Widely Known: A small to medium sized group, How Well Known: 8- |
+
+Fixed Multipower slots require their full Active Point allocation. Several may operate together only when their total allocations fit the reserve. Modifiers inherited from a Framework or equipment list are included in each entry above.
+
+| Value | Disadvantage |
+| ---: | --- |
+| 15 | Hunted: Her super ex-boyfriend; 8- (Occasionally), Capabilities: As Powerful, Motivation: Harshly Punish, PC has a Public ID or is otherwise very easy to find |
+| 15 | Hunted: Sketchy pharmaceutical company; 8- (Occasionally), Capabilities: As Powerful, Motivation: Capture, PC has a Public ID or is otherwise very easy to find |
+| 20 | Psychological Limitation: Meddling kid; Very Common, Strong |
+| 15 | Psychological Limitation: Sucker for an underdog; Common, Strong |
+| 10 | Social Limitation: Semi-famous; Frequently (11-), Minor |
+
+**Point summary:** Characteristics 73 + Powers 134 + Skills 42 + Perks 1 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
+
+## SAT-YR9
+
+**Concept:** An android infiltrator and assassin whose sensory systems, self-repair, martial training, and curiosity make her more than a weapon.
+
+| STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 25 (15) | 20 (30) | 19 (27) | 18 (16) | 15 (5) | 5 (2) | 39 (1) | **96** |
+
+**Combat:** OCV 7, DCV 7, MCV 6, PER 13-. Defense 10 with Android Body, or 13 with Combat Luck as well. Killing Strike rolls 10d6 Killing Damage, including Strength and the three Extra Damage Classes.
+
+| Cost | Ability |
+| ---: | --- |
+| 6 | Running +3 hexes |
+| -2 | Swimming -2 hexes; cannot swim |
+| 1 | Leaping +1 hex |
+| 4 | **Android Body:** Elemental Control, 4-point base |
+| 13 | Elemental Control slot: Life Support; Eating: Character only has to eat once per year, Longevity: Immortal, Self-Contained Breathing |
+| 6 | Elemental Control slot: Infrared Perception; Discriminatory |
+| 4 | Elemental Control slot: Ultrasonic Perception; 360-degree arc |
+| 11 | Elemental Control slot: Healing 2d6 Stamina; Self Only (-1/2) |
+| 6 | Elemental Control slot: Defense +5 |
+| 6 | Defense +3; Hardened (+1/4), Combat Luck restrictions: Not asleep, unconscious, Stunned, accepting an attack, or knowingly injuring oneself; PER Roll may be required when Surprised (-1/4) |
+| 3 | Acting 12- |
+| 3 | Breakfall 13- |
+| 3 | Bugging 13- |
+| 5 | +1 with Assassin Skills |
+| 3 | Climbing 13- |
+| 3 | Computer Programming 13- |
+| 3 | Concealment 13- |
+| 3 | Deduction 13- |
+| 7 | Disguise 15- |
+| 3 | Electronics 13- |
+| 3 | Interrogation 12- |
+| 3 | Lockpicking 13- |
+| 3 | Mimicry 13- |
+| 3 | PS: Assassin 13- |
+| 3 | Security Systems 13- |
+| 3 | Shadowing 13- |
+| 3 | Stealth 13- |
+| 3 | Tactics 13- |
+| 3 | Tracking 13- |
+| 8 | Weapon Familiarity: Common Melee Weapons, Common Missile Weapons, Small Arms, Energy Weapons |
+| 3 | Absolute Time Sense |
+| 1 | Resistance +1 |
+| 4 | Martial Dodge |
+| 4 | Martial Strike |
+| 4 | Killing Strike |
+| 12 | +3 HTH Damage Classes |
+
+Elemental Control shares a special effect and uses its normal cost rules; its slots do not allocate a Multipower reserve. Defense bought outside the Framework remains available independently.
+
+Cannot Swim expressly permits Swimming 0. Killing Strike is base 2d6 Killing plus three Extra Damage Classes and 5d6 from Strength, for 10d6 Killing. Combat Luck does not apply when asleep, unconscious, Stunned, accepting an attack, or knowingly injuring oneself.
+
+| Value | Disadvantage |
+| ---: | --- |
+| 5 | Accidental Change: Heavy Electrical Shock; Chance To Change: Infrequently (8-), Uncommon |
+| 15 | Distinctive Features: Distinctive Features-Android; Concealable, Always Noticed and Causes Major Reaction, Detectable By Commonly-Used Senses |
+| 15 | Hunted: Enemies of Lost & Found; 8- (Occasionally), Capabilities: More Powerful, Motivation: Harshly Punish |
+| 15 | Physical Limitation: Cannot Swim; Limitation Occurs: Infrequently, Limitation Impairs: Fully Impairing |
+| 5 | Physical Limitation: Heavier than Normal; Limitation Occurs: Infrequently, Limitation Impairs: Slightly Impairing |
+| 10 | Psychological Limitation: Backs the Underdog; Common, Moderate |
+| 5 | Psychological Limitation: Curious; Uncommon, Moderate |
+| 5 | Social Limitation: Android (Second Class Citizen); Occasionally (8-), Minor |
+
+**Point summary:** Characteristics 101 + Powers 50 + Skills 71 + Talents 4 + Martial Arts 24 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
+
+## Widow
+
+**Concept:** A forensic scientist whose augmented identity combines great strength, climbing, web-like restraints, and gliding movement.
+
+| STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 35 (25) | 18 (24) | 18 (24) | 15 (10) | 15 (5) | 4 (0) | 36 (0) | **88** |
+
+**Combat:** OCV 6, DCV 6, MCV 5, PER 12-. Defense 16 with her protective costume. Augmented Strike reaches its 12d6 Normal Damage doubling limit with Strength.
+
+| Cost | Ability |
+| ---: | --- |
+| 8 | Clinging; IIF (-1/4) |
+| 2 | Computer Programming 11- |
+| 15 | Life Support; Safe in High Pressure, Safe in High Radiation, Safe in Intense Cold, Safe in Intense Heat, Safe in Low Pressure/Vacuum, Self-Contained Breathing; IIF (-1/4) |
+| 10 | High Range Radio Perception; IIF (-1/4) |
+| 4 | Infrared Perception; IIF (-1/4) |
+| 4 | Ultraviolet Perception; IIF (-1/4) |
+| 40 | Multipower, 50-point reserve; IIF (-1/4) |
+| 1 | Fixed slot: Cosmetic Transform 2d6: one set of clothing being worn into one costume and vice-versa; Reversed by another use; IIF (-1/4), Only clothing being worn: Only clothing being worn (-1/2) |
+| 4 | Fixed slot: Entangle: 5 Durability and 5 Defense (fixed); IIF (-1/4) |
+| 2 | Fixed slot: Gliding 20 hexes; IIF (-1/4) |
+| 2 | Fixed slot: Swinging 20 hexes; IIF (-1/4) |
+| 4 | Fixed slot: Telekinesis 30 STR; IIF (-1/4) |
+| 19 | Defense +12; IIF (-1/4) |
+| 2 | Fixed slot: **Augmented Strike:** Hand-To-Hand Attack +6d6 Normal Damage; IIF (-1/4) |
+| 3 | Acrobatics 13- |
+| 3 | Breakfall 13- |
+| 1 | Bureaucratics (Familiarity) 8- |
+| 3 | Climbing 13- |
+| 1 | Concealment (Familiarity) 8- |
+| 1 | Conversation (Familiarity) 8- |
+| 3 | Criminology 12- |
+| 3 | Deduction 12- |
+| 3 | Forensic Medicine 12- |
+| 1 | KS: Police Procedures (Familiarity) 8- |
+| 3 | Lockpicking 13- |
+| 3 | Paramedics 12- |
+| 1 | Science Skill: Biology (Familiarity) 8- |
+| 3 | Security Systems 12- |
+| 1 | Shadowing (Familiarity) 8- |
+| 3 | Stealth 13- |
+| 3 | Streetwise 12- |
+| 3 | Tracking 12- |
+| 2 | Fringe Benefit; Private Investigator License |
+| 1 | Fringe Benefit; License to practice a profession |
+
+Fixed Multipower slots require their full Active Point allocation. Several may operate together only when their total allocations fit the reserve. Modifiers inherited from a Framework or equipment list are included in each entry above.
+
+Augmented Strike is +6d6 Normal Damage. Strength 35 supplies 7d6, but the attack is capped at twice its purchased dice, for 12d6. It uses the costume Multipower and inherits its IIF restriction.
+
+| Value | Disadvantage |
+| ---: | --- |
+| 15 | Psychological Limitation: Code Against Killing; Common, Strong |
+| 15 | Psychological Limitation: Protective of innocents; Common, Strong |
+| 15 | Social Limitation: Secret identity as a forensic scientist; Frequently (11-), Major |
+| 15 | Social Limitation: Professional responsibilities at the crime laboratory; Frequently (11-), Major |
+| 15 | Hunted: Criminal organization exposed by her forensic investigations; 8- (Occasionally), Capabilities: More Powerful, Motivation: Capture |
+
+**Point summary:** Characteristics 88 + Powers 117 + Skills 42 + Perks 3 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
+
+## Xerxes (Psionic)
+
+**Concept:** A visitor from the thirty-first century who combines psionics, advanced clothing, compact sensors, and scientific training with private investigation.
+
+| STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 13 (3) | 18 (24) | 15 (15) | 20 (20) | 15 (5) | 3 (0) | 31 (1) | **68** |
+
+**Combat:** OCV 6, DCV 6, MCV 7, PER 13-. Defense 17 in Versatex clothing. Telekinetic Strike rolls 10d6 Normal Damage; Psionic Blast rolls 5d6 against Mental Defense.
+
+| Cost | Ability |
+| ---: | --- |
+| 2 | Sight Group Flash Defense 5; OAF: Stylish eye protection (-1) |
+| 5 | **Ground-penetrating Radar:** N-Ray Perception; OAF: Stylish eye protection (-1) |
+| 2 | **Light Amplification:** Nightvision; OAF: Stylish eye protection (-1) |
+| 5 | Radio Perception/Transmission; OAF: Stylish eye protection (-1) |
+| 50 | **Psionics:** Multipower, 50-point reserve |
+| 5 | Fixed slot: **Psionic Blast:** Mental Attack 5d6 Normal Damage |
+| 4 | Fixed slot: Telekinesis 30 STR |
+| 5 | Fixed slot: **Telekinetic strike:** Energy Blast 10d6 Normal Damage |
+| 5 | Fixed slot: Telepathy 10d6 |
+| 5 | Fixed slot: **Suggestion:** Mind Control 10d6 |
+| 9 | **Future tech:** Elemental Control, 14-point base; OIF (-1/2) |
+| 15 | Elemental Control slot: Flight 18 hexes; OIF: Flight ring (-1/2) |
+| 5 | **Instant Change:** Cosmetic Transform 2d6: clothing being worn into another outfit; Reversed by another use; Only clothing being worn: Only clothing being worn (-1/2), OIF: Versatex clothing (-1/2) |
+| 9 | Elemental Control slot: Defense +14; OIF: Versatex clothing (-1/2) |
+| 1 | Acting (Familiarity) 8- |
+| 3 | Breakfall 13- |
+| 3 | Bureaucratics 12- |
+| 3 | Computer Programming 13- |
+| 3 | Conversation 12- |
+| 1 | Criminology (Familiarity) 8- |
+| 3 | Deduction 13- |
+| 3 | Electronics 13- |
+| 3 | Forensic Medicine 13- |
+| 3 | Inventor 13- |
+| 3 | Paramedics 13- |
+| 3 | Persuasion 12- |
+| 2 | Science Skill: Anthropology 11- |
+| 3 | Science Skill: Biology 13- |
+| 3 | Science Skill: Chemistry 13- |
+| 3 | Science Skill: Nanotechnology 13- |
+| 3 | Science Skill: Physics 13- |
+| 1 | Science Skill: Temporal mechanics (Familiarity) 8- |
+| 1 | Security Systems (Familiarity) 8- |
+| 3 | PS: Private detective 12- |
+| 3 | Lightning Calculator |
+| 2 | Fringe Benefit: Nemesis Investigations; Private Investigator License |
+
+Fixed Multipower slots require their full Active Point allocation. Several may operate together only when their total allocations fit the reserve. Modifiers inherited from a Framework or equipment list are included in each entry above.
+
+Elemental Control shares a special effect and uses its normal cost rules; its slots do not allocate a Multipower reserve. Defense bought outside the Framework remains available independently.
+
+| Value | Disadvantage |
+| ---: | --- |
+| 15 | Hunted: ASGARD (Techno-fascist arms dealers); 8- (Occasionally), Capabilities: More Powerful, Motivation: Harshly Punish |
+| 5 | Hunted: Not Allowed in Las Vegas; 11- (Frequently), Capabilities: Less Powerful, Motivation: Harshly Punish, Limited Geographical Area |
+| 10 | Hunted: Temporal Constabulary; 8- (Occasionally), Capabilities: As Powerful, Motivation: Harshly Punish |
+| 10 | Psychological Limitation: Curious; Common, Moderate |
+| 20 | Psychological Limitation: Cares about people and wants to help; Very Common, Strong |
+| 15 | Social Limitation: Secret identity as The Man From The 31st Century; Very Frequently (14-), Minor |
+
+**Point summary:** Characteristics 68 + Powers 126 + Skills 51 + Perks 2 + Talents 3 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
+
+<!-- END HERO DESIGNER EXAMPLES -->

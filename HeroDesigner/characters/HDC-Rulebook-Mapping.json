@@ -1,0 +1,1670 @@
+[
+  {
+    "name": "Grimknight",
+    "file": "Grimknight-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "1551811659793",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Nightvision"
+      },
+      {
+        "id": "1551811709230",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Power Defense 5"
+      },
+      {
+        "id": "1552774888078",
+        "section": "ABILITIES",
+        "cost": 17,
+        "text": "**Mantle Of Arawn:** Damage Reduction, 25%; Power loses about a fourth of its effectiveness: Not vs. ferrous material (-1/4), OIF (-1/2)"
+      },
+      {
+        "id": "1551814277022",
+        "section": "ABILITIES",
+        "cost": 7,
+        "text": "**Mantle Of Arawn:** Flight 5 hexes; OIF (-1/2)"
+      },
+      {
+        "id": "1551812347555",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed Teleportation Location: Roof of New York County Supreme Court"
+      },
+      {
+        "id": "1551893599515",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed Teleportation Location: Roof of Griffith Observatory, Los Angeles"
+      },
+      {
+        "id": "1551465488259",
+        "section": "ABILITIES",
+        "cost": 27,
+        "text": "**Mantle Of Arawn:** Multipower, 40-point reserve; OIF (-1/2)"
+      },
+      {
+        "id": "1551811591237",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: Desolidification, affected normally by Magic; OIF (-1/2)"
+      },
+      {
+        "id": "1551801617947",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: Teleportation 16 hexes; OIF (-1/2), Safe Blind Teleport (+1/4)"
+      },
+      {
+        "id": "1551800450335",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: Teleportation 5 hexes; OIF (-1/2), Armor Piercing (+2 1/2), Safe Blind Teleport (+1/4)"
+      },
+      {
+        "id": "1551812613175",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: Teleportation 1 hexes; No Relative Velocity, x8 Increased Mass, Position Shift; OIF (-1/2), Safe Blind Teleport (+1/4)"
+      },
+      {
+        "id": "1551892399438",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: Teleportation 3 hexes; x8 Noncombat, Position Shift, No Relative Velocity; OIF (-1/2), Safe Blind Teleport (+1/4)"
+      },
+      {
+        "id": "1551814154926",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: Teleportation 1 hexes; No Relative Velocity, Position Shift, x1 Increased Mass; OIF (-1/2), Safe Blind Teleport (+1/4), MegaScale (+1); 1 hex = 1 km"
+      },
+      {
+        "id": "1551886081327",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "**Mundane equipment:** Multipower, 12-point reserve; OAF (-1)"
+      },
+      {
+        "id": "1551891623774",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: **Camera:** Compound Power: Infrared Perception; Telescopic (+2); Eidetic Memory; OAF (-1)"
+      },
+      {
+        "id": "1551886159387",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: **First aid kit:** Healing 1d6 Stamina; OAF (-1), Charges: 32"
+      },
+      {
+        "id": "1551891861810",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: **Flashlight:** Change Environment: flashlight illumination; OAF (-1)"
+      },
+      {
+        "id": "1551886676947",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: **Mini-SCUBA:** Life Support; Self-Contained Breathing; OAF (-1), Charges: 8: Ends if the breathing apparatus is removed; Continuing: 5 Minutes"
+      },
+      {
+        "id": "1551888528333",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: High Range Radio Perception; OAF (-1)"
+      },
+      {
+        "id": "1551886167373",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: **Smoke grenade:** Darkness, 1-hex radius, Sight Group; OAF (-1), Charges: 12: Ends if dispersed by strong wind; Continuing: 1 Minute"
+      },
+      {
+        "id": "1551745069033",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bureaucratics 12-"
+      },
+      {
+        "id": "1551745076186",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Concealment 12-"
+      },
+      {
+        "id": "1551745080444",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Conversation 12-"
+      },
+      {
+        "id": "1551745083492",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Criminology 12-"
+      },
+      {
+        "id": "1551745087827",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Deduction 12-"
+      },
+      {
+        "id": "1551745097429",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Interrogation 12-"
+      },
+      {
+        "id": "1551048460973",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "KS: New York 12-"
+      },
+      {
+        "id": "1551048923814",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Language: Spanish, basic conversation"
+      },
+      {
+        "id": "1551745107934",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lockpicking 13-"
+      },
+      {
+        "id": "1551048969891",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "PS: District Attorney 12-"
+      },
+      {
+        "id": "1551049091497",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 12-"
+      },
+      {
+        "id": "1551745117332",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Shadowing 12-"
+      },
+      {
+        "id": "1551054922671",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Stealth 13-"
+      },
+      {
+        "id": "1551049051894",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Streetwise 12-"
+      },
+      {
+        "id": "1551893136372",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "+2 with any three maneuvers or a tight group of attacks: Strike, Grab, Dodge"
+      },
+      {
+        "id": "1551745430556",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bump Of Direction"
+      },
+      {
+        "id": "1551049462390",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Reputation: Ruthless vigilante; How Widely Known: A medium-sized group, How Well Known: 11-"
+      },
+      {
+        "id": "1551825188330",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Computer Link: Access to FBI and Justice Department files"
+      },
+      {
+        "id": "1551824999102",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Hunted: Evil organization; 8- (Occasionally), Capabilities: As Powerful, Motivation: Harshly Punish"
+      },
+      {
+        "id": "1551053782112",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Hunted: Organized crime; 8- (Occasionally), Capabilities: As Powerful, Motivation: Harshly Punish, Extensive Non-Combat Influence"
+      },
+      {
+        "id": "1551053478172",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Psychological Limitation: Protective of innocents; Very Common, Strong"
+      },
+      {
+        "id": "1551824619135",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Secret identity; Frequently (11-), Major"
+      },
+      {
+        "id": "1552769721198",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Dependent NPC: Julie Scanlon, daughter of Senator Mary Scanlon and Michael \"Boss\" Scanlon; 11- (Occasionally), Usefulness: Normal, Useful Noncombat Position or Skills, Unaware of character's adventuring career/Secret ID"
+      }
+    ]
+  },
+  {
+    "name": "Manticore",
+    "file": "Manticore-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "1563565116075",
+        "section": "ABILITIES",
+        "cost": 30,
+        "text": "**Jet Wing:** Multipower, 60-point reserve; OAF: Jet wing (-1)"
+      },
+      {
+        "id": "1563567209435",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: **Grappling cable:** Telekinesis 40 STR; OAF: Jet wing (-1), Affects Whole Object (-1/4)"
+      },
+      {
+        "id": "1563565197609",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: **Laser machinguns:** Energy Blast 12d6 Normal Damage; OAF: Jet wing (-1)"
+      },
+      {
+        "id": "1563565434953",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: **Mini-rockets -- fire suppression foam:** Suppress 5d6; OAF: Jet wing (-1), Variable Effect: One Power At A Time (+1/4), Charges: 8: Ends if the foam is washed away or dispersed; Continuing: 5 Minutes, Area Of Effect: Radius (+1)"
+      },
+      {
+        "id": "1563565257408",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: **Mini-rockets -- restraining foam:** Entangle: 6 Durability and 6 Defense (fixed); OAF: Jet wing (-1), Charges: 32"
+      },
+      {
+        "id": "1563569081708",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: **Remote override:** Mind Control 12d6; OAF: Jet wing (-1), Normal Range (-1/4), Limited Class Of Minds: [Subset of a class] (-1/2)"
+      },
+      {
+        "id": "1563566797545",
+        "section": "ABILITIES",
+        "cost": 13,
+        "text": "**Manticore armor and jet wing:** Elemental Control, 20-point base; OIF (-1/2)"
+      },
+      {
+        "id": "1563567400486",
+        "section": "ABILITIES",
+        "cost": 25,
+        "text": "Elemental Control slot: Life Support; Immunity: All terrestrial poisons and chemical warfare agents, Immunity: All terrestrial diseases and biowarfare agents, Safe in High Pressure, Safe in High Radiation, Safe in Intense Cold, Safe in Intense Heat, Safe in Low Pressure/Vacuum, Self-Contained Breathing; OIF: Manticore armor (-1/2), Usable On Others: Usable Simultaneously (+1/2)"
+      },
+      {
+        "id": "1563566902989",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "Elemental Control slot: Flight 20 hexes; OAF: Jet wing (-1)"
+      },
+      {
+        "id": "1563567941327",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "Radar; OIF: Manticore armor (-1/2)"
+      },
+      {
+        "id": "1563567849207",
+        "section": "ABILITIES",
+        "cost": 7,
+        "text": "Radio Perception/Transmission; OIF: Manticore armor (-1/2)"
+      },
+      {
+        "id": "1563568564488",
+        "section": "ABILITIES",
+        "cost": 13,
+        "text": "Elemental Control slot: Defense +20; OIF: Manticore armor (-1/2)"
+      },
+      {
+        "id": "1563563193834",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Acrobatics 13-"
+      },
+      {
+        "id": "1563563195421",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Acting 13-"
+      },
+      {
+        "id": "1563563198786",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Breakfall 13-"
+      },
+      {
+        "id": "1563563202006",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bureaucratics 13-"
+      },
+      {
+        "id": "1563563208566",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Computer Programming 13-"
+      },
+      {
+        "id": "1563563226225",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Conversation 13-"
+      },
+      {
+        "id": "1563563244026",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Deduction 13-"
+      },
+      {
+        "id": "1563563248403",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Electronics 13-"
+      },
+      {
+        "id": "1563563254105",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "High Society 13-"
+      },
+      {
+        "id": "1563563258290",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Inventor 13-"
+      },
+      {
+        "id": "1563563596557",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Persuasion 13-"
+      },
+      {
+        "id": "1563564141620",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "PS: International pop star and celebrity scientist 13-"
+      },
+      {
+        "id": "1563563336163",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Science Skill: Chemistry 13-"
+      },
+      {
+        "id": "1563563282583",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Science Skill: Nanotechnology 13-"
+      },
+      {
+        "id": "1563563337502",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Science Skill: Physics 13-"
+      },
+      {
+        "id": "1563563338102",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Science Skill: Robotics 13-"
+      },
+      {
+        "id": "1563564964580",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lightning Calculator"
+      },
+      {
+        "id": "1563570058301",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Perfect Pitch"
+      },
+      {
+        "id": "1563564804902",
+        "section": "ABILITIES",
+        "cost": 9,
+        "text": "Reputation: Actor, singer, Olympic athlete, and celebrity super-scientist; How Widely Known: A large group, How Well Known: 14-"
+      },
+      {
+        "id": "1563634566607",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Hunted: The Warstar Empire; 8- (Occasionally), Capabilities: More Powerful, Motivation: Harshly Punish, PC has a Public ID or is otherwise very easy to find"
+      },
+      {
+        "id": "1563634375863",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Thrill seeker; Common, Moderate"
+      },
+      {
+        "id": "1563634402610",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Loves attention; Common, Moderate"
+      },
+      {
+        "id": "1563634416265",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Psychological Limitation: Cares about people and wants to help; Very Common, Strong"
+      },
+      {
+        "id": "1563634895859",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Public identity as internationally famous actress, singer, athlete, and celebrity scientist; Very Frequently (14-), Minor"
+      }
+    ]
+  },
+  {
+    "name": "Nemesis",
+    "file": "Nemesis-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "1563542823541",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Mental Defense +5"
+      },
+      {
+        "id": "1563384560308",
+        "section": "ABILITIES",
+        "cost": 60,
+        "text": "Multipower, 60-point reserve"
+      },
+      {
+        "id": "1563547782231",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Fixed slot: **Brain Aneurysm:** Energy Blast 3d6 Killing Damage; No Normal Defense: No vascular system or no brain (+1), Invisible Power Effects: Fully Invisible (+1)"
+      },
+      {
+        "id": "1563542322286",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Fixed slot: Clairsentience: Hearing Group; Targeting, Sight Group, Smell/Taste Group, Touch Group"
+      },
+      {
+        "id": "1563542496849",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Fixed slot: Clairsentience: Sight Group; Hearing Group, Precognition, Smell/Taste Group"
+      },
+      {
+        "id": "1563542709982",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Fixed slot: Mental Attack 6d6 Normal Damage"
+      },
+      {
+        "id": "1563542838628",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Fixed slot: Mind Control 12d6"
+      },
+      {
+        "id": "1563384925850",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Fixed slot: Telekinesis 20 STR; Invisible Power Effects: Fully Invisible (+1)"
+      },
+      {
+        "id": "1563543906053",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: **Telekinetic Flight:** Flight 7 hexes"
+      },
+      {
+        "id": "1563548265478",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Fixed slot: **Telekinetic knife:** Hand-To-Hand Attack +4d6 Killing Damage; Hand-To-Hand Attack, Invisible Power Effects: Fully Invisible (+1)"
+      },
+      {
+        "id": "1563543515184",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Fixed slot: Telepathy 12d6"
+      },
+      {
+        "id": "1563542274361",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Infrared Perception; OIF (-1/2)"
+      },
+      {
+        "id": "1563546914453",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Radio Perception; OIF (-1/2)"
+      },
+      {
+        "id": "1563543332940",
+        "section": "ABILITIES",
+        "cost": 18,
+        "text": "Defense +9; Hardened (+1/4), Combat Luck restrictions: Not asleep, unconscious, Stunned, accepting an attack, or knowingly injuring oneself; PER Roll may be required when Surprised (-1/4)"
+      },
+      {
+        "id": "1563542061834",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bribery 12-"
+      },
+      {
+        "id": "1563542072730",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bugging 13-"
+      },
+      {
+        "id": "1563377097380",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bureaucratics 12-"
+      },
+      {
+        "id": "1563377117726",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Concealment 13-"
+      },
+      {
+        "id": "1563377122431",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Conversation 12-"
+      },
+      {
+        "id": "1563377127032",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Criminology 13-"
+      },
+      {
+        "id": "1563377131031",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Deduction 13-"
+      },
+      {
+        "id": "1563542145723",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Demolitions 13-"
+      },
+      {
+        "id": "1563377147268",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "KS: Police Procedures 13-"
+      },
+      {
+        "id": "1563377187070",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lockpicking 13-"
+      },
+      {
+        "id": "1563377279211",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 13-"
+      },
+      {
+        "id": "1563377281718",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Shadowing 13-"
+      },
+      {
+        "id": "1563377284218",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Stealth 13-"
+      },
+      {
+        "id": "1563377286950",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Streetwise 12-"
+      },
+      {
+        "id": "1563546729646",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "+1 Overall"
+      },
+      {
+        "id": "1563377950564",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fringe Benefit; Private Investigator License"
+      },
+      {
+        "id": "1563544834892",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Dependent NPC: Donna the receptionist; 11- (Occasionally), Usefulness: Incompetent (-20 points or lower)"
+      },
+      {
+        "id": "1563544669028",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Hunted: Disgruntled former clients; 8- (Occasionally), Capabilities: Less Powerful, Motivation: Harshly Punish, PC has a Public ID or is otherwise very easy to find"
+      },
+      {
+        "id": "1563544140876",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Drinks too much; Common, Moderate"
+      },
+      {
+        "id": "1563544564774",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Pissed off by bullies, injustice, and assholes in general; Common, Strong"
+      },
+      {
+        "id": "1563545180906",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Reputation: Disliked by police for meddling in their cases; Frequently (11-), Known Only To A Small Group"
+      },
+      {
+        "id": "1563545081491",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Secret identity as \"burned\" spy; Frequently (11-), Major"
+      }
+    ]
+  },
+  {
+    "name": "Pulse",
+    "file": "Pulse-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "1551383856061",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Sight Group Flash Defense 5"
+      },
+      {
+        "id": "1568256032138",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Mental Defense +5"
+      },
+      {
+        "id": "1551465488259",
+        "section": "ABILITIES",
+        "cost": 48,
+        "text": "**Electrokinesis:** Multipower, 60-point reserve; Not under water (-1/4)"
+      },
+      {
+        "id": "1551051818914",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: **Electrical Interference:** Darkness, 8-hex radius, Radio Group; Not under water (-1/4), No Range (-1/2)"
+      },
+      {
+        "id": "1551382914656",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: **Electrostatic Levitation (Personal):** Flight 18 hexes; Not under water (-1/4)"
+      },
+      {
+        "id": "1551383647132",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: **Electrostatic Levitation (Objects):** Telekinesis 32 STR; Affects Porous; Conductive or magnetic material only (-1), No Range (-1/2)"
+      },
+      {
+        "id": "1551463500861",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: **EMP:** Dispel 4d6; Not under water (-1/4), Expanded Effect: All Powers Simultaneously (+2), Area Of Effect: Radius (+2); x16 Radius, No Range (-1/2)"
+      },
+      {
+        "id": "1551382241977",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Fixed slot: **Lightning Bolt:** Compound Power: Energy Blast 10d6 Normal Damage; Flash 2 Segments against Sight Group; Not under water (-1/4)"
+      },
+      {
+        "id": "1551461026642",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Fixed slot: **Lightning Storm:** Energy Blast 6d6 Normal Damage; Not under water (-1/4), Area Of Effect: Radius (+1)"
+      },
+      {
+        "id": "1559976140539",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Fixed slot: **Lightning Strike:** Energy Blast 12d6 Normal Damage; Not under water (-1/4)"
+      },
+      {
+        "id": "1559975220441",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Fixed slot: **Overload:** Dispel 16d6; Not under water (-1/4), Expanded Effect: One At A Time (+1/4)"
+      },
+      {
+        "id": "1551050681305",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Fixed slot: **Taser:** Energy Blast 6d6 Normal Damage; Not under water (-1/4), No Normal Defense: Insulated clothing or has electrical powers (+1)"
+      },
+      {
+        "id": "1551382690098",
+        "section": "ABILITIES",
+        "cost": 20,
+        "text": "Defense +20; Only Works Against Electricity (-1)"
+      },
+      {
+        "id": "1551052226001",
+        "section": "ABILITIES",
+        "cost": 21,
+        "text": "**Electrostatic Sphere:** Defense +13; Nonpersistent (-1/4)"
+      },
+      {
+        "id": "1551054846831",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Acting 12-"
+      },
+      {
+        "id": "1551049253970",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Combat Driving 13-"
+      },
+      {
+        "id": "1551052418998",
+        "section": "ABILITIES",
+        "cost": 12,
+        "text": "+4 with any three maneuvers or a tight group of attacks: Electrical Attacks"
+      },
+      {
+        "id": "1551048437046",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Electronics 12-"
+      },
+      {
+        "id": "1551048460973",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "KS: Music 12-"
+      },
+      {
+        "id": "1551048969891",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "PS: DJ 12-"
+      },
+      {
+        "id": "1551049091497",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 12-"
+      },
+      {
+        "id": "1551054922671",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Stealth 13-"
+      },
+      {
+        "id": "1551049051894",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Streetwise 12-"
+      },
+      {
+        "id": "1551049137192",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Survival 12-"
+      },
+      {
+        "id": "1551054932507",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Systems Operation 12-"
+      },
+      {
+        "id": "1551049462390",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Reputation: DJ and musician; How Widely Known: A small to medium sized group, How Well Known: 8-"
+      },
+      {
+        "id": "1568255469535",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Hunted: Her super ex-boyfriend; 8- (Occasionally), Capabilities: As Powerful, Motivation: Harshly Punish, PC has a Public ID or is otherwise very easy to find"
+      },
+      {
+        "id": "1551053782112",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Hunted: Sketchy pharmaceutical company; 8- (Occasionally), Capabilities: As Powerful, Motivation: Capture, PC has a Public ID or is otherwise very easy to find"
+      },
+      {
+        "id": "1551053478172",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Psychological Limitation: Meddling kid; Very Common, Strong"
+      },
+      {
+        "id": "1568255199393",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Sucker for an underdog; Common, Strong"
+      },
+      {
+        "id": "1551895150527",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Social Limitation: Semi-famous; Frequently (11-), Minor"
+      }
+    ]
+  },
+  {
+    "name": "SAT-YR9",
+    "file": "SAT-YR9-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "1774487472585",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Running +3 hexes"
+      },
+      {
+        "id": "1774487472668",
+        "section": "ABILITIES",
+        "cost": -2,
+        "text": "Swimming -2 hexes; cannot swim"
+      },
+      {
+        "id": "1774487473239",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Leaping +1 hexes"
+      },
+      {
+        "id": "1774488147880",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "**Android Body:** Elemental Control, 4-point base"
+      },
+      {
+        "id": "1774487854143",
+        "section": "ABILITIES",
+        "cost": 13,
+        "text": "Elemental Control slot: Life Support; Eating: Character only has to eat once per year, Longevity: Immortal, Self-Contained Breathing"
+      },
+      {
+        "id": "1774487987801",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Elemental Control slot: Infrared Perception; Discriminatory"
+      },
+      {
+        "id": "1774488003168",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Elemental Control slot: Ultrasonic Perception; 360-degree arc"
+      },
+      {
+        "id": "1774488031213",
+        "section": "ABILITIES",
+        "cost": 11,
+        "text": "Elemental Control slot: Healing 2d6 Stamina; Self Only (-1/2)"
+      },
+      {
+        "id": "1774488108238",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Elemental Control slot: Defense +5"
+      },
+      {
+        "id": "1774488786958",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Defense +3; Hardened (+1/4), Combat Luck restrictions: Not asleep, unconscious, Stunned, accepting an attack, or knowingly injuring oneself; PER Roll may be required when Surprised (-1/4)"
+      },
+      {
+        "id": "1774488479269",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Acting 12-"
+      },
+      {
+        "id": "1774488485598",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Breakfall 13-"
+      },
+      {
+        "id": "1774488493297",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bugging 13-"
+      },
+      {
+        "id": "1774490051591",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "+1 with Assassin Skills"
+      },
+      {
+        "id": "1774488496464",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Climbing 13-"
+      },
+      {
+        "id": "1774488502285",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Computer Programming 13-"
+      },
+      {
+        "id": "1774488460363",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Concealment 13-"
+      },
+      {
+        "id": "1774488444572",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Deduction 13-"
+      },
+      {
+        "id": "1774488433862",
+        "section": "ABILITIES",
+        "cost": 7,
+        "text": "Disguise 15-"
+      },
+      {
+        "id": "1774488597403",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Electronics 13-"
+      },
+      {
+        "id": "1774488611345",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Interrogation 12-"
+      },
+      {
+        "id": "1774488615736",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lockpicking 13-"
+      },
+      {
+        "id": "1774488631376",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Mimicry 13-"
+      },
+      {
+        "id": "1774488643027",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "PS: Assassin 13-"
+      },
+      {
+        "id": "1774488671924",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 13-"
+      },
+      {
+        "id": "1774488464957",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Shadowing 13-"
+      },
+      {
+        "id": "1774488467182",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Stealth 13-"
+      },
+      {
+        "id": "1774488686936",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Tactics 13-"
+      },
+      {
+        "id": "1774488696041",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Tracking 13-"
+      },
+      {
+        "id": "1774488700552",
+        "section": "ABILITIES",
+        "cost": 8,
+        "text": "Weapon Familiarity: Common Melee Weapons, Common Missile Weapons, Small Arms, Energy Weapons"
+      },
+      {
+        "id": "1774488781363",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Absolute Time Sense"
+      },
+      {
+        "id": "1774489858676",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Resistance +1"
+      },
+      {
+        "id": "1774488767522",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Martial Dodge"
+      },
+      {
+        "id": "1774488763477",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Martial Strike"
+      },
+      {
+        "id": "1774489517440",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Killing Strike"
+      },
+      {
+        "id": "1774489483468",
+        "section": "ABILITIES",
+        "cost": 12,
+        "text": "+3 HTH Damage Classes"
+      },
+      {
+        "id": "1774489792132",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Accidental Change: Heavy Electrical Shock; Chance To Change: Infrequently (8-), Uncommon"
+      },
+      {
+        "id": "1774487664456",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Distinctive Features: Distinctive Features-Android; Concealable, Always Noticed and Causes Major Reaction, Detectable By Commonly-Used Senses"
+      },
+      {
+        "id": "1774487706373",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Hunted: Enemies of Lost & Found; 8- (Occasionally), Capabilities: More Powerful, Motivation: Harshly Punish"
+      },
+      {
+        "id": "1774487739521",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Physical Limitation: Cannot Swim; Limitation Occurs: Infrequently, Limitation Impairs: Fully Impairing"
+      },
+      {
+        "id": "1774489440797",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Physical Limitation: Heavier than Normal; Limitation Occurs: Infrequently, Limitation Impairs: Slightly Impairing"
+      },
+      {
+        "id": "1774487789716",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Backs the Underdog; Common, Moderate"
+      },
+      {
+        "id": "1774487807380",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Psychological Limitation: Curious; Uncommon, Moderate"
+      },
+      {
+        "id": "1774487819597",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Social Limitation: Android (Second Cless Citizen); Occasionally (8-), Minor"
+      }
+    ]
+  },
+  {
+    "name": "Widow",
+    "file": "Widow-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "1563379230184",
+        "section": "ABILITIES",
+        "cost": 8,
+        "text": "Clinging; IIF (-1/4)"
+      },
+      {
+        "id": "1563382110336",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Computer Programming 11-"
+      },
+      {
+        "id": "1563381321704",
+        "section": "ABILITIES",
+        "cost": 15,
+        "text": "Life Support; Safe in High Pressure, Safe in High Radiation, Safe in Intense Cold, Safe in Intense Heat, Safe in Low Pressure/Vacuum, Self-Contained Breathing; IIF (-1/4)"
+      },
+      {
+        "id": "1563381797098",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "High Range Radio Perception; IIF (-1/4)"
+      },
+      {
+        "id": "1563381811727",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Infrared Perception; IIF (-1/4)"
+      },
+      {
+        "id": "1563381839799",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Ultraviolet Perception; IIF (-1/4)"
+      },
+      {
+        "id": "1563384560308",
+        "section": "ABILITIES",
+        "cost": 40,
+        "text": "Multipower, 50-point reserve; IIF (-1/4)"
+      },
+      {
+        "id": "1563385605997",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: Cosmetic Transform 2d6: one set of clothing being worn into one costume and vice-versa; Healed back by: ; IIF (-1/4), Only clothing being worn: Only clothing being worn (-1/2)"
+      },
+      {
+        "id": "1563384888577",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Fixed slot: Entangle: 5 Durability and 5 Defense (fixed); IIF (-1/4)"
+      },
+      {
+        "id": "1563385079834",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: Gliding 20 hexes; IIF (-1/4)"
+      },
+      {
+        "id": "1563384904391",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: Swinging 20 hexes; IIF (-1/4)"
+      },
+      {
+        "id": "1563384925850",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Fixed slot: Telekinesis 30 STR; IIF (-1/4)"
+      },
+      {
+        "id": "1563385810872",
+        "section": "ABILITIES",
+        "cost": 19,
+        "text": "Defense +12; IIF (-1/4)"
+      },
+      {
+        "id": "widow-augmented-strike",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: **Augmented Strike:** Hand-To-Hand Attack +6d6 Normal Damage; IIF (-1/4)"
+      },
+      {
+        "id": "1563377069509",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Acrobatics 13-"
+      },
+      {
+        "id": "1563377090552",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Breakfall 13-"
+      },
+      {
+        "id": "1563377097380",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Bureaucratics (Familiarity) 8-"
+      },
+      {
+        "id": "1563377098545",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Climbing 13-"
+      },
+      {
+        "id": "1563377117726",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Concealment (Familiarity) 8-"
+      },
+      {
+        "id": "1563377122431",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Conversation (Familiarity) 8-"
+      },
+      {
+        "id": "1563377127032",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Criminology 12-"
+      },
+      {
+        "id": "1563377131031",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Deduction 12-"
+      },
+      {
+        "id": "1563377135949",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Forensic Medicine 12-"
+      },
+      {
+        "id": "1563377147268",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "KS: Police Procedures (Familiarity) 8-"
+      },
+      {
+        "id": "1563377187070",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lockpicking 13-"
+      },
+      {
+        "id": "1563377195778",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Paramedics 12-"
+      },
+      {
+        "id": "1563377265905",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Science Skill: Biology (Familiarity) 8-"
+      },
+      {
+        "id": "1563377279211",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 12-"
+      },
+      {
+        "id": "1563377281718",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Shadowing (Familiarity) 8-"
+      },
+      {
+        "id": "1563377284218",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Stealth 13-"
+      },
+      {
+        "id": "1563377286950",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Streetwise 12-"
+      },
+      {
+        "id": "1563377312060",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Tracking 12-"
+      },
+      {
+        "id": "1563377950564",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fringe Benefit; Private Investigator License"
+      },
+      {
+        "id": "1563377997059",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fringe Benefit; License to practice a profession"
+      },
+      {
+        "id": "widow-psych-0",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Code Against Killing; Common, Strong"
+      },
+      {
+        "id": "widow-psych-1",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Protective of innocents; Common, Strong"
+      },
+      {
+        "id": "widow-social-0",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Secret identity as a forensic scientist; Frequently (11-), Major"
+      },
+      {
+        "id": "widow-social-1",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Professional responsibilities at the crime laboratory; Frequently (11-), Major"
+      },
+      {
+        "id": "widow-hunted",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Hunted: Criminal organization exposed by her forensic investigations; 8- (Occasionally), Capabilities: More Powerful, Motivation: Capture"
+      }
+    ]
+  },
+  {
+    "name": "Xerxes (Psionic)",
+    "file": "Xerxes-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "1565202311013",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Sight Group Flash Defense 5; OAF: Stylish eye protection (-1)"
+      },
+      {
+        "id": "1565202311005",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "**Ground-penetrating Radar:** N-Ray Perception; OAF: Stylish eye protection (-1)"
+      },
+      {
+        "id": "1568253440144",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "**Light Amplification:** Nightvision; OAF: Stylish eye protection (-1)"
+      },
+      {
+        "id": "1565202311009",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Radio Perception/Transmission; OAF: Stylish eye protection (-1)"
+      },
+      {
+        "id": "1565198388994",
+        "section": "ABILITIES",
+        "cost": 50,
+        "text": "**Psionics:** Multipower, 50-point reserve"
+      },
+      {
+        "id": "1565198505620",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Fixed slot: **Psionic Blast:** Mental Attack 5d6 Normal Damage"
+      },
+      {
+        "id": "1565198389155",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Fixed slot: Telekinesis 30 STR"
+      },
+      {
+        "id": "1565198529933",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Fixed slot: **Telekinetic strike:** Energy Blast 10d6 Normal Damage"
+      },
+      {
+        "id": "1565199159184",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Fixed slot: Telepathy 10d6"
+      },
+      {
+        "id": "1565199148673",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Fixed slot: **Suggestion:** Mind Control 10d6"
+      },
+      {
+        "id": "1563566797545",
+        "section": "ABILITIES",
+        "cost": 9,
+        "text": "**Future tech:** Elemental Control, 14-point base; OIF (-1/2)"
+      },
+      {
+        "id": "1563566902989",
+        "section": "ABILITIES",
+        "cost": 15,
+        "text": "Elemental Control slot: Flight 18 hexes; OIF: Flight ring (-1/2)"
+      },
+      {
+        "id": "1565200633449",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "**Instant Change:** Cosmetic Transform 2d6: clothing being worn into another outfit; Healed back by: ; Only clothing being worn: Only clothing being worn (-1/2), OIF: Versatex clothing (-1/2)"
+      },
+      {
+        "id": "1563568564488",
+        "section": "ABILITIES",
+        "cost": 9,
+        "text": "Elemental Control slot: Defense +14; OIF: Versatex clothing (-1/2)"
+      },
+      {
+        "id": "1565285230861",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Acting (Familiarity) 8-"
+      },
+      {
+        "id": "1563563198786",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Breakfall 13-"
+      },
+      {
+        "id": "1565285162826",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bureaucratics 12-"
+      },
+      {
+        "id": "1563563208566",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Computer Programming 13-"
+      },
+      {
+        "id": "1563563226225",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Conversation 12-"
+      },
+      {
+        "id": "1565285265887",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Criminology (Familiarity) 8-"
+      },
+      {
+        "id": "1563563244026",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Deduction 13-"
+      },
+      {
+        "id": "1563563248403",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Electronics 13-"
+      },
+      {
+        "id": "1565193441420",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Forensic Medicine 13-"
+      },
+      {
+        "id": "1563563258290",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Inventor 13-"
+      },
+      {
+        "id": "1565193388762",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Paramedics 13-"
+      },
+      {
+        "id": "1563563596557",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Persuasion 12-"
+      },
+      {
+        "id": "1565278084450",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Science Skill: Anthropology 11-"
+      },
+      {
+        "id": "1565193363738",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Science Skill: Biology 13-"
+      },
+      {
+        "id": "1563563336163",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Science Skill: Chemistry 13-"
+      },
+      {
+        "id": "1563563282583",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Science Skill: Nanotechnology 13-"
+      },
+      {
+        "id": "1563563337502",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Science Skill: Physics 13-"
+      },
+      {
+        "id": "1563563338102",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Science Skill: Temporal mechanics (Familiarity) 8-"
+      },
+      {
+        "id": "1565193480006",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Security Systems (Familiarity) 8-"
+      },
+      {
+        "id": "1565221062242",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "PS: Private detective 12-"
+      },
+      {
+        "id": "1563564964580",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lightning Calculator"
+      },
+      {
+        "id": "1565284854810",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fringe Benefit: Nemesis Investigations; Private Investigator License"
+      },
+      {
+        "id": "1563634844097",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Hunted: ASGARD (Techno-fascist arms dealers); 8- (Occasionally), Capabilities: More Powerful, Motivation: Harshly Punish"
+      },
+      {
+        "id": "1565283738054",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Hunted: Not Allowed in Las Vegas; 11- (Frequently), Capabilities: Less Powerful, Motivation: Harshly Punish, Limited Geographical Area"
+      },
+      {
+        "id": "1563634566607",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Hunted: Temporal Constabulary; 8- (Occasionally), Capabilities: As Powerful, Motivation: Harshly Punish"
+      },
+      {
+        "id": "1563634375863",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Curious; Common, Moderate"
+      },
+      {
+        "id": "1563634416265",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Psychological Limitation: Cares about people and wants to help; Very Common, Strong"
+      },
+      {
+        "id": "1563634895859",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Secret identity as The Man From The 31st Century; Very Frequently (14-), Minor"
+      }
+    ]
+  }
+]

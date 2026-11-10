@@ -2,9 +2,10 @@
 
 The current examples are Standard Superheroes: **175 Base Points + 75 actual
 Disadvantage Points = 250 spent Character Points**, with **0 experience** and
-**0 unspent points**. The twelve examples in the rules and seven HDC examples
-are different sets of characters; the book's gadget-based Xerxes and the HDC's
-psionic Xerxes retain their respective concepts.
+**0 unspent points**. All nineteen characters now have both a rulebook write-up and an editable HDC
+file. The gadget-based Xerxes Chuan and Xerxes (Psionic) remain distinct builds.
+[Counterparts.md](characters/Counterparts.md) links every HDC file to its matching
+rulebook heading.
 
 ## Installation
 
@@ -59,13 +60,14 @@ python3 HeroDesigner/audit_batch.py
 python3 HeroDesigner/audit_xerxes.py
 ```
 
-The checks cover all nineteen current examples, characteristic purchase arithmetic,
+The checks cover all nineteen characters in both formats, each corresponding
+purchase and characteristic value, characteristic purchase arithmetic,
 actual Disadvantage values and category limits in the HDCs, known definitions and
 options, object references, Framework capacity, Damage Reduction costs, embedded
 Defense definitions, and the 175/75/250/0/0 budget. Historical source uploads are
 not needed. These are source checks, not the Hero Designer calculation engine.
 
-Application validation still needs to confirm all seven files open, display 250
+Application validation still needs to confirm all nineteen files open, display 250
 spent/250 available and 0 experience/unspent, retain DEF and Defense Powers, and
 preserve those values after save/reopen. At TGH 15, verify natural DEF 3 and STA 30
 before purchases; at STR 50/TGH 15, DEF must still derive from TGH. A wrapper alone
@@ -76,6 +78,24 @@ The Skills, Talents, Powers, Modifiers, and Disadvantages catalog remains a work
 in progress; these checks cover the definitions used by the current examples.
 Whole-die options, resource-free Powers, and other engine behavior outside that
 scope still need a full conversion review.
+
+## Rebuilding the counterparts
+
+```sh
+python3 HeroDesigner/build_rulebook_characters.py
+python3 HeroDesigner/export_hdc_examples.py
+python3 HeroDesigner/audit_examples.py
+python3 HeroDesigner/audit_batch.py
+```
+
+The first script reads the twelve original rulebook builds and creates their HDC
+counterparts, including native Skill Enhancer lists and Framework references. It
+checks every individual purchase against its printed cost. The second reads the
+seven original HDC builds and replaces only their delimited sections in the
+sample chapter. The mapping JSON files let the audit compare both directions.
+Shared and embedded templates must remain synchronized when catalog rules change.
+The new files include the full published descriptions and special procedures in
+character notes. No cost-only placeholder Powers or Skills are used.
 
 ## Historical tools
 

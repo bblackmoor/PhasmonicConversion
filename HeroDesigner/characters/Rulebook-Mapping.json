@@ -1,0 +1,2240 @@
+[
+  {
+    "name": "Avalon",
+    "file": "Avalon-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Avalon-11",
+        "section": "ABILITIES",
+        "cost": 27,
+        "text": "Containment Field: Defense +16, Hardened (+1/4), Nonpersistent (-1/4), Only In Heroic Identity (-1/4); 40 Active Points"
+      },
+      {
+        "id": "book-Avalon-12",
+        "section": "ABILITIES",
+        "cost": 50,
+        "text": "Conversion Beam: Energy Blast 10d6 Normal Damage"
+      },
+      {
+        "id": "book-Avalon-13",
+        "section": "ABILITIES",
+        "cost": 16,
+        "text": "Neutrino Flight: Flight 10 hexes, Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Avalon-14",
+        "section": "ABILITIES",
+        "cost": 32,
+        "text": "Neutrino State: Desolidification, affected normally by energy fields, Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Avalon-15",
+        "section": "ABILITIES",
+        "cost": 14,
+        "text": "Environmental Envelope: Self-Contained Breathing; Safe Environments: vacuum, high radiation, intense cold, and intense heat; Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Avalon-16",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Sight Group Flash Defense 5, OIF (-1/2)"
+      },
+      {
+        "id": "book-Avalon-17",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bureaucratics 13-"
+      },
+      {
+        "id": "book-Avalon-18",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Conversation 13-"
+      },
+      {
+        "id": "book-Avalon-19",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Teamwork 13-"
+      },
+      {
+        "id": "book-Avalon-20",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Linguist"
+      },
+      {
+        "id": "book-Avalon-21",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "English, idiomatic"
+      },
+      {
+        "id": "book-Avalon-22",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Russian, fluent conversation"
+      },
+      {
+        "id": "book-Avalon-23",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "German, fluent conversation"
+      },
+      {
+        "id": "book-Avalon-24",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "PS: Volleyball 11-"
+      },
+      {
+        "id": "book-Avalon-25",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Hunted by the Hearth Guard, more powerful, 8-, publicly known"
+      },
+      {
+        "id": "book-Avalon-26",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Code Against Killing, Common, Strong"
+      },
+      {
+        "id": "book-Avalon-27",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Overconfident, Common, Moderate"
+      },
+      {
+        "id": "book-Avalon-28",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Reputation: Former supervillain, 11-"
+      },
+      {
+        "id": "book-Avalon-29",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Secret identity, Frequently, Major"
+      },
+      {
+        "id": "book-Avalon-30",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Distinctive Features: Neutrino energy signature, not concealable, detectable only with specialized senses"
+      }
+    ]
+  },
+  {
+    "name": "Banshe",
+    "file": "Banshe-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Banshe-11",
+        "section": "ABILITIES",
+        "cost": 29,
+        "text": "Sonic Field: Defense +18, Nonpersistent (-1/4)"
+      },
+      {
+        "id": "book-Banshe-12",
+        "section": "ABILITIES",
+        "cost": 32,
+        "text": "Sound-Riding: Flight 16 hexes"
+      },
+      {
+        "id": "book-Banshe-13",
+        "section": "ABILITIES",
+        "cost": 67,
+        "text": "Sonic Cone: Energy Blast 10d6 Killing Damage, Area Of Effect Cone (+1), No Range (-1/2); 100 Active Points"
+      },
+      {
+        "id": "book-Banshe-14",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "+2 with Normal Hearing PER Rolls"
+      },
+      {
+        "id": "book-Banshe-15",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Perfect Pitch"
+      },
+      {
+        "id": "book-Banshe-16",
+        "section": "ABILITIES",
+        "cost": 15,
+        "text": "+3 with all sonic attacks (broad group)"
+      },
+      {
+        "id": "book-Banshe-17",
+        "section": "ABILITIES",
+        "cost": 9,
+        "text": "Mental Defense +9"
+      },
+      {
+        "id": "book-Banshe-18",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Streetwise 12-"
+      },
+      {
+        "id": "book-Banshe-19",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Conversation 12-"
+      },
+      {
+        "id": "book-Banshe-20",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Jack Of All Trades"
+      },
+      {
+        "id": "book-Banshe-21",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "PS: Singer 11-"
+      },
+      {
+        "id": "book-Banshe-22",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "PS: Bassist 11-"
+      },
+      {
+        "id": "book-Banshe-23",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "PS: Songwriter 11-"
+      },
+      {
+        "id": "book-Banshe-24",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "PS: Guitarist 11-"
+      },
+      {
+        "id": "book-Banshe-25",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "PS: Keyboardist 11-"
+      },
+      {
+        "id": "book-Banshe-26",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Enraged when seriously frustrated, Common, 11- to become Enraged, 14- to recover"
+      },
+      {
+        "id": "book-Banshe-27",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Hunted by Genocide, more powerful, 8-, publicly known"
+      },
+      {
+        "id": "book-Banshe-28",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Overconfident, Common, Moderate"
+      },
+      {
+        "id": "book-Banshe-29",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Public identity, Frequently, Major"
+      },
+      {
+        "id": "book-Banshe-30",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Reputation: Destructive and confrontational performer, 8-"
+      },
+      {
+        "id": "book-Banshe-31",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Unluck 2d6"
+      }
+    ]
+  },
+  {
+    "name": "Blueshift",
+    "file": "Blueshift-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Blueshift-11",
+        "section": "ABILITIES",
+        "cost": 21,
+        "text": "Maglev Skates: Running +16 hexes, OIF (-1/2)"
+      },
+      {
+        "id": "book-Blueshift-12",
+        "section": "ABILITIES",
+        "cost": 35,
+        "text": "Hyperkinetic Impact: Hand-to-Hand Attack +7d6 Normal Damage"
+      },
+      {
+        "id": "book-Blueshift-13",
+        "section": "ABILITIES",
+        "cost": 8,
+        "text": "Armored costume: Defense +6, OIF (-1/2)"
+      },
+      {
+        "id": "book-Blueshift-14",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Infrared Perception, OIF (-1/2)"
+      },
+      {
+        "id": "book-Blueshift-15",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "Detect Defense, Range and Discriminatory, OIF (-1/2)"
+      },
+      {
+        "id": "book-Blueshift-16",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Radio Perception, OIF (-1/2)"
+      },
+      {
+        "id": "book-Blueshift-17",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Longevity: Does Not Age"
+      },
+      {
+        "id": "book-Blueshift-18",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Martial Strike"
+      },
+      {
+        "id": "book-Blueshift-19",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Martial Dodge"
+      },
+      {
+        "id": "book-Blueshift-20",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Martial Throw"
+      },
+      {
+        "id": "book-Blueshift-21",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "+2 with all hand-to-hand combat"
+      },
+      {
+        "id": "book-Blueshift-22",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Acrobatics 15-"
+      },
+      {
+        "id": "book-Blueshift-23",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Breakfall 15-"
+      },
+      {
+        "id": "book-Blueshift-24",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Combat Driving 15-"
+      },
+      {
+        "id": "book-Blueshift-25",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Paramedics 13-"
+      },
+      {
+        "id": "book-Blueshift-26",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Stealth 15-"
+      },
+      {
+        "id": "book-Blueshift-27",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Tactics 13-"
+      },
+      {
+        "id": "book-Blueshift-28",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Teamwork 15-"
+      },
+      {
+        "id": "book-Blueshift-29",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Weapon Familiarity: Small Arms"
+      },
+      {
+        "id": "book-Blueshift-30",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Spanish, fluent conversation"
+      },
+      {
+        "id": "book-Blueshift-31",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Transport Familiarity: Skating"
+      },
+      {
+        "id": "book-Blueshift-32",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fringe Benefit: National police powers"
+      },
+      {
+        "id": "book-Blueshift-33",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Hunted by Genocide, more powerful, 8-, publicly known"
+      },
+      {
+        "id": "book-Blueshift-34",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Code Against Killing, Common, Strong"
+      },
+      {
+        "id": "book-Blueshift-35",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Public identity, Frequently, Major"
+      },
+      {
+        "id": "book-Blueshift-36",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Extreme Reputation: Former terrorist, 11-"
+      },
+      {
+        "id": "book-Blueshift-37",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Vulnerability: x1 1/2 damage from poisons and disease attacks, Common"
+      }
+    ]
+  },
+  {
+    "name": "Doctor Neutron",
+    "file": "Doctor-Neutron-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Doctor-Neutron-11",
+        "section": "ABILITIES",
+        "cost": 16,
+        "text": "Starjade Armor: Defense +12, OIF ring (-1/2)"
+      },
+      {
+        "id": "book-Doctor-Neutron-12",
+        "section": "ABILITIES",
+        "cost": 40,
+        "text": "Starjade Ring: Multipower, 60-point reserve, OIF ring (-1/2)"
+      },
+      {
+        "id": "book-Doctor-Neutron-13",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: Energy Projection, Energy Blast 10d6 Normal Damage, OIF (-1/2)"
+      },
+      {
+        "id": "book-Doctor-Neutron-14",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: Binding Shapes, Entangle 5d6, OIF (-1/2)"
+      },
+      {
+        "id": "book-Doctor-Neutron-15",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Fixed slot: Gravitic Manipulator, Telekinesis 40 STR, OIF (-1/2)"
+      },
+      {
+        "id": "book-Doctor-Neutron-16",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Fixed slot: Group Flight, Flight 20 hexes, Usable Simultaneously by one other person (+1/2), OIF (-1/2); 60 Active Points"
+      },
+      {
+        "id": "book-Doctor-Neutron-17",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: Barrier Shape, Force Wall +8 Defense, 6 meters long, OIF (-1/2)"
+      },
+      {
+        "id": "book-Doctor-Neutron-18",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: Protective Shapes, Self-Contained Breathing and Safe Environments: vacuum, high radiation, intense cold, and intense heat; Usable Simultaneously by one other person (+1/2), OIF (-1/2)"
+      },
+      {
+        "id": "book-Doctor-Neutron-19",
+        "section": "ABILITIES",
+        "cost": 8,
+        "text": "High Range Radio Perception, OIF ring (-1/2)"
+      },
+      {
+        "id": "book-Doctor-Neutron-20",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Combat Luck: +3 Hardened Defense"
+      },
+      {
+        "id": "book-Doctor-Neutron-21",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bureaucratics 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-22",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Conversation 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-23",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Deduction 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-24",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Paramedics 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-25",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Persuasion 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-26",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Scientist"
+      },
+      {
+        "id": "book-Doctor-Neutron-27",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Biology 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-28",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Chemistry 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-29",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Medicine 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-30",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Power: Starjade Ring 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-31",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fringe Benefit: National police powers"
+      },
+      {
+        "id": "book-Doctor-Neutron-32",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Money: Well off"
+      },
+      {
+        "id": "book-Doctor-Neutron-33",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "+2 with Starjade Ring attacks (broad group)"
+      },
+      {
+        "id": "book-Doctor-Neutron-34",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Eidetic Memory"
+      },
+      {
+        "id": "book-Doctor-Neutron-35",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Electronics 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-36",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Inventor 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-37",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Systems Operation 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-38",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Teamwork 13-"
+      },
+      {
+        "id": "book-Doctor-Neutron-39",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "SS: Physics 14-"
+      },
+      {
+        "id": "book-Doctor-Neutron-40",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Contact: A federal scientific liaison 12-"
+      },
+      {
+        "id": "book-Doctor-Neutron-41",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Reputation: Founding superhero, national, 14-"
+      },
+      {
+        "id": "book-Doctor-Neutron-42",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Hunted by the Fourth Reich, more powerful, 8-, publicly known"
+      },
+      {
+        "id": "book-Doctor-Neutron-43",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Watched by the United States government, as powerful with extensive influence, 8-, publicly known"
+      },
+      {
+        "id": "book-Doctor-Neutron-44",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Old-fashioned morality, Common, Moderate"
+      },
+      {
+        "id": "book-Doctor-Neutron-45",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Overconfident, Common, Moderate"
+      },
+      {
+        "id": "book-Doctor-Neutron-46",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Public identity, Frequently, Major"
+      },
+      {
+        "id": "book-Doctor-Neutron-47",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Vulnerability: x1 1/2 damage from cold attacks, Common"
+      }
+    ]
+  },
+  {
+    "name": "Doctor Redgrave",
+    "file": "Doctor-Redgrave-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Doctor-Redgrave-11",
+        "section": "ABILITIES",
+        "cost": 20,
+        "text": "Augmented Musculature: Strength +25, Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Doctor-Redgrave-12",
+        "section": "ABILITIES",
+        "cost": 19,
+        "text": "Integrated Armor: Defense +12, Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Doctor-Redgrave-13",
+        "section": "ABILITIES",
+        "cost": 16,
+        "text": "Tentacles: Stretching 8 meters, Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Doctor-Redgrave-14",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Extra Limbs, Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Doctor-Redgrave-15",
+        "section": "ABILITIES",
+        "cost": 24,
+        "text": "Bladed Claws: Hand-to-Hand Attack +6d6 Killing Damage, Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Doctor-Redgrave-16",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "High Range Radio Perception, Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Doctor-Redgrave-17",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Mental Awareness, Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Doctor-Redgrave-18",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Infrared Perception, Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Doctor-Redgrave-19",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Sight Group Flash Defense 5, Only In Heroic Identity (-1/4)"
+      },
+      {
+        "id": "book-Doctor-Redgrave-20",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Absolute Time Sense"
+      },
+      {
+        "id": "book-Doctor-Redgrave-21",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lightning Calculator"
+      },
+      {
+        "id": "book-Doctor-Redgrave-22",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Speed Reading x10"
+      },
+      {
+        "id": "book-Doctor-Redgrave-23",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Scientist"
+      },
+      {
+        "id": "book-Doctor-Redgrave-24",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Cybernetics 14-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-25",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Genetics 14-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-26",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Medicine 14-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-27",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Computer Programming 14-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-28",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Electronics 14-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-29",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Inventor 14-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-30",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 14-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-31",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Systems Operation 14-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-32",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Tactics 14-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-33",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "+2 with all hand-to-hand combat"
+      },
+      {
+        "id": "book-Doctor-Redgrave-34",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Eidetic Memory"
+      },
+      {
+        "id": "book-Doctor-Redgrave-35",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Paramedics 14-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-36",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Materials Science 14-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-37",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Distinctive Features: Eyes, hair, and tentacles, not concealable"
+      },
+      {
+        "id": "book-Doctor-Redgrave-38",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Hunted by the Vanguard, more powerful, 8-, publicly known"
+      },
+      {
+        "id": "book-Doctor-Redgrave-39",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Hunted by a rival paranormal scientist, as powerful, 8-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-40",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Watched by the superhero community, as powerful with extensive influence, 8-"
+      },
+      {
+        "id": "book-Doctor-Redgrave-41",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Values knowledge over human well-being, Common, Strong"
+      },
+      {
+        "id": "book-Doctor-Redgrave-42",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Overconfident, Common, Moderate"
+      }
+    ]
+  },
+  {
+    "name": "Fiera",
+    "file": "Fiera-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Fiera-11",
+        "section": "ABILITIES",
+        "cost": 50,
+        "text": "Firebolt: Energy Blast 10d6 Killing Damage"
+      },
+      {
+        "id": "book-Fiera-12",
+        "section": "ABILITIES",
+        "cost": 24,
+        "text": "Flame Flight: Flight 12 hexes"
+      },
+      {
+        "id": "book-Fiera-13",
+        "section": "ABILITIES",
+        "cost": 21,
+        "text": "Flame Shield: Defense +13, Nonpersistent (-1/4)"
+      },
+      {
+        "id": "book-Fiera-14",
+        "section": "ABILITIES",
+        "cost": 15,
+        "text": "Feed On Fire: Absorption 3d6 to Firebolt"
+      },
+      {
+        "id": "book-Fiera-15",
+        "section": "ABILITIES",
+        "cost": 30,
+        "text": "Burning Aura: Hand-to-Hand Attack +3d6 Killing Damage, Continuous (+1), Damage Shield (+1/2), Linked to Flame Shield (-1/4); 37 Active Points"
+      },
+      {
+        "id": "book-Fiera-16",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Blazing Presence: Presence +5, Linked to Burning Aura (-1/2)"
+      },
+      {
+        "id": "book-Fiera-17",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Scientist"
+      },
+      {
+        "id": "book-Fiera-18",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Political Science 12-"
+      },
+      {
+        "id": "book-Fiera-19",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Psychology 12-"
+      },
+      {
+        "id": "book-Fiera-20",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Chemistry 12-"
+      },
+      {
+        "id": "book-Fiera-21",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Parapsychology 12-"
+      },
+      {
+        "id": "book-Fiera-22",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Computer Programming 12-"
+      },
+      {
+        "id": "book-Fiera-23",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Conversation 12-"
+      },
+      {
+        "id": "book-Fiera-24",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "High Society 12-"
+      },
+      {
+        "id": "book-Fiera-25",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "French, fluent conversation"
+      },
+      {
+        "id": "book-Fiera-26",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Spanish, fluent conversation"
+      },
+      {
+        "id": "book-Fiera-27",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Money: Well off"
+      },
+      {
+        "id": "book-Fiera-28",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Contact: Jennifer Justin 11-"
+      },
+      {
+        "id": "book-Fiera-29",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fringe Benefit: Passport"
+      },
+      {
+        "id": "book-Fiera-30",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Accidental Change when affected by a Mental Power, Uncommon, 11-; involuntarily activates Flame Shield and Burning Aura as described below"
+      },
+      {
+        "id": "book-Fiera-31",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Hunted by Genocide, more powerful, 8-"
+      },
+      {
+        "id": "book-Fiera-32",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Hunted by a megacorporation, as powerful, 8-"
+      },
+      {
+        "id": "book-Fiera-33",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Overconfident novice hero, Common, Moderate"
+      },
+      {
+        "id": "book-Fiera-34",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Secret identity, Frequently, Major"
+      },
+      {
+        "id": "book-Fiera-35",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Susceptibility: Absorption backlash upon reaching 18 absorbed Character Points, Uncommon, 2d6 Normal Damage on instant exposure; no Defense"
+      },
+      {
+        "id": "book-Fiera-36",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Reputation: Politically outspoken celebrity, 8-"
+      }
+    ]
+  },
+  {
+    "name": "Frank Jameson",
+    "file": "Frank-Jameson-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Frank-Jameson-11",
+        "section": "ABILITIES",
+        "cost": 30,
+        "text": "Damage Reduction 25%"
+      },
+      {
+        "id": "book-Frank-Jameson-12",
+        "section": "ABILITIES",
+        "cost": 8,
+        "text": "Kevlar: Defense +6, OIF (-1/2)"
+      },
+      {
+        "id": "book-Frank-Jameson-13",
+        "section": "ABILITIES",
+        "cost": 15,
+        "text": "Heavy Pistol: Energy Blast 6d6 Killing Damage, OAF (-1)"
+      },
+      {
+        "id": "book-Frank-Jameson-14",
+        "section": "ABILITIES",
+        "cost": 25,
+        "text": "Shotgun: Energy Blast 10d6 Normal Damage, OAF (-1)"
+      },
+      {
+        "id": "book-Frank-Jameson-15",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Combat Luck: +3 Hardened Defense"
+      },
+      {
+        "id": "book-Frank-Jameson-16",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Resistance +1"
+      },
+      {
+        "id": "book-Frank-Jameson-17",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Martial Strike"
+      },
+      {
+        "id": "book-Frank-Jameson-18",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Nerve Strike"
+      },
+      {
+        "id": "book-Frank-Jameson-19",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Martial Dodge"
+      },
+      {
+        "id": "book-Frank-Jameson-20",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "+2 with firearms"
+      },
+      {
+        "id": "book-Frank-Jameson-21",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bureaucratics 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-22",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Concealment 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-23",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Criminology 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-24",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Deduction 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-25",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Demolitions 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-26",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Disguise 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-27",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Interrogation 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-28",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lockpicking 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-29",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-30",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Shadowing 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-31",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Stealth 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-32",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Streetwise 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-33",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Weapon Familiarity: Small Arms"
+      },
+      {
+        "id": "book-Frank-Jameson-34",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Spanish, fluent conversation"
+      },
+      {
+        "id": "book-Frank-Jameson-35",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Forensic Medicine 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-36",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Survival 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-37",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Tracking 13-"
+      },
+      {
+        "id": "book-Frank-Jameson-38",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fringe Benefit: National police powers"
+      },
+      {
+        "id": "book-Frank-Jameson-39",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Hunted by the Mafia, as powerful, 8-"
+      },
+      {
+        "id": "book-Frank-Jameson-40",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Hunted by Killian, more powerful, 8-"
+      },
+      {
+        "id": "book-Frank-Jameson-41",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Watched by Genocide, more powerful with extensive noncombat influence, 8-"
+      },
+      {
+        "id": "book-Frank-Jameson-42",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Overconfident, Common, Moderate"
+      },
+      {
+        "id": "book-Frank-Jameson-43",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Sarcastic and confrontational, Common, Moderate"
+      },
+      {
+        "id": "book-Frank-Jameson-44",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Hates dogs, Uncommon, Strong"
+      },
+      {
+        "id": "book-Frank-Jameson-45",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Reputation: Makes people uneasy, 11-"
+      }
+    ]
+  },
+  {
+    "name": "Heretic",
+    "file": "Heretic-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Heretic-11",
+        "section": "ABILITIES",
+        "cost": 16,
+        "text": "Renovator Armor: Defense +12, OIF (-1/2)"
+      },
+      {
+        "id": "book-Heretic-12",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "Ascension Field: Defense +6, Nonpersistent (-1/4)"
+      },
+      {
+        "id": "book-Heretic-13",
+        "section": "ABILITIES",
+        "cost": 60,
+        "text": "Ascension Nanonetwork: Multipower, 60-point reserve"
+      },
+      {
+        "id": "book-Heretic-14",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Fixed slot: Arc Discharge, Energy Blast 12d6 Normal Damage"
+      },
+      {
+        "id": "book-Heretic-15",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Fixed slot: Ferrous Control, Telekinesis 40 STR, Only Ferrous Materials (-1/2); 60 Active Points"
+      },
+      {
+        "id": "book-Heretic-16",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Fixed slot: Power Sink, Dispel 16d6, Expanded Effect (any one electrical Power; +1/4); 60 Active Points"
+      },
+      {
+        "id": "book-Heretic-17",
+        "section": "ABILITIES",
+        "cost": 7,
+        "text": "Flux Rapier: Hand-to-Hand Attack +3d6 Killing Damage, OAF (-1)"
+      },
+      {
+        "id": "book-Heretic-18",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Gliding 6 hexes"
+      },
+      {
+        "id": "book-Heretic-19",
+        "section": "ABILITIES",
+        "cost": 8,
+        "text": "High Range Radio Perception, OIF mask (-1/2)"
+      },
+      {
+        "id": "book-Heretic-20",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Infrared Perception, OIF mask (-1/2)"
+      },
+      {
+        "id": "book-Heretic-21",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Sight Group Flash Defense 5, OIF mask (-1/2)"
+      },
+      {
+        "id": "book-Heretic-22",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Acrobatics 13-"
+      },
+      {
+        "id": "book-Heretic-23",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Breakfall 13-"
+      },
+      {
+        "id": "book-Heretic-24",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bureaucratics 12-"
+      },
+      {
+        "id": "book-Heretic-25",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Computer Programming 12-"
+      },
+      {
+        "id": "book-Heretic-26",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Criminology 12-"
+      },
+      {
+        "id": "book-Heretic-27",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Electronics 12-"
+      },
+      {
+        "id": "book-Heretic-28",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 12-"
+      },
+      {
+        "id": "book-Heretic-29",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Shadowing 12-"
+      },
+      {
+        "id": "book-Heretic-30",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Stealth 13-"
+      },
+      {
+        "id": "book-Heretic-31",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Systems Operation 12-"
+      },
+      {
+        "id": "book-Heretic-32",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fringe Benefit: Local police powers"
+      },
+      {
+        "id": "book-Heretic-33",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Hunted by VIPER, more powerful, 8-, publicly known"
+      },
+      {
+        "id": "book-Heretic-34",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Hunted by the scientist who created the nanonetwork, as powerful, 8-"
+      },
+      {
+        "id": "book-Heretic-35",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Feels responsible for his powers, Common, Strong"
+      },
+      {
+        "id": "book-Heretic-36",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Aversion to centralized authority, Common, Moderate"
+      },
+      {
+        "id": "book-Heretic-37",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Public identity, Frequently, Major"
+      },
+      {
+        "id": "book-Heretic-38",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Vulnerability: x1 1/2 damage from biological attacks, Uncommon"
+      }
+    ]
+  },
+  {
+    "name": "The Master",
+    "file": "The-Master-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-The-Master-11",
+        "section": "ABILITIES",
+        "cost": 17,
+        "text": "Exploration Armor: Defense +13, OIF (-1/2)"
+      },
+      {
+        "id": "book-The-Master-12",
+        "section": "ABILITIES",
+        "cost": 41,
+        "text": "Conversion Cannon: Energy Blast 10d6 Killing Damage, Indirect (fixed origin, fires only away from the user; +1/4), OIF (-1/2); 62 Active Points"
+      },
+      {
+        "id": "book-The-Master-13",
+        "section": "ABILITIES",
+        "cost": 13,
+        "text": "Suit Mapper: Spatial Awareness, OIF (-1/2), Limited Range 40 meters (-1/4)"
+      },
+      {
+        "id": "book-The-Master-14",
+        "section": "ABILITIES",
+        "cost": 15,
+        "text": "Mental Defense +18, Hardened (+1/4), OIF (-1/2)"
+      },
+      {
+        "id": "book-The-Master-15",
+        "section": "ABILITIES",
+        "cost": 12,
+        "text": "Self-Contained Breathing; Safe Environments: vacuum, high radiation, intense cold, and intense heat; OIF (-1/2)"
+      },
+      {
+        "id": "book-The-Master-16",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Radio Perception, OIF (-1/2)"
+      },
+      {
+        "id": "book-The-Master-17",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Sight Group Flash Defense 5, OIF (-1/2)"
+      },
+      {
+        "id": "book-The-Master-18",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Absolute Time Sense"
+      },
+      {
+        "id": "book-The-Master-19",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lightning Calculator"
+      },
+      {
+        "id": "book-The-Master-20",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Speed Reading x10"
+      },
+      {
+        "id": "book-The-Master-21",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Computer Programming 14-"
+      },
+      {
+        "id": "book-The-Master-22",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Cryptography 14-"
+      },
+      {
+        "id": "book-The-Master-23",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Electronics 14-"
+      },
+      {
+        "id": "book-The-Master-24",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Inventor 14-"
+      },
+      {
+        "id": "book-The-Master-25",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Mechanics 14-"
+      },
+      {
+        "id": "book-The-Master-26",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Navigation 14-"
+      },
+      {
+        "id": "book-The-Master-27",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Paramedics 14-"
+      },
+      {
+        "id": "book-The-Master-28",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 14-"
+      },
+      {
+        "id": "book-The-Master-29",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Systems Operation 14-"
+      },
+      {
+        "id": "book-The-Master-30",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Weaponsmith 14-"
+      },
+      {
+        "id": "book-The-Master-31",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Scientist"
+      },
+      {
+        "id": "book-The-Master-32",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Astronomy 14-"
+      },
+      {
+        "id": "book-The-Master-33",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Biology 14-"
+      },
+      {
+        "id": "book-The-Master-34",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Chemistry 14-"
+      },
+      {
+        "id": "book-The-Master-35",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Mathematics 14-"
+      },
+      {
+        "id": "book-The-Master-36",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Physics 14-"
+      },
+      {
+        "id": "book-The-Master-37",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Robotics 14-"
+      },
+      {
+        "id": "book-The-Master-38",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Hunted by Genocide, more powerful, 8-, publicly known"
+      },
+      {
+        "id": "book-The-Master-39",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Watched by government authorities, more powerful with extensive influence, 8-, publicly known"
+      },
+      {
+        "id": "book-The-Master-40",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Code Against Killing, Common, Strong"
+      },
+      {
+        "id": "book-The-Master-41",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Overconfident, Common, Moderate"
+      },
+      {
+        "id": "book-The-Master-42",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Public identity, Frequently, Major"
+      }
+    ]
+  },
+  {
+    "name": "Nightfall",
+    "file": "Nightfall-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Nightfall-11",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Ghostly Armor: Defense +3"
+      },
+      {
+        "id": "book-Nightfall-12",
+        "section": "ABILITIES",
+        "cost": 40,
+        "text": "Desolidification, affected normally by lead"
+      },
+      {
+        "id": "book-Nightfall-13",
+        "section": "ABILITIES",
+        "cost": 11,
+        "text": "Spectral Flight: Flight 8 hexes, Only While Desolidified (-1/2)"
+      },
+      {
+        "id": "book-Nightfall-14",
+        "section": "ABILITIES",
+        "cost": 21,
+        "text": "Dead Physiology: Self-Contained Breathing; Diminished Eating and Sleep: not at all; Longevity: Does Not Age"
+      },
+      {
+        "id": "book-Nightfall-15",
+        "section": "ABILITIES",
+        "cost": 50,
+        "text": "Ghostly Tricks: Multipower, 50-point reserve"
+      },
+      {
+        "id": "book-Nightfall-16",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Fixed slot: Ghost Step, Teleportation 20 hexes"
+      },
+      {
+        "id": "book-Nightfall-17",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Fixed slot: Spectral Chains, Entangle 4d6"
+      },
+      {
+        "id": "book-Nightfall-18",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: Invisible Hands, Telekinesis 20 STR"
+      },
+      {
+        "id": "book-Nightfall-19",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Fixed slot: Ghost Bullets, Energy Blast 10d6 Normal Damage"
+      },
+      {
+        "id": "book-Nightfall-20",
+        "section": "ABILITIES",
+        "cost": 7,
+        "text": "Ghostly Recovery: Healing 1d6 Stamina, Self Only (-1/2)"
+      },
+      {
+        "id": "book-Nightfall-21",
+        "section": "ABILITIES",
+        "cost": 12,
+        "text": "Sense Life: Detect Living Humans, Range, and Sense"
+      },
+      {
+        "id": "book-Nightfall-22",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Mental Awareness"
+      },
+      {
+        "id": "book-Nightfall-23",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Concealment 13-"
+      },
+      {
+        "id": "book-Nightfall-24",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lockpicking 12-"
+      },
+      {
+        "id": "book-Nightfall-25",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 13-"
+      },
+      {
+        "id": "book-Nightfall-26",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Stealth 12-"
+      },
+      {
+        "id": "book-Nightfall-27",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Shadowing 13-"
+      },
+      {
+        "id": "book-Nightfall-28",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Streetwise 12-"
+      },
+      {
+        "id": "book-Nightfall-29",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "KS: Underworld 11-"
+      },
+      {
+        "id": "book-Nightfall-30",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "PS: Thief 11-"
+      },
+      {
+        "id": "book-Nightfall-31",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Legally and biologically dead, Frequently, Major"
+      },
+      {
+        "id": "book-Nightfall-32",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Hunted by her evil twin, as powerful, 8-"
+      },
+      {
+        "id": "book-Nightfall-33",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Hunted by a demon, more powerful, 8-"
+      },
+      {
+        "id": "book-Nightfall-34",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Watched by Heaven, more powerful with extensive influence, 8-"
+      },
+      {
+        "id": "book-Nightfall-35",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Must use her return to do good, Common, Strong"
+      },
+      {
+        "id": "book-Nightfall-36",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Vulnerability: x2 damage from holy and unholy attacks, Uncommon"
+      }
+    ]
+  },
+  {
+    "name": "Talon",
+    "file": "Talon-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Talon-11",
+        "section": "ABILITIES",
+        "cost": 27,
+        "text": "Fighting Talons: Multipower, 40-point reserve, OIF (-1/2)"
+      },
+      {
+        "id": "book-Talon-12",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: Blades, Hand-to-Hand Attack +8d6 Killing Damage, OIF (-1/2)"
+      },
+      {
+        "id": "book-Talon-13",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Fixed slot: Bludgeons, Hand-to-Hand Attack +8d6 Normal Damage, OIF (-1/2)"
+      },
+      {
+        "id": "book-Talon-14",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: Deflecting Talons, Missile Deflection against all ranged attacks, OIF (-1/2)"
+      },
+      {
+        "id": "book-Talon-15",
+        "section": "ABILITIES",
+        "cost": 30,
+        "text": "Blink: Teleportation 15 hexes"
+      },
+      {
+        "id": "book-Talon-16",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Lack Of Weakness 4"
+      },
+      {
+        "id": "book-Talon-17",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "+2 with all hand-to-hand combat"
+      },
+      {
+        "id": "book-Talon-18",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Acrobatics 14-"
+      },
+      {
+        "id": "book-Talon-19",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Breakfall 14-"
+      },
+      {
+        "id": "book-Talon-20",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Climbing 14-"
+      },
+      {
+        "id": "book-Talon-21",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Concealment 13-"
+      },
+      {
+        "id": "book-Talon-22",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Disguise 13-"
+      },
+      {
+        "id": "book-Talon-23",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Electronics 13-"
+      },
+      {
+        "id": "book-Talon-24",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "High Society 12-"
+      },
+      {
+        "id": "book-Talon-25",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lockpicking 14-"
+      },
+      {
+        "id": "book-Talon-26",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Mimicry 13-"
+      },
+      {
+        "id": "book-Talon-27",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 13-"
+      },
+      {
+        "id": "book-Talon-28",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Stealth 14-"
+      },
+      {
+        "id": "book-Talon-29",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "+2 with all Fighting Talons attacks (broad group)"
+      },
+      {
+        "id": "book-Talon-30",
+        "section": "ABILITIES",
+        "cost": 6,
+        "text": "Combat Luck: +3 Hardened Defense"
+      },
+      {
+        "id": "book-Talon-31",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Streetwise 12-"
+      },
+      {
+        "id": "book-Talon-32",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Persuasion 12-"
+      },
+      {
+        "id": "book-Talon-33",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Sleight Of Hand 14-"
+      },
+      {
+        "id": "book-Talon-34",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Teamwork 14-"
+      },
+      {
+        "id": "book-Talon-35",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "KS: Art History 13-"
+      },
+      {
+        "id": "book-Talon-36",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "PS: Art Appraiser 13-"
+      },
+      {
+        "id": "book-Talon-37",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "French, fluent conversation"
+      },
+      {
+        "id": "book-Talon-38",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Hunted by VIPER, more powerful, 8-"
+      },
+      {
+        "id": "book-Talon-39",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Hunted by Vengeance, as powerful, 8-"
+      },
+      {
+        "id": "book-Talon-40",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Watched by the police, as powerful with extensive influence, 8-"
+      },
+      {
+        "id": "book-Talon-41",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Overconfident, Common, Moderate"
+      },
+      {
+        "id": "book-Talon-42",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Known art thief, Frequently, Major"
+      },
+      {
+        "id": "book-Talon-43",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Aversion to guns, Common, Moderate"
+      },
+      {
+        "id": "book-Talon-44",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Fear of dying, Uncommon, Strong"
+      }
+    ]
+  },
+  {
+    "name": "Xerxes Chuan",
+    "file": "Xerxes-Chuan-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Xerxes-Chuan-11",
+        "section": "ABILITIES",
+        "cost": 16,
+        "text": "Excursion Suit: Defense +12, OIF (-1/2)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-12",
+        "section": "ABILITIES",
+        "cost": 7,
+        "text": "Direct Nanobiotic Repair: Healing 1d6 Stamina, Self Only (-1/2)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-13",
+        "section": "ABILITIES",
+        "cost": 25,
+        "text": "Future Gadgets: Multipower, 50-point reserve, OAF (-1) throughout"
+      },
+      {
+        "id": "book-Xerxes-Chuan-14",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: Antigravity Harness, Flight 10 hexes, OAF (-1)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-15",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: Comfort Zone, Self-Contained Breathing and Safe Environments: vacuum, high radiation, intense cold, and intense heat, OAF (-1)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-16",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: Energy Dampener, Defense +12, OAF (-1)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-17",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: Collapsible Staff, Hand-to-Hand Attack +8d6 Normal Damage, OAF (-1)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-18",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: Emergency Stretcher, Entangle 4d6, OAF (-1)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-19",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: Graviton Winch, Telekinesis 30 STR, OAF (-1)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-20",
+        "section": "ABILITIES",
+        "cost": 1,
+        "text": "Fixed slot: Remote Viewer, Clairsentience with Sight, OAF (-1)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-21",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: Pocket Computer, Mind +20, OAF (-1)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-22",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "Fixed slot: Neural Disruptor, Energy Blast 5d6 Normal Damage, No Normal Defense: active defensive field or shielded nervous system (+1), No Range (-1/2), OAF (-1); 50 Active Points"
+      },
+      {
+        "id": "book-Xerxes-Chuan-23",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Scanner Goggles: Sight Group Flash Defense 5, OIF (-1/2)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-24",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Scanner Goggles: Hearing Group Flash Defense 5, OIF (-1/2)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-25",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Scanner Goggles: Ultraviolet Perception, OIF (-1/2)"
+      },
+      {
+        "id": "book-Xerxes-Chuan-26",
+        "section": "ABILITIES",
+        "cost": 15,
+        "text": "Nanobiotic Projector: Damage Reduction 25%, OAF (-1); 30 Active Points"
+      },
+      {
+        "id": "book-Xerxes-Chuan-27",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Absolute Range Sense"
+      },
+      {
+        "id": "book-Xerxes-Chuan-28",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Absolute Time Sense"
+      },
+      {
+        "id": "book-Xerxes-Chuan-29",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Bump Of Direction"
+      },
+      {
+        "id": "book-Xerxes-Chuan-30",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Eidetic Memory"
+      },
+      {
+        "id": "book-Xerxes-Chuan-31",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Lightning Calculator"
+      },
+      {
+        "id": "book-Xerxes-Chuan-32",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Speed Reading x10"
+      },
+      {
+        "id": "book-Xerxes-Chuan-33",
+        "section": "ABILITIES",
+        "cost": 10,
+        "text": "+2 with all hand-to-hand combat"
+      },
+      {
+        "id": "book-Xerxes-Chuan-34",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Computer Programming 14-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-35",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Cryptography 14-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-36",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Electronics 14-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-37",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Inventor 14-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-38",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Mechanics 14-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-39",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Security Systems 14-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-40",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Systems Operation 14-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-41",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Scientist"
+      },
+      {
+        "id": "book-Xerxes-Chuan-42",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Biology 14-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-43",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Chemistry 14-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-44",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Physics 14-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-45",
+        "section": "ABILITIES",
+        "cost": 2,
+        "text": "SS: Robotics 14-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-46",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "SS: Temporal Physics 15-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-47",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Money: Well off"
+      },
+      {
+        "id": "book-Xerxes-Chuan-48",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Hunted by VIPER, more powerful, 8-, publicly known"
+      },
+      {
+        "id": "book-Xerxes-Chuan-49",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Hunted by an evil scientist, as powerful, 8-"
+      },
+      {
+        "id": "book-Xerxes-Chuan-50",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Physical Limitation: Hyperallergic after a sterile upbringing, Infrequent and greatly impairing"
+      },
+      {
+        "id": "book-Xerxes-Chuan-51",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Psychological Limitation: Considers ranged combat immoral, Very Common, Strong"
+      },
+      {
+        "id": "book-Xerxes-Chuan-52",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Psychological Limitation: Code Against Killing, Common, Moderate"
+      },
+      {
+        "id": "book-Xerxes-Chuan-53",
+        "section": "DISADVANTAGES",
+        "cost": 5,
+        "text": "Vulnerability: x1 1/2 damage from chemical attacks, Uncommon"
+      }
+    ]
+  }
+]

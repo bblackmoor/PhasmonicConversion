@@ -2,7 +2,7 @@
 
 All current examples spend exactly **250 Character Points**: **175 Base Points + 75 actual Disadvantage Points**. Experience earned, spent and unspent: **0**. Unspent Character Points: **0**. No Disadvantage category exceeds 50 points.
 
-The rules contain twelve examples. Frank Jameson now has 25% Damage Reduction; the book's Xerxes buys 25% through an OAF Nanobiotic Projector for 15 points. All other book builds retain their purchases. The book and HDC versions of Xerxes are separate builds.
+All nineteen examples now appear in both the rulebook and Hero Designer. [Counterparts.md](Counterparts.md) links each pair. The two Xerxes builds remain distinct: gadget-based Xerxes Chuan and Xerxes (Psionic).
 
 ## Hero Designer characteristics
 
@@ -10,13 +10,25 @@ Values below include free characteristic bases and purchased characteristics, be
 
 | Character | STR | DEX | TGH | MND | PRE | DEF | STA | Spent | Disadvantages | Experience | Unspent |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Avalon | 13 | 20 | 15 | 15 | 18 | 8 | 43 | 250 | 75 | 0 | 0 |
+| Banshe | 13 | 20 | 18 | 13 | 15 | 6 | 43 | 250 | 75 | 0 | 0 |
+| Blueshift | 18 | 26 | 18 | 18 | 15 | 8 | 40 | 250 | 75 | 0 | 0 |
+| Doctor Neutron | 15 | 18 | 15 | 20 | 18 | 7 | 40 | 250 | 75 | 0 | 0 |
+| Doctor Redgrave | 15 | 18 | 18 | 23 | 15 | 6 | 36 | 250 | 75 | 0 | 0 |
+| Fiera | 13 | 18 | 18 | 13 | 15 | 6 | 45 | 250 | 75 | 0 | 0 |
+| Frank Jameson | 18 | 18 | 18 | 18 | 18 | 8 | 39 | 250 | 75 | 0 | 0 |
+| Heretic | 18 | 20 | 18 | 15 | 15 | 6 | 44 | 250 | 75 | 0 | 0 |
+| The Master | 13 | 18 | 18 | 25 | 15 | 6 | 35 | 250 | 75 | 0 | 0 |
+| Nightfall | 10 | 15 | 15 | 18 | 15 | 5 | 35 | 250 | 75 | 0 | 0 |
+| Talon | 13 | 23 | 18 | 18 | 15 | 10 | 40 | 250 | 75 | 0 | 0 |
+| Xerxes Chuan | 15 | 18 | 15 | 25 | 18 | 6 | 35 | 250 | 75 | 0 | 0 |
 | Grimknight | 50 | 18 | 15 | 13 | 15 | 7 | 35 | 250 | 75 | 0 | 0 |
 | Manticore | 13 | 18 | 15 | 18 | 17 | 3 | 30 | 250 | 75 | 0 | 0 |
 | Nemesis | 12 | 18 | 15 | 18 | 13 | 3 | 30 | 250 | 75 | 0 | 0 |
 | Pulse | 13 | 18 | 18 | 15 | 15 | 7 | 37 | 250 | 75 | 0 | 0 |
 | SAT-YR9 | 25 | 20 | 19 | 18 | 15 | 5 | 39 | 250 | 75 | 0 | 0 |
 | Widow | 35 | 18 | 18 | 15 | 15 | 4 | 36 | 250 | 75 | 0 | 0 |
-| Xerxes | 13 | 18 | 15 | 20 | 15 | 3 | 31 | 250 | 75 | 0 | 0 |
+| Xerxes (Psionic) | 13 | 18 | 15 | 20 | 15 | 3 | 31 | 250 | 75 | 0 | 0 |
 
 ## Build changes
 
@@ -54,4 +66,4 @@ Application-saved files had lost the invented DEF Characteristic and its Power p
 
 ## Validation
 
-Run `python3 HeroDesigner/audit_examples.py` for all nineteen examples. Run `python3 HeroDesigner/audit_batch.py` to regenerate the itemized HDC cost report. All source checks pass; application loading and calculation checks remain pending.
+Run `python3 HeroDesigner/audit_examples.py` to check all nineteen characters in both formats. Run `python3 HeroDesigner/audit_batch.py` to regenerate the itemized HDC cost report. All source checks pass; application loading and calculation checks remain pending.

@@ -1,5 +1,2289 @@
 [
   {
+    "name": "Avalon",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 89,
+      "SKILLS": 19,
+      "PERKS": 0,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "DISADVANTAGES": 75,
+      "POWERS": 142
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        30
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        8
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        13
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "Bureaucratics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Conversation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Teamwork",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Linguist",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "English",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Russian",
+        "\u2014",
+        "\u2014",
+        1
+      ],
+      [
+        "SKILLS",
+        "German",
+        "\u2014",
+        "\u2014",
+        1
+      ],
+      [
+        "SKILLS",
+        "Volleyball",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by the Hearth Guard, more powerful, 8-, publicly known",
+        "\u2014",
+        "\u2014",
+        20
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Code Against Killing, Common, Strong",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Overconfident, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Reputation: Former supervillain, 11-",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Social Limitation: Secret identity, Frequently, Major",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Distinctive Features: Neutrino energy signature, not concealable, detectable only with specialized senses",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "POWERS",
+        "Containment Field",
+        40,
+        27,
+        27
+      ],
+      [
+        "POWERS",
+        "Conversion Beam",
+        50,
+        50,
+        50
+      ],
+      [
+        "POWERS",
+        "Neutrino Flight",
+        20,
+        16,
+        16
+      ],
+      [
+        "POWERS",
+        "Neutrino State",
+        40,
+        32,
+        32
+      ],
+      [
+        "POWERS",
+        "Environmental Envelope",
+        18,
+        14,
+        14
+      ],
+      [
+        "POWERS",
+        "Flash Defense",
+        5,
+        3,
+        3
+      ]
+    ],
+    "purchase_costs": {
+      "book-Avalon-1": 3,
+      "book-Avalon-2": 30,
+      "book-Avalon-3": 15,
+      "book-Avalon-4": 10,
+      "book-Avalon-5": 8,
+      "book-Avalon-6": 10,
+      "book-Avalon-7": 13,
+      "book-Avalon-8": 0,
+      "book-Avalon-9": 0,
+      "book-Avalon-10": 0,
+      "book-Avalon-17": 3,
+      "book-Avalon-18": 3,
+      "book-Avalon-19": 3,
+      "book-Avalon-20": 3,
+      "book-Avalon-21": 3,
+      "book-Avalon-22": 1,
+      "book-Avalon-23": 1,
+      "book-Avalon-24": 2,
+      "book-Avalon-25": 20,
+      "book-Avalon-26": 15,
+      "book-Avalon-27": 10,
+      "book-Avalon-28": 10,
+      "book-Avalon-29": 15,
+      "book-Avalon-30": 5,
+      "book-Avalon-11": 27,
+      "book-Avalon-12": 50,
+      "book-Avalon-13": 16,
+      "book-Avalon-14": 32,
+      "book-Avalon-15": 14,
+      "book-Avalon-16": 3
+    }
+  },
+  {
+    "name": "Banshe",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 79,
+      "SKILLS": 29,
+      "PERKS": 0,
+      "TALENTS": 3,
+      "MARTIALARTS": 0,
+      "DISADVANTAGES": 75,
+      "POWERS": 139
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        30
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        6
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        7
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "all sonic attacks (broad group)",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "SKILLS",
+        "Streetwise",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Conversation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Jack of All Trades",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Singer",
+        "\u2014",
+        "\u2014",
+        1
+      ],
+      [
+        "SKILLS",
+        "Bassist",
+        "\u2014",
+        "\u2014",
+        1
+      ],
+      [
+        "SKILLS",
+        "Songwriter",
+        "\u2014",
+        "\u2014",
+        1
+      ],
+      [
+        "SKILLS",
+        "Guitarist",
+        "\u2014",
+        "\u2014",
+        1
+      ],
+      [
+        "SKILLS",
+        "Keyboardist",
+        "\u2014",
+        "\u2014",
+        1
+      ],
+      [
+        "TALENTS",
+        "Perfect Pitch",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "DISADVANTAGES",
+        "Enraged when seriously frustrated, Common, 11- to become Enraged, 14- to recover",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by Genocide, more powerful, 8-, publicly known",
+        "\u2014",
+        "\u2014",
+        20
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Overconfident, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Social Limitation: Public identity, Frequently, Major",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Reputation: Destructive and confrontational performer, 8-",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "DISADVANTAGES",
+        "Unluck 2d6",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "POWERS",
+        "Sonic Field",
+        36,
+        29,
+        29
+      ],
+      [
+        "POWERS",
+        "Sound-Riding",
+        32,
+        32,
+        32
+      ],
+      [
+        "POWERS",
+        "Sonic Cone",
+        100,
+        67,
+        67
+      ],
+      [
+        "POWERS",
+        "Enhanced Perception",
+        2,
+        2,
+        2
+      ],
+      [
+        "POWERS",
+        "Mental Defense",
+        9,
+        9,
+        9
+      ]
+    ],
+    "purchase_costs": {
+      "book-Banshe-1": 3,
+      "book-Banshe-2": 30,
+      "book-Banshe-3": 24,
+      "book-Banshe-4": 6,
+      "book-Banshe-5": 5,
+      "book-Banshe-6": 4,
+      "book-Banshe-7": 7,
+      "book-Banshe-8": 0,
+      "book-Banshe-9": 0,
+      "book-Banshe-10": 0,
+      "book-Banshe-16": 15,
+      "book-Banshe-18": 3,
+      "book-Banshe-19": 3,
+      "book-Banshe-20": 3,
+      "book-Banshe-21": 1,
+      "book-Banshe-22": 1,
+      "book-Banshe-23": 1,
+      "book-Banshe-24": 1,
+      "book-Banshe-25": 1,
+      "book-Banshe-15": 3,
+      "book-Banshe-26": 15,
+      "book-Banshe-27": 20,
+      "book-Banshe-28": 10,
+      "book-Banshe-29": 15,
+      "book-Banshe-30": 5,
+      "book-Banshe-31": 10,
+      "book-Banshe-11": 29,
+      "book-Banshe-12": 32,
+      "book-Banshe-13": 67,
+      "book-Banshe-14": 2,
+      "book-Banshe-17": 9
+    }
+  },
+  {
+    "name": "Blueshift",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 113,
+      "SKILLS": 36,
+      "PERKS": 3,
+      "TALENTS": 0,
+      "MARTIALARTS": 11,
+      "DISADVANTAGES": 75,
+      "POWERS": 87
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        8
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        48
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        16
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        8
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "all hand-to-hand combat",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "SKILLS",
+        "Acrobatics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Breakfall",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Combat Driving",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Paramedics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Stealth",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Tactics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Teamwork",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Weapon Familiarity",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Spanish",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Transport Familiarity",
+        "\u2014",
+        "\u2014",
+        1
+      ],
+      [
+        "PERKS",
+        "Fringe Benefit",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "MARTIALARTS",
+        "Martial Strike",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "MARTIALARTS",
+        "Martial Dodge",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "MARTIALARTS",
+        "Martial Throw",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by Genocide, more powerful, 8-, publicly known",
+        "\u2014",
+        "\u2014",
+        20
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Code Against Killing, Common, Strong",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Social Limitation: Public identity, Frequently, Major",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Extreme Reputation: Former terrorist, 11-",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Vulnerability: x1 1/2 damage from poisons and disease attacks, Common",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "POWERS",
+        "Maglev Skates",
+        32,
+        21,
+        21
+      ],
+      [
+        "POWERS",
+        "Hyperkinetic Impact",
+        35,
+        35,
+        35
+      ],
+      [
+        "POWERS",
+        "Armored costume",
+        12,
+        8,
+        8
+      ],
+      [
+        "POWERS",
+        "Infrared Perception",
+        5,
+        3,
+        3
+      ],
+      [
+        "POWERS",
+        "Detect",
+        15,
+        10,
+        10
+      ],
+      [
+        "POWERS",
+        "Radio Perception",
+        8,
+        5,
+        5
+      ],
+      [
+        "POWERS",
+        "Life Support",
+        5,
+        5,
+        5
+      ]
+    ],
+    "purchase_costs": {
+      "book-Blueshift-1": 8,
+      "book-Blueshift-2": 48,
+      "book-Blueshift-3": 24,
+      "book-Blueshift-4": 16,
+      "book-Blueshift-5": 5,
+      "book-Blueshift-6": 8,
+      "book-Blueshift-7": 4,
+      "book-Blueshift-8": 0,
+      "book-Blueshift-9": 0,
+      "book-Blueshift-10": 0,
+      "book-Blueshift-21": 10,
+      "book-Blueshift-22": 3,
+      "book-Blueshift-23": 3,
+      "book-Blueshift-24": 3,
+      "book-Blueshift-25": 3,
+      "book-Blueshift-26": 3,
+      "book-Blueshift-27": 3,
+      "book-Blueshift-28": 3,
+      "book-Blueshift-29": 2,
+      "book-Blueshift-30": 2,
+      "book-Blueshift-31": 1,
+      "book-Blueshift-32": 3,
+      "book-Blueshift-18": 4,
+      "book-Blueshift-19": 4,
+      "book-Blueshift-20": 3,
+      "book-Blueshift-33": 20,
+      "book-Blueshift-34": 15,
+      "book-Blueshift-35": 15,
+      "book-Blueshift-36": 15,
+      "book-Blueshift-37": 10,
+      "book-Blueshift-11": 21,
+      "book-Blueshift-12": 35,
+      "book-Blueshift-13": 8,
+      "book-Blueshift-14": 3,
+      "book-Blueshift-15": 10,
+      "book-Blueshift-16": 5,
+      "book-Blueshift-17": 5
+    }
+  },
+  {
+    "name": "Doctor-Neutron",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 90,
+      "SKILLS": 52,
+      "PERKS": 14,
+      "TALENTS": 5,
+      "MARTIALARTS": 0,
+      "DISADVANTAGES": 75,
+      "POWERS": 89
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        20
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        8
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        8
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "Bureaucratics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Conversation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Deduction",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Paramedics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Persuasion",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Scientist",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Biology",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Chemistry",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Medicine",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Starjade Ring",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Starjade Ring attacks (broad group)",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "SKILLS",
+        "Electronics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Inventor",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Systems Operation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Teamwork",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Physics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "PERKS",
+        "Fringe Benefit",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "PERKS",
+        "Money",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "PERKS",
+        "A federal scientific liaison",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "PERKS",
+        "Founding superhero, national, 14-",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "TALENTS",
+        "Eidetic Memory",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by the Fourth Reich, more powerful, 8-, publicly known",
+        "\u2014",
+        "\u2014",
+        20
+      ],
+      [
+        "DISADVANTAGES",
+        "Watched by the United States government, as powerful with extensive influence, 8-, publicly known",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Old-fashioned morality, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Overconfident, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Social Limitation: Public identity, Frequently, Major",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Vulnerability: x1 1/2 damage from cold attacks, Common",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "POWERS",
+        "Starjade Armor",
+        24,
+        16,
+        16
+      ],
+      [
+        "POWERS",
+        "Starjade Ring",
+        60,
+        40,
+        40
+      ],
+      [
+        "POWERS",
+        "Energy Projection",
+        50,
+        33,
+        3
+      ],
+      [
+        "POWERS",
+        "Binding Shapes",
+        50,
+        33,
+        3
+      ],
+      [
+        "POWERS",
+        "Gravitic Manipulator",
+        60,
+        40,
+        4
+      ],
+      [
+        "POWERS",
+        "Group Flight",
+        60,
+        40,
+        4
+      ],
+      [
+        "POWERS",
+        "Barrier Shape",
+        44,
+        29,
+        3
+      ],
+      [
+        "POWERS",
+        "Protective Shapes",
+        27,
+        18,
+        2
+      ],
+      [
+        "POWERS",
+        "High Range Radio Perception",
+        12,
+        8,
+        8
+      ],
+      [
+        "POWERS",
+        "Combat Luck",
+        7,
+        6,
+        6
+      ]
+    ],
+    "purchase_costs": {
+      "book-Doctor-Neutron-1": 5,
+      "book-Doctor-Neutron-2": 24,
+      "book-Doctor-Neutron-3": 15,
+      "book-Doctor-Neutron-4": 20,
+      "book-Doctor-Neutron-5": 8,
+      "book-Doctor-Neutron-6": 8,
+      "book-Doctor-Neutron-7": 10,
+      "book-Doctor-Neutron-8": 0,
+      "book-Doctor-Neutron-9": 0,
+      "book-Doctor-Neutron-10": 0,
+      "book-Doctor-Neutron-21": 3,
+      "book-Doctor-Neutron-22": 3,
+      "book-Doctor-Neutron-23": 3,
+      "book-Doctor-Neutron-24": 3,
+      "book-Doctor-Neutron-25": 3,
+      "book-Doctor-Neutron-26": 3,
+      "book-Doctor-Neutron-27": 2,
+      "book-Doctor-Neutron-28": 2,
+      "book-Doctor-Neutron-29": 2,
+      "book-Doctor-Neutron-30": 3,
+      "book-Doctor-Neutron-33": 10,
+      "book-Doctor-Neutron-35": 3,
+      "book-Doctor-Neutron-36": 3,
+      "book-Doctor-Neutron-37": 3,
+      "book-Doctor-Neutron-38": 3,
+      "book-Doctor-Neutron-39": 3,
+      "book-Doctor-Neutron-31": 3,
+      "book-Doctor-Neutron-32": 5,
+      "book-Doctor-Neutron-40": 3,
+      "book-Doctor-Neutron-41": 3,
+      "book-Doctor-Neutron-34": 5,
+      "book-Doctor-Neutron-42": 20,
+      "book-Doctor-Neutron-43": 10,
+      "book-Doctor-Neutron-44": 10,
+      "book-Doctor-Neutron-45": 10,
+      "book-Doctor-Neutron-46": 15,
+      "book-Doctor-Neutron-47": 10,
+      "book-Doctor-Neutron-11": 16,
+      "book-Doctor-Neutron-12": 40,
+      "book-Doctor-Neutron-13": 3,
+      "book-Doctor-Neutron-14": 3,
+      "book-Doctor-Neutron-15": 4,
+      "book-Doctor-Neutron-16": 4,
+      "book-Doctor-Neutron-17": 3,
+      "book-Doctor-Neutron-18": 2,
+      "book-Doctor-Neutron-19": 8,
+      "book-Doctor-Neutron-20": 6
+    }
+  },
+  {
+    "name": "Doctor-Redgrave",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 88,
+      "SKILLS": 42,
+      "PERKS": 0,
+      "TALENTS": 15,
+      "MARTIALARTS": 0,
+      "DISADVANTAGES": 75,
+      "POWERS": 105
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        26
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "Scientist",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Cybernetics",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Genetics",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Medicine",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Computer Programming",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Electronics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Inventor",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Security Systems",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Systems Operation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Tactics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "all hand-to-hand combat",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "SKILLS",
+        "Paramedics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Materials Science",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "TALENTS",
+        "Absolute Time Sense",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "TALENTS",
+        "Lightning Calculator",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "TALENTS",
+        "Speed Reading",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "TALENTS",
+        "Eidetic Memory",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "DISADVANTAGES",
+        "Distinctive Features: Eyes, hair, and tentacles, not concealable",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by the Vanguard, more powerful, 8-, publicly known",
+        "\u2014",
+        "\u2014",
+        20
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by a rival paranormal scientist, as powerful, 8-",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Watched by the superhero community, as powerful with extensive influence, 8-",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Values knowledge over human well-being, Common, Strong",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Overconfident, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "POWERS",
+        "Augmented Musculature",
+        25,
+        20,
+        20
+      ],
+      [
+        "POWERS",
+        "Integrated Armor",
+        24,
+        19,
+        19
+      ],
+      [
+        "POWERS",
+        "Tentacles",
+        20,
+        16,
+        16
+      ],
+      [
+        "POWERS",
+        "Extra Limbs",
+        5,
+        4,
+        4
+      ],
+      [
+        "POWERS",
+        "Bladed Claws",
+        30,
+        24,
+        24
+      ],
+      [
+        "POWERS",
+        "High Range Radio Perception",
+        12,
+        10,
+        10
+      ],
+      [
+        "POWERS",
+        "Mental Awareness",
+        5,
+        4,
+        4
+      ],
+      [
+        "POWERS",
+        "Infrared Perception",
+        5,
+        4,
+        4
+      ],
+      [
+        "POWERS",
+        "Flash Defense",
+        5,
+        4,
+        4
+      ]
+    ],
+    "purchase_costs": {
+      "book-Doctor-Redgrave-1": 5,
+      "book-Doctor-Redgrave-2": 24,
+      "book-Doctor-Redgrave-3": 24,
+      "book-Doctor-Redgrave-4": 26,
+      "book-Doctor-Redgrave-5": 5,
+      "book-Doctor-Redgrave-6": 4,
+      "book-Doctor-Redgrave-7": 0,
+      "book-Doctor-Redgrave-8": 0,
+      "book-Doctor-Redgrave-9": 0,
+      "book-Doctor-Redgrave-10": 0,
+      "book-Doctor-Redgrave-23": 3,
+      "book-Doctor-Redgrave-24": 2,
+      "book-Doctor-Redgrave-25": 2,
+      "book-Doctor-Redgrave-26": 2,
+      "book-Doctor-Redgrave-27": 3,
+      "book-Doctor-Redgrave-28": 3,
+      "book-Doctor-Redgrave-29": 3,
+      "book-Doctor-Redgrave-30": 3,
+      "book-Doctor-Redgrave-31": 3,
+      "book-Doctor-Redgrave-32": 3,
+      "book-Doctor-Redgrave-33": 10,
+      "book-Doctor-Redgrave-35": 3,
+      "book-Doctor-Redgrave-36": 2,
+      "book-Doctor-Redgrave-20": 3,
+      "book-Doctor-Redgrave-21": 3,
+      "book-Doctor-Redgrave-22": 4,
+      "book-Doctor-Redgrave-34": 5,
+      "book-Doctor-Redgrave-37": 15,
+      "book-Doctor-Redgrave-38": 20,
+      "book-Doctor-Redgrave-39": 10,
+      "book-Doctor-Redgrave-40": 5,
+      "book-Doctor-Redgrave-41": 15,
+      "book-Doctor-Redgrave-42": 10,
+      "book-Doctor-Redgrave-11": 20,
+      "book-Doctor-Redgrave-12": 19,
+      "book-Doctor-Redgrave-13": 16,
+      "book-Doctor-Redgrave-14": 4,
+      "book-Doctor-Redgrave-15": 24,
+      "book-Doctor-Redgrave-16": 10,
+      "book-Doctor-Redgrave-17": 4,
+      "book-Doctor-Redgrave-18": 4,
+      "book-Doctor-Redgrave-19": 4
+    }
+  },
+  {
+    "name": "Fiera",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 75,
+      "SKILLS": 24,
+      "PERKS": 8,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "DISADVANTAGES": 75,
+      "POWERS": 143
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        6
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        9
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "Scientist",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Political Science",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Psychology",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Chemistry",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Parapsychology",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Computer Programming",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Conversation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "High Society",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "French",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Spanish",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "PERKS",
+        "Money",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "PERKS",
+        "Jennifer Justin",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "PERKS",
+        "Fringe Benefit",
+        "\u2014",
+        "\u2014",
+        1
+      ],
+      [
+        "DISADVANTAGES",
+        "Accidental Change when affected by a Mental Power, Uncommon, 11-; involuntarily activates Flame Shield and Burning Aura as described below",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by Genocide, more powerful, 8-",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by a megacorporation, as powerful, 8-",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Overconfident novice hero, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Social Limitation: Secret identity, Frequently, Major",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Susceptibility: Absorption backlash upon reaching 18 absorbed Character Points, Uncommon, 2d6 Normal Damage on instant exposure; no Defense",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Reputation: Politically outspoken celebrity, 8-",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "POWERS",
+        "Firebolt",
+        50,
+        50,
+        50
+      ],
+      [
+        "POWERS",
+        "Flame Flight",
+        24,
+        24,
+        24
+      ],
+      [
+        "POWERS",
+        "Flame Shield",
+        26,
+        21,
+        21
+      ],
+      [
+        "POWERS",
+        "Feed On Fire",
+        15,
+        15,
+        15
+      ],
+      [
+        "POWERS",
+        "Burning Aura",
+        37,
+        30,
+        30
+      ],
+      [
+        "POWERS",
+        "Blazing Presence",
+        5,
+        3,
+        3
+      ]
+    ],
+    "purchase_costs": {
+      "book-Fiera-1": 3,
+      "book-Fiera-2": 24,
+      "book-Fiera-3": 24,
+      "book-Fiera-4": 6,
+      "book-Fiera-5": 5,
+      "book-Fiera-6": 4,
+      "book-Fiera-7": 9,
+      "book-Fiera-8": 0,
+      "book-Fiera-9": 0,
+      "book-Fiera-10": 0,
+      "book-Fiera-17": 3,
+      "book-Fiera-18": 2,
+      "book-Fiera-19": 2,
+      "book-Fiera-20": 2,
+      "book-Fiera-21": 2,
+      "book-Fiera-22": 3,
+      "book-Fiera-23": 3,
+      "book-Fiera-24": 3,
+      "book-Fiera-25": 2,
+      "book-Fiera-26": 2,
+      "book-Fiera-27": 5,
+      "book-Fiera-28": 2,
+      "book-Fiera-29": 1,
+      "book-Fiera-30": 10,
+      "book-Fiera-31": 15,
+      "book-Fiera-32": 10,
+      "book-Fiera-33": 10,
+      "book-Fiera-34": 15,
+      "book-Fiera-35": 10,
+      "book-Fiera-36": 5,
+      "book-Fiera-11": 50,
+      "book-Fiera-12": 24,
+      "book-Fiera-13": 21,
+      "book-Fiera-14": 15,
+      "book-Fiera-15": 30,
+      "book-Fiera-16": 3
+    }
+  },
+  {
+    "name": "Frank-Jameson",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 91,
+      "SKILLS": 59,
+      "PERKS": 3,
+      "TALENTS": 1,
+      "MARTIALARTS": 12,
+      "DISADVANTAGES": 75,
+      "POWERS": 84
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        8
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        16
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        8
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        8
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "firearms",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "SKILLS",
+        "Bureaucratics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Concealment",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Criminology",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Deduction",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Demolitions",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Disguise",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Interrogation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Lockpicking",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Security Systems",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Shadowing",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Stealth",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Streetwise",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Weapon Familiarity",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Spanish",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Forensic Medicine",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Survival",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Tracking",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "PERKS",
+        "Fringe Benefit",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "TALENTS",
+        "Resistance",
+        "\u2014",
+        "\u2014",
+        1
+      ],
+      [
+        "MARTIALARTS",
+        "Martial Strike",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "MARTIALARTS",
+        "Nerve Strike",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "MARTIALARTS",
+        "Martial Dodge",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by the Mafia, as powerful, 8-",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by Killian, more powerful, 8-",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Watched by Genocide, more powerful with extensive noncombat influence, 8-",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Overconfident, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Sarcastic and confrontational, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Hates dogs, Uncommon, Strong",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Reputation: Makes people uneasy, 11-",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "POWERS",
+        "Damage Reduction",
+        30,
+        30,
+        30
+      ],
+      [
+        "POWERS",
+        "Kevlar",
+        12,
+        8,
+        8
+      ],
+      [
+        "POWERS",
+        "Heavy Pistol",
+        30,
+        15,
+        15
+      ],
+      [
+        "POWERS",
+        "Shotgun",
+        50,
+        25,
+        25
+      ],
+      [
+        "POWERS",
+        "Combat Luck",
+        7,
+        6,
+        6
+      ]
+    ],
+    "purchase_costs": {
+      "book-Frank-Jameson-1": 8,
+      "book-Frank-Jameson-2": 24,
+      "book-Frank-Jameson-3": 24,
+      "book-Frank-Jameson-4": 16,
+      "book-Frank-Jameson-5": 8,
+      "book-Frank-Jameson-6": 8,
+      "book-Frank-Jameson-7": 3,
+      "book-Frank-Jameson-8": 0,
+      "book-Frank-Jameson-9": 0,
+      "book-Frank-Jameson-10": 0,
+      "book-Frank-Jameson-20": 10,
+      "book-Frank-Jameson-21": 3,
+      "book-Frank-Jameson-22": 3,
+      "book-Frank-Jameson-23": 3,
+      "book-Frank-Jameson-24": 3,
+      "book-Frank-Jameson-25": 3,
+      "book-Frank-Jameson-26": 3,
+      "book-Frank-Jameson-27": 3,
+      "book-Frank-Jameson-28": 3,
+      "book-Frank-Jameson-29": 3,
+      "book-Frank-Jameson-30": 3,
+      "book-Frank-Jameson-31": 3,
+      "book-Frank-Jameson-32": 3,
+      "book-Frank-Jameson-33": 2,
+      "book-Frank-Jameson-34": 2,
+      "book-Frank-Jameson-35": 3,
+      "book-Frank-Jameson-36": 3,
+      "book-Frank-Jameson-37": 3,
+      "book-Frank-Jameson-38": 3,
+      "book-Frank-Jameson-16": 1,
+      "book-Frank-Jameson-17": 4,
+      "book-Frank-Jameson-18": 4,
+      "book-Frank-Jameson-19": 4,
+      "book-Frank-Jameson-39": 10,
+      "book-Frank-Jameson-40": 15,
+      "book-Frank-Jameson-41": 10,
+      "book-Frank-Jameson-42": 10,
+      "book-Frank-Jameson-43": 10,
+      "book-Frank-Jameson-44": 10,
+      "book-Frank-Jameson-45": 10,
+      "book-Frank-Jameson-11": 30,
+      "book-Frank-Jameson-12": 8,
+      "book-Frank-Jameson-13": 15,
+      "book-Frank-Jameson-14": 25,
+      "book-Frank-Jameson-15": 6
+    }
+  },
+  {
     "name": "Grimknight",
     "spent": 250,
     "disadvantages": 75,
@@ -386,7 +2670,386 @@
         5,
         1
       ]
-    ]
+    ],
+    "purchase_costs": {
+      "1551047320776": 40,
+      "1551047320863": 24,
+      "1551047321307": 15,
+      "1551047321117": 6,
+      "1551047320832": 5,
+      "1551047321496": 5,
+      "1551047321254": 0,
+      "1551047320989": 0,
+      "1551047321627": 0,
+      "Grimknight-Phasmonic-def": 8,
+      "1551745069033": 3,
+      "1551745076186": 3,
+      "1551745080444": 3,
+      "1551745083492": 3,
+      "1551745087827": 3,
+      "1551745097429": 3,
+      "1551048460973": 3,
+      "1551048923814": 1,
+      "1551745107934": 3,
+      "1551048969891": 3,
+      "1551049091497": 3,
+      "1551745117332": 3,
+      "1551054922671": 3,
+      "1551049051894": 3,
+      "1551893136372": 6,
+      "1551049462390": 1,
+      "1551825188330": 6,
+      "1551745430556": 3,
+      "1551824999102": 10,
+      "1551053782112": 15,
+      "1551053478172": 20,
+      "1551824619135": 15,
+      "1552769721198": 15,
+      "1551811659793": 5,
+      "1551811709230": 5,
+      "1552774888078": 17,
+      "1551814277022": 7,
+      "1551812347555": 1,
+      "1551893599515": 1,
+      "1551465488259": 27,
+      "1551811591237": 3,
+      "1551801617947": 3,
+      "1551800450335": 2,
+      "1551812613175": 3,
+      "1551892399438": 3,
+      "1551814154926": 2,
+      "1551886081327": 6,
+      "1551891623774": 1,
+      "1551886159387": 1,
+      "1551891861810": 1,
+      "1551886676947": 1,
+      "1551888528333": 1,
+      "1551886167373": 1
+    }
+  },
+  {
+    "name": "Heretic",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 89,
+      "SKILLS": 30,
+      "PERKS": 2,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "DISADVANTAGES": 75,
+      "POWERS": 129
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        8
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        30
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        8
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "Acrobatics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Breakfall",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Bureaucratics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Computer Programming",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Criminology",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Electronics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Security Systems",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Shadowing",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Stealth",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Systems Operation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "PERKS",
+        "Fringe Benefit",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by VIPER, more powerful, 8-, publicly known",
+        "\u2014",
+        "\u2014",
+        20
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by the scientist who created the nanonetwork, as powerful, 8-",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Feels responsible for his powers, Common, Strong",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Aversion to centralized authority, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Social Limitation: Public identity, Frequently, Major",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Vulnerability: x1 1/2 damage from biological attacks, Uncommon",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "POWERS",
+        "Renovator Armor",
+        24,
+        16,
+        16
+      ],
+      [
+        "POWERS",
+        "Ascension Field",
+        12,
+        10,
+        10
+      ],
+      [
+        "POWERS",
+        "Ascension Nanonetwork",
+        60,
+        60,
+        60
+      ],
+      [
+        "POWERS",
+        "Arc Discharge",
+        60,
+        60,
+        6
+      ],
+      [
+        "POWERS",
+        "Ferrous Control",
+        60,
+        40,
+        4
+      ],
+      [
+        "POWERS",
+        "Power Sink",
+        60,
+        60,
+        6
+      ],
+      [
+        "POWERS",
+        "Flux Rapier",
+        15,
+        7,
+        7
+      ],
+      [
+        "POWERS",
+        "Gliding",
+        6,
+        6,
+        6
+      ],
+      [
+        "POWERS",
+        "High Range Radio Perception",
+        12,
+        8,
+        8
+      ],
+      [
+        "POWERS",
+        "Infrared Perception",
+        5,
+        3,
+        3
+      ],
+      [
+        "POWERS",
+        "Flash Defense",
+        5,
+        3,
+        3
+      ]
+    ],
+    "purchase_costs": {
+      "book-Heretic-1": 8,
+      "book-Heretic-2": 30,
+      "book-Heretic-3": 24,
+      "book-Heretic-4": 10,
+      "book-Heretic-5": 5,
+      "book-Heretic-6": 4,
+      "book-Heretic-7": 8,
+      "book-Heretic-8": 0,
+      "book-Heretic-9": 0,
+      "book-Heretic-10": 0,
+      "book-Heretic-22": 3,
+      "book-Heretic-23": 3,
+      "book-Heretic-24": 3,
+      "book-Heretic-25": 3,
+      "book-Heretic-26": 3,
+      "book-Heretic-27": 3,
+      "book-Heretic-28": 3,
+      "book-Heretic-29": 3,
+      "book-Heretic-30": 3,
+      "book-Heretic-31": 3,
+      "book-Heretic-32": 2,
+      "book-Heretic-33": 20,
+      "book-Heretic-34": 10,
+      "book-Heretic-35": 15,
+      "book-Heretic-36": 10,
+      "book-Heretic-37": 15,
+      "book-Heretic-38": 5,
+      "book-Heretic-11": 16,
+      "book-Heretic-12": 10,
+      "book-Heretic-13": 60,
+      "book-Heretic-14": 6,
+      "book-Heretic-15": 4,
+      "book-Heretic-16": 6,
+      "book-Heretic-17": 7,
+      "book-Heretic-18": 6,
+      "book-Heretic-19": 8,
+      "book-Heretic-20": 3,
+      "book-Heretic-21": 3
+    }
   },
   {
     "name": "Manticore",
@@ -726,7 +3389,55 @@
         27,
         13
       ]
-    ]
+    ],
+    "purchase_costs": {
+      "1563563051845": 3,
+      "1563563052280": 24,
+      "1563563051957": 15,
+      "1563563052170": 16,
+      "1563563051611": 7,
+      "1563563052175": 0,
+      "1563563051565": 0,
+      "1563563051744": 0,
+      "1563563052479": 0,
+      "Manticore-Phasmonic-def": 0,
+      "1563563193834": 3,
+      "1563563195421": 3,
+      "1563563198786": 3,
+      "1563563202006": 3,
+      "1563563208566": 3,
+      "1563563226225": 3,
+      "1563563244026": 3,
+      "1563563248403": 3,
+      "1563563254105": 3,
+      "1563563258290": 3,
+      "1563563596557": 3,
+      "1563564141620": 3,
+      "1563563336163": 3,
+      "1563563282583": 3,
+      "1563563337502": 3,
+      "1563563338102": 3,
+      "1563564804902": 9,
+      "1563564964580": 3,
+      "1563570058301": 3,
+      "1563634566607": 20,
+      "1563634375863": 10,
+      "1563634402610": 10,
+      "1563634416265": 20,
+      "1563634895859": 15,
+      "1563565116075": 30,
+      "1563567209435": 3,
+      "1563565197609": 3,
+      "1563565434953": 3,
+      "1563565257408": 3,
+      "1563569081708": 2,
+      "1563566797545": 13,
+      "1563567400486": 25,
+      "1563566902989": 10,
+      "1563567941327": 10,
+      "1563567849207": 7,
+      "1563568564488": 13
+    }
   },
   {
     "name": "Nemesis",
@@ -1066,7 +3777,363 @@
         18,
         18
       ]
-    ]
+    ],
+    "purchase_costs": {
+      "1563376177543": 2,
+      "1563376177209": 24,
+      "1563376177527": 15,
+      "1563376177312": 16,
+      "1563376177410": 3,
+      "1563376177919": 0,
+      "1563376177256": 0,
+      "1563376177698": 0,
+      "1563376177151": 0,
+      "Nemesis-Phasmonic-def": 0,
+      "1563542061834": 3,
+      "1563542072730": 3,
+      "1563377097380": 3,
+      "1563377117726": 3,
+      "1563377122431": 3,
+      "1563377127032": 3,
+      "1563377131031": 3,
+      "1563542145723": 3,
+      "1563377147268": 3,
+      "1563377187070": 3,
+      "1563377279211": 3,
+      "1563377281718": 3,
+      "1563377284218": 3,
+      "1563377286950": 3,
+      "1563546729646": 10,
+      "1563377950564": 2,
+      "1563544834892": 20,
+      "1563544669028": 10,
+      "1563544140876": 10,
+      "1563544564774": 15,
+      "1563545180906": 5,
+      "1563545081491": 15,
+      "1563542823541": 5,
+      "1563384560308": 60,
+      "1563547782231": 4,
+      "1563542322286": 6,
+      "1563542496849": 6,
+      "1563542709982": 6,
+      "1563542838628": 6,
+      "1563384925850": 6,
+      "1563543906053": 1,
+      "1563548265478": 4,
+      "1563543515184": 6,
+      "1563542274361": 3,
+      "1563546914453": 5,
+      "1563543332940": 18
+    }
+  },
+  {
+    "name": "Nightfall",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 60,
+      "SKILLS": 22,
+      "PERKS": 0,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "DISADVANTAGES": 75,
+      "POWERS": 168
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        16
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "Concealment",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Lockpicking",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Security Systems",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Stealth",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Shadowing",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Streetwise",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Underworld",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Thief",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "DISADVANTAGES",
+        "Social Limitation: Legally and biologically dead, Frequently, Major",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by her evil twin, as powerful, 8-",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by a demon, more powerful, 8-",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Watched by Heaven, more powerful with extensive influence, 8-",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Must use her return to do good, Common, Strong",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Vulnerability: x2 damage from holy and unholy attacks, Uncommon",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "POWERS",
+        "Ghostly Armor",
+        6,
+        6,
+        6
+      ],
+      [
+        "POWERS",
+        "Desolidification",
+        40,
+        40,
+        40
+      ],
+      [
+        "POWERS",
+        "Spectral Flight",
+        16,
+        11,
+        11
+      ],
+      [
+        "POWERS",
+        "Dead Physiology",
+        21,
+        21,
+        21
+      ],
+      [
+        "POWERS",
+        "Ghostly Tricks",
+        50,
+        50,
+        50
+      ],
+      [
+        "POWERS",
+        "Ghost Step",
+        40,
+        40,
+        4
+      ],
+      [
+        "POWERS",
+        "Spectral Chains",
+        40,
+        40,
+        4
+      ],
+      [
+        "POWERS",
+        "Invisible Hands",
+        30,
+        30,
+        3
+      ],
+      [
+        "POWERS",
+        "Ghost Bullets",
+        50,
+        50,
+        5
+      ],
+      [
+        "POWERS",
+        "Ghostly Recovery",
+        10,
+        7,
+        7
+      ],
+      [
+        "POWERS",
+        "Sense Life",
+        12,
+        12,
+        12
+      ],
+      [
+        "POWERS",
+        "Mental Awareness",
+        5,
+        5,
+        5
+      ]
+    ],
+    "purchase_costs": {
+      "book-Nightfall-1": 0,
+      "book-Nightfall-2": 15,
+      "book-Nightfall-3": 15,
+      "book-Nightfall-4": 16,
+      "book-Nightfall-5": 5,
+      "book-Nightfall-6": 4,
+      "book-Nightfall-7": 5,
+      "book-Nightfall-8": 0,
+      "book-Nightfall-9": 0,
+      "book-Nightfall-10": 0,
+      "book-Nightfall-23": 3,
+      "book-Nightfall-24": 3,
+      "book-Nightfall-25": 3,
+      "book-Nightfall-26": 3,
+      "book-Nightfall-27": 3,
+      "book-Nightfall-28": 3,
+      "book-Nightfall-29": 2,
+      "book-Nightfall-30": 2,
+      "book-Nightfall-31": 15,
+      "book-Nightfall-32": 10,
+      "book-Nightfall-33": 15,
+      "book-Nightfall-34": 10,
+      "book-Nightfall-35": 15,
+      "book-Nightfall-36": 10,
+      "book-Nightfall-11": 6,
+      "book-Nightfall-12": 40,
+      "book-Nightfall-13": 11,
+      "book-Nightfall-14": 21,
+      "book-Nightfall-15": 50,
+      "book-Nightfall-16": 4,
+      "book-Nightfall-17": 4,
+      "book-Nightfall-18": 3,
+      "book-Nightfall-19": 5,
+      "book-Nightfall-20": 7,
+      "book-Nightfall-21": 12,
+      "book-Nightfall-22": 5
+    }
   },
   {
     "name": "Pulse",
@@ -1371,7 +4438,50 @@
         21,
         21
       ]
-    ]
+    ],
+    "purchase_costs": {
+      "1551047320776": 3,
+      "1551047320863": 24,
+      "1551047321307": 24,
+      "1551047321117": 10,
+      "1551047320832": 5,
+      "1551047321496": 1,
+      "1551047321254": 0,
+      "1551047320989": 0,
+      "1551047321627": 0,
+      "Pulse-Phasmonic-def": 6,
+      "1551054846831": 3,
+      "1551049253970": 3,
+      "1551052418998": 12,
+      "1551048437046": 3,
+      "1551048460973": 3,
+      "1551048969891": 3,
+      "1551049091497": 3,
+      "1551054922671": 3,
+      "1551049051894": 3,
+      "1551049137192": 3,
+      "1551054932507": 3,
+      "1551049462390": 1,
+      "1568255469535": 15,
+      "1551053782112": 15,
+      "1551053478172": 20,
+      "1568255199393": 15,
+      "1551895150527": 10,
+      "1551383856061": 5,
+      "1568256032138": 5,
+      "1551465488259": 48,
+      "1551051818914": 2,
+      "1551382914656": 3,
+      "1551383647132": 2,
+      "1551463500861": 3,
+      "1551382241977": 5,
+      "1551461026642": 5,
+      "1559976140539": 5,
+      "1559975220441": 5,
+      "1551050681305": 5,
+      "1551382690098": 20,
+      "1551052226001": 21
+    }
   },
   {
     "name": "SAT-YR9",
@@ -1746,7 +4856,788 @@
         6,
         6
       ]
-    ]
+    ],
+    "purchase_costs": {
+      "1774487472792": 15,
+      "1774487472406": 30,
+      "1774487472470": 27,
+      "1774487472420": 16,
+      "1774487472372": 5,
+      "1774487472520": 1,
+      "1774487472585": 6,
+      "1774487472668": -2,
+      "1774487473239": 1,
+      "SAT-YR9-Phasmonic-def": 2,
+      "1774488479269": 3,
+      "1774488485598": 3,
+      "1774488493297": 3,
+      "1774490051591": 5,
+      "1774488496464": 3,
+      "1774488502285": 3,
+      "1774488460363": 3,
+      "1774488444572": 3,
+      "1774488433862": 7,
+      "1774488597403": 3,
+      "1774488611345": 3,
+      "1774488615736": 3,
+      "1774488631376": 3,
+      "1774488643027": 3,
+      "1774488671924": 3,
+      "1774488464957": 3,
+      "1774488467182": 3,
+      "1774488686936": 3,
+      "1774488696041": 3,
+      "1774488700552": 8,
+      "1774488781363": 3,
+      "1774489858676": 1,
+      "1774488767522": 4,
+      "1774488763477": 4,
+      "1774489517440": 4,
+      "1774489483468": 12,
+      "1774489792132": 5,
+      "1774487664456": 15,
+      "1774487706373": 15,
+      "1774487739521": 15,
+      "1774489440797": 5,
+      "1774487789716": 10,
+      "1774487807380": 5,
+      "1774487819597": 5,
+      "1774488147880": 4,
+      "1774487854143": 13,
+      "1774487987801": 6,
+      "1774488003168": 4,
+      "1774488031213": 11,
+      "1774488108238": 6,
+      "1774488786958": 6
+    }
+  },
+  {
+    "name": "Talon",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 103,
+      "SKILLS": 73,
+      "PERKS": 0,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "DISADVANTAGES": 75,
+      "POWERS": 74
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        39
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        16
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        12
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "all hand-to-hand combat",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "SKILLS",
+        "Acrobatics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Breakfall",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Climbing",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Concealment",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Disguise",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Electronics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "High Society",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Lockpicking",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Mimicry",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Security Systems",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Stealth",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "all Fighting Talons attacks (broad group)",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "SKILLS",
+        "Streetwise",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Persuasion",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Sleight Of Hand",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Teamwork",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Art History",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Art Appraiser",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "French",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by VIPER, more powerful, 8-",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by Vengeance, as powerful, 8-",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Watched by the police, as powerful with extensive influence, 8-",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Overconfident, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Social Limitation: Known art thief, Frequently, Major",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Aversion to guns, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Fear of dying, Uncommon, Strong",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "POWERS",
+        "Fighting Talons",
+        40,
+        27,
+        27
+      ],
+      [
+        "POWERS",
+        "Blades",
+        40,
+        27,
+        3
+      ],
+      [
+        "POWERS",
+        "Bludgeons",
+        40,
+        27,
+        3
+      ],
+      [
+        "POWERS",
+        "Deflecting Talons",
+        20,
+        13,
+        1
+      ],
+      [
+        "POWERS",
+        "Blink",
+        30,
+        30,
+        30
+      ],
+      [
+        "POWERS",
+        "Lack Of Weakness",
+        4,
+        4,
+        4
+      ],
+      [
+        "POWERS",
+        "Combat Luck",
+        7,
+        6,
+        6
+      ]
+    ],
+    "purchase_costs": {
+      "book-Talon-1": 3,
+      "book-Talon-2": 39,
+      "book-Talon-3": 24,
+      "book-Talon-4": 16,
+      "book-Talon-5": 5,
+      "book-Talon-6": 12,
+      "book-Talon-7": 4,
+      "book-Talon-8": 0,
+      "book-Talon-9": 0,
+      "book-Talon-10": 0,
+      "book-Talon-17": 10,
+      "book-Talon-18": 3,
+      "book-Talon-19": 3,
+      "book-Talon-20": 3,
+      "book-Talon-21": 3,
+      "book-Talon-22": 3,
+      "book-Talon-23": 3,
+      "book-Talon-24": 3,
+      "book-Talon-25": 3,
+      "book-Talon-26": 3,
+      "book-Talon-27": 3,
+      "book-Talon-28": 3,
+      "book-Talon-29": 10,
+      "book-Talon-31": 3,
+      "book-Talon-32": 3,
+      "book-Talon-33": 3,
+      "book-Talon-34": 3,
+      "book-Talon-35": 3,
+      "book-Talon-36": 3,
+      "book-Talon-37": 2,
+      "book-Talon-38": 15,
+      "book-Talon-39": 10,
+      "book-Talon-40": 5,
+      "book-Talon-41": 10,
+      "book-Talon-42": 15,
+      "book-Talon-43": 10,
+      "book-Talon-44": 10,
+      "book-Talon-11": 27,
+      "book-Talon-12": 3,
+      "book-Talon-13": 3,
+      "book-Talon-14": 1,
+      "book-Talon-15": 30,
+      "book-Talon-16": 4,
+      "book-Talon-30": 6
+    }
+  },
+  {
+    "name": "The-Master",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 89,
+      "SKILLS": 45,
+      "PERKS": 0,
+      "TALENTS": 10,
+      "MARTIALARTS": 0,
+      "DISADVANTAGES": 75,
+      "POWERS": 106
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        30
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        -1
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "Computer Programming",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Cryptography",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Electronics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Inventor",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Mechanics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Navigation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Paramedics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Security Systems",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Systems Operation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Weaponsmith",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Scientist",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Astronomy",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Biology",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Chemistry",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Mathematics",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Physics",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Robotics",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "TALENTS",
+        "Absolute Time Sense",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "TALENTS",
+        "Lightning Calculator",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "TALENTS",
+        "Speed Reading",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by Genocide, more powerful, 8-, publicly known",
+        "\u2014",
+        "\u2014",
+        20
+      ],
+      [
+        "DISADVANTAGES",
+        "Watched by government authorities, more powerful with extensive influence, 8-, publicly known",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Code Against Killing, Common, Strong",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Overconfident, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Social Limitation: Public identity, Frequently, Major",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "POWERS",
+        "Exploration Armor",
+        26,
+        17,
+        17
+      ],
+      [
+        "POWERS",
+        "Conversion Cannon",
+        62,
+        41,
+        41
+      ],
+      [
+        "POWERS",
+        "Suit Mapper",
+        22,
+        13,
+        13
+      ],
+      [
+        "POWERS",
+        "Mental Defense",
+        22,
+        15,
+        15
+      ],
+      [
+        "POWERS",
+        "Life Support",
+        18,
+        12,
+        12
+      ],
+      [
+        "POWERS",
+        "Radio Perception",
+        8,
+        5,
+        5
+      ],
+      [
+        "POWERS",
+        "Flash Defense",
+        5,
+        3,
+        3
+      ]
+    ],
+    "purchase_costs": {
+      "book-The-Master-1": 3,
+      "book-The-Master-2": 24,
+      "book-The-Master-3": 24,
+      "book-The-Master-4": 30,
+      "book-The-Master-5": 5,
+      "book-The-Master-6": 4,
+      "book-The-Master-7": -1,
+      "book-The-Master-8": 0,
+      "book-The-Master-9": 0,
+      "book-The-Master-10": 0,
+      "book-The-Master-21": 3,
+      "book-The-Master-22": 3,
+      "book-The-Master-23": 3,
+      "book-The-Master-24": 3,
+      "book-The-Master-25": 3,
+      "book-The-Master-26": 3,
+      "book-The-Master-27": 3,
+      "book-The-Master-28": 3,
+      "book-The-Master-29": 3,
+      "book-The-Master-30": 3,
+      "book-The-Master-31": 3,
+      "book-The-Master-32": 2,
+      "book-The-Master-33": 2,
+      "book-The-Master-34": 2,
+      "book-The-Master-35": 2,
+      "book-The-Master-36": 2,
+      "book-The-Master-37": 2,
+      "book-The-Master-18": 3,
+      "book-The-Master-19": 3,
+      "book-The-Master-20": 4,
+      "book-The-Master-38": 20,
+      "book-The-Master-39": 15,
+      "book-The-Master-40": 15,
+      "book-The-Master-41": 10,
+      "book-The-Master-42": 15,
+      "book-The-Master-11": 17,
+      "book-The-Master-12": 41,
+      "book-The-Master-13": 13,
+      "book-The-Master-14": 15,
+      "book-The-Master-15": 12,
+      "book-The-Master-16": 5,
+      "book-The-Master-17": 3
+    }
   },
   {
     "name": "Widow",
@@ -2107,7 +5998,502 @@
         24,
         2
       ]
-    ]
+    ],
+    "purchase_costs": {
+      "1563376177543": 25,
+      "1563376177209": 24,
+      "1563376177527": 24,
+      "1563376177312": 10,
+      "1563376177410": 5,
+      "1563376177919": 0,
+      "1563376177256": 0,
+      "1563376177698": 0,
+      "1563376177151": 0,
+      "Widow-Phasmonic-def": 0,
+      "1563377069509": 3,
+      "1563377090552": 3,
+      "1563377097380": 1,
+      "1563377098545": 3,
+      "1563377117726": 1,
+      "1563377122431": 1,
+      "1563377127032": 3,
+      "1563377131031": 3,
+      "1563377135949": 3,
+      "1563377147268": 1,
+      "1563377187070": 3,
+      "1563377195778": 3,
+      "1563377265905": 1,
+      "1563377279211": 3,
+      "1563377281718": 1,
+      "1563377284218": 3,
+      "1563377286950": 3,
+      "1563377312060": 3,
+      "1563377950564": 2,
+      "1563377997059": 1,
+      "widow-psych-0": 15,
+      "widow-psych-1": 15,
+      "widow-social-0": 15,
+      "widow-social-1": 15,
+      "widow-hunted": 15,
+      "1563379230184": 8,
+      "1563382110336": 2,
+      "1563381321704": 15,
+      "1563381797098": 10,
+      "1563381811727": 4,
+      "1563381839799": 4,
+      "1563384560308": 40,
+      "1563385605997": 1,
+      "1563384888577": 4,
+      "1563385079834": 2,
+      "1563384904391": 2,
+      "1563384925850": 4,
+      "1563385810872": 19,
+      "widow-augmented-strike": 2
+    }
+  },
+  {
+    "name": "Xerxes-Chuan",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 93,
+      "SKILLS": 45,
+      "PERKS": 5,
+      "TALENTS": 21,
+      "MARTIALARTS": 0,
+      "DISADVANTAGES": 75,
+      "POWERS": 86
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        30
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        8
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        6
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "all hand-to-hand combat",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "SKILLS",
+        "Computer Programming",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Cryptography",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Electronics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Inventor",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Mechanics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Security Systems",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Systems Operation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Scientist",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Biology",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Chemistry",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Physics",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Robotics",
+        "\u2014",
+        "\u2014",
+        2
+      ],
+      [
+        "SKILLS",
+        "Temporal Physics",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "PERKS",
+        "Money",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "TALENTS",
+        "Absolute Range Sense",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "TALENTS",
+        "Absolute Time Sense",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "TALENTS",
+        "Bump Of Direction",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "TALENTS",
+        "Eidetic Memory",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "TALENTS",
+        "Lightning Calculator",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "TALENTS",
+        "Speed Reading",
+        "\u2014",
+        "\u2014",
+        4
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by VIPER, more powerful, 8-, publicly known",
+        "\u2014",
+        "\u2014",
+        20
+      ],
+      [
+        "DISADVANTAGES",
+        "Hunted by an evil scientist, as powerful, 8-",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Physical Limitation: Hyperallergic after a sterile upbringing, Infrequent and greatly impairing",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Considers ranged combat immoral, Very Common, Strong",
+        "\u2014",
+        "\u2014",
+        20
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Code Against Killing, Common, Moderate",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "DISADVANTAGES",
+        "Vulnerability: x1 1/2 damage from chemical attacks, Uncommon",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "POWERS",
+        "Excursion Suit",
+        24,
+        16,
+        16
+      ],
+      [
+        "POWERS",
+        "Direct Nanobiotic Repair",
+        10,
+        7,
+        7
+      ],
+      [
+        "POWERS",
+        "Future Gadgets",
+        50,
+        25,
+        25
+      ],
+      [
+        "POWERS",
+        "Antigravity Harness",
+        20,
+        10,
+        1
+      ],
+      [
+        "POWERS",
+        "Comfort Zone",
+        18,
+        9,
+        1
+      ],
+      [
+        "POWERS",
+        "Energy Dampener",
+        24,
+        12,
+        1
+      ],
+      [
+        "POWERS",
+        "Collapsible Staff",
+        40,
+        20,
+        2
+      ],
+      [
+        "POWERS",
+        "Emergency Stretcher",
+        40,
+        20,
+        2
+      ],
+      [
+        "POWERS",
+        "Graviton Winch",
+        45,
+        22,
+        2
+      ],
+      [
+        "POWERS",
+        "Remote Viewer",
+        20,
+        10,
+        1
+      ],
+      [
+        "POWERS",
+        "Pocket Computer",
+        40,
+        20,
+        2
+      ],
+      [
+        "POWERS",
+        "Neural Disruptor",
+        50,
+        20,
+        2
+      ],
+      [
+        "POWERS",
+        "Scanner Goggles",
+        5,
+        3,
+        3
+      ],
+      [
+        "POWERS",
+        "Scanner Goggles",
+        5,
+        3,
+        3
+      ],
+      [
+        "POWERS",
+        "Scanner Goggles",
+        5,
+        3,
+        3
+      ],
+      [
+        "POWERS",
+        "Nanobiotic Projector",
+        30,
+        15,
+        15
+      ]
+    ],
+    "purchase_costs": {
+      "book-Xerxes-Chuan-1": 5,
+      "book-Xerxes-Chuan-2": 24,
+      "book-Xerxes-Chuan-3": 15,
+      "book-Xerxes-Chuan-4": 30,
+      "book-Xerxes-Chuan-5": 8,
+      "book-Xerxes-Chuan-6": 6,
+      "book-Xerxes-Chuan-7": 5,
+      "book-Xerxes-Chuan-8": 0,
+      "book-Xerxes-Chuan-9": 0,
+      "book-Xerxes-Chuan-10": 0,
+      "book-Xerxes-Chuan-33": 10,
+      "book-Xerxes-Chuan-34": 3,
+      "book-Xerxes-Chuan-35": 3,
+      "book-Xerxes-Chuan-36": 3,
+      "book-Xerxes-Chuan-37": 3,
+      "book-Xerxes-Chuan-38": 3,
+      "book-Xerxes-Chuan-39": 3,
+      "book-Xerxes-Chuan-40": 3,
+      "book-Xerxes-Chuan-41": 3,
+      "book-Xerxes-Chuan-42": 2,
+      "book-Xerxes-Chuan-43": 2,
+      "book-Xerxes-Chuan-44": 2,
+      "book-Xerxes-Chuan-45": 2,
+      "book-Xerxes-Chuan-46": 3,
+      "book-Xerxes-Chuan-47": 5,
+      "book-Xerxes-Chuan-27": 3,
+      "book-Xerxes-Chuan-28": 3,
+      "book-Xerxes-Chuan-29": 3,
+      "book-Xerxes-Chuan-30": 5,
+      "book-Xerxes-Chuan-31": 3,
+      "book-Xerxes-Chuan-32": 4,
+      "book-Xerxes-Chuan-48": 20,
+      "book-Xerxes-Chuan-49": 10,
+      "book-Xerxes-Chuan-50": 10,
+      "book-Xerxes-Chuan-51": 20,
+      "book-Xerxes-Chuan-52": 10,
+      "book-Xerxes-Chuan-53": 5,
+      "book-Xerxes-Chuan-11": 16,
+      "book-Xerxes-Chuan-12": 7,
+      "book-Xerxes-Chuan-13": 25,
+      "book-Xerxes-Chuan-14": 1,
+      "book-Xerxes-Chuan-15": 1,
+      "book-Xerxes-Chuan-16": 1,
+      "book-Xerxes-Chuan-17": 2,
+      "book-Xerxes-Chuan-18": 2,
+      "book-Xerxes-Chuan-19": 2,
+      "book-Xerxes-Chuan-20": 1,
+      "book-Xerxes-Chuan-21": 2,
+      "book-Xerxes-Chuan-22": 2,
+      "book-Xerxes-Chuan-23": 3,
+      "book-Xerxes-Chuan-24": 3,
+      "book-Xerxes-Chuan-25": 3,
+      "book-Xerxes-Chuan-26": 15
+    }
   },
   {
     "name": "Xerxes",
@@ -2489,6 +6875,60 @@
         19,
         9
       ]
-    ]
+    ],
+    "purchase_costs": {
+      "1563563051845": 3,
+      "1563563052280": 24,
+      "1563563051957": 15,
+      "1563563052170": 20,
+      "1563563051611": 5,
+      "1563563052175": 1,
+      "1563563051565": 0,
+      "1563563051744": 0,
+      "1563563052479": 0,
+      "Xerxes-Phasmonic-def": 0,
+      "1565285230861": 1,
+      "1563563198786": 3,
+      "1565285162826": 3,
+      "1563563208566": 3,
+      "1563563226225": 3,
+      "1565285265887": 1,
+      "1563563244026": 3,
+      "1563563248403": 3,
+      "1565193441420": 3,
+      "1563563258290": 3,
+      "1565193388762": 3,
+      "1563563596557": 3,
+      "1565278084450": 2,
+      "1565193363738": 3,
+      "1563563336163": 3,
+      "1563563282583": 3,
+      "1563563337502": 3,
+      "1563563338102": 1,
+      "1565193480006": 1,
+      "1565221062242": 3,
+      "1565284854810": 2,
+      "1563564964580": 3,
+      "1563634844097": 15,
+      "1565283738054": 5,
+      "1563634566607": 10,
+      "1563634375863": 10,
+      "1563634416265": 20,
+      "1563634895859": 15,
+      "1565202311013": 2,
+      "1565202311005": 5,
+      "1568253440144": 2,
+      "1565202311009": 5,
+      "1565198388994": 50,
+      "1565198505620": 5,
+      "1565198389155": 4,
+      "1565198529933": 5,
+      "1565199159184": 5,
+      "1565199148673": 5,
+      "1563566797545": 9,
+      "1563566902989": 15,
+      "1565200633449": 5,
+      "1563568564488": 9
+    }
   }
 ]

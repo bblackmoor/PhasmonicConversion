@@ -42,20 +42,14 @@
 		</CON>
 		<REMOVE>BODY</REMOVE>
 		<REMOVE>INT</REMOVE>
-		<EGO DISPLAY="MND" BASE="10" LVLCOST="2" LVLVAL="1" MINVAL="0" MAXVAL="999" 
-			PERINCREASE="1" PERINCREASELEVELS="5" ECVINCREASE="1" ECVINCREASELEVELS="3" 
-			OMCVINCREASE="1" OMCVINCREASELEVELS="3" DMCVINCREASE="1" DMCVINCREASELEVELS="3" 
-			POSITION="4" VISIBLE="Yes" 
-			NCM="20" NCM40="25" NCM60="30" NCM10="12" NCM10NICE="12">
-			<DEFINITION>(The Phasmonic Conversion) Mind represents the 
+		<EGO DISPLAY="MND" BASE="10" LVLCOST="2" LVLVAL="1" MINVAL="0" MAXVAL="999" PERINCREASE="1" PERINCREASELEVELS="5" ECVINCREASE="1" ECVINCREASELEVELS="3" OMCVINCREASE="1" OMCVINCREASELEVELS="3" DMCVINCREASE="1" DMCVINCREASELEVELS="3" POSITION="4" VISIBLE="Yes" NCM="20" NCM40="25" NCM60="30" NCM10="12" NCM10NICE="12" USESEND="No">
+	<DEFINITION>(The Phasmonic Conversion) Mind represents the
 				character's mental strength and ability to process information.</DEFINITION>
-		</EGO>
-		<PRE DISPLAY="PRE" BASE="10" LVLCOST="1" LVLVAL="1" MINVAL="0" MAXVAL="999" 
-			POSITION="5" VISIBLE="Yes" 
-			NCM="20" NCM40="25" NCM60="30" NCM10="8" NCM10NICE="10">
-			<DEFINITION>(The Phasmonic Conversion) Presence represents the 
+</EGO>
+		<PRE DISPLAY="PRE" BASE="10" LVLCOST="1" LVLVAL="1" MINVAL="0" MAXVAL="999" POSITION="5" VISIBLE="Yes" NCM="20" NCM40="25" NCM60="30" NCM10="8" NCM10NICE="10" USESEND="No">
+	<DEFINITION>(The Phasmonic Conversion) Presence represents the
 				character's forcefulness, charisma, bravery, and general attractiveness.</DEFINITION>
-		</PRE>
+</PRE>
 		<REMOVE>COM</REMOVE>
 
 		<REMOVE>ED</REMOVE>
@@ -446,7 +440,7 @@
 				<SOURCE>Fantasy Hero</SOURCE>
 				<TYPE>ATTACK</TYPE>
 			</OPTION>
-			<OPTION XMLID="BROAD" DISPLAY="with a broadly-defined category of attacks" LVLCOST="4" LVLVAL="1" 
+			<OPTION XMLID="BROAD" DISPLAY="with a broadly-defined category of attacks" LVLCOST="5" LVLVAL="1"
 				ALLOWSOTHERMODIFIERS="No" ALLOWSOTHERADDERS="Yes">
 				<SOURCE>The Ultimate Skill</SOURCE>
 				<TYPE>ATTACK</TYPE>
@@ -11026,44 +11020,16 @@
 				Intellect Skill can imitate someone else's voice, or certain other sounds, 
 				perfectly. </DEFINITION>
 		</SKILL>
-		<NAVIGATION DISPLAY="Navigation" MINCOST="2" FAMILIARITYROLL="8" EXCLUSIVE="Yes">
-			<CHARACTERISTIC_CHOICE>
-				<ITEM CHARACTERISTIC="EGO" BASECOST="0" LVLCOST="2" MINCOST="2" LVLVAL="1" />
-			</CHARACTERISTIC_CHOICE>
-			<ADDER XMLID="LAND" DISPLAY="Land" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="MARINE" DISPLAY="Marine" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="AIR" DISPLAY="Air" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="SPACE" DISPLAY="Space" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="HYPERSPACE" DISPLAY="Hyperspace" BASECOST="2" MINCOST="1" >
-				<SOURCE>Star Hero</SOURCE>
-			</ADDER>
-			<ADDER XMLID="DIMENSIONAL" DISPLAY="Dimensional" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="ASTRAL" DISPLAY="Astral" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="TEMPORAL" DISPLAY="Temporal" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="OTHER" DISPLAY="Other" INPUTLABEL="Type" OTHERINPUT="Yes" EXCLUSIVE="No" 
-				BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			<SOURCE>Sidekick</SOURCE>
-			<DEFINITION>(Hero System Fifth Edition Rule Book, page 45; Revised, page 65) A character with this 
+		<NAVIGATION DISPLAY="Navigation" MINCOST="1" FAMILIARITYROLL="8" EXCLUSIVE="Yes" FAMILIARITYCOST="1" BASECOST="3">
+	<CHARACTERISTIC_CHOICE>
+		<ITEM CHARACTERISTIC="EGO" BASECOST="3" LVLCOST="2" MINCOST="2" LVLVAL="1" />
+	</CHARACTERISTIC_CHOICE>
+	<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	<SOURCE>Sidekick</SOURCE>
+	<DEFINITION>(Hero System Fifth Edition Rule Book, page 45; Revised, page 65) A character with this
 				Intellect Skill can determine his location and plot an efficient course between two 
 				points. </DEFINITION>
-		</NAVIGATION>
+</NAVIGATION>
 		<SKILL XMLID="ORATORY" SHOWDIALOG="No" DISPLAY="Oratory" MINCOST="1" FAMILIARITYROLL="8" 
 			FAMILIARITYCOST="1" EXCLUSIVE="Yes">
 			<CHARACTERISTIC_CHOICE>
@@ -12389,74 +12355,18 @@
 				Weapon Familiarity represents the knowledge of how to use specific weapons. 
 				</DEFINITION>
 		</WEAPON_FAMILIARITY>
-		<WEAPONSMITH DISPLAY="Weaponsmith" EXCLUSIVE="Yes" BASECOST="0" MINCOST="2" LVLCOST="2" 
-			LVLVAL="1" FAMILIARITYROLL="8">
-			<CHARACTERISTIC_CHOICE>
-				<ITEM CHARACTERISTIC="EGO" BASECOST="0" LVLCOST="2" LVLVAL="1" MINCOST="2"/>
-			</CHARACTERISTIC_CHOICE>
-			<ADDER XMLID="MUSCLEPOWEREDHTH" DISPLAY="Muscle-Powered HTH" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<SOURCE>Fantasy Hero</SOURCE>
-			</ADDER>
-			<ADDER XMLID="MUSCLEPOWEREDRANGED" DISPLAY="Muscle-Powered Ranged" BASECOST="2" 
-				MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="FIREARMS" DISPLAY="Firearms" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="MISSILES" DISPLAY="Missiles &amp; Rockets" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="CHEMICAL" DISPLAY="Chemical Weapons" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="BIOLOGICAL" DISPLAY="Biological Weapons" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="INCENDIARY" DISPLAY="Incendiary Weapons" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="ENERGY" DISPLAY="Energy Weapons" BASECOST="2" MINCOST="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<ADDER XMLID="ARROWSBOLTSDARTS" DISPLAY="Arrows, Bolts, And Darts" BASECOST="2" 
-				MINCOST="1" >
-				<SOURCE>Fantasy Hero</SOURCE>
-			</ADDER>
-			<ADDER XMLID="AXESANDPICKS" DISPLAY="Axes And Picks" BASECOST="2" MINCOST="1" >
-				<SOURCE>Fantasy Hero</SOURCE>
-			</ADDER>
-			<ADDER XMLID="BOWS" DISPLAY="Bows" BASECOST="2" MINCOST="1" >
-				<SOURCE>Fantasy Hero</SOURCE>
-			</ADDER>
-			<ADDER XMLID="CROSSBOWS" DISPLAY="Crossbows" BASECOST="2" MINCOST="1" >
-				<SOURCE>Fantasy Hero</SOURCE>
-			</ADDER>
-			<ADDER XMLID="FLAILS" DISPLAY="Flails" BASECOST="2" MINCOST="1" >
-				<SOURCE>Fantasy Hero</SOURCE>
-			</ADDER>
-			<ADDER XMLID="MACESANDHAMMERS" DISPLAY="Maces And Hammers" BASECOST="2" MINCOST="1" >
-				<SOURCE>Fantasy Hero</SOURCE>
-			</ADDER>
-			<ADDER XMLID="SPEARSANDPOLEARMS" DISPLAY="Spears And Polearms" BASECOST="2" MINCOST="1" 
-				>
-				<SOURCE>Fantasy Hero</SOURCE>
-			</ADDER>
-			<ADDER XMLID="SWORDSANDDAGGERS" DISPLAY="Swords And Daggers" BASECOST="2" MINCOST="1" >
-				<SOURCE>Fantasy Hero</SOURCE>
-			</ADDER>
-			<ADDER XMLID="OTHER" DISPLAY="Other" BASECOST="2" MINCOST="1" EXCLUSIVE="No" >
-				<SOURCE>Fantasy Hero</SOURCE>
-			</ADDER>
-			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			<SOURCE>Fantasy Hero</SOURCE>
-			<SOURCE>Sidekick</SOURCE>
-			<DEFINITION>(Hero System Fifth Edition Rule Book, page 53; Revised, page 75-77) Characters with this 
+		<WEAPONSMITH DISPLAY="Weaponsmith" EXCLUSIVE="Yes" BASECOST="3" MINCOST="1" LVLCOST="2" LVLVAL="1" FAMILIARITYROLL="8" FAMILIARITYCOST="1">
+	<CHARACTERISTIC_CHOICE>
+		<ITEM CHARACTERISTIC="EGO" BASECOST="3" LVLCOST="2" LVLVAL="1" MINCOST="2" />
+	</CHARACTERISTIC_CHOICE>
+	<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	<SOURCE>Fantasy Hero</SOURCE>
+	<SOURCE>Sidekick</SOURCE>
+	<DEFINITION>(Hero System Fifth Edition Rule Book, page 53; Revised, page 75-77) Characters with this
 				Intellect Skill can make, maintain, and repair various types of weapons. They can 
 				also identify the origin, uses, and effects of any weapon they are familiar with or 
 				have time to analyze. </DEFINITION>
-		</WEAPONSMITH>
+</WEAPONSMITH>
 		<CUSTOMSKILL DISPLAY="Custom Skill" BASECOST="0" LVLCOST="1" LVLVAL="1" LEVELSTART="1" 
 			EXCLUSIVE="No"/>
 	</SKILLS>
@@ -14545,46 +14455,32 @@
 				specific aspect of combat -- in short, they apply negative PSLs to him. 
 				</DEFINITION>
 		</NEGATIVESKILLLEVELS>
-		<ABSORPTION DISPLAY="Absorption" WARNSIGN="Yes" 
-			STANDARDEFFECTALLOWED="Yes" DURATION="CONSTANT" TARGET="SELFONLY" RANGE="SELF" 
-			USESEND="No" BASECOST="0" LVLCOST="5" LVLVAL="1" LEVELSTART="1" MINVAL="0" MINCOST="0" 
-			OTHERINPUT="NO">
-			<TYPE>ADJUSTMENT</TYPE>
-			<ADDER XMLID="PLUSONEHALFDIE" DISPLAY="+1/2 d6" BASECOST="3" EXCLUSIVE="Yes">
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<EXCLUDES>PLUSONEPIP</EXCLUDES>
-			</ADDER>
-			<ADDER XMLID="PLUSONEPIP" DISPLAY="+1 pip" BASECOST="2" EXCLUSIVE="Yes">
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<EXCLUDES>PLUSONEHALFDIE</EXCLUDES>
-			</ADDER>
-			<ADDER XMLID="INCREASEDMAX" DISPLAY="Increased Maximum (+[LVL] points)" BASECOST="0" 
-				LVLCOST="1" LVLVAL="2" LEVELSTART="2" MINVAL="1" EXCLUSIVE="Yes" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			<DEFINITION>(Hero System Fifth Edition Rule Book, page 88; Revised, page 131-133) A character with Absorption 
+		<ABSORPTION DISPLAY="Absorption" WARNSIGN="Yes" STANDARDEFFECTALLOWED="Yes" DURATION="CONSTANT" TARGET="SELFONLY" RANGE="SELF" USESEND="No" BASECOST="0" LVLCOST="5" LVLVAL="1" LEVELSTART="1" MINVAL="0" MINCOST="0" OTHERINPUT="NO">
+	<TYPE>ADJUSTMENT</TYPE>
+	<ADDER XMLID="INCREASEDMAX" DISPLAY="Increased Maximum (+[LVL] points)" BASECOST="0" LVLCOST="1" LVLVAL="2" LEVELSTART="2" MINVAL="1" EXCLUSIVE="Yes">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	</ADDER>
+	<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	<DEFINITION>(Hero System Fifth Edition Rule Book, page 88; Revised, page 131-133) A character with Absorption
 				may absorb the BODY damage of an attack and add that energy, as Character Points, 
 				to a specific Power or Characteristic. Some examples of Absorption include a 
 				character whose STR increases when he's struck with physical blows or an alien who 
 				feeds off energy. When a character purchases Absorption, he specifies where the absorbed Character Points 
 				go.</DEFINITION>
-			<MODIFIER XMLID="LIMITEDPHENOMENA" DISPLAY="Limited Phenomena" BASECOST="-.25" 
-				MAXCOST="-.25" MINCOST="-1" FIXEDVALUE="No">
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<DEFINITION>(Hero System Fifth Edition Rule Book, page 88; Revised, page 133) Absorption with this 
+	<MODIFIER XMLID="LIMITEDPHENOMENA" DISPLAY="Limited Phenomena" BASECOST="-.25" MAXCOST="-.25" MINCOST="-1" FIXEDVALUE="No">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<DEFINITION>(Hero System Fifth Edition Rule Book, page 88; Revised, page 133) Absorption with this
 					Limitation only works against certain types of phenomena. 
 					</DEFINITION>
-			</MODIFIER>
-			<MODIFIER XMLID="ABSORPTIONASDEFENSE" DISPLAY="Absorption As A Defense" BASECOST="1" 
-				MAXCOST="1" MINCOST="1" FIXEDVALUE="Yes" MULTIPLIER="Yes">
-				<SOURCE>The Ultimate Brick</SOURCE>
-				<DEFINITION>(The Ultimate Brick, page 35) If the GM wants to simplify how 
+	</MODIFIER>
+	<MODIFIER XMLID="ABSORPTIONASDEFENSE" DISPLAY="Absorption As A Defense" BASECOST="1" MAXCOST="1" MINCOST="1" FIXEDVALUE="Yes" MULTIPLIER="Yes">
+		<SOURCE>The Ultimate Brick</SOURCE>
+		<DEFINITION>(The Ultimate Brick, page 35) If the GM wants to simplify how
 					Absorption works as a defense, double the cost with this multiplier and have 
 					the total rolled on the dice count as DEF which the character can 
 					apply against any attack he Absorbs that Phase. </DEFINITION>
-			</MODIFIER>
-		</ABSORPTION>
+	</MODIFIER>
+</ABSORPTION>
 		<AID DISPLAY="Aid" STANDARDEFFECTALLOWED="Yes" DURATION="INSTANT" DEFENSE="POWER" 
 			TARGET="DCV" RANGE="No" USESEND="No" BASECOST="0" LVLCOST="10" LVLVAL="1" 
 			LEVELSTART="1" MINVAL="0" MINCOST="0" INPUTLABEL="Aid to" OTHERINPUT="Yes">
@@ -15495,37 +15391,36 @@
 			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
 			<SOURCE>Sidekick</SOURCE>
 		</SENSE>
-		<DETECT DISPLAY="Detect" SENSEGROUP="UNUSUALGROUP" ACTIVE="Yes" ACTIVESELECT="Yes" 
-			ALLOWANYGROUP="Yes" DURATION="PERSISTENT" TARGET="SELFONLY" RANGE="SELF" USESEND="No" 
-			LVLCOST="1" LVLVAL="1" LEVELSTART="0" MINVAL="0" EXCLUSIVE="No">
-			<TYPE>SPECIAL</TYPE>
-			<TYPE>SENSORY</TYPE>
-			<PROVIDES>ENHANCEDPERCEPTION</PROVIDES>
-			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			<SOURCE>Sidekick</SOURCE>
-			<DEFINITION>(Hero System Fifth Edition Rule Book, page 105; Revised, page 162) Detect allows the character 
+		<DETECT DISPLAY="Detect" SENSEGROUP="UNUSUALGROUP" ACTIVE="Yes" ACTIVESELECT="Yes" ALLOWANYGROUP="Yes" DURATION="PERSISTENT" TARGET="SELFONLY" RANGE="SELF" USESEND="No" LVLCOST="1" LVLVAL="1" LEVELSTART="0" MINVAL="0" EXCLUSIVE="No">
+	<TYPE>SPECIAL</TYPE>
+	<TYPE>SENSORY</TYPE>
+	<PROVIDES>ENHANCEDPERCEPTION</PROVIDES>
+	<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	<SOURCE>Sidekick</SOURCE>
+	<DEFINITION>(Hero System Fifth Edition Rule Book, page 105; Revised, page 162) Detect allows the character
 				to perceive whatever he defines as its subject -- Detect Gold, Detect Minds, Detect 
 				Aliens, whatever he can think of and the GM allows. A base Detect requires a Half 
 				Phase to use and has no Range.</DEFINITION>
-			<OPTION XMLID="SINGLE" DISPLAY="A Single Thing" BASECOST="3" LVLCOST="1" LVLVAL="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<SOURCE>Sidekick</SOURCE>
-			</OPTION>
-			<OPTION XMLID="CLASS" DISPLAY="A Class Of Things" BASECOST="5" LVLCOST="1" LVLVAL="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<SOURCE>Sidekick</SOURCE>
-			</OPTION>
-			<OPTION XMLID="LARGECLASS" DISPLAY="A Large Class Of Things" BASECOST="10" LVLCOST="1" 
-				LVLVAL="1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<SOURCE>Sidekick</SOURCE>
-			</OPTION>
-			<ADDER XMLID="EXTRA" DISPLAY="Each Extra Thing or Class of Things" BASECOST="5" 
-				EXCLUSIVE="No" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<SOURCE>Sidekick</SOURCE>
-			</ADDER>
-		</DETECT>
+	<OPTION XMLID="SINGLE" DISPLAY="A Single Thing" BASECOST="3" LVLCOST="1" LVLVAL="1">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<SOURCE>Sidekick</SOURCE>
+	</OPTION>
+	<OPTION XMLID="CLASS" DISPLAY="A Class Of Things" BASECOST="5" LVLCOST="1" LVLVAL="1">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<SOURCE>Sidekick</SOURCE>
+	</OPTION>
+	<OPTION XMLID="LARGECLASS" DISPLAY="A Large Class Of Things" BASECOST="10" LVLCOST="1" LVLVAL="1">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<SOURCE>Sidekick</SOURCE>
+	</OPTION>
+	<ADDER XMLID="EXTRA" DISPLAY="Each Extra Thing or Class of Things" BASECOST="5" EXCLUSIVE="No">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<SOURCE>Sidekick</SOURCE>
+	</ADDER>
+	<ADDER XMLID="RANGE" DISPLAY="Range" BASECOST="5" />
+	<ADDER XMLID="DISCRIMINATORY" DISPLAY="Discriminatory" BASECOST="5" />
+	<ADDER XMLID="MAKEASENSE" DISPLAY="Sense" BASECOST="2" />
+</DETECT>
 		<ACTIVESONAR DISPLAY="Active Sonar" SENSEGROUP="HEARINGGROUP" ACTIVE="Yes" 
 			ACTIVESELECT="No" ALLOWANYGROUP="Yes" DURATION="PERSISTENT" TARGET="SELFONLY" 
 			RANGE="SELF" USESEND="No" BASECOST="15">
@@ -15723,7 +15618,7 @@
 				determine an even greater range of information, with greater precision, than can a 
 				Sense with Discriminatory</DEFINITION>
 		</ANALYZESENSE>
-		<ENHANCEDPERCEPTION ALLCOST="3" GROUPCOST="2" SENSECOST="1" LVLVAL="1" BASECOST="0" 
+		<ENHANCEDPERCEPTION LVLCOST="1" ALLCOST="3" GROUPCOST="2" SENSECOST="1" LVLVAL="1" BASECOST="0"
 			DISPLAY="Enhanced Perception" DURATION="PERSISTENT" TARGET="SELFONLY" RANGE="SELF" 
 			LEVELSTART="1" MINVAL="1" USESEND="No">
 			<TYPE>SPECIAL</TYPE>
@@ -16280,114 +16175,105 @@
 					hands, including other people.</DEFINITION>
 			</ADDER>
 		</FORCEFIELD>
-		<FORCEWALL DISPLAY="Force Wall" ABBREVIATION="FW" WGABBREVIATION="FW" DURATION="CONSTANT" 
-			TARGET="HEX" RANGE="Yes" VISIBLE="Yes" USESEND="Yes" BASECOST="0" LVLCOST="5" 
-			LVLVAL="2" COSTPERINCH="2">
-			<TYPE>STANDARD</TYPE>
-			<TYPE>DEFENSE</TYPE>
-			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			<SOURCE>Sidekick</SOURCE>
-			<DEFINITION>(Hero System Fifth Edition Rule Book, page 116-117; Revised, page 179-182) A character with Force 
+		<FORCEWALL DISPLAY="Force Wall" ABBREVIATION="FW" WGABBREVIATION="FW" DURATION="CONSTANT" TARGET="HEX" RANGE="Yes" VISIBLE="Yes" USESEND="No" BASECOST="0" LVLCOST="5" LVLVAL="1" COSTPERINCH="2">
+	<TYPE>STANDARD</TYPE>
+	<TYPE>DEFENSE</TYPE>
+	<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	<SOURCE>Sidekick</SOURCE>
+	<DEFINITION>(Hero System Fifth Edition Rule Book, page 116-117; Revised, page 179-182) A character with Force
 				Wall can create a defensive wall. Some examples of Force Wall include protective 
 				screens of energy, force domes, or walls of enchanted fire.</DEFINITION>
-			<ADDER XMLID="FLASHDEFENSE" DISPLAY="Flash Defense" BASECOST="0" LVLCOST="5" LVLVAL="2" 
-				LEVELSTART="1" MINVAL="1" EXCLUSIVE="No">
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<OPTION XMLID="HEARINGGROUP" DISPLAY="Hearing Group" BASECOST="0" LVLCOST="5" 
-					LVLVAL="2"/>
-				<OPTION XMLID="MENTALGROUP" DISPLAY="Mental Group" BASECOST="0" LVLCOST="5" 
-					LVLVAL="2" />
-				<OPTION XMLID="RADIOGROUP" DISPLAY="Radio Group" BASECOST="0" LVLCOST="5" 
-					LVLVAL="2"/>
-				<OPTION XMLID="SIGHTGROUP" DISPLAY="Sight Group" BASECOST="0" LVLCOST="5" 
-					LVLVAL="2"/>
-				<OPTION XMLID="SMELLGROUP" DISPLAY="Smell/Taste Group" BASECOST="0" LVLCOST="5" 
-					LVLVAL="2"/>
-				<OPTION XMLID="TOUCHGROUP" DISPLAY="Touch Group" BASECOST="0" LVLCOST="5" 
-					LVLVAL="2" />
-			</ADDER>
-			<ADDER XMLID="OPAQUESENSE" DISPLAY="Opaque" EXCLUSIVE="No" BASECOST="5">
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 181) This Adder allows a 
+	<ADDER XMLID="FLASHDEFENSE" DISPLAY="Flash Defense" BASECOST="0" LVLCOST="5" LVLVAL="2" LEVELSTART="1" MINVAL="1" EXCLUSIVE="No">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<OPTION XMLID="HEARINGGROUP" DISPLAY="Hearing Group" BASECOST="0" LVLCOST="5" LVLVAL="2" />
+		<OPTION XMLID="MENTALGROUP" DISPLAY="Mental Group" BASECOST="0" LVLCOST="5" LVLVAL="2" />
+		<OPTION XMLID="RADIOGROUP" DISPLAY="Radio Group" BASECOST="0" LVLCOST="5" LVLVAL="2" />
+		<OPTION XMLID="SIGHTGROUP" DISPLAY="Sight Group" BASECOST="0" LVLCOST="5" LVLVAL="2" />
+		<OPTION XMLID="SMELLGROUP" DISPLAY="Smell/Taste Group" BASECOST="0" LVLCOST="5" LVLVAL="2" />
+		<OPTION XMLID="TOUCHGROUP" DISPLAY="Touch Group" BASECOST="0" LVLCOST="5" LVLVAL="2" />
+	</ADDER>
+	<ADDER XMLID="OPAQUESENSE" DISPLAY="Opaque" EXCLUSIVE="No" BASECOST="5">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 181) This Adder allows a
 					character to make his Force Wall Opaque to a Sense.</DEFINITION>
-				<OPTION XMLID="NORMALHEARING" DISPLAY="Normal Hearing" BASECOST="5"/>
-				<OPTION XMLID="ACTIVESONAR" DISPLAY="Active Sonar" BASECOST="5"/>
-				<OPTION XMLID="MENTALAWARENESS" DISPLAY="Mental Awareness" BASECOST="5"/>
-				<OPTION XMLID="MINDSCAN" DISPLAY="Mind Scan" BASECOST="5"/>
-				<OPTION XMLID="RADIOPERCEPTION" DISPLAY="Radio Perception" BASECOST="5"/>
-				<OPTION XMLID="RADIOTRANSMISSION" DISPLAY="Radio Perception/Transmission" 
-					BASECOST="5"/>
-				<OPTION XMLID="HRRP" DISPLAY="High Range Radio Perception" BASECOST="5"/>
-				<OPTION XMLID="RADAR" DISPLAY="Radar" BASECOST="5"/>
-				<OPTION XMLID="NORMALSIGHT" DISPLAY="Normal Sight" BASECOST="5"/>
-				<OPTION XMLID="NIGHTVISION" DISPLAY="Nightvision" BASECOST="5"/>
-				<OPTION XMLID="NORMALSMELL" DISPLAY="Normal Smell" BASECOST="5"/>
-				<OPTION XMLID="NORMALTASTE" DISPLAY="Normal Taste" BASECOST="5"/>
-				<OPTION XMLID="NORMALTOUCH" DISPLAY="Normal Touch" BASECOST="5"/>
-				<OPTION XMLID="CLAIRSENTIENCE" DISPLAY="Clairsentience" BASECOST="5"/>
-				<OPTION XMLID="DETECT" DISPLAY="Detect" BASECOST="5"/>
-				<OPTION XMLID="FINDWEAKNESS" DISPLAY="Find Weakness" BASECOST="5"/>
-				<OPTION XMLID="IRPERCEPTION" DISPLAY="Infrared Perception" BASECOST="5"/>
-				<OPTION XMLID="NRAY" DISPLAY="N-Ray Perception" BASECOST="5"/>
-				<OPTION XMLID="SPATIALAWARENESS" DISPLAY="Spatial Awareness" BASECOST="5"/>
-				<OPTION XMLID="SENSORYTALENTS" DISPLAY="Sensory Talents" BASECOST="5"/>
-				<OPTION XMLID="UVPERCEPTION" DISPLAY="Ultraviolet Perception" BASECOST="5"/>
-				<OPTION XMLID="ULTRASONICPERCEPTION" DISPLAY="Ultrasonic Perception" BASECOST="5"/>
-				<OPTION XMLID="OTHER" DISPLAY="Other" BASECOST="5"/>
-			</ADDER>
-			<ADDER XMLID="OPAQUEGROUP" DISPLAY="Opaque" EXCLUSIVE="No" BASECOST="10">
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 181) This Adder allows a 
+		<OPTION XMLID="NORMALHEARING" DISPLAY="Normal Hearing" BASECOST="5" />
+		<OPTION XMLID="ACTIVESONAR" DISPLAY="Active Sonar" BASECOST="5" />
+		<OPTION XMLID="MENTALAWARENESS" DISPLAY="Mental Awareness" BASECOST="5" />
+		<OPTION XMLID="MINDSCAN" DISPLAY="Mind Scan" BASECOST="5" />
+		<OPTION XMLID="RADIOPERCEPTION" DISPLAY="Radio Perception" BASECOST="5" />
+		<OPTION XMLID="RADIOTRANSMISSION" DISPLAY="Radio Perception/Transmission" BASECOST="5" />
+		<OPTION XMLID="HRRP" DISPLAY="High Range Radio Perception" BASECOST="5" />
+		<OPTION XMLID="RADAR" DISPLAY="Radar" BASECOST="5" />
+		<OPTION XMLID="NORMALSIGHT" DISPLAY="Normal Sight" BASECOST="5" />
+		<OPTION XMLID="NIGHTVISION" DISPLAY="Nightvision" BASECOST="5" />
+		<OPTION XMLID="NORMALSMELL" DISPLAY="Normal Smell" BASECOST="5" />
+		<OPTION XMLID="NORMALTASTE" DISPLAY="Normal Taste" BASECOST="5" />
+		<OPTION XMLID="NORMALTOUCH" DISPLAY="Normal Touch" BASECOST="5" />
+		<OPTION XMLID="CLAIRSENTIENCE" DISPLAY="Clairsentience" BASECOST="5" />
+		<OPTION XMLID="DETECT" DISPLAY="Detect" BASECOST="5" />
+		<OPTION XMLID="FINDWEAKNESS" DISPLAY="Find Weakness" BASECOST="5" />
+		<OPTION XMLID="IRPERCEPTION" DISPLAY="Infrared Perception" BASECOST="5" />
+		<OPTION XMLID="NRAY" DISPLAY="N-Ray Perception" BASECOST="5" />
+		<OPTION XMLID="SPATIALAWARENESS" DISPLAY="Spatial Awareness" BASECOST="5" />
+		<OPTION XMLID="SENSORYTALENTS" DISPLAY="Sensory Talents" BASECOST="5" />
+		<OPTION XMLID="UVPERCEPTION" DISPLAY="Ultraviolet Perception" BASECOST="5" />
+		<OPTION XMLID="ULTRASONICPERCEPTION" DISPLAY="Ultrasonic Perception" BASECOST="5" />
+		<OPTION XMLID="OTHER" DISPLAY="Other" BASECOST="5" />
+	</ADDER>
+	<ADDER XMLID="OPAQUEGROUP" DISPLAY="Opaque" EXCLUSIVE="No" BASECOST="10">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 181) This Adder allows a
 					character to make his Force Wall Opaque to a Sense Group.</DEFINITION>
-				<OPTION XMLID="HEARINGGROUP" DISPLAY="Hearing Group" BASECOST="10"/>
-				<OPTION XMLID="MENTALGROUP" DISPLAY="Mental Group" BASECOST="10"/>
-				<OPTION XMLID="RADIOGROUP" DISPLAY="Radio Group" BASECOST="10"/>
-				<OPTION XMLID="SIGHTGROUP" DISPLAY="Sight Group" BASECOST="10"/>
-				<OPTION XMLID="SMELLGROUP" DISPLAY="Smell/Taste Group" BASECOST="10"/>
-				<OPTION XMLID="TOUCHGROUP" DISPLAY="Touch Group" BASECOST="10"/>
-			</ADDER>
-			<ADDER XMLID="VARYINGDIMENSIONS" DISPLAY="Varying Dimensions" BASECOST="10" EXCLUSIVE="Yes">
-				<SOURCE>Fantasy Hero Grimoire</SOURCE>
-				<DEFINITION>(Fantasy Hero Grimoire, page 80) This Adder allows the character to vary the dimensions
+		<OPTION XMLID="HEARINGGROUP" DISPLAY="Hearing Group" BASECOST="10" />
+		<OPTION XMLID="MENTALGROUP" DISPLAY="Mental Group" BASECOST="10" />
+		<OPTION XMLID="RADIOGROUP" DISPLAY="Radio Group" BASECOST="10" />
+		<OPTION XMLID="SIGHTGROUP" DISPLAY="Sight Group" BASECOST="10" />
+		<OPTION XMLID="SMELLGROUP" DISPLAY="Smell/Taste Group" BASECOST="10" />
+		<OPTION XMLID="TOUCHGROUP" DISPLAY="Touch Group" BASECOST="10" />
+	</ADDER>
+	<ADDER XMLID="VARYINGDIMENSIONS" DISPLAY="Varying Dimensions" BASECOST="10" EXCLUSIVE="Yes">
+		<SOURCE>Fantasy Hero Grimoire</SOURCE>
+		<DEFINITION>(Fantasy Hero Grimoire, page 80) This Adder allows the character to vary the dimensions
 				of the barrier/wall from use to use.  The character may exchange 1" of length for 1" of height, or vice-versa,
 				but may not more than double the standard dimensions of the barrier/Wall without the GM's permission.</DEFINITION>
-			</ADDER>
-			<MODIFIER XMLID="BACKLASH" DISPLAY="Backlash" BASECOST=".5" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 181) This Advantage 
+	</ADDER>
+	<MODIFIER XMLID="BACKLASH" DISPLAY="Backlash" BASECOST=".5">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 181) This Advantage
 					represents a Force Wall which reflects back any attacks made by a trapped 
 					character in an attempt to break free from being surrounded by a Force 
 					Wall.</DEFINITION>
-			</MODIFIER>
-			<MODIFIER XMLID="TRANSPARENT" DISPLAY="Transparent" EXCLUSIVE="Yes">
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 182) A character can make 
+	</MODIFIER>
+	<MODIFIER XMLID="TRANSPARENT" DISPLAY="Transparent" EXCLUSIVE="Yes">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 182) A character can make
 					his Force Wall transparent to a category of attack (Physical, Energy, Mental, 
 					Flash, or Power Defense) by buying the entire Force Wall with this 
 					Advantage.</DEFINITION>
-				<ADDER XMLID="PD" DISPLAY="PD" BASECOST=".5" />
-				<ADDER XMLID="MD" DISPLAY="Mental" BASECOST=".25" />
-				<ADDER XMLID="POWD" DISPLAY="Power" BASECOST=".25" />				
-				<ADDER XMLID="FLASHD" DISPLAY="Flash" BASECOST=".25" />
-			</MODIFIER>
-			<MODIFIER XMLID="FEEDBACK" DISPLAY="Feedback" BASECOST="-1" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 182) When a Force Wall with 
+		<ADDER XMLID="PD" DISPLAY="PD" BASECOST=".5" />
+		<ADDER XMLID="MD" DISPLAY="Mental" BASECOST=".25" />
+		<ADDER XMLID="POWD" DISPLAY="Power" BASECOST=".25" />
+		<ADDER XMLID="FLASHD" DISPLAY="Flash" BASECOST=".25" />
+	</MODIFIER>
+	<MODIFIER XMLID="FEEDBACK" DISPLAY="Feedback" BASECOST="-1">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 182) When a Force Wall with
 					this Limitation takes damage, its creator takes the same amount, with the Force 
 					Wall's defenses applying as a Force Field.</DEFINITION>
-			</MODIFIER>
-			<MODIFIER XMLID="RESTRICTEDSHAPE" DISPLAY="Restricted Shape" BASECOST="-.25" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 182) This Limitation 
+	</MODIFIER>
+	<MODIFIER XMLID="RESTRICTEDSHAPE" DISPLAY="Restricted Shape" BASECOST="-.25">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 182) This Limitation
 					represents that the Character must always create his Force Wall in the same 
 					shape. He must define the shape when buying the Power.</DEFINITION>
-			</MODIFIER>
-			<MODIFIER XMLID="SELFONLY" DISPLAY="Self Only" BASECOST="-.5" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-				<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 182) A Force Wall bought 
+	</MODIFIER>
+	<MODIFIER XMLID="SELFONLY" DISPLAY="Self Only" BASECOST="-.5">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+		<DEFINITION>(Hero System Fifth Edition Rule Book, page 117; Revised, page 182) A Force Wall bought
 					with this Limitation only protects the character who creates it.</DEFINITION>
-			</MODIFIER>
-		</FORCEWALL>
+	</MODIFIER>
+	<ADDER XMLID="ADDITIONALLENGTH" DISPLAY="Additional 2-meter sections of length" BASECOST="0" LVLCOST="2" LVLVAL="1" MINVAL="0" LEVELSTART="0" />
+</FORCEWALL>
 		<GLIDING DISPLAY="Gliding" DURATION="CONSTANT" TARGET="SELFONLY" RANGE="No" USESEND="No" BASECOST="0" LVLCOST="1" LVLVAL="1" LEVELSTART="1" MINVAL="1">
 			<TYPE>MOVEMENT</TYPE>
 			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
@@ -17745,54 +17631,44 @@
 				Shrinking can decrease in size, making it more difficult for other characters to 
 				see or attack him. </DEFINITION>
 		</SHRINKING>
-		<STRETCHING DISPLAY="Stretching" DURATION="CONSTANT" TARGET="SELFONLY" RANGE="No" 
-			VISIBLE="Yes" USESEND="Yes" BASECOST="0" LVLCOST="5" LVLVAL="1" LEVELSTART="1" 
-			MINVAL="1">
-			<TYPE>STANDARD</TYPE>
-			<TYPE>BODYAFFECTING</TYPE>
-			<ADDER XMLID="NONCOMBAT" DISPLAY="x[LVL] Noncombat" LVLCOST="5" LVLVAL="1" 
-				LEVELSTART="1" LVLPOWER="2" MINVAL="1" LVLMULTIPLIER="2" EXCLUSIVE="Yes" 
-				BASECOST="0">
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</ADDER>
-			<MODIFIER XMLID="DOESNOTCROSSSPACE" DISPLAY="Does Not Cross Intervening Space" 
-				BASECOST=".25" EXCLUSIVE="Yes">
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</MODIFIER>
-			<MODIFIER XMLID="ALWAYSDIRECT" DISPLAY="Always Direct" BASECOST="-.25" EXCLUSIVE="Yes">
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</MODIFIER>
-			<MODIFIER XMLID="NONONCOMBAT" DISPLAY="No Noncombat Stretching" 
-				ALIAS="no Noncombat Stretching" BASECOST="-.25" EXCLUSIVE="Yes" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</MODIFIER>
-			<MODIFIER XMLID="CANNOTDODAMAGE" DISPLAY="Cannot Do Damage" BASECOST="-.5" 
-				EXCLUSIVE="Yes" >
-				<EXCLUDES>ONLYTOCAUSEDAMAGE</EXCLUDES>
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</MODIFIER>
-			<MODIFIER XMLID="NOVELOCITYDAMAGE" DISPLAY="No Velocity Damage" BASECOST="-.25" 
-				EXCLUSIVE="Yes" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</MODIFIER>
-			<MODIFIER XMLID="ONLYTOCAUSEDAMAGE" DISPLAY="Only To Cause Damage" BASECOST="-.5" 
-				EXCLUSIVE="Yes">
-				<EXCLUDES>CANNOTDODAMAGE</EXCLUDES>
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</MODIFIER>
-			<MODIFIER XMLID="LIMITEDBODYPARTS" DISPLAY="Limited Body Parts" BASECOST="-.25" >
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</MODIFIER>
-			<MODIFIER XMLID="RANGEMODIFIERAPPLIES" DISPLAY="Range Modifier Applies" BASECOST="-.25" 
-				>
-				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			</MODIFIER>
-			<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
-			<SOURCE>Sidekick</SOURCE>
-			<DEFINITION>(Hero System Fifth Edition Rule Book, page 141-142; Revised, page 220-222) A character with 
+		<STRETCHING DISPLAY="Stretching" DURATION="CONSTANT" TARGET="SELFONLY" RANGE="No" VISIBLE="Yes" USESEND="No" BASECOST="0" LVLCOST="5" LVLVAL="1" LEVELSTART="1" MINVAL="1">
+	<TYPE>STANDARD</TYPE>
+	<TYPE>BODYAFFECTING</TYPE>
+	<ADDER XMLID="NONCOMBAT" DISPLAY="x[LVL] Noncombat" LVLCOST="5" LVLVAL="1" LEVELSTART="1" LVLPOWER="2" MINVAL="1" LVLMULTIPLIER="2" EXCLUSIVE="Yes" BASECOST="0">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	</ADDER>
+	<MODIFIER XMLID="DOESNOTCROSSSPACE" DISPLAY="Does Not Cross Intervening Space" BASECOST=".25" EXCLUSIVE="Yes">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	</MODIFIER>
+	<MODIFIER XMLID="ALWAYSDIRECT" DISPLAY="Always Direct" BASECOST="-.25" EXCLUSIVE="Yes">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	</MODIFIER>
+	<MODIFIER XMLID="NONONCOMBAT" DISPLAY="No Noncombat Stretching" ALIAS="no Noncombat Stretching" BASECOST="-.25" EXCLUSIVE="Yes">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	</MODIFIER>
+	<MODIFIER XMLID="CANNOTDODAMAGE" DISPLAY="Cannot Do Damage" BASECOST="-.5" EXCLUSIVE="Yes">
+		<EXCLUDES>ONLYTOCAUSEDAMAGE</EXCLUDES>
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	</MODIFIER>
+	<MODIFIER XMLID="NOVELOCITYDAMAGE" DISPLAY="No Velocity Damage" BASECOST="-.25" EXCLUSIVE="Yes">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	</MODIFIER>
+	<MODIFIER XMLID="ONLYTOCAUSEDAMAGE" DISPLAY="Only To Cause Damage" BASECOST="-.5" EXCLUSIVE="Yes">
+		<EXCLUDES>CANNOTDODAMAGE</EXCLUDES>
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	</MODIFIER>
+	<MODIFIER XMLID="LIMITEDBODYPARTS" DISPLAY="Limited Body Parts" BASECOST="-.25">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	</MODIFIER>
+	<MODIFIER XMLID="RANGEMODIFIERAPPLIES" DISPLAY="Range Modifier Applies" BASECOST="-.25">
+		<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	</MODIFIER>
+	<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
+	<SOURCE>Sidekick</SOURCE>
+	<DEFINITION>(Hero System Fifth Edition Rule Book, page 141-142; Revised, page 220-222) A character with
 				Stretching can stretch his body, make HTH attacks at Range, and reach for things 
 				which are a long distance away from him. </DEFINITION>
-		</STRETCHING>
+</STRETCHING>
 		<SUMMON DISPLAY="Summon" STOPSIGN="Yes" DURATION="INSTANT" TARGET="N/A" RANGE="No" 
 			VISIBLE="Yes" USESEND="Yes" BASECOST="0" LVLCOST="1" LVLVAL="5" MINVAL="1" 
 			LEVELSTART="1" INPUTLABEL="Creature Type" OTHERINPUT="Yes">

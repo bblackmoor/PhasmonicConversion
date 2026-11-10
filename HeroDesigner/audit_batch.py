@@ -85,7 +85,7 @@ def modifier(s,d):
     return amount
 
 def find_def(s):
-    section={'PD':'CHARACTERISTICS','SKILL':'SKILLS','TALENT':'TALENTS','PERK':'PERKS'}.get(s.tag,'POWERS')
+    section={'PD':'CHARACTERISTICS','STR':'CHARACTERISTICS','PRE':'CHARACTERISTICS','EGO':'CHARACTERISTICS','RUNNING':'CHARACTERISTICS','SKILL':'SKILLS','TALENT':'TALENTS','PERK':'PERKS','DISAD':'DISADVANTAGES'}.get(s.tag,'POWERS')
     return definition(RULES.find(section),xid(s))
 
 def base(s,d):
@@ -130,13 +130,19 @@ def power_cost(s,common=None):
     return active,rnd(F(active)/(1+lim))
 
 def simple(s,section):
+    if section=='SKILLS' and any(xid(x)==xid(s) for x in RULES.find('SKILL_ENHANCERS')):
+        return rnd(base(s,definition(RULES.find('SKILL_ENHANCERS'),xid(s))))
     if section=='MARTIALARTS' and s.tag=='MANEUVER':
         matches=[d for d in RULES.find('MARTIAL_ARTS') if d.get('DISPLAY')==s.get('ALIAS')]
         check(len(matches)==1,'Unknown Martial Maneuver')
         d=matches[0]
     else:
         d=definition(RULES.find('MARTIAL_ARTS' if section=='MARTIALARTS' else section),xid(s))
-    return rnd(base(s,d))
+    result=rnd(base(s,d))
+    if section=='DISADVANTAGES' and xid(s)=='VULNERABILITY':
+        for m in s.findall('MODIFIER'):
+            result=rnd(F(result)*(1+modifier(m,d)))
+    return result
 
 def label(s):
     if s.tag in {'POWER','PD'}:
@@ -146,7 +152,7 @@ def label(s):
 def semantic(n):
     return n.tag,dict(n.attrib),(n.text or '').strip(),[semantic(x) for x in n]
 
-def audit(path):
+def audit(path, enforce_budget=True):
     r=E.parse(path).getroot();name=path.stem.removesuffix('-Phasmonic')
     embedded=r.find('TEMPLATE')
     check(r.get('TEMPLATE')=='Phasmonic-Superheroic.hdt' or (embedded is not None and embedded.get('id','').endswith('Phasmonic-Superheroic.hdt')), 'Wrong template')
@@ -159,11 +165,20 @@ def audit(path):
         check(xid(n) not in {'ARMOR','FORCEFIELD','RKA','HKA','ENDURANCERESERVE','ENDURANCERESERVEREC'},'Obsolete power '+xid(n))
     expected={'STR','DEX','CON','EGO','PRE','PD','STUN','RUNNING','SWIMMING','LEAPING'}
     check({n.tag for n in r.find('CHARACTERISTICS')}==expected,'Characteristic set mismatch')
-    rows=[];totals={}
+    rows=[];totals={};purchase_costs={}
     for sec in ['CHARACTERISTICS','SKILLS','PERKS','TALENTS','MARTIALARTS','DISADVANTAGES']:
         total=0
         for s in r.find(sec):
             cost=simple(s,sec)
+            if sec=='SKILLS' and s.get('PARENTID'):
+                parent=next((x for x in r.find(sec) if x.get('ID')==s.get('PARENTID')),None)
+                check(parent is not None,'Missing Skill Enhancer parent')
+                enhancer=definition(RULES.find('SKILL_ENHANCERS'),xid(parent))
+                allowed={x.text.strip() for x in enhancer.findall('TYPE')}
+                actual=definition(RULES.find('SKILLS'),xid(s))
+                check(bool(allowed & {x.text.strip() for x in actual.findall('TYPE')}),'Wrong Skill Enhancer type')
+                cost=max(1,cost-int(enhancer.get('COSTSAVINGS','0')))
+            purchase_costs[s.get('ID')]=cost
             rows.append((sec,label(s),'—','—',cost));total+=cost
         totals[sec]=total
     p=r.find('POWERS');byid={s.get('ID'):s for s in p}
@@ -190,14 +205,15 @@ def audit(path):
             check(active<=F(parent.get('BASECOST')),'MP slot exceeds reserve: '+name+' '+label(s)+' '+str(active))
             divisor=10 if s.get('ULTRA_SLOT')=='Yes' else 5
             cost=max(1,rnd(F(real,divisor)))
+        purchase_costs[s.get('ID')]=cost
         rows.append(('POWERS',label(s),active,real,cost));total+=cost
     totals['POWERS']=total
     spent=sum(v for k,v in totals.items() if k!='DISADVANTAGES')
     config=r.find('BASIC_CONFIGURATION')
     check(config.get('BASE_POINTS')=='175' and config.get('DISAD_POINTS')=='75', 'Not Standard Superheroic: '+name)
     check(config.get('EXPERIENCE')=='0', 'Experience must be zero: '+name)
-    check(spent==250, f'{name}: {spent} spent instead of 250')
-    check(totals['DISADVANTAGES']==75, 'Actual Disadvantages must total 75: '+name)
+    if enforce_budget:check(spent==250, f'{name}: {spent} spent instead of 250')
+    if enforce_budget:check(totals['DISADVANTAGES']==75, 'Actual Disadvantages must total 75: '+name)
     categories=Counter()
     for item in r.find('DISADVANTAGES'):
         categories[xid(item)]+=simple(item,'DISADVANTAGES')
@@ -205,13 +221,14 @@ def audit(path):
     earned=totals['DISADVANTAGES']
     limit=int(config.get('DISAD_POINTS'))
     available=int(config.get('BASE_POINTS'))+min(earned,limit)+int(config.get('EXPERIENCE','0'))
-    result={'name':name,'spent':spent,'disadvantages':earned,'available':available,'remaining':available-spent,'totals':totals,'rows':rows}
+    result={'name':name,'spent':spent,'disadvantages':earned,'available':available,'remaining':available-spent,'totals':totals,'rows':rows,'purchase_costs':purchase_costs}
     print(name,spent,'spent;',available,'available;',available-spent,'remaining')
     return result
 
 if __name__=='__main__':
     data=[audit(p) for p in sorted((HERE/'characters').glob('*-Phasmonic.hdc'))]
-    expected={name:250 for name in ('Grimknight','Manticore','Nemesis','Pulse','SAT-YR9','Widow','Xerxes')}
+    manifests=[item for name in ['Rulebook-Mapping.json','HDC-Rulebook-Mapping.json'] for item in json.loads((HERE/'characters'/name).read_text())]
+    expected={Path(item['file']).stem.removesuffix('-Phasmonic'):250 for item in manifests}
     check({d['name']:d['spent'] for d in data}==expected,'Reviewed totals changed; investigate before packaging')
     (HERE/'characters/Batch-Costs.json').write_text(json.dumps(data,indent=2)+'\n')
     lines=['# Batch cost audit','', 'Source-level audit using the packaged template. HeroDesigner calculations are not application-tested. Costs round at Active Points, Real Cost and Framework slot stages, exact halves down. Available points use base + earned Disadvantages up to the configured limit + experience; an unfilled Disadvantage allowance is not earned points. Every current example is a Standard Superhero: 175 base + 75 actual Disadvantages, 250 spent, 0 experience and 0 unspent points.','']

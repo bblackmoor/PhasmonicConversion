@@ -168,6 +168,13 @@ modified: 2026-11-10T07:58:55-05:00
   - [[01a - Sample Characters#Nightfall|Nightfall]]
   - [[01a - Sample Characters#Talon|Talon]]
   - [[01a - Sample Characters#Xerxes Chuan|Xerxes Chuan]]
+  - [[01a - Sample Characters#Grimknight|Grimknight]]
+  - [[01a - Sample Characters#Manticore|Manticore]]
+  - [[01a - Sample Characters#Nemesis|Nemesis]]
+  - [[01a - Sample Characters#Pulse|Pulse]]
+  - [[01a - Sample Characters#SAT-YR9|SAT-YR9]]
+  - [[01a - Sample Characters#Widow|Widow]]
+  - [[01a - Sample Characters#Xerxes (Psionic)|Xerxes (Psionic)]]
 - **Chapter Two: Combat And Adventuring**
   - [[Gaming/Phasmonic Conversion/Appendix C - Hero System 5e/02 - Chapter Two - Combat And Adventuring#Combat|Combat]]
     - [[Gaming/Phasmonic Conversion/Appendix C - Hero System 5e/02 - Chapter Two - Combat And Adventuring#Order Of Play|Order Of Play]]
@@ -598,3 +605,4 @@ modified: 2026-11-10T07:58:55-05:00
   - [[Appendix A - Phasmonic Character Sheet#Equipment|Equipment]]
   - [[Appendix A - Phasmonic Character Sheet#Conditions And Play Notes|Conditions And Play Notes]]
 - **[[Gaming/Phasmonic Conversion/Appendix C - Hero System 5e/Appendix C - Hero System 5e|Appendix B: Hero System 5e]]**
+
