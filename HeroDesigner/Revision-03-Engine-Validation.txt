@@ -1,0 +1,64 @@
+Trying headless startup
+PASS Avalon-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Banshe-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Blueshift-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Doctor-Neutron-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Doctor-Redgrave-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Fiera-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Frank-Jameson-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Grimknight-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Heretic-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Manticore-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Nemesis-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Nightfall-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Pulse-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS SAT-YR9-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Talon-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS The-Master-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Widow-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Xerxes-Chuan-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+PASS Xerxes-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0 | save/reopen unchanged
+
+Final portable-file verification:
+Trying headless startup
+PASS Avalon-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Banshe-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Blueshift-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Doctor-Neutron-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Doctor-Redgrave-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Fiera-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Frank-Jameson-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Grimknight-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Heretic-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Manticore-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Nemesis-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Nightfall-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Pulse-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS SAT-YR9-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Talon-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS The-Master-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Widow-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Xerxes-Chuan-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Xerxes-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+
+Final UTF-8 delivery verification:
+Trying headless startup
+PASS Avalon-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Banshe-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Blueshift-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Doctor-Neutron-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Doctor-Redgrave-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Fiera-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Frank-Jameson-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Grimknight-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Heretic-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Manticore-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Nemesis-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Nightfall-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Pulse-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS SAT-YR9-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Talon-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS The-Master-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Widow-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Xerxes-Chuan-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0
+PASS Xerxes-Phasmonic-03.hdc | spent=250 | base=175 | disads=75 | experience=0 | balance=0

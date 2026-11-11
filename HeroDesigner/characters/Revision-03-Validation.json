@@ -1,0 +1,382 @@
+[
+  {
+    "file": "Avalon-Phasmonic-03.hdc",
+    "name": "Avalon",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 8,
+      "PERKS": 0,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "POWERS": 6,
+      "DISADVANTAGES": 6
+    }
+  },
+  {
+    "file": "Banshe-Phasmonic-03.hdc",
+    "name": "Banshe",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 9,
+      "PERKS": 0,
+      "TALENTS": 1,
+      "MARTIALARTS": 0,
+      "POWERS": 5,
+      "DISADVANTAGES": 6
+    }
+  },
+  {
+    "file": "Blueshift-Phasmonic-03.hdc",
+    "name": "Blueshift",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 11,
+      "PERKS": 1,
+      "TALENTS": 0,
+      "MARTIALARTS": 3,
+      "POWERS": 7,
+      "DISADVANTAGES": 5
+    }
+  },
+  {
+    "file": "Doctor-Neutron-Phasmonic-03.hdc",
+    "name": "Doctor Neutron",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 16,
+      "PERKS": 4,
+      "TALENTS": 1,
+      "MARTIALARTS": 0,
+      "POWERS": 10,
+      "DISADVANTAGES": 6
+    }
+  },
+  {
+    "file": "Doctor-Redgrave-Phasmonic-03.hdc",
+    "name": "Doctor Redgrave",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 13,
+      "PERKS": 0,
+      "TALENTS": 4,
+      "MARTIALARTS": 0,
+      "POWERS": 9,
+      "DISADVANTAGES": 6
+    }
+  },
+  {
+    "file": "Fiera-Phasmonic-03.hdc",
+    "name": "Fiera",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 10,
+      "PERKS": 3,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "POWERS": 6,
+      "DISADVANTAGES": 7
+    }
+  },
+  {
+    "file": "Frank-Jameson-Phasmonic-03.hdc",
+    "name": "Frank Jameson",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 18,
+      "PERKS": 1,
+      "TALENTS": 1,
+      "MARTIALARTS": 3,
+      "POWERS": 5,
+      "DISADVANTAGES": 7
+    }
+  },
+  {
+    "file": "Grimknight-Phasmonic-03.hdc",
+    "name": "Grimknight",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 15,
+      "PERKS": 2,
+      "TALENTS": 1,
+      "MARTIALARTS": 0,
+      "POWERS": 23,
+      "DISADVANTAGES": 5
+    }
+  },
+  {
+    "file": "Heretic-Phasmonic-03.hdc",
+    "name": "Heretic",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 10,
+      "PERKS": 1,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "POWERS": 11,
+      "DISADVANTAGES": 6
+    }
+  },
+  {
+    "file": "Manticore-Phasmonic-03.hdc",
+    "name": "Manticore",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 16,
+      "PERKS": 1,
+      "TALENTS": 2,
+      "MARTIALARTS": 0,
+      "POWERS": 15,
+      "DISADVANTAGES": 5
+    }
+  },
+  {
+    "file": "Nemesis-Phasmonic-03.hdc",
+    "name": "Nemesis",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 15,
+      "PERKS": 1,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "POWERS": 16,
+      "DISADVANTAGES": 6
+    }
+  },
+  {
+    "file": "Nightfall-Phasmonic-03.hdc",
+    "name": "Nightfall",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 8,
+      "PERKS": 0,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "POWERS": 12,
+      "DISADVANTAGES": 6
+    }
+  },
+  {
+    "file": "Pulse-Phasmonic-03.hdc",
+    "name": "Pulse",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 11,
+      "PERKS": 1,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "POWERS": 15,
+      "DISADVANTAGES": 5
+    }
+  },
+  {
+    "file": "SAT-YR9-Phasmonic-03.hdc",
+    "name": "SAT-YR9",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 20,
+      "PERKS": 0,
+      "TALENTS": 2,
+      "MARTIALARTS": 4,
+      "POWERS": 7,
+      "DISADVANTAGES": 8
+    }
+  },
+  {
+    "file": "Talon-Phasmonic-03.hdc",
+    "name": "Talon",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 20,
+      "PERKS": 0,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "POWERS": 7,
+      "DISADVANTAGES": 7
+    }
+  },
+  {
+    "file": "The-Master-Phasmonic-03.hdc",
+    "name": "The Master",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 17,
+      "PERKS": 0,
+      "TALENTS": 3,
+      "MARTIALARTS": 0,
+      "POWERS": 7,
+      "DISADVANTAGES": 5
+    }
+  },
+  {
+    "file": "Widow-Phasmonic-03.hdc",
+    "name": "Widow",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 18,
+      "PERKS": 2,
+      "TALENTS": 0,
+      "MARTIALARTS": 0,
+      "POWERS": 14,
+      "DISADVANTAGES": 5
+    }
+  },
+  {
+    "file": "Xerxes-Chuan-Phasmonic-03.hdc",
+    "name": "Xerxes Chuan",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 14,
+      "PERKS": 1,
+      "TALENTS": 6,
+      "MARTIALARTS": 0,
+      "POWERS": 16,
+      "DISADVANTAGES": 6
+    }
+  },
+  {
+    "file": "Xerxes-Phasmonic-03.hdc",
+    "name": "Xerxes",
+    "base": 175,
+    "spent": 250,
+    "earned_disadvantages": 75,
+    "allowed_disadvantages": 75,
+    "experience": 0,
+    "balance": 0,
+    "roundtrip": "PASS",
+    "original_section_counts": {
+      "CHARACTERISTICS": 10,
+      "SKILLS": 20,
+      "PERKS": 1,
+      "TALENTS": 1,
+      "MARTIALARTS": 0,
+      "POWERS": 18,
+      "DISADVANTAGES": 6
+    }
+  }
+]
