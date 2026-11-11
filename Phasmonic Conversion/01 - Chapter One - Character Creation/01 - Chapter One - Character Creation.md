@@ -413,6 +413,8 @@ Only one attempt per subject is allowed in an encounter. Bonuses expire at the e
 
 Calms, trains, commands, and cares for animals. An unfamiliar, frightened, injured, or hostile animal imposes penalties. Sapient beings are not animals for this Skill merely because of their appearance. An animal performing an ordinary behavior it has already been trained to perform needs no repeated Animal Handler Roll; unusual commands or circumstances may require one. Animal Followers purchased with Character Points are automatically friendly to their owner and need no handling roll merely to secure that cooperation.
 
+A Knowledge Skill concerning a particular animal group, such as equines or raptors, may serve as a Complementary Skill when handling those animals.
+
 ### Autofire Skills
 
 Each Autofire Skill costs 5 Character Points. Using one is a Full Phase Action and halves DCV; combining several does not halve DCV repeatedly.
@@ -539,9 +541,13 @@ Determines cause and time of death, identifies injury and disease, and analyzes 
 
 Creates or detects false documents, money, art, credentials, or other items. Equipment, specimens, and time modify the roll. Detecting a successful forgery requires Forgery, a detailed examination, and success in an opposed contest against the original Forgery Roll. An unsuccessful forgery may be detected with a Mind Roll, or Forgery with Mind as a Complementary roll; it is not automatically obvious.
 
+A Knowledge Skill concerning a particular type of document, currency, or artwork may serve as a Complementary Skill when creating or detecting a related forgery.
+
 ### Gambling
 
 Knows games of chance, evaluates odds, detects cheating, and cheats. Opposed play uses Gambling versus Gambling. Detecting successful cheating requires Gambling; a PER Roll may be Complementary. Unsuccessful cheating may be noticed with a PER Roll. Sleight Of Hand is required when the cheating depends on manual deception. Gambling can improve betting decisions in a purely random game, but reliable winnings require an actual opportunity to influence or cheat the game.
+
+A Knowledge Skill concerning a particular game, such as poker or chess, may serve as a Complementary Skill when playing that game.
 
 ### High Society
 
@@ -629,6 +635,8 @@ Imitates voices and other reproducible sounds. It normally opposes a Hearing PER
 ### Navigation
 
 Finds position, plans routes, and avoids becoming lost. Maps, instruments, weather, unfamiliar terrain, and available landmarks modify the roll.
+
+A Knowledge Skill concerning a particular region or navigational environment, such as an ocean or a star system, may serve as a Complementary Skill when navigating there.
 
 ### Oratory
 
@@ -720,6 +728,8 @@ Finds people, goods, rumors, and unwritten rules in criminal or informal communi
 
 Finds food, water, shelter, and safe routes, recognizes dangerous plants and animals, and avoids ordinary environmental dangers. Survival is one complete Skill covering environments generally, with penalties for unfamiliar or unusually hostile conditions; no separate environment purchases are required. It does not provide Tracking or Weapon Familiarity.
 
+A Knowledge Skill concerning a particular environment, such as deserts or tropical forests, may serve as a Complementary Skill when using Survival in that environment.
+
 When inadequately equipped or supplied, make a Survival Roll each day to obtain necessities. Particularly harsh or dangerous conditions may require more frequent rolls. Survival does not negate Chapter Four hazards, but may avoid exposure or provide useful bonuses. Its temperature protection uses one roll for the current conditions, normally lasting for the day; see Chapter Four's Temperature rules for assistance, changed conditions, and limits on repeated attempts.
 
 ### Systems Operation
@@ -799,6 +809,8 @@ One point covers a narrow weapon category; 2 points covers a purchasable broad g
 ### Weaponsmith
 
 Builds, identifies, maintains, modifies, and repairs weapons generally. Weaponsmith is one complete Mind-based Skill costing 3 Character Points for its base roll and 2 points per +1; the types below are examples of its scope, not separate purchases. Unfamiliar technology, unavailable tools, or unusual construction may impose penalties. Demolitions is required for explosives and Inventor for genuinely new designs.
+
+A Knowledge Skill concerning a particular weapon type, such as swords, firearms, or energy weapons, may serve as a Complementary Skill when working with those weapons.
 
 | Category                    | Examples                                     |
 | --------------------------- | -------------------------------------------- |
