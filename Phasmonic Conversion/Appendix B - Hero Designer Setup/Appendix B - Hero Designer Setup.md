@@ -128,6 +128,13 @@ Do not select **Phasmonic-Base.hdt** as your normal starting template.
 
 To open a supplied character, use **File → Open** and select its **.hdc** file.
 
+The Phasmonic source includes 5-point broad-category Combat Skill Levels,
+5-point Mental Combat Levels, and Movement Skill Levels at 2 points per level
+for one movement mode or 3 points per level for all modes. You do not need to
+enable **The Ultimate Skill** or **Fantasy Hero** to access these options.
+Enabling an entire supplement can also display abilities outside the Phasmonic
+rules.
+
 ## 7. Updates and character sheets
 
 Before installing updated Phasmonic templates, back up your characters and the existing three template files. Close Hero Designer, then replace all three templates together.

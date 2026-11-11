@@ -21,6 +21,24 @@ The embedded shared definitions have also been updated. See the rules' Appendix 
 for the full installation instructions. The `.hdt.bak` file is an older reference
 copy, not an active template; the `.hde` files are reference export formats.
 
+## Skill option sources
+
+The shared template tags these published options as **The Phasmonic Conversion**
+so they do not require enabling unrelated supplement options:
+
+| Option | Cost per level | Rules |
+| --- | ---: | --- |
+| Combat Skill Levels: a broadly defined category of attacks | 5 | Chapter One |
+| Mental Combat Levels: all Mental Combat | 5 | Chapter One |
+| Movement Skill Levels: one movement mode | 2 | Chapter Four |
+| Movement Skill Levels: all movement modes | 3 | Chapter Four |
+
+The Heroic and Superheroic templates inherit these options from the shared base.
+Refresh an existing character's template to apply the corrected source tags to
+its saved definitions. Enabling all of **The Ultimate Skill** or **Fantasy Hero**
+also exposes options outside the published Phasmonic rules; it is not required
+for these four options.
+
 ## Characteristics and defenses
 
 | Internal identifier | Display | Starting value | Cost per +1 |
