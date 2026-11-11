@@ -13,7 +13,7 @@ Current system properties:
      sun.java.launcher = SUN_STANDARD
      sun.os.patch.level = 
      java.vm.specification.name = Java Virtual Machine Specification
-     user.dir = D:\Documents\Dropbox\Gaming\Hero Designer
+     user.dir = D:\Documents\GitData\github.com\bblackmoor\PhasmonicConversion\HeroDesigner
      java.runtime.version = 1.8.0_511-b33
      java.awt.graphicsenv = sun.awt.Win32GraphicsEnvironment
      java.endorsed.dirs = C:\Program Files\Java\jre1.8.0_511\lib\endorsed
@@ -36,7 +36,7 @@ Current system properties:
      java.awt.printerjob = sun.awt.windows.WPrinterJob
      file.encoding = Cp1252
      java.specification.version = 1.8
-     java.class.path = D:\Documents\Dropbox\Gaming\Hero Designer\HD6.jar
+     java.class.path = D:\Documents\GitData\github.com\bblackmoor\PhasmonicConversion\HeroDesigner\HD6.jar
      user.name = Brandon
      java.vm.specification.version = 1.8
      sun.java.command = com.hero.HeroDesigner
@@ -57,75 +57,18 @@ Current system properties:
      sun.cpu.endian = little
      sun.desktop = windows
      sun.cpu.isalist = amd64
-Set Template:  Sun, Nov 1 @8:06:40 PM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 39.50MB (total), 26.30MB (free) = 13.20MB (used)
-Loading new character/prefab:  Sun, Nov 1 @8:06:40 PM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 39.50MB (total), 26.30MB (free) = 13.20MB (used)
-Starting Character Open...:  Sun, Nov 1 @8:06:41 PM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 43.50MB (total), 24.94MB (free) = 18.56MB (used)
-Loading file D:\Documents\GitData\github.com\bblackmoor\PhasmonicConversion\HeroDesigner\characters\Grimknight-Phasmonic.hdc:  Sun, Nov 1 @8:06:41 PM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 43.50MB (total), 24.94MB (free) = 18.56MB (used)
-Set Template:  Sun, Nov 1 @8:06:41 PM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 57.00MB (total), 19.38MB (free) = 37.62MB (used)
-Changed Characters:  Sun, Nov 1 @8:06:41 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 20.98MB (free) = 36.02MB (used)
-Open Character:  Sun, Nov 1 @8:06:41 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 19.73MB (free) = 37.27MB (used)
-Done Opening Character:  Sun, Nov 1 @8:06:41 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 19.57MB (free) = 37.43MB (used)
-Close Character:  Sun, Nov 1 @8:06:47 PM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 55.50MB (total), 18.67MB (free) = 36.83MB (used)
-Changed Characters:  Sun, Nov 1 @8:06:47 PM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 55.50MB (total), 18.52MB (free) = 36.98MB (used)
-Starting Character Open...:  Sun, Nov 1 @8:06:55 PM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 55.50MB (total), 14.90MB (free) = 40.60MB (used)
-Loading file D:\Documents\GitData\github.com\bblackmoor\PhasmonicConversion\HeroDesigner\characters\Grimknight-Phasmonic.hdc:  Sun, Nov 1 @8:06:55 PM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 55.50MB (total), 14.90MB (free) = 40.60MB (used)
-Set Template:  Sun, Nov 1 @8:06:55 PM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 57.00MB (total), 11.28MB (free) = 45.72MB (used)
-Changed Characters:  Sun, Nov 1 @8:06:55 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 23.18MB (free) = 33.82MB (used)
-Open Character:  Sun, Nov 1 @8:06:55 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 21.51MB (free) = 35.49MB (used)
-Done Opening Character:  Sun, Nov 1 @8:06:55 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 21.44MB (free) = 35.56MB (used)
-Change to Background tab:  Sun, Nov 1 @8:07:00 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 24.95MB (free) = 32.05MB (used)
-Loading template extension (D:\Documents\Dropbox\Gaming\Hero Designer\templates\Phasmonic-Base.hdt):  Sun, Nov 1 @8:07:43 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 24.39MB (free) = 32.61MB (used)
-Template file loaded.:  Sun, Nov 1 @8:07:44 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 8.82MB (free) = 48.18MB (used)
-Adding template to extension hierarchy...:  Sun, Nov 1 @8:07:44 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 8.82MB (free) = 48.18MB (used)
-Exception in thread "AWT-EventQueue-0" java.lang.OutOfMemoryError: GC overhead limit exceeded
-	at java.lang.NumberFormatException.forInputString(NumberFormatException.java:65)
-	at java.lang.Integer.parseInt(Integer.java:592)
-	at java.lang.Integer.parseInt(Integer.java:615)
-	at com.hero.objects.GenericObject.init(Unknown Source)
-	at com.hero.objects.Adder.init(Unknown Source)
-	at com.hero.objects.GenericObject.<init>(Unknown Source)
-	at com.hero.objects.Adder.<init>(Unknown Source)
-	at com.hero.objects.GenericObject.init(Unknown Source)
-	at com.hero.objects.Adder.init(Unknown Source)
-	at com.hero.objects.GenericObject.<init>(Unknown Source)
-	at com.hero.objects.Adder.<init>(Unknown Source)
-	at com.hero.objects.GenericObject.init(Unknown Source)
-	at com.hero.objects.modifiers.Modifier.init(Unknown Source)
-	at com.hero.objects.modifiers.Charges.init(Unknown Source)
-	at com.hero.objects.GenericObject.<init>(Unknown Source)
-	at com.hero.objects.modifiers.Modifier.<init>(Unknown Source)
-	at com.hero.objects.modifiers.Charges.<init>(Unknown Source)
-	at com.hero.objects.modifiers.Modifier.getInstance(Unknown Source)
-	at com.hero.Template.initTemplate(Unknown Source)
-	at com.hero.Template.<init>(Unknown Source)
-	at com.hero.Template.getTemplate(Unknown Source)
-	at com.hero.Template.getParents(Unknown Source)
-	at com.hero.Template.initTemplate(Unknown Source)
-	at com.hero.Template.<init>(Unknown Source)
-	at com.hero.Template.getParents(Unknown Source)
-	at com.hero.Template.initTemplate(Unknown Source)
-	at com.hero.Template.addExtensionTemplate(Unknown Source)
-	at com.hero.HeroDesigner.addTemplate(Unknown Source)
-	at com.hero.HeroDesigner$74.actionPerformed(Unknown Source)
-	at javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:2022)
-	at javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2348)
-	at javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:402)
-Loading template extension (D:\Documents\Dropbox\Gaming\Hero Designer\templates\Phasmonic-Heroic.hdt):  Sun, Nov 1 @8:08:02 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 35.47MB (free) = 21.53MB (used)
-Template file loaded.:  Sun, Nov 1 @8:08:02 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 56.00MB (total), 12.97MB (free) = 43.03MB (used)
-Adding template to extension hierarchy...:  Sun, Nov 1 @8:08:02 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 56.00MB (total), 12.97MB (free) = 43.03MB (used)
-Resetting prefabs...:  Sun, Nov 1 @8:08:03 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 56.50MB (total), 8.86MB (free) = 47.64MB (used)
-Resetting character...:  Sun, Nov 1 @8:08:03 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 56.50MB (total), 8.86MB (free) = 47.64MB (used)
-Resetting UI...:  Sun, Nov 1 @8:08:03 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 56.50MB (total), 7.24MB (free) = 49.26MB (used)
-Re-Checking Modifiers...:  Sun, Nov 1 @8:08:03 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 56.50MB (total), 7.36MB (free) = 49.14MB (used)
-Character reset, template extension added.:  Sun, Nov 1 @8:08:03 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 56.50MB (total), 7.30MB (free) = 49.20MB (used)
-Set Template:  Sun, Nov 1 @8:08:03 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 56.50MB (total), 7.15MB (free) = 49.35MB (used)
-Loading template extension (D:\Documents\Dropbox\Gaming\Hero Designer\templates\Phasmonic-Superheroic.hdt):  Sun, Nov 1 @8:08:13 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 56.50MB (total), 14.82MB (free) = 41.68MB (used)
-Exception in thread "AWT-EventQueue-0" java.lang.OutOfMemoryError: GC overhead limit exceeded
-Changed Characters:  Sun, Nov 1 @8:08:25 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 37.06MB (free) = 19.94MB (used)
-Change to Characteristics tab:  Sun, Nov 1 @8:08:25 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 24.36MB (free) = 32.64MB (used)
-Change to Characteristics tab:  Sun, Nov 1 @8:08:25 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 24.53MB (free) = 32.47MB (used)
-Changed Characters:  Sun, Nov 1 @8:08:25 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 24.48MB (free) = 32.52MB (used)
-Change to Characteristics tab:  Sun, Nov 1 @8:08:26 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 24.83MB (free) = 32.17MB (used)
-Set Template:  Sun, Nov 1 @8:08:26 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 24.83MB (free) = 32.17MB (used)
-Set Template:  Sun, Nov 1 @8:12:49 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 26.27MB (free) = 30.73MB (used)
-Changed Characters:  Sun, Nov 1 @8:12:49 PM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 26.30MB (free) = 30.70MB (used)
+Set Template:  Wed, Nov 11 @8:17:05 AM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 39.50MB (total), 25.27MB (free) = 14.23MB (used)
+Loading new character/prefab:  Wed, Nov 11 @8:17:05 AM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 39.50MB (total), 25.27MB (free) = 14.23MB (used)
+Starting Character Open...:  Wed, Nov 11 @8:17:05 AM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 44.00MB (total), 25.32MB (free) = 18.68MB (used)
+Loading file D:\Documents\GitData\github.com\bblackmoor\PhasmonicConversion\HeroDesigner\characters\Banshe-Phasmonic-05.hdc:  Wed, Nov 11 @8:17:05 AM (-0500) build 20260405 Memory Usage (0 characters, 0 prefabs): 44.00MB (total), 25.32MB (free) = 18.68MB (used)
+Open Character:  Wed, Nov 11 @8:17:05 AM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 20.47MB (free) = 36.53MB (used)
+Changed Characters:  Wed, Nov 11 @8:17:05 AM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 20.47MB (free) = 36.53MB (used)
+Done Opening Character:  Wed, Nov 11 @8:17:05 AM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 20.44MB (free) = 36.56MB (used)
+Starting Character Open...:  Wed, Nov 11 @8:17:05 AM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 20.41MB (free) = 36.59MB (used)
+Loading file D:\Documents\GitData\github.com\bblackmoor\PhasmonicConversion\HeroDesigner\characters\The-Master-Phasmonic-05.hdc:  Wed, Nov 11 @8:17:05 AM (-0500) build 20260405 Memory Usage (1 characters, 0 prefabs): 57.00MB (total), 20.38MB (free) = 36.62MB (used)
+Open Character:  Wed, Nov 11 @8:17:06 AM (-0500) build 20260405 Memory Usage (2 characters, 0 prefabs): 57.00MB (total), 19.62MB (free) = 37.38MB (used)
+Changed Characters:  Wed, Nov 11 @8:17:06 AM (-0500) build 20260405 Memory Usage (2 characters, 0 prefabs): 57.00MB (total), 19.62MB (free) = 37.38MB (used)
+Done Opening Character:  Wed, Nov 11 @8:17:06 AM (-0500) build 20260405 Memory Usage (2 characters, 0 prefabs): 57.00MB (total), 19.44MB (free) = 37.56MB (used)
+Set Template:  Wed, Nov 11 @8:17:10 AM (-0500) build 20260405 Memory Usage (2 characters, 0 prefabs): 57.00MB (total), 29.15MB (free) = 27.85MB (used)
+Changed Characters:  Wed, Nov 11 @8:17:10 AM (-0500) build 20260405 Memory Usage (2 characters, 0 prefabs): 57.00MB (total), 29.96MB (free) = 27.04MB (used)
+Change to Skills tab:  Wed, Nov 11 @8:17:12 AM (-0500) build 20260405 Memory Usage (2 characters, 0 prefabs): 57.00MB (total), 26.25MB (free) = 30.75MB (used)
