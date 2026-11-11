@@ -132,8 +132,9 @@ The Phasmonic source includes 5-point broad-category Combat Skill Levels,
 5-point Mental Combat Levels, and Movement Skill Levels at 2 points per level
 for one movement mode or 3 points per level for all modes. You do not need to
 enable **The Ultimate Skill** or **Fantasy Hero** to access these options.
-Enabling an entire supplement can also display abilities outside the Phasmonic
-rules.
+They also carry the **Hero System Fifth Edition Rule Book** source tag so they
+remain visible with that standard source enabled. Enabling an entire supplement
+can also display abilities outside the Phasmonic rules.
 
 ## 7. Updates and character sheets
 

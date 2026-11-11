@@ -443,6 +443,7 @@
 			<OPTION XMLID="BROAD" DISPLAY="with a broadly-defined category of attacks" LVLCOST="5" LVLVAL="1"
 				ALLOWSOTHERMODIFIERS="No" ALLOWSOTHERADDERS="Yes">
 				<SOURCE>The Phasmonic Conversion</SOURCE>
+				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
 				<TYPE>ATTACK</TYPE>
 			</OPTION>
 			<OPTION XMLID="HTHDCV" DISPLAY="DCV with HTH or Ranged Combat" LVLCOST="4" LVLVAL="1" 
@@ -467,6 +468,7 @@
 			</OPTION>
 			<OPTION XMLID="MENTAL" DISPLAY="with Mental Combat" LVLCOST="5" LVLVAL="1">
 				<SOURCE>The Phasmonic Conversion</SOURCE>
+				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
 				<TYPE>ATTACK</TYPE>
 			</OPTION>
 			<OPTION XMLID="DCV" DISPLAY="with DCV" LVLCOST="5" LVLVAL="1">
@@ -11288,10 +11290,12 @@
 			<OPTION XMLID="SINGLEMOVEMENT" DISPLAY="with one mode of Movement" LVLCOST="2" 
 				LVLVAL="1" ALLOWSOTHERMODIFIERS="No" ALLOWSOTHERADDERS="Yes">
 				<SOURCE>The Phasmonic Conversion</SOURCE>
+				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
 			</OPTION>
 			<OPTION XMLID="ALLMOVEMENT" DISPLAY="with all modes of Movement" LVLCOST="3" 
 				LVLVAL="1" ALLOWSOTHERMODIFIERS="No" ALLOWSOTHERADDERS="Yes">
 				<SOURCE>The Phasmonic Conversion</SOURCE>
+				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>
 			</OPTION>
 			<OPTION XMLID="RELATED" DISPLAY="with any three related Skills" LVLCOST="3" LVLVAL="1">
 				<SOURCE>Hero System Fifth Edition Rule Book</SOURCE>

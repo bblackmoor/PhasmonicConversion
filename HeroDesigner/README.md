@@ -23,8 +23,9 @@ copy, not an active template; the `.hde` files are reference export formats.
 
 ## Skill option sources
 
-The shared template tags these published options as **The Phasmonic Conversion**
-so they do not require enabling unrelated supplement options:
+The shared template tags these published options as both **The Phasmonic Conversion**
+and **Hero System Fifth Edition Rule Book**. The latter keeps them visible when
+only the standard fifth-edition source is enabled; no supplement needs enabling:
 
 | Option | Cost per level | Rules |
 | --- | ---: | --- |
