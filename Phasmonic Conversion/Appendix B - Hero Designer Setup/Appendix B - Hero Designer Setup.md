@@ -128,6 +128,15 @@ Do not select **Phasmonic-Base.hdt** as your normal starting template.
 
 To open a supplied character, use **File → Open** and select its **.hdc** file.
 
+Enable both **Hero System Fifth Edition Rule Book** and **The Phasmonic Conversion**
+in Hero Designer's source selection settings. This selection applies across
+characters in that installation; it is not a separate purchase or setting for
+each character. The supplied application preferences enable both sources.
+
+The Phasmonic templates inherit the built-in fifth-edition rules, but template
+inheritance and source filtering are separate. Keep both sources enabled to
+display inherited fifth-edition entries and all Phasmonic entries.
+
 The Phasmonic source includes 5-point broad-category Combat Skill Levels,
 5-point Mental Combat Levels, and Movement Skill Levels at 2 points per level
 for one movement mode or 3 points per level for all modes. You do not need to

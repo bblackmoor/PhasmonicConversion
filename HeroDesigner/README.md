@@ -21,6 +21,21 @@ The embedded shared definitions have also been updated. See the rules' Appendix 
 for the full installation instructions. The `.hdt.bak` file is an older reference
 copy, not an active template; the `.hde` files are reference export formats.
 
+## Enabled sources
+
+The supplied `appPrefs.xml` enables both **Hero System Fifth Edition Rule Book**
+and **The Phasmonic Conversion** for all characters opened in that Hero Designer
+installation. Source selections are application-wide, not individual character
+purchases. Existing installations should enable both sources in their source
+selection settings.
+
+The Heroic and Superheroic templates inherit Phasmonic-Base, which extends
+`builtIn.Main.hdt` (fifth edition). Template inheritance supplies definitions;
+the enabled-source filter separately controls which catalog entries appear.
+Keep both sources enabled to show the inherited fifth-edition entries and all
+Phasmonic-tagged entries. Refresh existing characters' templates when applying
+updated definitions.
+
 ## Skill option sources
 
 The shared template tags these published options as both **The Phasmonic Conversion**
