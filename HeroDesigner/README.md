@@ -21,6 +21,18 @@ The embedded shared definitions have also been updated. See the rules' Appendix 
 for the full installation instructions. The `.hdt.bak` file is an older reference
 copy, not an active template; the `.hde` files are reference export formats.
 
+## Template loading
+
+All three active templates declare `version="2.0"`. A **Version 1 Template
+Detected** warning requires checking the selected files and their parent
+templates; changing enabled sources does not correct a format warning.
+The supplied preferences now point the character template directory to this
+GitHub checkout's `HeroDesigner/templates` directory instead of the older
+Dropbox copy. Verify that directory in **File → Preferences → System** on your
+own installation. Select the Heroic or Superheroic template from the updated
+directory using **Current Character → Change Current Template →
+Custom/Non-Standard Rules → Choose File**.
+
 ## Enabled sources
 
 The supplied `appPrefs.xml` enables both **Hero System Fifth Edition Rule Book**

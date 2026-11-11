@@ -161,6 +161,7 @@ An **.hdc** file is the editable character. An **.hde** file controls how a char
 | --- | --- |
 | HD6.jar opens as an archive or does not launch | Use the direct Java shortcut in section 3. Confirm that its javaw.exe and HD6.jar paths exist. |
 | Hero Designer cannot save settings or characters | Run it from a writable directory such as Documents. |
+| Hero Designer reports “Version 1 Template Detected” | Check the exact template directory selected in Preferences → System. Replace all three Phasmonic templates there with the current files, then explicitly select the updated Heroic or Superheroic template through Current Character → Change Current Template. All three current files declare version 2.0. If the warning remains, retain the selected files and trace.log for diagnosis. |
 | A Phasmonic template cannot find its parent | Keep all three .hdt files together in templates and retain their original filenames. |
 | A new character uses standard HERO characteristics | Select the Heroic or Superheroic Phasmonic template explicitly; setting the directory alone does not apply it. |
 | The file chooser does not show the expected file | Use .hdt files when choosing a character template, .hdc files when opening a character, and .hde files when choosing an export format. |
