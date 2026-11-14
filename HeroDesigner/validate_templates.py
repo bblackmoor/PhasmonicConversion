@@ -27,6 +27,7 @@ def chain(filename, seen=()):
     check(path.is_file(), f"Missing parent template: {filename}")
     root = ET.parse(path).getroot()
     check(root.tag == "TEMPLATE", f"Invalid template root: {filename}")
+    check(root.get("version") == "2.0", f"Missing or unsupported template version: {filename}; expected version=2.0")
     parent = root.get("extends", "")
     check(bool(parent), f"Missing parent declaration: {filename}")
     if parent.startswith("builtIn."):
