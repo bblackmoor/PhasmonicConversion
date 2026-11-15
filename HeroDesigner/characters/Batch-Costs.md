@@ -2,6 +2,54 @@
 
 Source-level audit using the packaged template. HeroDesigner calculations are not application-tested. Costs round at Active Points, Real Cost and Framework slot stages, exact halves down. Available points use base + earned Disadvantages up to the configured limit + experience; an unfilled Disadvantage allowance is not earned points. Every current example is a Standard Superhero: 175 base + 75 actual Disadvantages, 250 spent, 0 experience and 0 unspent points.
 
+## Alley-Gator
+
+Spent **250**; available **250**; remaining **0**. Disadvantages: 75.
+
+| Section | Total |
+| --- | ---: |
+| CHARACTERISTICS | 175 |
+| SKILLS | 26 |
+| PERKS | 0 |
+| TALENTS | 5 |
+| MARTIALARTS | 0 |
+| DISADVANTAGES | 75 |
+| POWERS | 44 |
+
+| Section | Purchase | Active | Full Real | Paid |
+| --- | --- | ---: | ---: | ---: |
+| CHARACTERISTICS | STR | — | — | 40 |
+| CHARACTERISTICS | DEX | — | — | 24 |
+| CHARACTERISTICS | TGH | — | — | 45 |
+| CHARACTERISTICS | MND | — | — | 16 |
+| CHARACTERISTICS | PRE | — | — | 10 |
+| CHARACTERISTICS | DEF | — | — | 30 |
+| CHARACTERISTICS | STA | — | — | 10 |
+| CHARACTERISTICS | Running | — | — | 0 |
+| CHARACTERISTICS | Swimming | — | — | 0 |
+| CHARACTERISTICS | Leaping (running horizontal) | — | — | 0 |
+| SKILLS | Rapid Attack (HTH) | — | — | 5 |
+| SKILLS | Criminology | — | — | 3 |
+| SKILLS | Deduction | — | — | 3 |
+| SKILLS | Forensic Medicine | — | — | 3 |
+| SKILLS | Shadowing | — | — | 3 |
+| SKILLS | Stealth | — | — | 3 |
+| SKILLS | Streetwise | — | — | 3 |
+| SKILLS | Conversation | — | — | 3 |
+| TALENTS | Eidetic Memory | — | — | 5 |
+| DISADVANTAGES | Distinctive Features: Eight-foot alligator-like humanoid, not concealable, causes a major reaction, detectable by commonly used senses | — | — | 20 |
+| DISADVANTAGES | Psychological Limitation: Protects people others have abandoned, Common, Strong | — | — | 15 |
+| DISADVANTAGES | Psychological Limitation: Code Against Killing, Common, Strong | — | — | 15 |
+| DISADVANTAGES | Social Limitation: Legally dead; cannot openly use Dan Donovan's identity or police authority, Frequently, Major | — | — | 15 |
+| DISADVANTAGES | Physical Limitation: Oversized clawed hands hamper delicate work with human-sized tools, Infrequently, Greatly Impairing | — | — | 10 |
+| POWERS | Jaws And Claws | 25 | 25 | 25 |
+| POWERS | Heavy Tail | 5 | 4 | 4 |
+| POWERS | Sewer Swimmer | 5 | 5 | 5 |
+| POWERS | Discriminatory | 5 | 5 | 5 |
+| POWERS | Tracking | 5 | 5 | 5 |
+
+Full Real is before the Framework discount. Compound Power Active/Real values are sums of component values. Characteristic rows show purchased changes, not free derived bases.
+
 ## Avalon
 
 Spent **250**; available **250**; remaining **0**. Disadvantages: 75.
@@ -1181,3 +1229,4 @@ Spent **250**; available **250**; remaining **0**. Disadvantages: 75.
 | POWERS | Versatex clothing | 28 | 19 | 9 |
 
 Full Real is before the Framework discount. Compound Power Active/Real values are sums of component values. Characteristic rows show purchased changes, not free derived bases.
+

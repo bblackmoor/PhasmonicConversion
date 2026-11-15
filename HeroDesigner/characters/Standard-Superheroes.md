@@ -2,7 +2,7 @@
 
 All current examples spend exactly **250 Character Points**: **175 Base Points + 75 actual Disadvantage Points**. Experience earned, spent and unspent: **0**. Unspent Character Points: **0**. No Disadvantage category exceeds 50 points.
 
-All nineteen examples now appear in both the rulebook and Hero Designer. [Counterparts.md](Counterparts.md) links each pair. The two Xerxes builds remain distinct: gadget-based Xerxes Chuan and Xerxes (Psionic).
+All twenty examples now appear in both the rulebook and Hero Designer. [Counterparts.md](Counterparts.md) links each pair. The two Xerxes builds remain distinct: gadget-based Xerxes Chuan and Xerxes (Psionic).
 
 ## Hero Designer characteristics
 
@@ -10,6 +10,7 @@ Values below include free characteristic bases and purchased characteristics, be
 
 | Character | STR | DEX | TGH | MND | PRE | DEF | STA | Spent | Disadvantages | Experience | Unspent |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Alley Gator | 50 | 18 | 25 | 18 | 20 | 20 | 60 | 250 | 75 | 0 | 0 |
 | Avalon | 13 | 20 | 15 | 15 | 18 | 8 | 43 | 250 | 75 | 0 | 0 |
 | Banshe | 13 | 20 | 18 | 13 | 15 | 6 | 43 | 250 | 75 | 0 | 0 |
 | Blueshift | 18 | 26 | 18 | 18 | 15 | 8 | 40 | 250 | 75 | 0 | 0 |
@@ -66,4 +67,5 @@ Application-saved files had lost the invented DEF Characteristic and its Power p
 
 ## Validation
 
-Run `python3 HeroDesigner/audit_examples.py` to check all nineteen characters in both formats. Run `python3 HeroDesigner/audit_batch.py` to regenerate the itemized HDC cost report. All source checks pass; application loading and calculation checks remain pending.
+Run `python3 HeroDesigner/audit_examples.py` to check all twenty characters in both formats. Run `python3 HeroDesigner/audit_batch.py` to regenerate the itemized HDC cost report. All source checks pass; application loading and calculation checks remain pending.
+

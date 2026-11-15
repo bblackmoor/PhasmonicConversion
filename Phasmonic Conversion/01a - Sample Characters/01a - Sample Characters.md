@@ -1,17 +1,80 @@
 ---
 current view: live
-modified: 2026-11-10
+modified: 2026-11-15
 created: 2026-09-04
 ---
 # SAMPLE CHARACTERS
 
-These characters demonstrate complete Standard Superheroic Phasmonic builds using a 250-point budget. Each concentrates on the abilities that define the character in play. The original twelve examples keep their primary combat options within a 10-14 Damage Class range. The seven additional examples retain their distinct Hero Designer builds. Xerxes Chuan uses future gadgets; Xerxes (Psionic) is a separate character build.
+These characters demonstrate complete Standard Superheroic Phasmonic builds using a 250-point budget. Each concentrates on the abilities that define the character in play. Alley Gator and the original twelve examples keep their primary combat options within a 10-14 Damage Class range. The seven additional examples retain their distinct Hero Designer builds. Xerxes Chuan uses future gadgets; Xerxes (Psionic) is a separate character build.
 
 Values in parentheses after Characteristics are their Character Point costs. Every character also has the free native language, ordinary Senses, and Everyman Skills. Unless an entry says otherwise, starting movement rates are Running 6 hexes, Swimming 2 hexes, and forward Leaping 1 hex per 5 Strength. Listed Leaping is horizontal distance with a running start of at least 1 hex. Standing horizontal and running upward Leaps cover half that distance; standing upward Leaps cover one-quarter. Apply the relevant multipliers before rounding once.
 
 The Containment Field, Sonic Field, Flame Shield, and Ascension Field are Constant Force Fields built as Defense with Nonpersistent (-1/4). They turn off at the end of the Segment in which their user becomes Stunned or unconscious and must be reactivated normally. Their Defense adds to the character's other applicable Defense while active.
 
 These sample characters use the standard Phasmonic starting value: **175 Base Points plus 75 points of Disadvantages, for 250 Total Character Points**. All 250 points are spent at character creation. Experience earned, spent, and unspent is zero.
+
+## Alley Gator
+
+**Concept:** A presumed-dead police detective transformed into an eight-foot alligator-like protector of the city's forgotten people.
+
+**Identity:** Detective Dan Donovan.
+
+**History:**
+
+Detective Dan Donovan was a good cop with bad timing. Investigating illegal dumping at a chemical plant, he caught a bullet, went over a railing, and disappeared into a vat of something the company’s lawyers insist was perfectly harmless. They buried an empty coffin. Three weeks later, something crawled out of a storm drain wearing the remains of Dan’s trousers.
+
+Now eight feet of armored hide, crushing jaws, and ill-fitting trench coat, Alley Gator patrols the forgotten corners of the city he once swore to protect. His claws can peel open a getaway car, his tail can sweep a room, and his nose can follow a suspect through six blocks of sewer. He still has a detective’s patience, an excellent memory for faces, and a battered notebook he can barely hold.
+
+Dan knows what people see when he steps into the light. He keeps his distance from witnesses, leaves evidence where honest cops will find it, and tries to remember to introduce himself before smiling. He misses coffee, his partner, and being able to knock on a door without everyone inside screaming.
+
+The papers call him a monster. The department calls him an urban legend. But when someone goes missing and nobody seems interested, there’s a storm drain behind the old precinct where you can leave a note.
+
+Dan still works the case.
+
+| STR | DEX | TGH | MND | PRE | DEF | STA | Characteristic Points |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 50 (40) | 18 (24) | 25 (45) | 18 (16) | 20 (10) | 20 (30) | 60 (10) | **175** |
+
+**Combat:** OCV 6, DCV 6, MCV 6, PER 13-. Armored hide provides Defense 20, already included above. Punches, tail strikes, and squeezing a Grab inflict 10d6 Normal Damage. Jaws and claws inflict 10d6 Killing Damage including Strength, reaching the purchased attack's damage-doubling limit. Each primary attack is 10 DC. Running 6 hexes, Swimming 7 hexes, and running horizontal Leaping 10 hexes.
+
+| Cost | Ability |
+| ---: | --- |
+| 25 | **Jaws And Claws:** Hand-to-Hand Attack +5d6 Killing Damage |
+| 4 | **Heavy Tail:** Extra Limbs, one tail, Limited Manipulation (-1/4) |
+| 5 | **Sewer Swimmer:** Swimming +5 hexes |
+| 5 | Discriminatory with Normal Smell |
+| 5 | Tracking with Normal Smell |
+| 5 | Rapid Attack (HTH) |
+| 3 | Criminology 13- |
+| 3 | Deduction 13- |
+| 3 | Forensic Medicine 13- |
+| 3 | Shadowing 13- |
+| 3 | Stealth 13- |
+| 3 | Streetwise 13- |
+| 3 | Conversation 13- |
+| 5 | Eidetic Memory |
+
+**Powers and tactics:** Dan uses his Strength to restrain suspects, force doors, or tear open wreckage. His jaws and claws are alternate uses of one Killing Attack, not separate attacks that add together. He normally uses Normal Damage against people, saving his natural weapons for obstacles or situations in which deadly force is justified.
+
+His tail can Strike or Sweep opponents within ordinary hand-to-hand reach. Rapid Attack (HTH) reduces a Sweep to a Half Phase Action; the usual cumulative -2 OCV per additional attack, halved DCV, and first-miss termination still apply. Extra Limbs grants neither extra attacks nor extra reach. The tail can brace, shove, and hold large objects, but cannot write or operate delicate controls.
+
+Discriminatory Smell distinguishes individual scents; Tracking lets Dan follow a scent trail with PER Rolls, including through dark sewers. Neither gives automatic success, a fixed six-block sensing radius, nor a Targeting Sense. Heavy rain, contamination, and broken trails can interfere normally. Eidetic Memory preserves faces, clues, and scents he deliberately studies. His Swimming does not grant underwater breathing or immunity to sewage, toxins, or disease.
+
+**Personality and appearance:** Patient, observant, and quietly compassionate, Dan still approaches a mystery as a detective. He is eight feet tall, with a muscular, balanced build, an alligator-like head, armored hide, claws, and a heavy tail. An ill-fitting trench coat and battered notebook are reminders of his former life. His size is permanent; the listed Characteristics and Disadvantages account for it, without a Growth Power.
+
+| Value | Disadvantage |
+| ---: | --- |
+| 20 | Distinctive Features: Eight-foot alligator-like humanoid, not concealable, causes a major reaction, detectable by commonly used senses |
+| 15 | Psychological Limitation: Protects people others have abandoned, Common, Strong |
+| 15 | Psychological Limitation: Code Against Killing, Common, Strong |
+| 15 | Social Limitation: Legally dead; cannot openly use Dan Donovan's identity or police authority, Frequently, Major |
+| 10 | Physical Limitation: Oversized clawed hands hamper delicate work with human-sized tools, Infrequently, Greatly Impairing |
+
+The Physical Limitation applies when fine manipulation matters, such as writing with an ordinary pen or handling small evidence. It does not impose a general combat Dexterity penalty. His tail cannot bypass it. His Social Limitation concerns legal identity and access; the frightened reaction to his appearance is covered separately by Distinctive Features. He has no current police powers or guaranteed departmental assistance.
+
+**Campaign use:** A note at the old precinct's storm drain can bring Dan into a missing-person investigation. His former partner, the chemical plant, and the person who shot him provide unresolved leads; their motives and knowledge remain for the campaign to establish.
+
+**Point summary:** Characteristics 175 + Powers 44 + Skills 26 + Talents 5 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 ## Avalon
 
@@ -1022,3 +1085,4 @@ Elemental Control shares a special effect and uses its normal cost rules; its sl
 **Point summary:** Characteristics 68 + Powers 126 + Skills 51 + Perks 2 + Talents 3 = **250 Total Character Points**. Disadvantages: 75. Base Points: **175**. Experience: **0**. Unspent Character Points: **0**.
 
 <!-- END HERO DESIGNER EXAMPLES -->
+

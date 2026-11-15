@@ -1,5 +1,125 @@
 [
   {
+    "name": "Alley Gator",
+    "file": "Alley-Gator-Phasmonic.hdc",
+    "entries": [
+      {
+        "id": "book-Alley-Gator-11",
+        "section": "ABILITIES",
+        "cost": 25,
+        "text": "Jaws And Claws: Hand-to-Hand Attack +5d6 Killing Damage"
+      },
+      {
+        "id": "book-Alley-Gator-12",
+        "section": "ABILITIES",
+        "cost": 4,
+        "text": "Heavy Tail: Extra Limbs, one tail, Limited Manipulation (-1/4)"
+      },
+      {
+        "id": "book-Alley-Gator-13",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Sewer Swimmer: Swimming +5 hexes"
+      },
+      {
+        "id": "book-Alley-Gator-14",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Discriminatory with Normal Smell"
+      },
+      {
+        "id": "book-Alley-Gator-15",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Tracking with Normal Smell"
+      },
+      {
+        "id": "book-Alley-Gator-16",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Rapid Attack (HTH)"
+      },
+      {
+        "id": "book-Alley-Gator-17",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Criminology 13-"
+      },
+      {
+        "id": "book-Alley-Gator-18",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Deduction 13-"
+      },
+      {
+        "id": "book-Alley-Gator-19",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Forensic Medicine 13-"
+      },
+      {
+        "id": "book-Alley-Gator-20",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Shadowing 13-"
+      },
+      {
+        "id": "book-Alley-Gator-21",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Stealth 13-"
+      },
+      {
+        "id": "book-Alley-Gator-22",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Streetwise 13-"
+      },
+      {
+        "id": "book-Alley-Gator-23",
+        "section": "ABILITIES",
+        "cost": 3,
+        "text": "Conversation 13-"
+      },
+      {
+        "id": "book-Alley-Gator-24",
+        "section": "ABILITIES",
+        "cost": 5,
+        "text": "Eidetic Memory"
+      },
+      {
+        "id": "book-Alley-Gator-25",
+        "section": "DISADVANTAGES",
+        "cost": 20,
+        "text": "Distinctive Features: Eight-foot alligator-like humanoid, not concealable, causes a major reaction, detectable by commonly used senses"
+      },
+      {
+        "id": "book-Alley-Gator-26",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Protects people others have abandoned, Common, Strong"
+      },
+      {
+        "id": "book-Alley-Gator-27",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Psychological Limitation: Code Against Killing, Common, Strong"
+      },
+      {
+        "id": "book-Alley-Gator-28",
+        "section": "DISADVANTAGES",
+        "cost": 15,
+        "text": "Social Limitation: Legally dead; cannot openly use Dan Donovan's identity or police authority, Frequently, Major"
+      },
+      {
+        "id": "book-Alley-Gator-29",
+        "section": "DISADVANTAGES",
+        "cost": 10,
+        "text": "Physical Limitation: Oversized clawed hands hamper delicate work with human-sized tools, Infrequently, Greatly Impairing"
+      }
+    ]
+  },
+  {
     "name": "Avalon",
     "file": "Avalon-Phasmonic.hdc",
     "entries": [

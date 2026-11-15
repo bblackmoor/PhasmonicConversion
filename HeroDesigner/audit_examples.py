@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def audit_book():
     path = next((ROOT / 'Phasmonic Conversion').glob('01a*/01a*.md'))
     sections = path.read_text(encoding='utf-8').split('\n## ')[1:]
-    check(len(sections) == 19, 'Expected all nineteen rules examples')
+    check(len(sections) == 20, 'Expected all twenty rules examples')
     for section in sections:
         name = section.splitlines()[0]
         before, disadvantages = section.split('| Value | Disadvantage |', 1)
@@ -46,7 +46,7 @@ def main():
     validate()
     audit_book()
     paths = sorted((ROOT / 'HeroDesigner/characters').glob('*-Phasmonic.hdc'))
-    check(len(paths) == 19, 'Expected all nineteen HDC examples')
+    check(len(paths) == 20, 'Expected all twenty HDC examples')
     shared = ET.parse(ROOT / 'HeroDesigner/templates/Phasmonic-Base.hdt').getroot()
     expected_defense = shared.find('CHARACTERISTICS/PD').attrib
     results={}
@@ -64,7 +64,7 @@ def main():
     mapped=[]
     for filename in ['Rulebook-Mapping.json','HDC-Rulebook-Mapping.json']:
         mapped+=json.loads((ROOT/'HeroDesigner/characters'/filename).read_text())
-    check(len(mapped)==19 and {m['name'] for m in mapped}==set(sections),'Counterpart manifest must cover every character')
+    check(len(mapped)==20 and {m['name'] for m in mapped}==set(sections),'Counterpart manifest must cover every character')
     for character in mapped:
         result=results[character['file']]
         saved=ET.parse(ROOT/'HeroDesigner/characters'/character['file']).getroot()
@@ -83,9 +83,10 @@ def main():
             check([(c,normalize(t)) for c,t in printed]==[(c,normalize(t)) for c,t in source], 'Printed purchases changed: '+character['name'])
         for row in character['entries']:
             check(result['purchase_costs'][row['id']]==row['cost'],'Counterpart purchase cost differs: '+character['name']+' '+row['text'])
-    print('PASS: nineteen characters each have matching rules and HDC counterparts, with zero experience or unspent points.')
+    print('PASS: twenty characters each have matching rules and HDC counterparts, with zero experience or unspent points.')
     print('HeroDesigner application loading, displayed totals, and save/reopen still require application testing.')
 
 
 if __name__ == '__main__':
     main()
+

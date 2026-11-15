@@ -156,6 +156,7 @@ modified: 2026-11-10T07:58:55-05:00
     - [[Gaming/Phasmonic Conversion/Appendix C - Hero System 5e/01 - Chapter One - Character Creation#Vulnerability|Vulnerability]]
   - [[Gaming/Phasmonic Conversion/Appendix C - Hero System 5e/01 - Chapter One - Character Creation#Experience Points|Experience Points]]
 - **[[01a - Sample Characters|Sample Characters]]**
+  - [[01a - Sample Characters#Alley Gator|Alley Gator]]
   - [[01a - Sample Characters#Avalon|Avalon]]
   - [[01a - Sample Characters#Banshe|Banshe]]
   - [[01a - Sample Characters#Blueshift|Blueshift]]
@@ -605,4 +606,5 @@ modified: 2026-11-10T07:58:55-05:00
   - [[Appendix A - Phasmonic Character Sheet#Equipment|Equipment]]
   - [[Appendix A - Phasmonic Character Sheet#Conditions And Play Notes|Conditions And Play Notes]]
 - **[[Gaming/Phasmonic Conversion/Appendix C - Hero System 5e/Appendix C - Hero System 5e|Appendix B: Hero System 5e]]**
+
 

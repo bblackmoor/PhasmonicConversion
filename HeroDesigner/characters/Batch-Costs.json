@@ -1,5 +1,257 @@
 [
   {
+    "name": "Alley-Gator",
+    "spent": 250,
+    "disadvantages": 75,
+    "available": 250,
+    "remaining": 0,
+    "totals": {
+      "CHARACTERISTICS": 175,
+      "SKILLS": 26,
+      "PERKS": 0,
+      "TALENTS": 5,
+      "MARTIALARTS": 0,
+      "DISADVANTAGES": 75,
+      "POWERS": 44
+    },
+    "rows": [
+      [
+        "CHARACTERISTICS",
+        "STR",
+        "\u2014",
+        "\u2014",
+        40
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEX",
+        "\u2014",
+        "\u2014",
+        24
+      ],
+      [
+        "CHARACTERISTICS",
+        "TGH",
+        "\u2014",
+        "\u2014",
+        45
+      ],
+      [
+        "CHARACTERISTICS",
+        "MND",
+        "\u2014",
+        "\u2014",
+        16
+      ],
+      [
+        "CHARACTERISTICS",
+        "PRE",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "CHARACTERISTICS",
+        "DEF",
+        "\u2014",
+        "\u2014",
+        30
+      ],
+      [
+        "CHARACTERISTICS",
+        "STA",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "CHARACTERISTICS",
+        "Running",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Swimming",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "CHARACTERISTICS",
+        "Leaping (running horizontal)",
+        "\u2014",
+        "\u2014",
+        0
+      ],
+      [
+        "SKILLS",
+        "Rapid Attack (HTH)",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "SKILLS",
+        "Criminology",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Deduction",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Forensic Medicine",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Shadowing",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Stealth",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Streetwise",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "SKILLS",
+        "Conversation",
+        "\u2014",
+        "\u2014",
+        3
+      ],
+      [
+        "TALENTS",
+        "Eidetic Memory",
+        "\u2014",
+        "\u2014",
+        5
+      ],
+      [
+        "DISADVANTAGES",
+        "Distinctive Features: Eight-foot alligator-like humanoid, not concealable, causes a major reaction, detectable by commonly used senses",
+        "\u2014",
+        "\u2014",
+        20
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Protects people others have abandoned, Common, Strong",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Psychological Limitation: Code Against Killing, Common, Strong",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Social Limitation: Legally dead; cannot openly use Dan Donovan's identity or police authority, Frequently, Major",
+        "\u2014",
+        "\u2014",
+        15
+      ],
+      [
+        "DISADVANTAGES",
+        "Physical Limitation: Oversized clawed hands hamper delicate work with human-sized tools, Infrequently, Greatly Impairing",
+        "\u2014",
+        "\u2014",
+        10
+      ],
+      [
+        "POWERS",
+        "Jaws And Claws",
+        25,
+        25,
+        25
+      ],
+      [
+        "POWERS",
+        "Heavy Tail",
+        5,
+        4,
+        4
+      ],
+      [
+        "POWERS",
+        "Sewer Swimmer",
+        5,
+        5,
+        5
+      ],
+      [
+        "POWERS",
+        "Discriminatory",
+        5,
+        5,
+        5
+      ],
+      [
+        "POWERS",
+        "Tracking",
+        5,
+        5,
+        5
+      ]
+    ],
+    "purchase_costs": {
+      "book-Alley-Gator-1": 40,
+      "book-Alley-Gator-2": 24,
+      "book-Alley-Gator-3": 45,
+      "book-Alley-Gator-4": 16,
+      "book-Alley-Gator-5": 10,
+      "book-Alley-Gator-6": 30,
+      "book-Alley-Gator-7": 10,
+      "book-Alley-Gator-8": 0,
+      "book-Alley-Gator-9": 0,
+      "book-Alley-Gator-10": 0,
+      "book-Alley-Gator-16": 5,
+      "book-Alley-Gator-17": 3,
+      "book-Alley-Gator-18": 3,
+      "book-Alley-Gator-19": 3,
+      "book-Alley-Gator-20": 3,
+      "book-Alley-Gator-21": 3,
+      "book-Alley-Gator-22": 3,
+      "book-Alley-Gator-23": 3,
+      "book-Alley-Gator-24": 5,
+      "book-Alley-Gator-25": 20,
+      "book-Alley-Gator-26": 15,
+      "book-Alley-Gator-27": 15,
+      "book-Alley-Gator-28": 15,
+      "book-Alley-Gator-29": 10,
+      "book-Alley-Gator-11": 25,
+      "book-Alley-Gator-12": 4,
+      "book-Alley-Gator-13": 5,
+      "book-Alley-Gator-14": 5,
+      "book-Alley-Gator-15": 5
+    }
+  },
+  {
     "name": "Avalon",
     "spent": 250,
     "disadvantages": 75,

@@ -2,7 +2,7 @@
 
 The current examples are Standard Superheroes: **175 Base Points + 75 actual
 Disadvantage Points = 250 spent Character Points**, with **0 experience** and
-**0 unspent points**. All nineteen characters now have both a rulebook write-up and an editable HDC
+**0 unspent points**. All twenty characters now have both a rulebook write-up and an editable HDC
 file. The gadget-based Xerxes Chuan and Xerxes (Psionic) remain distinct builds.
 [Counterparts.md](characters/Counterparts.md) links every HDC file to its matching
 rulebook heading.
@@ -106,14 +106,14 @@ python3 HeroDesigner/audit_batch.py
 python3 HeroDesigner/audit_xerxes.py
 ```
 
-The checks cover all nineteen characters in both formats, each corresponding
+The checks cover all twenty characters in both formats, each corresponding
 purchase and characteristic value, characteristic purchase arithmetic,
 actual Disadvantage values and category limits in the HDCs, known definitions and
 options, object references, Framework capacity, Damage Reduction costs, embedded
 Defense definitions, and the 175/75/250/0/0 budget. Historical source uploads are
 not needed. These are source checks, not the Hero Designer calculation engine.
 
-Application validation still needs to confirm all nineteen files open, display 250
+Application validation still needs to confirm all twenty files open, display 250
 spent/250 available and 0 experience/unspent, retain DEF and Defense Powers, and
 preserve those values after save/reopen. At TGH 15, verify natural DEF 3 and STA 30
 before purchases; at STR 50/TGH 15, DEF must still derive from TGH. A wrapper alone
@@ -134,7 +134,7 @@ python3 HeroDesigner/audit_examples.py
 python3 HeroDesigner/audit_batch.py
 ```
 
-The first script reads the twelve original rulebook builds and creates their HDC
+The first script reads Alley Gator and the twelve original rulebook builds and creates their HDC
 counterparts, including native Skill Enhancer lists and Framework references. It
 checks every individual purchase against its printed cost. The second reads the
 seven original HDC builds and replaces only their delimited sections in the
@@ -152,3 +152,4 @@ The batch tool writes to `characters/legacy-conversions/`; the Xerxes tool rejec
 the current example as its destination. Do not substitute those historical outputs
 for the current examples. `update_batch_template.py` records bounded catalog edits
 that are already incorporated into the shared template.
+

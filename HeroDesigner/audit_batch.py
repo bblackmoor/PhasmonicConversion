@@ -85,11 +85,24 @@ def modifier(s,d):
     return amount
 
 def find_def(s):
+    if s.tag=='SWIMMING':return definition(RULES.find('CHARACTERISTICS'),xid(s))
     section={'PD':'CHARACTERISTICS','STR':'CHARACTERISTICS','PRE':'CHARACTERISTICS','EGO':'CHARACTERISTICS','RUNNING':'CHARACTERISTICS','SKILL':'SKILLS','TALENT':'TALENTS','PERK':'PERKS','DISAD':'DISADVANTAGES'}.get(s.tag,'POWERS')
     return definition(RULES.find(section),xid(s))
 
 def base(s,d):
     a=attrs(d,s)
+    if xid(s) in {'DISCRIMINATORY','TRACKINGSENSE'}:
+        selected=s.findall('ADDER')
+        check(bool(selected),'Sense modifier has no selected senses')
+        check(len({xid(c) for c in selected})==len(selected),'Duplicate sense selection')
+        total=F(0)
+        for child in selected:
+            sense=definition(RULES.find('POWERS'),xid(child))
+            check(sense.tag in {'SENSE','SENSEGROUP'},'Invalid selected sense')
+            cost=F(d.get('GROUPCOST' if sense.tag=='SENSEGROUP' else 'SENSECOST'))
+            check(F(child.get('BASECOST'))==cost,'Saved sense cost differs from template')
+            total+=cost
+        return total
     if s.get('FAMILIARITY')=='Yes':return F(d.get('FAMILIARITYCOST'))
     b=numeric(a,s)
     if a.get('FIXEDVALUE')=='No':
@@ -239,5 +252,6 @@ if __name__=='__main__':
         lines += [f'| {a} | {b} | {c} | {e} | {f} |' for a,b,c,e,f in d['rows']]
         lines += ['','Full Real is before the Framework discount. Compound Power Active/Real values are sums of component values. Characteristic rows show purchased changes, not free derived bases.','']
     (HERE/'characters/Batch-Costs.md').write_text('\n'.join(lines))
+
 
 

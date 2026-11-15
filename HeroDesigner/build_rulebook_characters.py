@@ -1,4 +1,4 @@
-"""Build editable HDC counterparts to the twelve original rulebook examples.
+"""Build editable HDC counterparts to the original rulebook examples and Alley Gator.
 
 Reads the current printed purchases. Every created purchase is checked against
 its printed cost; no custom cost-only placeholders are used. Application testing
@@ -15,7 +15,7 @@ import audit_batch as audit
 
 HERE=Path(__file__).resolve().parent
 BOOK=next((HERE.parent/'Phasmonic Conversion').glob('01a*/01a*.md'))
-NAMES=['Avalon','Banshe','Blueshift','Doctor Neutron','Doctor Redgrave','Fiera',
+NAMES=['Alley Gator','Avalon','Banshe','Blueshift','Doctor Neutron','Doctor Redgrave','Fiera',
        'Frank Jameson','Heretic','The Master','Nightfall','Talon','Xerxes Chuan']
 
 
@@ -31,6 +31,12 @@ class Builder:
   E.SubElement(self.root,'BASIC_CONFIGURATION',BASE_POINTS='175',DISAD_POINTS='75',EXPERIENCE='0',RULES='Default')
   info=E.SubElement(self.root,'CHARACTER_INFO',CHARACTER_NAME=name,PLAYER_NAME='',ALTERNATE_IDENTITIES='',HEIGHT='0',WEIGHT='0')
   E.SubElement(info,'BACKGROUND').text=re.search(r'\*\*Concept:\*\* (.*)',section)[1]
+  if name=='Alley Gator':
+   info.set('ALTERNATE_IDENTITIES','Detective Dan Donovan');info.set('HEIGHT','96')
+   info.find('BACKGROUND').text=section.split('**History:**\n\n',1)[1].split('\n| STR |',1)[0].strip()
+   for label,tag in [('Personality and appearance','APPEARANCE'),('Campaign use','CAMPAIGN_USE')]:
+    E.SubElement(info,tag).text=re.search(r'\*\*'+label+r':\*\* (.*)',section)[1]
+   E.SubElement(info,'TACTICS').text=section.split('**Powers and tactics:** ',1)[1].split('**Personality and appearance:**',1)[0].strip()
   E.SubElement(info,'NOTES5').text='Rulebook example; 175 + 75 = 250 spent; experience and unspent points 0.\n\n'+clean(section)
   self.sections={sec:E.SubElement(self.root,sec) for sec in ['CHARACTERISTICS','SKILLS','PERKS','TALENTS','MARTIALARTS','POWERS','DISADVANTAGES','EQUIPMENT']}
   line=next(l for l in section.splitlines() if l.startswith('|') and re.search(r'\d+ \(\d+\)',l))
@@ -70,7 +76,7 @@ class Builder:
   return m
 
  def power(self,xid,levels=0,name='',option=None,tag=None):
-  sec='CHARACTERISTICS' if xid in ['PD','STR','EGO','PRE','RUNNING'] else 'POWERS'
+  sec='CHARACTERISTICS' if xid in ['PD','STR','EGO','PRE','RUNNING','SWIMMING'] else 'POWERS'
   n=self.node(sec,xid,levels,name,tag=tag or (xid if sec=='CHARACTERISTICS' else 'POWER'),option=option)
   if sec=='CHARACTERISTICS':self.sections[sec].remove(n);self.sections['POWERS'].append(n);n.set('AFFECTS_PRIMARY','No');n.set('AFFECTS_TOTAL','Yes')
   return n
@@ -120,7 +126,15 @@ class Builder:
    slot=False
    if ': ' in text and text.split(': ',1)[1].startswith(('Defense','Strength','Presence','Mind','Energy','Hand-to-Hand','Flight','Running','Desolidification','Self-Contained','Absorption','Multipower','Stretching','Spatial','Healing','Teleportation','Detect','Damage Reduction','Sight Group','Hearing Group','Ultraviolet')):name,text=text.split(': ',1)
   n=None
-  if 'Multipower,' in text:
+  if text.endswith('with Normal Smell') and text.startswith(('Discriminatory','Tracking')):
+   n=self.power('DISCRIMINATORY' if text.startswith('Discriminatory') else 'TRACKINGSENSE')
+   E.SubElement(n,'ADDER',XMLID='NORMALSMELL',ID=n.get('ID')+'-smell',BASECOST='5',LEVELS='0',ALIAS='Normal Smell',GROUP='No')
+  elif text.startswith('Heavy Tail:'):
+   n=self.power('EXTRALIMBS',1,'Heavy Tail');self.mod(n,'LIMITEDMANIPULATION')
+  elif text.startswith('Sewer Swimmer:'):
+   n=self.power('SWIMMING',int(re.search(r'Swimming \+(\d+)',text)[1]),'Sewer Swimmer')
+  elif text=='Rapid Attack (HTH)':n=self.node('SKILLS','RAPID_ATTACK_HTH')
+  elif 'Multipower,' in text:
    n=self.node('POWERS','GENERIC_OBJECT',name=name,tag='MULTIPOWER');n.set('BASECOST',re.search(r'(\d+)-point reserve',text)[1]);self.parent=n.get('ID')
   elif re.search(r'(?:Defense|Strength|Presence|Mind|Running) \+\d+',text) and not text.startswith(('Mental','Force Wall')):
    term,count=re.search(r'(Defense|Strength|Presence|Mind|Running) \+(\d+)',text).groups();n=self.power({'Defense':'PD','Strength':'STR','Presence':'PRE','Mind':'EGO','Running':'RUNNING'}[term],int(count),name)
@@ -213,7 +227,7 @@ class Builder:
    n=node('REPUTATION');self.adder(n,'RECOGNIZED',option='SOMETIMES' if '8-' in text else 'FREQUENTLY')
    if text.startswith('Extreme'):self.adder(n,'EXTREME')
   elif text.startswith('Distinctive'):
-   n=node('DISTINCTIVEFEATURES');self.adder(n,'CONCEALABILITY',option='NOTCONCEALABLE');self.adder(n,'REACTION',option='NOTICED');self.adder(n,'SENSING',option='UNUSUAL' if 'specialized senses' in text else 'COMMON')
+   n=node('DISTINCTIVEFEATURES');self.adder(n,'CONCEALABILITY',option='NOTCONCEALABLE');self.adder(n,'REACTION',option='ALWAYS' if 'major reaction' in text else 'NOTICED');self.adder(n,'SENSING',option='UNUSUAL' if 'specialized senses' in text else 'COMMON')
   elif text.startswith('Vulnerability'):
    n=node('VULNERABILITY');self.adder(n,'ATTACK',option='UNCOMMON' if 'Uncommon' in text else 'COMMON');self.mod(n,'MULTIPLIER','TWICESTUN' if 'x2' in text else 'HALFSTUN')
   elif text.startswith('Unluck'):n=node('UNLUCK');n.set('LEVELS',re.search(r'(\d+)d6',text)[1])
@@ -259,3 +273,4 @@ def main():
  print('Built',len(manifest),'rulebook HDC files.')
 
 if __name__=='__main__':main()
+
