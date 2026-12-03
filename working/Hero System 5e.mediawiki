@@ -1,0 +1,21 @@
+[[../../Gaming.md|Gaming]] | [[../Phasmonic%20Conversion.md|Phasmonic Conversion]]
+
+<span id="hero-system-5e"></span>
+= [[Hero%20system%205e.Md|Hero System 5e]] =
+
+* [[_Working.md|_Working]]
+* [[Front%20Matter.md|Front Matter]]
+* [[Table%20Of%20Contents.md|Table Of Contents]]
+* [[Author's%20Introduction.md|Author’s Introduction]]
+* [[Introduction.md|Introduction]]
+* [[Chapter%20One%20-%20Character%20Creation.md|Chapter One - Character Creation]]
+* [[Chapter%20Two%20-%20Combat%20And%20Adventuring.md|Chapter Two - Combat And Adventuring]]
+* [[Chapter%20Three%20-%20The%20Environment.md|Chapter Three - The Environment]]
+* [[Chapter%20Four%20-%20Equipment.md|Chapter Four - Equipment]]
+* [[Chapter%20Five%20-%20The%20Hero%20System%20Genre%20By%20Genre.md|Chapter Five - The Hero System Genre By Genre]]
+* [[Chapter%20Six%20-%20Gamemastering.md|Chapter Six - Gamemastering]]
+* [[Chapter%20Seven%20-%20Changing%20The%20System.md|Chapter Seven - Changing The System]]
+* [[Chapter%20Eight%20-%20Concluding%20Notes.md|Chapter Eight - Concluding Notes]]
+* [[Appendix.md|Appendix]]
+* [[Index.md|Index]]
+* [[Hero%20System%20Character%20Sheet.md|Hero System Character Sheet]]

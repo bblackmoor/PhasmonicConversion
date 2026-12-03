@@ -1,0 +1,12 @@
+[[../../Gaming.md|Gaming]] | [[../Phasmonic%20Conversion.md|Phasmonic Conversion]] # [[Rationale.md|Rationale]]
+
+%% Begin Waypoint %% %% End Waypoint %%
+
+<span id="rationale"></span>
+= Rationale =
+
+Most characters don’t vary in Speed significantly, so why deal with it. Same for PD and ED: they rarely differ by more than a few points, so why track both. Body and Stun are similarly redundant, so why have two separate damage tracks.
+
+END has always been a nuisance. In theory, it’s to pace the action economy to prevent high Speed characters from dominating combat, but in practice it just adds complexity with no benefit. 9 out of 10 characters are built to avoid dealing with it, so why keep it, especially after discarding Speed.
+
+The impact on powers is negligible, aside from rolling damage, which you’d only need to count once rather than twice. A small improvement, but one that affects virtually every combat action taken by virtually every character. It adds up.

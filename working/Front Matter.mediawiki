@@ -1,0 +1,79 @@
+[[../../Gaming.md|Gaming]] | [[../Phasmonic%20Conversion.md|Phasmonic Conversion]] | [[Hero%20System%205e.md|Hero System 5e]]
+
+<span id="hero-system-rulebook-fifth-edition-revised"></span>
+= Hero System Rulebook – Fifth Edition, Revised =
+
+Hero System 5th Edition
+
+'''Writing and Design:''' Steven S. Long
+
+'''Additional Contributions By:''' Steve Peterson, Bruce Harlick, Ray Greer, the Magnificent Seven, John Kim
+
+'''Original Hero System Design:''' George MacDonald and Steve Peterson
+
+'''Hero System 4th Edition Design:''' George MacDonald, Steve Peterson and Rob Bell
+
+'''Layout &amp; Graphic Design:''' Andy Mathews
+
+'''Cover Design:''' Andy Mathews, Albert Deschesne
+
+'''Interior Illustration:''' Maral Agnerian, Nate Barnes, Peter Bergting, Storn Cook, Robert Cram, Jefferson Cram, Andrew Cremeans, Keith Curtis, Jonathan Davenport, Louis Frank, John Grigni, Nick Ingeneri, Eric Lofgren, Roberto Marchesi, Cara Mitten, Bryce Nakawaga, Brad Nault, Eric Radamaker, Scott Ruggles, James Ryman, Klaus Scherwinski, Greg Smith, Chris Stevens, Derrick Thomas, Erich Von Hase, Barry Winston, and Dover Clip Art Collection
+
+Hero System™ ® is DOJ, Inc.’s trademark for its roleplaying system.
+
+Hero System © 1984, 1989, 2002 by DOJ, Inc. d/b/a Hero Games. All rights reserved.
+
+Champions © 1984, 1989, 2002 by DOJ, Inc. d/b/a Hero Games. All rights reserved.
+
+Fantasy Hero © 2003 by DOJ, Inc. d/b/a Hero Games. All rights reserved.
+
+Dark Champions © 2004 by DOJ, Inc. d/b/a Hero Games. All rights reserved.
+
+Star Hero, Justice Inc., Danger International, Dark Champions, Pulp Hero, Western Hero © 2002 by DOJ, Inc. d/b/a Hero Games. All rights reserved.
+
+No part of this book may be reproduced or transmitted in any form or by any means, electronic or mechanical, including photocopying, recording, or computerization, or by any information storage and retrieval system, without permission in writing from the Publisher: DOJ, Inc., 1 Haight Street, Suite A, San Francisco, California 94102.
+
+Printed in the U.S.A. First printing October 2004
+
+Produced and distributed by DOJ, Inc. d/b/a Hero Games.
+
+Stock Number: DOJHERO109 • ISBN Number: 1-58366-043-7
+
+http://www.herogames.com
+
+
+-----
+
+<span id="special-thanks"></span>
+= Special Thanks =
+
+First and foremost, we need to thank all the avid Hero System gamers out there who have helped keep the spirit of the game alive – especially those whose suggestions and requests made it feasible for us to go ahead with the production of this Fifth Edition. Your enthusiasm and love for the Hero System are truly inspirational.
+
+We were fortunate to have an extensive lead time for the writing of the Fifth Edition, which allowed us to solicit input from Hero System gamers everywhere. Although the number of respondents prevents us from identifying everyone by name, we would like to thank all of you who took the time to fill out our questionnaire, sent us an idea via e-mail or the Hero Mailing List, or who otherwise offered suggestions regarding the Fifth Edition. We deeply appreciate your interest in the Hero System and willingness to offer us your feedback.
+
+In particular, we’d like to thank two groups of fans. The first is the “Magnificent Seven,” who reviewed the first draft of the manuscript and made many excellent suggestions regarding the Fifth Edition rules: Amy Crittenden, Albert Deschesne, Bob Greenwade, Dave Mattingly, Tomas Skucas, Greg Smith, and Michael Surbrook. The second is the “5ER Five,” who testread the Revised manuscript, and likewise made many excellent suggestions: Derek Hiemforth, James Jandebeur, Tom McCarthy, Geoff Speare, and Leah Watts. Special thanks also go to Tim Binford and Gary Mitchel for help with the preparation of draft manuscripts.
+
+Lastly, we’d also like to thank the artists, authors, and other creators who’ve contributed to the Hero System books we’ve published since December, 2001. Your efforts make our products better than ever!
+
+You’re all Heroes!
+
+<span id="a-word-or-two-of-appreciation"></span>
+= A Word Or Two Of Appreciation =
+
+'''Steve Long’s Credits:''' I wish there were space to thank everyone individually, but alas, there is not, so a more abbreviated expression of my deep appreciation must suffice.
+
+First, to all the friends with whom I’ve played Champions, Dark Champions, Fantasy Hero, and countless other Hero System campaigns over the past 20 years. The hours of enjoyment we’ve had have been spectacular. Thank you.
+
+Second, to the friends I’ve made while working for Hero Games, from the company founders themselves to other authors, artists, and fans. It’s been a privilege and an honor working with you, one I hope to continue for years to come.
+
+Third, to my family, for putting up with this crazy hobby of mine.
+
+Fourth, to Steve, Ray, and Bruce, for giving me the chance to be a part of this project, one I’ve dreamed of working on for years.
+
+And fifth, to Darren Watts and my fellow owners of DOJ, Inc., for helping me to realize another dream, of actually owning Hero Games.
+
+<blockquote>“Let this be said of me – that heroes call me friend.”
+</blockquote>
+'''Darren Watts’s Credits:''' Darren would like to thank: The Masonic Avenue Irregulars (Riley, Alex, Jason, Dan, Mo, Terry, Chris and Adrian, and in memory of Saki), Steve and Carl for believing, Jon for getting me started, Mom &amp; Dad &amp; Jodi, and especially Diane for being my #1 fan.
+
+'''Steve Peterson’s Credits:''' To my most faithful playtesters, my sons Alex and Greg; to my ever-supportive wife Pamela; to my partners Ray and George; to Bruce’s fealty to the cause; to Steve Long’s ability to withstand editorial attacks; and most of all, to the worldwide fans of Champions and the Hero System who have stayed with us for all these years. This is the edition that, we hope, is worthy of all your enthusiasm and support over time. Thank you for staying with us as we journey into the future of roleplaying.
