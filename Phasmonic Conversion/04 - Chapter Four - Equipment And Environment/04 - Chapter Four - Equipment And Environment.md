@@ -757,7 +757,7 @@ The damage table includes the former Increased STUN Multiplier converted into ad
 | Tumbler | 2d6 K | 3d6 K | 4d6 K | 5d6 K | 6d6 K | 7d6 K | 7d6 K | 8d6 K | Separate +3d6 K on 11- after penetration |
 
 
-**CBB** means Cannot Be Bounced (-¼); **Not Through Barriers** means that the round has no effect after penetrating an intervening barrier (-¼). **Piercing 1** is a source-system optional modifier, not a separate Phasmonic Power: use the round's AP capability unless the campaign has expressly adopted another penetration rule. **Semi-AP** is Chapter Five's [[../05 - Chapter Five - Changing The System/05 - Chapter Five - Changing The System#Semi-Armor Piercing|Semi-Armor Piercing]] Advantage (+¼). Reduce applicable Defense by one-quarter, rounding the reduction up, with no 3-point cap. Any applicable Hardened negates Semi-AP. It cannot be purchased more than once or combined with AP on the same attack. For example, Defense 5 is reduced by 2 to 3. This changes the Defense applied, not the attack's DC.
+**CBB** means Cannot Be Bounced (-¼); **Not Through Barriers** means that the round has no effect after penetrating an intervening barrier (-¼). **Piercing 1** is a source-system optional modifier, not a separate Phasmonic Power: use the round's AP capability unless the campaign has expressly adopted another penetration rule. **Semi-AP** is the Semi-Armor Piercing Advantage (+¼). Reduce applicable Defense by one-quarter, rounding the reduction up, with no 3-point cap. Any applicable Hardened negates Semi-AP. It cannot be purchased more than once or combined with AP on the same attack. For example, Defense 5 is reduced by 2 to 3. This changes the Defense applied, not the attack's DC.
 
 #### Ammunition Effects
 
@@ -794,7 +794,7 @@ The damage table includes the former Increased STUN Multiplier converted into ad
 | Poisoned | Separate poison effect, Linked and requiring the bullet to inflict Stamina damage |
 | Reversed ogive | Increased listed damage and AP |
 | Rubber | Normal Damage; does not retain a separate Killing effect |
-| Semi-AP | Use Chapter Five's Semi-Armor Piercing, including its rounding and Hardened rules |
+| Semi-AP | Use the Semi-Armor Piercing rules above, including rounding and Hardened Defense |
 | Silent | Change Environment around the weapon: -3 Hearing PER and -1 Sight PER to perceive its firing; only affects the weapon's own discharge |
 | Spent uranium | Listed damage and AP |
 | Subsonic | Reduced listed damage; removes the supersonic crack but does not itself silence the firing mechanism |

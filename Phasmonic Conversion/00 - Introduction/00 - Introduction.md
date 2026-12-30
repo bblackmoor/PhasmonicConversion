@@ -12,7 +12,6 @@ THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for t
 2. Use Chapter Two for action order, movement, combat, damage, recovery, and death.
 3. Use Chapter Three for Powers and Power Modifiers.
 4. Use Chapter Four for equipment, hazards, objects, computers, vehicles, bases, automatons, animals, and ordinary NPCs.
-5. Use Chapter Five when creating or changing rules.
 
 ## Core Conversion Map
 
@@ -42,7 +41,7 @@ THE PHASMONIC CONVERSION (pronounced *faz-MON-ik*) is a set of house rules for t
 - An unmodified damaging attack costs 5 Character Points per 1d6 of either Normal or Killing Damage. Each 1d6 supplies 1 Damage Class; Advantages and Limitations do not change DC. Damage Classes also measure an attack's fixed force, penetration, and structural effect. See Chapter Two, [[../02 - Chapter Two - Combat And Adventuring/02 - Chapter Two - Combat And Adventuring#Damage Classes|Damage Classes]], for calculating DCs and added damage.
 - Durability is the structural damage capacity used by objects, walls, vehicles, bases, and Structural Automatons.
 - Capitalized game terms refer to defined rules. Ordinary-language uses are not necessarily game terms.
-- If two active chapters appear to conflict, use the more specific rule. Chapter Five explains how to document and test any campaign ruling that remains necessary.
+- If two active chapters appear to conflict, use the more specific rule.
 
 
 
