@@ -1,0 +1,65 @@
+@echo off
+setlocal
+cd /d "%~dp0" || exit /b 1
+set "PHAS_FILE=%~f0"
+set "PHAS_MODE=%~1"
+powershell.exe -NoLogo -NoProfile -Command "$s=[IO.File]::ReadAllText($env:PHAS_FILE); & ([scriptblock]::Create(($s -split '(?m)^# POWERSHELL\r?$',2)[1]))"
+if errorlevel 1 (
+  if /i not "%PHAS_MODE%"=="--check" pause
+  exit /b 1
+)
+exit /b 0
+# POWERSHELL
+$ErrorActionPreference='Stop'
+$env:Path += ";$env:ProgramFiles\Pandoc;$env:LOCALAPPDATA\Programs\MiKTeX\miktex\bin\x64;$env:ProgramFiles\MiKTeX\miktex\bin\x64"
+$check=$env:PHAS_MODE -eq '--check'
+$root=Split-Path -LiteralPath $env:PHAS_FILE
+$tmp=New-Item -ItemType Directory -Path (Join-Path $env:TEMP ([guid]::NewGuid().ToString()))
+try {
+  if (!(Get-Command pandoc.exe -ErrorAction SilentlyContinue)) {throw 'Install Pandoc first.'}
+  $book=foreach($id in '00','01','01a','02','03','04','05'){
+    $dir=@(Get-ChildItem -LiteralPath (Join-Path $root 'Phasmonic Conversion') -Directory -Filter "$id - *")
+    if($dir.Count -ne 1){throw "Expected one folder for $id"}
+    $file=Join-Path $dir[0].FullName ($dir[0].Name+'.md')
+    Write-Host "Reading $file"
+    $md=[IO.File]::ReadAllText($file) -replace '(?s)\A---\r?\n.*?\r?\n---\r?\n',''
+    $md=$md.Trim()
+    if($md -notmatch '^# '){throw "Missing main heading in $file"}
+    $md=$md -replace '\[\[[^]\r\n|]+\|([^]\r\n]+)\]\]','$1' -replace '\[\[#?([^]\r\n]+)\]\]','$1'
+    if($id -eq '01a'){$md=$md -replace '(?m)^## ',("\clearpage"+[Environment]::NewLine+[Environment]::NewLine+'## ')}
+    $md -replace '(?m)(?<!\A)^(#{1,5}) ', '#$1 '
+  }
+  $src=Join-Path $tmp book.md
+  [IO.File]::WriteAllText($src,($book -join ([Environment]::NewLine*2)))
+  $head=Join-Path $tmp header.tex
+  @'
+\usepackage{lua-widow-control}
+\usepackage{microtype}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small\setlength{\tabcolsep}{3pt}}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+'@ | Set-Content -LiteralPath $head -Encoding Ascii
+  $opts=@($src,'--from=markdown+raw_tex-smart','--standalone','--toc','--toc-depth=2','--top-level-division=chapter','-V','documentclass=report','-V','papersize=letter','-V','geometry:margin=0.8in','-V','mainfont=Cambria','-V','fontsize=11pt','-M','title=The Phasmonic Conversion','-V','date= ','-H',$head)
+  Push-Location $tmp.FullName
+  try {
+    if($check){
+      & pandoc.exe @opts -o book.tex
+      if($LASTEXITCODE){throw 'Pandoc check failed.'}
+      $tex=[IO.File]::ReadAllText((Join-Path $tmp book.tex))
+      foreach($key in '\chapter{','\clearpage','\begin{longtable}','\usepackage{lua-widow-control}','[['){
+        Write-Host $key ([regex]::Matches($tex,[regex]::Escape($key))).Count
+      }
+      if(([regex]::Matches($tex,'\\chapter\{')).Count -ne 7){throw 'Expected seven chapters.'}
+      Write-Host 'LaTeX source checked. No PDF generated.'
+    } else {
+      if(!(Get-Command lualatex.exe -ErrorAction SilentlyContinue)){throw 'Install MiKTeX first: winget install -e --id MiKTeX.MiKTeX'}
+      Write-Host 'Building PDF. Allow MiKTeX to install missing packages if prompted.'
+      & pandoc.exe @opts --pdf-engine=lualatex -o book.pdf
+      if($LASTEXITCODE -or !(Test-Path book.pdf)){throw 'PDF build failed.'}
+      $out=Join-Path $root 'Phasmonic.pdf'
+      Copy-Item -LiteralPath .\book.pdf -Destination $out -Force
+      Write-Host "Created $out"
+    }
+  } finally {Pop-Location}
+} finally {Remove-Item -LiteralPath $tmp.FullName -Recurse -Force}
