@@ -14,10 +14,17 @@ $ErrorActionPreference='Stop'
 $env:Path += ";$env:ProgramFiles\Pandoc;$env:LOCALAPPDATA\Programs\MiKTeX\miktex\bin\x64;$env:ProgramFiles\MiKTeX\miktex\bin\x64"
 $check=$env:PHAS_MODE -eq '--check'
 $root=Split-Path -LiteralPath $env:PHAS_FILE
+if(!(Get-Command git.exe -ErrorAction SilentlyContinue)){throw 'Git is required to name the PDF. Install Git for Windows and retry.'}
+$count = & git.exe -C $root rev-list --first-parent --count HEAD
+if($LASTEXITCODE -ne 0 -or $count -notmatch '^\d+$'){throw 'Cannot determine the Git revision number.'}
+$revision = ([int]$count).ToString('D6')
+$out=Join-Path $root "Phasmonic-Conversion-r$revision.pdf"
+Write-Host "Output: $out"
+$chapterIds='00','01','01a','02','03','04'
 $tmp=New-Item -ItemType Directory -Path (Join-Path $env:TEMP ([guid]::NewGuid().ToString()))
 try {
   if (!(Get-Command pandoc.exe -ErrorAction SilentlyContinue)) {throw 'Install Pandoc first.'}
-  $book=foreach($id in '00','01','01a','02','03','04','05'){
+  $book=foreach($id in $chapterIds){
     $dir=@(Get-ChildItem -LiteralPath (Join-Path $root 'Phasmonic Conversion') -Directory -Filter "$id - *")
     if($dir.Count -ne 1){throw "Expected one folder for $id"}
     $file=Join-Path $dir[0].FullName ($dir[0].Name+'.md')
@@ -50,14 +57,13 @@ try {
       foreach($key in '\chapter{','\clearpage','\begin{longtable}','\usepackage{lua-widow-control}','[['){
         Write-Host $key ([regex]::Matches($tex,[regex]::Escape($key))).Count
       }
-      if(([regex]::Matches($tex,'\\chapter\{')).Count -ne 7){throw 'Expected seven chapters.'}
+      if(([regex]::Matches($tex,'\\chapter\{')).Count -ne $chapterIds.Count){throw "Expected $($chapterIds.Count) chapter headings."}
       Write-Host 'LaTeX source checked. No PDF generated.'
     } else {
       if(!(Get-Command lualatex.exe -ErrorAction SilentlyContinue)){throw 'Install MiKTeX first: winget install -e --id MiKTeX.MiKTeX'}
       Write-Host 'Building PDF. Allow MiKTeX to install missing packages if prompted.'
       & pandoc.exe @opts --pdf-engine=lualatex -o book.pdf
       if($LASTEXITCODE -or !(Test-Path book.pdf)){throw 'PDF build failed.'}
-      $out=Join-Path $root 'Phasmonic.pdf'
       Copy-Item -LiteralPath .\book.pdf -Destination $out -Force
       Write-Host "Created $out"
     }
