@@ -1,0 +1,33 @@
+% Shared page and column settings for the rulebook.
+\usepackage{multicol}
+\setlength{\columnsep}{0.25in}
+\setlength{\multicolsep}{3pt plus 1pt minus 1pt}
+\setlength{\premulticols}{3\baselineskip}
+\setlength{\postmulticols}{1\baselineskip}
+\setlength{\footskip}{23pt}
+\raggedcolumns
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+% Reserve room for a section heading and the first lines below it.
+\newcommand{\sectionroom}[1][7]{%
+  \par\ifdim\pagegoal<\maxdimen
+    \ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\baselineskip\newpage\fi
+  \fi}
+\makeatletter
+% Leave enough room for three-digit folios in each contents column.
+\renewcommand{\@pnumwidth}{2em}
+% Avoid report's large top gap on unnumbered chapter openers.
+\renewcommand{\@makeschapterhead}[1]{%
+  {\parindent\z@\raggedright\normalfont\huge\bfseries #1\par\nobreak}
+  \vskip 16pt}
+% A run-in heading followed by a tabular would extend into the gutter.
+\renewcommand{\paragraph}{\@startsection{paragraph}{4}{0pt}%
+  {-1.5ex plus -.3ex minus -.2ex}{.5ex}{\normalfont\normalsize\bfseries}}
+\renewcommand{\tableofcontents}{%
+  \chapter*{\contentsname}%
+  \begin{multicols}{2}
+    \small\@starttoc{toc}%
+  \end{multicols}}
+\makeatother
+\setlength{\maxbalancingoverflow}{0pt}

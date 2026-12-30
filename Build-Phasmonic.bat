@@ -34,7 +34,9 @@ try {
     if($md -notmatch '^# '){throw "Missing main heading in $file"}
     $md=$md -replace '\[\[[^]\r\n|]+\|([^]\r\n]+)\]\]','$1' -replace '\[\[#?([^]\r\n]+)\]\]','$1'
     if($id -eq '01a'){$md=$md -replace '(?m)^## ',("\clearpage"+[Environment]::NewLine+[Environment]::NewLine+'## ')}
-    $md -replace '(?m)(?<!\A)^(#{1,5}) ', '#$1 '
+    $md=$md -replace '(?m)(?<!\A)^(#{1,5}) ', '#$1 '
+    # Separate quoted tables from their Obsidian callout labels.
+    $md -replace '(?m)^(> \[![^\r\n]+)\r?\n(?=> \|)', ("`$1"+[Environment]::NewLine+">"+[Environment]::NewLine)
   }
   $src=Join-Path $tmp book.md
   [IO.File]::WriteAllText($src,($book -join ([Environment]::NewLine*2)))
@@ -62,17 +64,38 @@ try {
 \newcommand{\PhasBuildDate}{$date}
 "@ | Add-Content -LiteralPath $head -Encoding Ascii
   $titlePage=Join-Path $root 'title-page.tex'
-  $opts=@($src,'--from=markdown+raw_tex-smart','--standalone','--toc','--toc-depth=2','--top-level-division=chapter','-V','documentclass=report','-V','papersize=letter','-V','geometry:margin=0.8in','-V','mainfont=Cambria','-V','fontsize=11pt','-M','title=The Phasmonic Conversion','-V','date= ','-H',$head,'-H',$titlePage)
+  $opts=@(
+    $src,'--from=markdown+raw_tex-smart','--standalone','--toc','--toc-depth=2',
+    '--top-level-division=chapter','-V','documentclass=report','-V','papersize=letter',
+    '-V','geometry:margin=0.65in','-V','mainfont=Cambria',
+    '-V','mainfontoptions=BoldFont=cambriab.ttf,BoldItalicFont=cambriaz.ttf',
+    '-V','fontsize=10pt','-M','title=The Phasmonic Conversion','-V','date= ',
+    '-H',$head,'-H',$titlePage,'-H',(Join-Path $root 'book-layout.tex'),
+    '--lua-filter',(Join-Path $root 'book-layout.lua')
+  )
   Push-Location $tmp.FullName
   try {
     if($check){
       & pandoc.exe @opts -o book.tex
       if($LASTEXITCODE){throw 'Pandoc check failed.'}
       $tex=[IO.File]::ReadAllText((Join-Path $tmp book.tex))
-      foreach($key in '\chapter{','\clearpage','\begin{longtable}','\usepackage{lua-widow-control}','[['){
+      foreach($key in '\chapter{','\clearpage','\begin{longtable}','\begin{tabular}','\begin{multicols}','\usepackage{lua-widow-control}','[['){
         Write-Host $key ([regex]::Matches($tex,[regex]::Escape($key))).Count
       }
       if(([regex]::Matches($tex,'\\chapter\{')).Count -ne $chapterIds.Count){throw "Expected $($chapterIds.Count) chapter headings."}
+      $columns=$false
+      foreach($line in ($tex -split '\r?\n')){
+        if($line.StartsWith('\begin{multicols}')){
+          if($columns){throw 'Nested columns in book layout.'}
+          $columns=$true
+        } elseif($line.StartsWith('\end{multicols}')){
+          if(!$columns){throw 'Unmatched end of columns.'}
+          $columns=$false
+        } elseif($columns -and $line -match '^\\(chapter\{|section\{|subsection\{|clearpage|begin\{longtable\})'){
+          throw "Full-width element inside columns: $line"
+        }
+      }
+      if($columns -or !$tex.Contains('\begin{multicols}{2}')){throw 'Missing or unclosed columns.'}
       Write-Host 'LaTeX source checked. No PDF generated.'
     } else {
       if(!(Get-Command lualatex.exe -ErrorAction SilentlyContinue)){throw 'Install MiKTeX first: winget install -e --id MiKTeX.MiKTeX'}
