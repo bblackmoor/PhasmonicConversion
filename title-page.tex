@@ -1,0 +1,23 @@
+% Pandoc calls this before the table of contents.
+\usepackage{graphicx}
+\renewcommand{\maketitle}{%
+  \begin{titlepage}
+    \thispagestyle{empty}
+    \centering
+    \vspace*{0.55in}
+    \includegraphics[width=0.91\linewidth]{phasmonic-logo.png}\par
+    \vspace{0.45in}
+    {\large House rules for the fifth edition of the world's greatest\par
+    superhero roleplaying game\par}
+    \vspace{0.35in}
+    {\Large Brandon Blackmoor\par}
+    \vfill
+    \rule{1.2in}{0.4pt}\par
+    \vspace{0.14in}
+    Revision \texttt{\PhasRevision}\par
+    \PhasBuildDate\par
+    \vspace{0.45in}
+    {\small Copyright \textcopyright{} \PhasYear{} Brandon Blackmoor\par}
+    \vspace*{0.15in}
+  \end{titlepage}%
+}

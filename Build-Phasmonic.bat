@@ -47,7 +47,23 @@ try {
 \setlength{\emergencystretch}{3em}
 \raggedbottom
 '@ | Set-Content -LiteralPath $head -Encoding Ascii
-  $opts=@($src,'--from=markdown+raw_tex-smart','--standalone','--toc','--toc-depth=2','--top-level-division=chapter','-V','documentclass=report','-V','papersize=letter','-V','geometry:margin=0.8in','-V','mainfont=Cambria','-V','fontsize=11pt','-M','title=The Phasmonic Conversion','-V','date= ','-H',$head)
+  # The source artwork stacks two logos. Only the lower panel is black on white.
+  Add-Type -AssemblyName System.Drawing
+  $art=[Drawing.Bitmap]::FromFile((Join-Path $root 'working\Phasmonic-Conversion-logo-01.png'))
+  try {
+    $panel=$art.Clone([Drawing.Rectangle]::new(0,701,1254,553),$art.PixelFormat)
+    try {$panel.Save((Join-Path $tmp 'phasmonic-logo.png'),[Drawing.Imaging.ImageFormat]::Png)}
+    finally {$panel.Dispose()}
+  } finally {$art.Dispose()}
+  $today=Get-Date
+  $date=$today.ToString('MMMM d, yyyy',[Globalization.CultureInfo]::InvariantCulture)
+  @"
+\newcommand{\PhasRevision}{r$revision}
+\newcommand{\PhasBuildDate}{$date}
+\newcommand{\PhasYear}{$($today.Year)}
+"@ | Add-Content -LiteralPath $head -Encoding Ascii
+  $titlePage=Join-Path $root 'title-page.tex'
+  $opts=@($src,'--from=markdown+raw_tex-smart','--standalone','--toc','--toc-depth=2','--top-level-division=chapter','-V','documentclass=report','-V','papersize=letter','-V','geometry:margin=0.8in','-V','mainfont=Cambria','-V','fontsize=11pt','-M','title=The Phasmonic Conversion','-V','date= ','-H',$head,'-H',$titlePage)
   Push-Location $tmp.FullName
   try {
     if($check){
