@@ -60,7 +60,6 @@ try {
   @"
 \newcommand{\PhasRevision}{r$revision}
 \newcommand{\PhasBuildDate}{$date}
-\newcommand{\PhasYear}{$($today.Year)}
 "@ | Add-Content -LiteralPath $head -Encoding Ascii
   $titlePage=Join-Path $root 'title-page.tex'
   $opts=@($src,'--from=markdown+raw_tex-smart','--standalone','--toc','--toc-depth=2','--top-level-division=chapter','-V','documentclass=report','-V','papersize=letter','-V','geometry:margin=0.8in','-V','mainfont=Cambria','-V','fontsize=11pt','-M','title=The Phasmonic Conversion','-V','date= ','-H',$head,'-H',$titlePage)
