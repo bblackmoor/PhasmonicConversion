@@ -96,7 +96,7 @@ function Pandoc(doc)
     return t
   end}
   local out, columns = pandoc.List(), false
-  local start, reserve, samples, intro
+  local start, reserve, samples, intro, animals
   local function switch(on)
     if columns == on then return end
     out:insert(tex(on and '\\begin{multicols}{2}' or '\\end{multicols}'))
@@ -136,6 +136,10 @@ function Pandoc(doc)
         out:insert(tex('\\begingroup\\fontsize{11}{13}\\selectfont\\renewcommand{\\tablefont}{\\Barlow\\fontsize{10.5}{12}\\selectfont}\\renewcommand{\\sectionstyle}{\\sheetname}\\setlength{\\LTpre}{1pt}\\setlength{\\LTpost}{1pt}\\setlength{\\multicolsep}{1pt}\\setlength{\\premulticols}{1\\baselineskip}\\renewcommand{\\arraystretch}{0.85}\\setlength{\\parskip}{1pt}'))
       end
     end
+    if heading and block.identifier == 'animals-and-standard-npcs' then
+      animals = true
+      out:insert(tex('\\begingroup\\setlength{\\LTpre}{2pt}\\setlength{\\LTpost}{2pt}\\renewcommand{\\arraystretch}{0.90}\\setlength{\\multicolsep}{2pt}'))
+    end
     -- Reserve room for adjacent headings, or the first rows of a table.
     if (heading or beforeTable) and block.level > 1 then
       local stacked = following and following.t == 'Header'
@@ -146,6 +150,7 @@ function Pandoc(doc)
     if heading and block.level > 1 then out:insert(tex('\\headrule')) end
   end
   switch(false)
+  if animals then out:insert(tex('\\endgroup')) end
   if samples or intro then out:insert(tex('\\endgroup')) end
   doc.blocks = out
   return doc
