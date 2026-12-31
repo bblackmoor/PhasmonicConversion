@@ -70,8 +70,18 @@ local function layout(t, sheet)
 end
 
 function Pandoc(doc)
+  -- Strip Obsidian callout syntax while retaining its title and content.
   doc = doc:walk{Para=function(p)
-    if pandoc.utils.stringify(p):match("^%[!conversion%]%- Source%-System Note$") then return pandoc.Para({pandoc.Strong({pandoc.Str("Source-System Note")})}) end
+    local c = p.content
+    if c[1] and c[1].t == 'Str' and c[1].text:match('^%[!conversion%]%-?$') then
+      c:remove(1)
+      if c[1] and c[1].t == 'Space' then c:remove(1) end
+      if c[1] and c[1].t == 'Str' and c[1].text == 'Source-System' and c[3] and c[3].t == 'Str' and c[3].text == 'Note' then
+        c:remove(1); c:remove(1); c:remove(1)
+        c:insert(1,pandoc.Strong({pandoc.Str('Source-System'),pandoc.Space(),pandoc.Str('Note')}))
+      end
+      return p
+    end
   end}
   doc = doc:walk{Table=function(t)
     for _,row in ipairs(t.head.rows) do
