@@ -123,7 +123,7 @@ function Pandoc(doc)
       intro = block.identifier == 'introduction'
       if intro then out:insert(tex('\\begingroup\\setlength{\\LTpre}{1pt}\\setlength{\\LTpost}{1pt}\\setlength{\\multicolsep}{1pt}\\renewcommand{\\arraystretch}{0.85}\\setlength{\\parskip}{1pt}\\renewcommand{\\headrule}{\\par\\nobreak\\vskip 2pt{\\color{ruleink}\\hrule height .55pt}\\nobreak\\vskip 1pt}')) end
       if samples then
-        out:insert(tex('\\begingroup\\renewcommand{\\sectionstyle}{\\sheetname}\\setlength{\\LTpre}{2pt}\\setlength{\\LTpost}{2pt}\\setlength{\\multicolsep}{1pt}\\setlength{\\premulticols}{1\\baselineskip}\\renewcommand{\\arraystretch}{0.92}\\setlength{\\parskip}{2pt}'))
+        out:insert(tex('\\begingroup\\renewcommand{\\sectionstyle}{\\sheetname}\\setlength{\\LTpre}{1pt}\\setlength{\\LTpost}{1pt}\\setlength{\\multicolsep}{1pt}\\setlength{\\premulticols}{1\\baselineskip}\\renewcommand{\\arraystretch}{0.85}\\setlength{\\parskip}{1pt}'))
       end
     end
     -- Reserve room for adjacent headings, or the first rows of a table.
