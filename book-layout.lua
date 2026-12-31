@@ -70,6 +70,9 @@ local function layout(t, sheet)
 end
 
 function Pandoc(doc)
+  doc = doc:walk{Para=function(p)
+    if pandoc.utils.stringify(p):match("^%[!conversion%]%- Source%-System Note$") then return pandoc.Para({pandoc.Strong({pandoc.Str("Source-System Note")})}) end
+  end}
   doc = doc:walk{Table=function(t)
     for _,row in ipairs(t.head.rows) do
       for _,cell in ipairs(row.cells) do
@@ -83,7 +86,7 @@ function Pandoc(doc)
     return t
   end}
   local out, columns = pandoc.List(), false
-  local start, reserve, samples
+  local start, reserve, samples, intro
   local function switch(on)
     if columns == on then return end
     out:insert(tex(on and '\\begin{multicols}{2}' or '\\end{multicols}'))
@@ -115,8 +118,10 @@ function Pandoc(doc)
     -- Character sheets have several adjacent tables. Keep the point
     -- summary with the sheet by reducing space around these tables.
     if heading and block.level == 1 then
-      if samples then out:insert(tex('\\endgroup')) end
+      if samples or intro then out:insert(tex('\\endgroup')) end
       samples = block.identifier == 'sample-characters'
+      intro = block.identifier == 'introduction'
+      if intro then out:insert(tex('\\begingroup\\setlength{\\LTpre}{1pt}\\setlength{\\LTpost}{1pt}\\setlength{\\multicolsep}{1pt}\\renewcommand{\\arraystretch}{0.85}\\setlength{\\parskip}{1pt}\\renewcommand{\\headrule}{\\par\\nobreak\\vskip 2pt{\\color{ruleink}\\hrule height .55pt}\\nobreak\\vskip 1pt}')) end
       if samples then
         out:insert(tex('\\begingroup\\renewcommand{\\sectionstyle}{\\sheetname}\\setlength{\\LTpre}{2pt}\\setlength{\\LTpost}{2pt}\\setlength{\\multicolsep}{1pt}\\setlength{\\premulticols}{1\\baselineskip}\\renewcommand{\\arraystretch}{0.92}\\setlength{\\parskip}{2pt}'))
       end
@@ -124,14 +129,14 @@ function Pandoc(doc)
     -- Reserve room for adjacent headings, or the first rows of a table.
     if (heading or beforeTable) and block.level > 1 then
       local stacked = following and following.t == 'Header'
-      local lines = samples and (stacked and 7 or (beforeTable and 5 or 4)) or (stacked and 10 or (beforeTable and 8 or 5))
+      local lines = intro and 3 or samples and (stacked and 7 or (beforeTable and 5 or 4)) or (stacked and 10 or (beforeTable and 8 or 5))
       out:insert(tex('\\sectionroom[' .. lines .. ']'))
     end
     out:insert(block)
     if heading and block.level > 1 then out:insert(tex('\\headrule')) end
   end
   switch(false)
-  if samples then out:insert(tex('\\endgroup')) end
+  if samples or intro then out:insert(tex('\\endgroup')) end
   doc.blocks = out
   return doc
 end
