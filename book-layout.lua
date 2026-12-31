@@ -108,9 +108,9 @@ function Pandoc(doc)
     if height and height > reserve then
       reserve = height
       if start > 3 and out[start-2].t == "Header" and out[start-2].level > 1 and out[start-2].level <= 3 then
-        out[start-3] = tex("\\sectionroom[" .. (height+8) .. "]")
+        out[start-3] = tex("\\sectionroom[" .. (height+5) .. "]")
       end
-      out[start] = tex("\\begin{multicols}{2}[][" .. (height+3) .. "\\baselineskip]")
+      out[start] = tex("\\begin{multicols}{2}[][" .. (height+1) .. "\\baselineskip]")
     end
     -- Character sheets have several adjacent tables. Keep the point
     -- summary with the sheet by reducing space around these tables.
@@ -118,13 +118,13 @@ function Pandoc(doc)
       if samples then out:insert(tex('\\endgroup')) end
       samples = block.identifier == 'sample-characters'
       if samples then
-        out:insert(tex('\\begingroup\\renewcommand{\\sectionstyle}{\\sheetname}\\setlength{\\LTpre}{4pt}\\setlength{\\LTpost}{4pt}'))
+        out:insert(tex('\\begingroup\\renewcommand{\\sectionstyle}{\\sheetname}\\setlength{\\LTpre}{2pt}\\setlength{\\LTpost}{2pt}\\setlength{\\multicolsep}{1pt}\\setlength{\\premulticols}{1\\baselineskip}\\renewcommand{\\arraystretch}{0.92}\\setlength{\\parskip}{2pt}'))
       end
     end
     -- Reserve room for adjacent headings, or the first rows of a table.
     if (heading or beforeTable) and block.level > 1 then
       local stacked = following and following.t == 'Header'
-      local lines = stacked and 14 or (beforeTable and 11 or 7)
+      local lines = samples and (stacked and 7 or (beforeTable and 5 or 4)) or (stacked and 10 or (beforeTable and 8 or 5))
       out:insert(tex('\\sectionroom[' .. lines .. ']'))
     end
     out:insert(block)
