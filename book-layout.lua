@@ -4,7 +4,7 @@ local function tex(s) return pandoc.RawBlock('latex', s) end
 
 -- Markdown separator lengths are poor width estimates (e.g. Cost / Ability).
 -- Reserve space for words, then share the rest by typical cell length.
-local function layout(t)
+local function layout(t, sheet)
   local n = #t.colspecs
   local rows, peak, word, sum = {}, {}, {}, {}
   local function collect(list)
@@ -34,7 +34,7 @@ local function layout(t)
     total = total + base[i]
     demand = demand + weight[i]
   end
-  local narrow = n <= 3 and total <= 40 and #rows <= 14
+  local narrow = not sheet and n <= 3 and total <= 40 and #rows <= 14
   local function size(chars)
     local specs = t.colspecs
     for i=1,n do
@@ -97,13 +97,13 @@ function Pandoc(doc)
     local page = block.t == 'RawBlock' and block.text:match('^\\clearpage')
     local wide, height = heading or page or beforeTable, nil
     if block.t == 'Table' then
-      block, height = layout(block)
+      block, height = layout(block, samples)
       wide = block.t == 'Table'
     elseif block.t == 'BlockQuote' or block.t == 'Div' or
            block.t == 'BulletList' or block.t == 'OrderedList' then
       block = block:walk{Table=function(t) wide=true; return t end}
     end
-    switch(not wide)
+    switch(not wide and not samples)
     -- Avoid starting a column pair in less space than a boxed table needs.
     if height and height > reserve then
       reserve = height
