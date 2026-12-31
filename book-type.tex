@@ -1,0 +1,36 @@
+% Use the repository's font files, independent of Windows font registration.
+\setmainfont{SourceSerif4-Regular.otf}[Path=fonts/,Scale=1,
+  BoldFont=SourceSerif4-Bold.otf,ItalicFont=SourceSerif4-It.otf,
+  BoldItalicFont=SourceSerif4-BoldIt.otf]
+\newfontfamily\Barlow{BarlowSemiCondensed-Regular.ttf}[Path=fonts/,Scale=1,
+  BoldFont=BarlowSemiCondensed-Bold.ttf,ItalicFont=BarlowSemiCondensed-Italic.ttf,
+  BoldItalicFont=BarlowSemiCondensed-BoldItalic.ttf,Numbers=Monospaced]
+\newfontface\BarlowSemi{BarlowSemiCondensed-SemiBold.ttf}[Path=fonts/,Scale=1]
+\newfontface\Orbitron{Orbitron.ttf}[Path=fonts/,Scale=1,Renderer=HarfBuzz,
+  RawFeature={axis={wght=700}}]
+\definecolor{ruleink}{gray}{0.18}
+\newcommand{\sheetname}{\Orbitron\fontsize{20}{24}\selectfont}
+\newcommand{\sectionfont}{\Barlow\bfseries\fontsize{18}{21}\selectfont}
+\newcommand{\subheadfont}{\BarlowSemi\fontsize{14}{16}\selectfont}
+\newcommand{\tablefont}{\Barlow\fontsize{11}{13}\selectfont}
+\newcommand{\headrule}{\par\nobreak\vskip 8pt%
+  {\color{ruleink}\hrule height .55pt}\nobreak\vskip 3pt}
+\makeatletter
+\apptocmd{\normalsize}{\fontsize{12}{14}\selectfont}{}{}
+\normalsize
+\renewcommand{\ps@plain}{%
+  \let\@oddhead\@empty\let\@evenhead\@empty
+  \def\@oddfoot{\hfil{\tablefont\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\pagestyle{plain}
+\renewcommand{\section}{\@startsection{section}{1}{0pt}%
+  {-10pt}{5pt}{\normalfont\raggedright\sectionfont}}
+% The build promotes interior Markdown headings by one level for Pandoc.
+\newcommand{\sectionstyle}{\sectionfont}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}%
+  {-9pt}{5pt}{\normalfont\raggedright\sectionstyle}}
+\renewcommand{\subsubsection}{\@startsection{subsubsection}{3}{0pt}%
+  {-7pt}{3pt}{\normalfont\raggedright\subheadfont}}
+% Keep formulas legible in narrow columns and leave room for long list items.
+\renewenvironment{quote}{\list{}{\leftmargin=7pt\rightmargin=7pt}\item\raggedright}{\endlist}
+\apptocmd{\itemize}{\raggedright}{}{}
+\makeatother

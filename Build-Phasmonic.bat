@@ -40,12 +40,13 @@ try {
   }
   $src=Join-Path $tmp book.md
   [IO.File]::WriteAllText($src,($book -join ([Environment]::NewLine*2)))
+  Copy-Item -LiteralPath (Join-Path $root 'fonts') -Destination $tmp.FullName -Recurse
   $head=Join-Path $tmp header.tex
   @'
 \usepackage{lua-widow-control}
 \usepackage{microtype}
 \usepackage{etoolbox}
-\AtBeginEnvironment{longtable}{\small\setlength{\tabcolsep}{3pt}}
+\AtBeginEnvironment{longtable}{\tablefont\setlength{\tabcolsep}{2.5pt}}
 \setlength{\emergencystretch}{3em}
 \raggedbottom
 '@ | Set-Content -LiteralPath $head -Encoding Ascii
@@ -67,9 +68,9 @@ try {
   $opts=@(
     $src,'--from=markdown+raw_tex-smart','--standalone','--toc','--toc-depth=2',
     '--top-level-division=chapter','-V','documentclass=report','-V','papersize=letter',
-    '-V','geometry:margin=0.65in','-V','mainfont=Cambria',
-    '-V','mainfontoptions=BoldFont=cambriab.ttf,BoldItalicFont=cambriaz.ttf',
-    '-V','fontsize=10pt','-M','title=The Phasmonic Conversion','-V','date= ',
+    '-V','geometry:margin=0.65in','-V','fontsize=12pt',
+    '-H',(Join-Path $root 'book-type.tex'),
+    '-M','title=The Phasmonic Conversion','-V','date= ',
     '-H',$head,'-H',$titlePage,'-H',(Join-Path $root 'book-layout.tex'),
     '--lua-filter',(Join-Path $root 'book-layout.lua')
   )

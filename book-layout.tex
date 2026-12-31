@@ -18,16 +18,18 @@
 % Leave enough room for three-digit folios in each contents column.
 \renewcommand{\@pnumwidth}{2em}
 % Avoid report's large top gap on unnumbered chapter openers.
+\def\splitbooktitle#1:#2\@nil{#1:\par\nobreak\noindent\ignorespaces#2}
 \renewcommand{\@makeschapterhead}[1]{%
-  {\parindent\z@\raggedright\normalfont\huge\bfseries #1\par\nobreak}
+  {\parindent\z@\raggedright\normalfont\Orbitron\fontsize{26}{30}\selectfont\in@{:}{#1}\ifin@\splitbooktitle#1\@nil\else#1\fi\par\nobreak}
   \vskip 16pt}
+\let\@makechapterhead\@makeschapterhead
 % A run-in heading followed by a tabular would extend into the gutter.
 \renewcommand{\paragraph}{\@startsection{paragraph}{4}{0pt}%
-  {-1.5ex plus -.3ex minus -.2ex}{.5ex}{\normalfont\normalsize\bfseries}}
+  {-1.5ex plus -.3ex minus -.2ex}{.5ex}{\normalfont\raggedright\subheadfont}}
 \renewcommand{\tableofcontents}{%
   \chapter*{\contentsname}%
   \begin{multicols}{2}
-    \small\@starttoc{toc}%
+    \tablefont\@starttoc{toc}%
   \end{multicols}}
 \makeatother
 \setlength{\maxbalancingoverflow}{0pt}

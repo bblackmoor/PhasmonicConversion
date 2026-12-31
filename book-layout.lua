@@ -52,7 +52,7 @@ local function layout(t)
     end
     return lines
   end
-  local height = narrow and size(46)
+  local height = narrow and size(42)
   if height and height <= 17 then
     -- longtable takes over the output routine and cannot run in multicols.
     -- Retain Pandoc's cell formatting in an indivisible tabular instead.
@@ -62,14 +62,26 @@ local function layout(t)
          :gsub('\\end{longtable}', '\\bottomrule\\end{tabular}%%')
     assert(s:find('\\begin{tabular}',1,true) and not s:find('longtable'),
            'Unexpected Pandoc table format')
-    return tex('\\par\\smallskip\\noindent{\\small\\setlength{\\tabcolsep}{3pt}' ..
+    return tex('\\par\\smallskip\\noindent{\\tablefont\\setlength{\\tabcolsep}{3pt}' ..
                s .. '}\\par\\smallskip'), height
   end
-  size(98)
+  size(90)
   return t
 end
 
 function Pandoc(doc)
+  doc = doc:walk{Table=function(t)
+    for _,row in ipairs(t.head.rows) do
+      for _,cell in ipairs(row.cells) do
+        for _,b in ipairs(cell.contents) do
+          if b.t == 'Plain' or b.t == 'Para' then
+            b.content = {pandoc.Strong(b.content)}
+          end
+        end
+      end
+    end
+    return t
+  end}
   local out, columns = pandoc.List(), false
   local start, reserve, samples
   local function switch(on)
@@ -78,10 +90,12 @@ function Pandoc(doc)
     start, reserve = #out, 0
     columns = on
   end
-  for _,block in ipairs(doc.blocks) do
+  for i,block in ipairs(doc.blocks) do
+    local following = doc.blocks[i+1]
+    local beforeTable = block.t == "Header" and following and following.t == "Table"
     local heading = block.t == 'Header' and block.level <= 3
     local page = block.t == 'RawBlock' and block.text:match('^\\clearpage')
-    local wide, height = heading or page, nil
+    local wide, height = heading or page or beforeTable, nil
     if block.t == 'Table' then
       block, height = layout(block)
       wide = block.t == 'Table'
@@ -93,8 +107,8 @@ function Pandoc(doc)
     -- Avoid starting a column pair in less space than a boxed table needs.
     if height and height > reserve then
       reserve = height
-      if start > 2 and out[start-1].t == "Header" and out[start-1].level > 1 then
-        out[start-2] = tex("\\sectionroom[" .. (height+8) .. "]")
+      if start > 3 and out[start-2].t == "Header" and out[start-2].level > 1 and out[start-2].level <= 3 then
+        out[start-3] = tex("\\sectionroom[" .. (height+8) .. "]")
       end
       out[start] = tex("\\begin{multicols}{2}[][" .. (height+3) .. "\\baselineskip]")
     end
@@ -104,11 +118,17 @@ function Pandoc(doc)
       if samples then out:insert(tex('\\endgroup')) end
       samples = block.identifier == 'sample-characters'
       if samples then
-        out:insert(tex('\\begingroup\\setlength{\\LTpre}{4pt}\\setlength{\\LTpost}{4pt}'))
+        out:insert(tex('\\begingroup\\renewcommand{\\sectionstyle}{\\sheetname}\\setlength{\\LTpre}{4pt}\\setlength{\\LTpost}{4pt}'))
       end
     end
-    if heading and block.level > 1 then out:insert(tex('\\sectionroom')) end
+    -- Reserve room for adjacent headings, or the first rows of a table.
+    if (heading or beforeTable) and block.level > 1 then
+      local stacked = following and following.t == 'Header'
+      local lines = stacked and 14 or (beforeTable and 11 or 7)
+      out:insert(tex('\\sectionroom[' .. lines .. ']'))
+    end
     out:insert(block)
+    if heading and block.level > 1 then out:insert(tex('\\headrule')) end
   end
   switch(false)
   if samples then out:insert(tex('\\endgroup')) end
