@@ -35,8 +35,8 @@ try {
     $md=$md -replace '\[\[[^]\r\n|]+\|([^]\r\n]+)\]\]','$1' -replace '\[\[#?([^]\r\n]+)\]\]','$1'
     if($id -eq '01a'){$md=$md -replace '(?m)^## ',("\clearpage"+[Environment]::NewLine+[Environment]::NewLine+'## ')}
     $md=$md -replace '(?m)(?<!\A)^(#{1,5}) ', '#$1 '
-    # Separate quoted tables from their Obsidian callout labels.
-    $md -replace '(?m)^(> \[![^\r\n]+)\r?\n(?=> \|)', ("`$1"+[Environment]::NewLine+">"+[Environment]::NewLine)
+    # Separate quoted tables and lists from their Obsidian callout labels.
+    $md -replace '(?m)^(> \[![^\r\n]+)\r?\n(?=> (?:\||[-*+] ))', ("`$1"+[Environment]::NewLine+">"+[Environment]::NewLine)
   }
   $src=Join-Path $tmp book.md
   [IO.File]::WriteAllText($src,($book -join ([Environment]::NewLine*2)))

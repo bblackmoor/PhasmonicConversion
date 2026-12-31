@@ -66,6 +66,18 @@ local function layout(t, sheet)
                s .. '}\\par\\smallskip'), height
   end
   size(90)
+  if not sheet and n >= 9 and t.head.rows[1] and
+     pandoc.utils.stringify(t.head.rows[1].cells[n]) == 'Notes' and peak[n] >= 35 then
+    local specs = t.colspecs
+    local old = specs[n][2]
+    local target = math.min(0.13, old + 0.045)
+    if target > old then
+      local scale = (0.992-target)/(0.992-old)
+      for i=1,n-1 do specs[i][2] = specs[i][2] * scale end
+      specs[n][2] = target
+      t.colspecs = specs
+    end
+  end
   return t
 end
 
@@ -146,7 +158,17 @@ function Pandoc(doc)
       local lines = intro and 3 or samples and (stacked and 7 or (beforeTable and 5 or 4)) or (stacked and 10 or (beforeTable and 8 or 5))
       out:insert(tex('\\sectionroom[' .. lines .. ']'))
     end
+    -- These section transitions have a stacked heading/table that cannot
+    -- fit in the remainder of their previous page after column balancing.
+    if heading and (block.identifier == 'armor-and-shields' or block.identifier == 'automatons') then
+      out:insert(tex('\\clearpage'))
+    end
     out:insert(block)
+    if beforeTable and not heading and not samples then
+      -- LaTeX's run-in-to-table transition otherwise lets the table rule
+      -- touch the heading's baseline when LTpre is small.
+      out:insert(tex('\\par\\nobreak\\vskip 5pt\\nobreak'))
+    end
     if heading and block.level > 1 then out:insert(tex('\\headrule')) end
   end
   switch(false)
